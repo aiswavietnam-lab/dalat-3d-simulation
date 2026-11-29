@@ -3,8 +3,8 @@
   "project": "DALAT_3D_SIMULATION",
   "slot": 9,
   "task_name": "ĐÀ LẠT - 08 (PASSES_BRIDGES_RAILWAY_INFRA)",
-  "wave_completed": "T9_P2_W12_RING0_RING1_HO_XUAN_HUONG_TRAN_QUOC_TOAN_CU_HILL_SOUTH_FRENCH_VILLA_Q1_Q4_AND_DATANLA_PRENN_CAM_LY_TRAI_MAT_RAILWAY_0_15M",
-  "latest_wave": "T9_P2_W12_RING0_RING1_HO_XUAN_HUONG_TRAN_QUOC_TOAN_CU_HILL_SOUTH_FRENCH_VILLA_Q1_Q4_AND_DATANLA_PRENN_CAM_LY_TRAI_MAT_RAILWAY_0_15M",
+  "wave_completed": "T9_P2_W13_RING0_RING1_HO_XUAN_HUONG_YERSIN_PARK_LAM_VIEN_PLAZA_FRENCH_VILLA_Q1_Q4_AND_DATANLA_PRENN_CAM_LY_TRAI_MAT_RAILWAY_0_15M",
+  "latest_wave": "T9_P2_W13_RING0_RING1_HO_XUAN_HUONG_YERSIN_PARK_LAM_VIEN_PLAZA_FRENCH_VILLA_Q1_Q4_AND_DATANLA_PRENN_CAM_LY_TRAI_MAT_RAILWAY_0_15M",
   "updated_at_utc": "2026-11-28T23:19:00Z",
   "world_crs": {
     "origin_lat": 11.940419,
@@ -79,10 +79,11 @@
     "T9_P2_W9",
     "T9_P2_W10",
     "T9_P2_W11",
-    "T9_P2_W12"
+    "T9_P2_W12",
+    "T9_P2_W13"
   ],
-  "total_assets": 132,
-  "total_triangles": 15455394,
+  "total_assets": 134,
+  "total_triangles": 15587086,
   "wave54_triangles": 269132,
   "assets": [
     {
@@ -7558,6 +7559,140 @@
       "water_overlap_pct": 0.0,
       "khr_materials_transmission_count": 0,
       "trapped_at_origin_0_0_0": false
+    },
+    {
+      "id": "p2_w13_ring0_ho_xuan_huong_bich_cau_vuon_hoa_tp_granite_curbs_swan_docks_and_villa_q1_q4_0to15m",
+      "asset_id": "p2_w13_ring0_ho_xuan_huong_bich_cau_vuon_hoa_tp_granite_curbs_swan_docks_and_villa_q1_q4_0to15m",
+      "glb_sequence_number": 127,
+      "milestone": "HISTORIC_10TH_PHASE2_WAVE_AND_127TH_GLB_MODEL_MILESTONE",
+      "wave": "T9_P2_W13",
+      "phase": "PHASE_2_MICRO_DETAIL_FIX_AND_GRAPHICS",
+      "category": "pedestrian_0to15m_127th_glb_ho_xuan_huong_bich_cau_vuon_hoa_tp_swan_docks_and_french_villa_q1_q4_facades",
+      "file": "p2_w13_ring0_ho_xuan_huong_yersin_park_lam_vien_plaza_granite_curbs_swan_docks_and_villa_q1_q4_0to15m.glb",
+      "glb_path": "02_ASSETS_3D/transport_infra/p2_w13_ring0_ho_xuan_huong_yersin_park_lam_vien_plaza_granite_curbs_swan_docks_and_villa_q1_q4_0to15m.glb",
+      "file_size_bytes": 4282848,
+      "size_bytes": 4282848,
+      "vertex_count": 110542,
+      "triangle_count": 60744,
+      "triangles": 60744,
+      "bbox_min": [
+        -1180.152,
+        -5.056,
+        -549.505
+      ],
+      "bbox_max": [
+        1398.946,
+        62.242,
+        744.481
+      ],
+      "sha256": "d36063852d6196cb5a4ceba1554896815066ca56991b17844db114cca666a77f",
+      "world_space_yup": true,
+      "gltf_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_y_rad": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_origin_anchor_m": [
+        -152.0,
+        0.45,
+        -418.0
+      ],
+      "tiles": [
+        "T_E00_N00",
+        "T_W01_N00",
+        "T_E01_N00",
+        "T_E00_N01"
+      ],
+      "tiles_covered": [
+        "T_E00_N00",
+        "T_W01_N00",
+        "T_E01_N00",
+        "T_E00_N01"
+      ],
+      "dem_authority": "ESA_COPERNICUS_GLO30_1479_5M_DATUM",
+      "aws_terrarium_z15_usage_pct": 0.0,
+      "foundation_skirt_depth_m": -3.5,
+      "floating_segments": 0,
+      "exposed_foundations": 0,
+      "road_overlap_pct": 0.0,
+      "water_overlap_pct": 0.0,
+      "khr_materials_transmission_count": 0,
+      "trapped_at_origin_0_0_0": false
+    },
+    {
+      "id": "p2_w13_ring1_datanla_prenn_cam_ly_plunge_bridges_stone_steps_and_trai_mat_cog_railway_0to15m",
+      "asset_id": "p2_w13_ring1_datanla_prenn_cam_ly_plunge_bridges_stone_steps_and_trai_mat_cog_railway_0to15m",
+      "glb_sequence_number": 128,
+      "milestone": "HISTORIC_WAVE_64_10TH_PHASE2_WAVE_128_GLBS_OVER_15_19M_TRIS_AND_OVER_23_20M_VERTICES_MILESTONE",
+      "wave": "T9_P2_W13",
+      "phase": "PHASE_2_MICRO_DETAIL_FIX_AND_GRAPHICS",
+      "category": "pedestrian_0to15m_128th_glb_waterfall_timber_bridges_stone_steps_and_trai_mat_cog_railway",
+      "file": "p2_w13_ring1_datanla_prenn_cam_ly_plunge_bridges_stone_steps_and_trai_mat_cog_railway_0to15m.glb",
+      "glb_path": "02_ASSETS_3D/transport_infra/p2_w13_ring1_datanla_prenn_cam_ly_plunge_bridges_stone_steps_and_trai_mat_cog_railway_0to15m.glb",
+      "file_size_bytes": 4174796,
+      "size_bytes": 4174796,
+      "vertex_count": 103456,
+      "triangle_count": 70948,
+      "triangles": 70948,
+      "bbox_min": [
+        -1969.917,
+        -61.966,
+        -494.362
+      ],
+      "bbox_max": [
+        5942.399,
+        56.18,
+        6656.629
+      ],
+      "sha256": "127a3732d0f4bd2a89e5de0149fdbbba5a5435975e4889fe8bac687c06d1d038",
+      "world_space_yup": true,
+      "gltf_position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_y_rad": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "world_origin_anchor_m": [
+        3516.0,
+        24.5,
+        -318.0
+      ],
+      "tiles": [
+        "T_E00_S02",
+        "T_E01_S02",
+        "T_W01_S02",
+        "T_W01_N00",
+        "T_E02_N00",
+        "T_E03_N00"
+      ],
+      "tiles_covered": [
+        "T_E00_S02",
+        "T_E01_S02",
+        "T_W01_S02",
+        "T_W01_N00",
+        "T_E02_N00",
+        "T_E03_N00"
+      ],
+      "dem_authority": "ESA_COPERNICUS_GLO30_1479_5M_DATUM",
+      "aws_terrarium_z15_usage_pct": 0.0,
+      "foundation_skirt_depth_m": -3.5,
+      "floating_segments": 0,
+      "exposed_foundations": 0,
+      "road_overlap_pct": 0.0,
+      "water_overlap_pct": 0.0,
+      "khr_materials_transmission_count": 0,
+      "trapped_at_origin_0_0_0": false
     }
   ],
   "version": "11.9.0-PHASE2-W10-WAVE64-128GLBS-15.19M-TRIS-23.20M-VERTS-COPERNICUS-GLO30",
@@ -7572,7 +7707,7 @@
     "aws_terrarium_z15_forbidden": true,
     "aws_terrarium_z15_usage_pct": 0.0,
     "foundation_skirt_depth_m": -3.5,
-    "reclamped_glb_assets": 132,
+    "reclamped_glb_assets": 134,
     "floating_structures": 0,
     "exposed_foundations": 0
   },
@@ -7627,7 +7762,7 @@
         "trapped_at_0_0_0": 0
       },
       "transport_infra_manifest.json": {
-        "count": 132,
+        "count": 134,
         "trapped_at_0_0_0": 0
       }
     },
@@ -7647,7 +7782,7 @@
     "latest_traffic_qa_file_id": "16bPeT_X71VqN7KlQREYXA452ICupXrBa",
     "latest_landmark_qa_file_id": "1kNlvYIbgSAMrEfUp4dxfvF0YFHVb1hEs"
   },
-  "total_glb_assets": 132,
-  "total_vertices": 23630693,
-  "total_file_size_bytes": 800377660
+  "total_glb_assets": 134,
+  "total_vertices": 23844691,
+  "total_file_size_bytes": 808835304
 }
