@@ -30,5 +30,27 @@
       "heightmap_size_bytes": 146732,
       "heightmap_sha256": "785cd2428fc56b57b1b3c1fd3d8051b23b66c5c28a9ee1c9477f2eba61432f2c"
     }
+  ],
+  "task_id": "T20_P2_FIX_W117_COP_GLO30_14795M_RING0_RING1_FULL49_ROUND5_SUB000005M_BATCH101_CORE25_FULL25_100PCT_CLOSURE_AND_OUTER_RING1_FIRST4_29OF49_OVER50PCT_IOU0990_5LAKES_GRANITE_PERFECTION",
+  "companion_task_id": "T20_P2_MICRO_DETAIL_FIX_W123_COP_GLO30_14795M_RING0_RING1_FULL49_ROUND5_SUB000005M_BATCH101_CORE25_FULL25_100PCT_CLOSURE_AND_OUTER_RING1_FIRST4_29OF49_OVER50PCT_IOU0990_5LAKES_GRANITE_PERFECTION",
+  "batch_number": 101,
+  "lot_number": 113,
+  "cumulative_tile_passes": 808,
+  "cumulative_area_km2": 3232.0,
+  "round5_ring0_completed_tiles": 9,
+  "round5_ring0_completed_pct": 100.0,
+  "round5_core25_completed_tiles": 25,
+  "round5_core25_completed_pct": 100.0,
+  "round5_ring0_ring1_completed_tiles": 29,
+  "round5_ring0_ring1_completed_pct": 59.18,
+  "latest_reworked_tiles": [
+    "T_W02_N02",
+    "T_E02_N02",
+    "T_W02_S02",
+    "T_E02_S02",
+    "T_E00_N03",
+    "T_W03_N00",
+    "T_E03_N00",
+    "T_E00_S03"
   ]
 }
