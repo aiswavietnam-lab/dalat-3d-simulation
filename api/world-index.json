@@ -6399,7 +6399,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/tourism_complexes/tc_02_cap_treo_doi_robin_truc_lam.glb",
-        "size_bytes": 666204,
+        "size_bytes": 700524,
         "gltf_position": [
           0.0,
           0.0,
@@ -6456,7 +6456,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/tourism_complexes/tc_08_thien_vien_van_hanh_linh_quang_and_clay_tunnel.glb",
-        "size_bytes": 715100,
+        "size_bytes": 716976,
         "gltf_position": [
           0.0,
           0.0,
