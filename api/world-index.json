@@ -4279,7 +4279,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/landmarks/lm_39_lang_nguyen_huu_hao.glb",
-        "size_bytes": 348472,
+        "size_bytes": 524304,
         "gltf_position": [
           -3099.495,
           50.754,
@@ -4617,7 +4617,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_btx_05_bui_thi_xuan_15_lake_corridor_manor.glb",
-        "size_bytes": 959808,
+        "size_bytes": 957756,
         "gltf_position": [
           -120.0,
           23.066,
@@ -4635,7 +4635,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_btx_06_bui_thi_xuan_58_normandy_turret_villa.glb",
-        "size_bytes": 882868,
+        "size_bytes": 957816,
         "gltf_position": [
           -165.0,
           19.92,
@@ -4653,7 +4653,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/french_villas/fv_btx_07_bui_thi_xuan_117_le_recit_boutique_mansard.glb",
-        "size_bytes": 899316,
+        "size_bytes": 957728,
         "gltf_position": [
           -215.0,
           19.548,
@@ -4797,7 +4797,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_cg_02_co_giang_hem_05_yellow_normandy_villa.glb",
-        "size_bytes": 872064,
+        "size_bytes": 957924,
         "gltf_position": [
           1308.0,
           20.172,
@@ -4815,7 +4815,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_cg_03_co_giang_villa_07_09_hoa_hong_manor.glb",
-        "size_bytes": 869748,
+        "size_bytes": 957928,
         "gltf_position": [
           1372.0,
           22.964,
@@ -4905,7 +4905,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_cl_08_tran_hung_dao_49_creative_heritage_villa.glb",
-        "size_bytes": 884008,
+        "size_bytes": 957856,
         "gltf_position": [
           1068.0,
           -8.305,
@@ -4923,7 +4923,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_cl_09_yersin_102_geodesy_heritage_manor.glb",
-        "size_bytes": 898124,
+        "size_bytes": 957824,
         "gltf_position": [
           1528.0,
           17.938,
@@ -4941,7 +4941,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_cl_10_chi_lang_la_cerise_french_villa_12.glb",
-        "size_bytes": 883372,
+        "size_bytes": 957896,
         "gltf_position": [
           1765.0,
           32.194,
@@ -5085,7 +5085,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_hht_08_hoang_hoa_tham_04_valley_view_normandy_villa.glb",
-        "size_bytes": 872156,
+        "size_bytes": 957876,
         "gltf_position": [
           1510.0,
           39.115,
@@ -5103,7 +5103,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_hht_09_hoang_hoa_tham_14_savoy_stone_timber_chalet.glb",
-        "size_bytes": 877276,
+        "size_bytes": 957936,
         "gltf_position": [
           1625.0,
           34.025,
@@ -5121,7 +5121,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_hht_10_hoang_hoa_tham_28_grand_mansard_pine_estate.glb",
-        "size_bytes": 911056,
+        "size_bytes": 957896,
         "gltf_position": [
           1745.0,
           -2.436,
@@ -5229,7 +5229,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_lhp_04_le_hong_phong_villa_04_normandy_chalet.glb",
-        "size_bytes": 872148,
+        "size_bytes": 957872,
         "gltf_position": [
           -1248.0,
           7.235,
@@ -5247,7 +5247,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_lhp_05_le_hong_phong_villa_18_brittany_manor.glb",
-        "size_bytes": 870988,
+        "size_bytes": 957804,
         "gltf_position": [
           -1315.0,
           15.026,
@@ -5265,7 +5265,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_lhp_06_pasteur_villa_28_mansard_noble_manor.glb",
-        "size_bytes": 898176,
+        "size_bytes": 957852,
         "gltf_position": [
           -1178.0,
           -6.083,
@@ -5283,7 +5283,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_lhp_07_villa_dhiver_02_ngo_thi_sy_savoy_manor.glb",
-        "size_bytes": 874108,
+        "size_bytes": 957932,
         "gltf_position": [
           -1382.0,
           11.313,
@@ -5427,7 +5427,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ltk_01_ly_thuong_kiet_02_normandy_hill_manor.glb",
-        "size_bytes": 959160,
+        "size_bytes": 957844,
         "gltf_position": [
           1520.0,
           18.793,
@@ -5445,7 +5445,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ltk_02_ly_thuong_kiet_10_colombage_garden_villa.glb",
-        "size_bytes": 873400,
+        "size_bytes": 957972,
         "gltf_position": [
           1595.0,
           25.658,
@@ -5463,7 +5463,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ltk_03_ly_thuong_kiet_18_brittany_slate_villa.glb",
-        "size_bytes": 870976,
+        "size_bytes": 957912,
         "gltf_position": [
           1670.0,
           28.527,
@@ -5481,7 +5481,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ltk_04_ly_thuong_kiet_26_mansard_noble_manor.glb",
-        "size_bytes": 898164,
+        "size_bytes": 957848,
         "gltf_position": [
           1745.0,
           31.275,
@@ -5571,7 +5571,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_nd_05_mercure_nguyen_du_normandy_pool_villa.glb",
-        "size_bytes": 875844,
+        "size_bytes": 957968,
         "gltf_position": [
           1422.0,
           9.883,
@@ -5589,7 +5589,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_nd_06_nguyen_du_villa_09_brittany_slate.glb",
-        "size_bytes": 884136,
+        "size_bytes": 957780,
         "gltf_position": [
           1488.0,
           11.595,
@@ -5607,7 +5607,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_nd_07_nguyen_du_villa_25_provence_rose_manor.glb",
-        "size_bytes": 872852,
+        "size_bytes": 957836,
         "gltf_position": [
           1564.0,
           13.407,
@@ -5625,7 +5625,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_nvt_08_nguyen_van_troi_12_colonial_avenue_villa.glb",
-        "size_bytes": 873400,
+        "size_bytes": 957968,
         "gltf_position": [
           -680.0,
           22.76,
@@ -5643,7 +5643,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_nvt_09_nguyen_van_troi_48_savoy_brittany_manor.glb",
-        "size_bytes": 877220,
+        "size_bytes": 957872,
         "gltf_position": [
           -730.0,
           35.425,
@@ -5661,7 +5661,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_pdp_10_phan_dinh_phung_60_grand_mansard_manor.glb",
-        "size_bytes": 909780,
+        "size_bytes": 957804,
         "gltf_position": [
           -840.0,
           55.325,
@@ -5679,7 +5679,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/french_villas/fv_pdtv_08_dinh_tien_hoang_09_pio_x_french_pavilion.glb",
-        "size_bytes": 910876,
+        "size_bytes": 957844,
         "gltf_position": [
           -445.0,
           35.244,
@@ -5697,7 +5697,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/french_villas/fv_pdtv_09_phu_dong_thien_vuong_02_normandy_manor.glb",
-        "size_bytes": 883972,
+        "size_bytes": 957904,
         "gltf_position": [
           -388.0,
           25.95,
@@ -5715,7 +5715,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/french_villas/fv_pdtv_10_phu_dong_thien_vuong_15_anada_pine_villa.glb",
-        "size_bytes": 876228,
+        "size_bytes": 957936,
         "gltf_position": [
           -342.0,
           23.485,
@@ -5841,7 +5841,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_sna_04_suong_nguyet_anh_villa_01_lakeview_manor.glb",
-        "size_bytes": 958052,
+        "size_bytes": 957816,
         "gltf_position": [
           1045.0,
           17.734,
@@ -5859,7 +5859,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_sna_05_suong_nguyet_anh_villa_08_normandy_colombage.glb",
-        "size_bytes": 872156,
+        "size_bytes": 957876,
         "gltf_position": [
           1106.0,
           19.052,
@@ -5877,7 +5877,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_sna_06_suong_nguyet_anh_villa_16_brittany_slate.glb",
-        "size_bytes": 869700,
+        "size_bytes": 957872,
         "gltf_position": [
           1168.0,
           20.619,
@@ -5895,7 +5895,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_sna_07_suong_nguyet_anh_villa_24_mansard_manor.glb",
-        "size_bytes": 898136,
+        "size_bytes": 957904,
         "gltf_position": [
           1228.0,
           22.363,
@@ -6201,7 +6201,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_tqd_05_tran_quang_dieu_02_royal_guard_manor.glb",
-        "size_bytes": 960968,
+        "size_bytes": 957852,
         "gltf_position": [
           1895.0,
           -44.693,
@@ -6219,7 +6219,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_tqd_06_tran_quang_dieu_08_centennial_normandy_villa.glb",
-        "size_bytes": 882876,
+        "size_bytes": 957820,
         "gltf_position": [
           2010.0,
           -33.682,
@@ -6237,7 +6237,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_tqd_07_tran_quang_dieu_18_brittany_pine_estate.glb",
-        "size_bytes": 872088,
+        "size_bytes": 957944,
         "gltf_position": [
           2135.0,
           -10.547,
@@ -6255,7 +6255,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_tvv_01_trieu_viet_vuong_02_dinh3_gate_normandy_manor.glb",
-        "size_bytes": 960480,
+        "size_bytes": 957872,
         "gltf_position": [
           -1185.0,
           18.26,
@@ -6273,7 +6273,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S01",
         "url": "./assets/french_villas/fv_tvv_02_trieu_viet_vuong_16_colombage_pine_villa.glb",
-        "size_bytes": 873400,
+        "size_bytes": 957972,
         "gltf_position": [
           -1255.0,
           26.908,
@@ -6291,7 +6291,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S01",
         "url": "./assets/french_villas/fv_tvv_03_trieu_viet_vuong_24_brittany_slate_manor.glb",
-        "size_bytes": 870980,
+        "size_bytes": 957912,
         "gltf_position": [
           -1330.0,
           25.689,
@@ -6309,7 +6309,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S01",
         "url": "./assets/french_villas/fv_tvv_04_trieu_viet_vuong_36_mansard_forest_manor.glb",
-        "size_bytes": 898112,
+        "size_bytes": 957732,
         "gltf_position": [
           -1410.0,
           33.083,
@@ -6327,7 +6327,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_yk_01_biet_dien_tran_le_xuan_bach_ngoc_pool.glb",
-        "size_bytes": 968196,
+        "size_bytes": 957724,
         "gltf_position": [
           -1580.0,
           -5.096,
@@ -6345,7 +6345,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_yk_02_biet_dien_tran_le_xuan_lam_ngoc_manor.glb",
-        "size_bytes": 898132,
+        "size_bytes": 957904,
         "gltf_position": [
           -1635.0,
           -5.157,
@@ -6363,7 +6363,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_yk_03_biet_dien_tran_le_xuan_hong_ngoc_villa.glb",
-        "size_bytes": 881592,
+        "size_bytes": 957932,
         "gltf_position": [
           -1526.0,
           -3.437,
@@ -7532,7 +7532,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N02_Q1.glb",
-        "size_bytes": 3259508
+        "size_bytes": 3280212
       },
       {
         "id": "osm_buildings_T_E00_N02_Q2",
@@ -7540,7 +7540,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N02_Q2.glb",
-        "size_bytes": 3321940
+        "size_bytes": 3321956
       },
       {
         "id": "osm_buildings_T_E00_N02_Q3",
@@ -7548,7 +7548,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N02_Q3.glb",
-        "size_bytes": 3273992
+        "size_bytes": 3275412
       },
       {
         "id": "osm_buildings_T_E00_N02_Q4",
@@ -7556,7 +7556,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N02_Q4.glb",
-        "size_bytes": 3324348
+        "size_bytes": 3320580
       },
       {
         "id": "osm_buildings_T_E00_S02_Q1",
@@ -7564,7 +7564,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q1.glb",
-        "size_bytes": 3236108
+        "size_bytes": 3237020
       },
       {
         "id": "osm_buildings_T_E00_S02_Q2",
@@ -7572,7 +7572,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q2.glb",
-        "size_bytes": 3191624
+        "size_bytes": 3190236
       },
       {
         "id": "osm_buildings_T_E00_S02_Q3",
@@ -7580,7 +7580,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q3.glb",
-        "size_bytes": 3322300
+        "size_bytes": 3322320
       },
       {
         "id": "osm_buildings_T_E00_S02_Q4",
@@ -7588,7 +7588,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q4.glb",
-        "size_bytes": 3217864
+        "size_bytes": 3217860
       },
       {
         "id": "osm_buildings_T_E02_N00_Q1",
@@ -7596,7 +7596,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q1.glb",
-        "size_bytes": 3275388
+        "size_bytes": 3263396
       },
       {
         "id": "osm_buildings_T_E02_N00_Q2",
@@ -7604,7 +7604,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q2.glb",
-        "size_bytes": 3183884
+        "size_bytes": 3195240
       },
       {
         "id": "osm_buildings_T_E02_N00_Q3",
@@ -7612,7 +7612,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q3.glb",
-        "size_bytes": 3193160
+        "size_bytes": 3191268
       },
       {
         "id": "osm_buildings_T_E02_N00_Q4",
@@ -7620,7 +7620,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q4.glb",
-        "size_bytes": 3173916
+        "size_bytes": 3180140
       },
       {
         "id": "osm_buildings_T_W02_N00_Q1",
@@ -7628,7 +7628,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q1.glb",
-        "size_bytes": 3306624
+        "size_bytes": 3307988
       },
       {
         "id": "osm_buildings_T_W02_N00_Q2",
@@ -7636,7 +7636,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q2.glb",
-        "size_bytes": 3142800
+        "size_bytes": 3137848
       },
       {
         "id": "osm_buildings_T_W02_N00_Q3",
@@ -7652,7 +7652,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q4.glb",
-        "size_bytes": 3192996
+        "size_bytes": 3196132
       },
       {
         "id": "osm_buildings_T_E01_N02_Q1",
@@ -7660,7 +7660,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q1.glb",
-        "size_bytes": 2902304
+        "size_bytes": 2905940
       },
       {
         "id": "osm_buildings_T_E01_N02_Q2",
@@ -7668,7 +7668,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q2.glb",
-        "size_bytes": 3208820
+        "size_bytes": 3295332
       },
       {
         "id": "osm_buildings_T_E01_N02_Q3",
@@ -7676,7 +7676,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q3.glb",
-        "size_bytes": 3245828
+        "size_bytes": 3246540
       },
       {
         "id": "osm_buildings_T_E01_N02_Q4",
@@ -7684,7 +7684,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q4.glb",
-        "size_bytes": 3302548
+        "size_bytes": 3298728
       },
       {
         "id": "osm_buildings_T_E01_S02_Q1",
@@ -7692,7 +7692,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q1.glb",
-        "size_bytes": 3234232
+        "size_bytes": 3235632
       },
       {
         "id": "osm_buildings_T_E01_S02_Q2",
@@ -7700,7 +7700,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q2.glb",
-        "size_bytes": 3303616
+        "size_bytes": 3303612
       },
       {
         "id": "osm_buildings_T_E01_S02_Q3",
@@ -7708,7 +7708,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q3.glb",
-        "size_bytes": 3256108
+        "size_bytes": 3259820
       },
       {
         "id": "osm_buildings_T_E01_S02_Q4",
@@ -7716,7 +7716,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q4.glb",
-        "size_bytes": 3326944
+        "size_bytes": 3329200
       },
       {
         "id": "osm_buildings_T_E02_N01_Q1",
@@ -7724,7 +7724,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N01_Q1.glb",
-        "size_bytes": 3181156
+        "size_bytes": 3182412
       },
       {
         "id": "osm_buildings_T_E02_N01_Q2",
@@ -7732,7 +7732,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N01_Q2.glb",
-        "size_bytes": 3363964
+        "size_bytes": 3363256
       },
       {
         "id": "osm_buildings_T_E02_N01_Q3",
@@ -7740,7 +7740,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N01_Q3.glb",
-        "size_bytes": 3219688
+        "size_bytes": 3223484
       },
       {
         "id": "osm_buildings_T_E02_N01_Q4",
@@ -7748,7 +7748,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N01_Q4.glb",
-        "size_bytes": 3295588
+        "size_bytes": 3301900
       },
       {
         "id": "osm_buildings_T_E02_S01_Q1",
@@ -7756,7 +7756,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q1.glb",
-        "size_bytes": 3326328
+        "size_bytes": 3328064
       },
       {
         "id": "osm_buildings_T_E02_S01_Q2",
@@ -7764,7 +7764,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q2.glb",
-        "size_bytes": 3236092
+        "size_bytes": 3234696
       },
       {
         "id": "osm_buildings_T_E02_S01_Q3",
@@ -7772,7 +7772,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q3.glb",
-        "size_bytes": 3193344
+        "size_bytes": 3195436
       },
       {
         "id": "osm_buildings_T_E02_S01_Q4",
@@ -7780,7 +7780,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q4.glb",
-        "size_bytes": 3284280
+        "size_bytes": 3290876
       },
       {
         "id": "osm_buildings_T_W01_N02_Q1",
@@ -7788,7 +7788,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N02_Q1.glb",
-        "size_bytes": 3257816
+        "size_bytes": 3262940
       },
       {
         "id": "osm_buildings_T_W01_N02_Q2",
@@ -7796,7 +7796,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N02_Q2.glb",
-        "size_bytes": 3294504
+        "size_bytes": 3289080
       },
       {
         "id": "osm_buildings_T_W01_N02_Q3",
@@ -7804,7 +7804,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N02_Q3.glb",
-        "size_bytes": 3217820
+        "size_bytes": 3225968
       },
       {
         "id": "osm_buildings_T_W01_N02_Q4",
@@ -7812,7 +7812,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N02_Q4.glb",
-        "size_bytes": 3163596
+        "size_bytes": 3155916
       },
       {
         "id": "osm_buildings_T_W01_S02_Q1",
@@ -7820,7 +7820,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q1.glb",
-        "size_bytes": 3082684
+        "size_bytes": 3086952
       },
       {
         "id": "osm_buildings_T_W01_S02_Q2",
@@ -7828,7 +7828,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q2.glb",
-        "size_bytes": 1322472
+        "size_bytes": 1333952
       },
       {
         "id": "osm_buildings_T_W01_S02_Q3",
@@ -7844,7 +7844,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q4.glb",
-        "size_bytes": 884612
+        "size_bytes": 884616
       },
       {
         "id": "osm_buildings_T_W02_N01_Q1",
@@ -7852,7 +7852,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q1.glb",
-        "size_bytes": 3151092
+        "size_bytes": 3148984
       },
       {
         "id": "osm_buildings_T_W02_N01_Q2",
@@ -7860,7 +7860,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q2.glb",
-        "size_bytes": 3248452
+        "size_bytes": 3254888
       },
       {
         "id": "osm_buildings_T_W02_N01_Q3",
@@ -7868,7 +7868,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q3.glb",
-        "size_bytes": 3271668
+        "size_bytes": 3273068
       },
       {
         "id": "osm_buildings_T_W02_N01_Q4",
@@ -7876,7 +7876,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q4.glb",
-        "size_bytes": 3252608
+        "size_bytes": 3256296
       },
       {
         "id": "osm_buildings_T_W02_S01_Q1",
@@ -7884,7 +7884,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q1.glb",
-        "size_bytes": 3250276
+        "size_bytes": 3250296
       },
       {
         "id": "osm_buildings_T_W02_S01_Q2",
@@ -7892,7 +7892,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q2.glb",
-        "size_bytes": 3208576
+        "size_bytes": 3208596
       },
       {
         "id": "osm_buildings_T_W02_S01_Q3",
@@ -7900,7 +7900,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q3.glb",
-        "size_bytes": 3303336
+        "size_bytes": 3303656
       },
       {
         "id": "osm_buildings_T_W02_S01_Q4",
@@ -7908,7 +7908,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q4.glb",
-        "size_bytes": 3234992
+        "size_bytes": 3235288
       },
       {
         "id": "osm_buildings_T_E02_N02_Q1",
@@ -7916,7 +7916,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q1.glb",
-        "size_bytes": 3181540
+        "size_bytes": 3180832
       },
       {
         "id": "osm_buildings_T_E02_N02_Q2",
@@ -7924,7 +7924,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q2.glb",
-        "size_bytes": 3239256
+        "size_bytes": 3238556
       },
       {
         "id": "osm_buildings_T_E02_N02_Q3",
@@ -7932,7 +7932,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q3.glb",
-        "size_bytes": 3172664
+        "size_bytes": 3171268
       },
       {
         "id": "osm_buildings_T_E02_N02_Q4",
@@ -7940,7 +7940,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q4.glb",
-        "size_bytes": 3279292
+        "size_bytes": 3274360
       },
       {
         "id": "osm_buildings_T_E02_S02_Q1",
@@ -7948,7 +7948,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q1.glb",
-        "size_bytes": 3167696
+        "size_bytes": 3160688
       },
       {
         "id": "osm_buildings_T_E02_S02_Q2",
@@ -7956,7 +7956,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q2.glb",
-        "size_bytes": 3301104
+        "size_bytes": 3303228
       },
       {
         "id": "osm_buildings_T_E02_S02_Q3",
@@ -7964,7 +7964,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q3.glb",
-        "size_bytes": 3331588
+        "size_bytes": 3331608
       },
       {
         "id": "osm_buildings_T_E02_S02_Q4",
@@ -7972,7 +7972,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q4.glb",
-        "size_bytes": 3370364
+        "size_bytes": 3374012
       },
       {
         "id": "osm_buildings_T_W02_N02_Q1",
@@ -7980,7 +7980,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N02_Q1.glb",
-        "size_bytes": 3243344
+        "size_bytes": 3241432
       },
       {
         "id": "osm_buildings_T_W02_N02_Q2",
@@ -7988,7 +7988,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N02_Q2.glb",
-        "size_bytes": 3343812
+        "size_bytes": 3350204
       },
       {
         "id": "osm_buildings_T_W02_N02_Q3",
@@ -7996,7 +7996,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N02_Q3.glb",
-        "size_bytes": 3238836
+        "size_bytes": 3247716
       },
       {
         "id": "osm_buildings_T_W02_N02_Q4",
@@ -8004,7 +8004,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N02_Q4.glb",
-        "size_bytes": 3188956
+        "size_bytes": 3193852
       },
       {
         "id": "osm_buildings_T_W02_S02_Q1",
@@ -8012,7 +8012,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q1.glb",
-        "size_bytes": 3252480
+        "size_bytes": 3252300
       },
       {
         "id": "osm_buildings_T_W02_S02_Q2",
@@ -8020,7 +8020,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q2.glb",
-        "size_bytes": 3188092
+        "size_bytes": 3185220
       },
       {
         "id": "osm_buildings_T_W02_S02_Q3",
@@ -8028,7 +8028,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q3.glb",
-        "size_bytes": 3155788
+        "size_bytes": 3156500
       },
       {
         "id": "osm_buildings_T_W02_S02_Q4",
@@ -8036,7 +8036,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q4.glb",
-        "size_bytes": 3287660
+        "size_bytes": 3286932
       },
       {
         "id": "osm_buildings_T_E00_N03",
