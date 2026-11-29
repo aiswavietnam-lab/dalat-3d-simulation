@@ -2159,11 +2159,6 @@
     "modifiedTime": "2026-11-24T06:47:26.394Z",
     "size": "14915"
   },
-  "assets/satellite_dem_tiles/terrain_real_T_E00_N02.glb": {
-    "id": "1BIrTX8HSIsPr1pReoCrE6pJ127SkFLc1",
-    "modifiedTime": "2026-11-24T08:30:40.269Z",
-    "size": "1021920"
-  },
   "assets/satellite_dem_tiles/terrain_real_T_E00_N04.glb": {
     "id": "1NA-jmsunCTaRjdzmXxRMf8GlNLW3kkdC",
     "modifiedTime": "2026-11-24T08:30:57.828Z",
@@ -2178,11 +2173,6 @@
     "id": "1PPzBqUCpETtl0PeA8WrmR6UJnx6Dy9me",
     "modifiedTime": "2026-11-24T06:47:32.338Z",
     "size": "1017520"
-  },
-  "assets/satellite_dem_tiles/terrain_real_T_E00_S01.glb": {
-    "id": "1aZ8LQIWfsr1T4bIAXZg7QhA3nM0mPW0X",
-    "modifiedTime": "2026-11-24T04:48:29.091Z",
-    "size": "975356"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E00_S02.glb": {
     "id": "12WCDnebFFKqvac0q3YvYuUTLHZaavc8D",
@@ -2199,11 +2189,6 @@
     "modifiedTime": "2026-11-24T11:40:18.858Z",
     "size": "1073416"
   },
-  "assets/satellite_dem_tiles/terrain_real_T_E01_N01.glb": {
-    "id": "1DOBEpSDCm8PRBXs5FtGevHvzvE2GrMDD",
-    "modifiedTime": "2026-11-24T04:48:25.611Z",
-    "size": "963244"
-  },
   "assets/satellite_dem_tiles/terrain_real_T_E01_N04.glb": {
     "id": "1AraOjCmsSSMZ4ZKVReS8ilS91YnuNBNy",
     "modifiedTime": "2026-11-24T10:26:24.711Z",
@@ -2219,11 +2204,6 @@
     "modifiedTime": "2026-11-24T06:47:33.104Z",
     "size": "999608"
   },
-  "assets/satellite_dem_tiles/terrain_real_T_E01_S01.glb": {
-    "id": "115m61M5airhTPyo18TyphedtI0bmn0fy",
-    "modifiedTime": "2026-11-24T04:48:30.596Z",
-    "size": "967216"
-  },
   "assets/satellite_dem_tiles/terrain_real_T_E01_S04.glb": {
     "id": "1xgmvOUzzyxloJ8cqm4CcxPZvmK1oh495",
     "modifiedTime": "2026-11-24T10:26:40.764Z",
@@ -2233,11 +2213,6 @@
     "id": "1K6ZYaakGNhv80MzmOWZciS0PJ7tvWMJ9",
     "modifiedTime": "2026-11-24T11:40:22.010Z",
     "size": "1101792"
-  },
-  "assets/satellite_dem_tiles/terrain_real_T_E02_N00.glb": {
-    "id": "1bmrdmpCIYMYBz87C3bTW4c3q4yfiJc0y",
-    "modifiedTime": "2026-11-24T07:36:24.890Z",
-    "size": "1164484"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E02_N04.glb": {
     "id": "1L2gcLUVugEDgs5JlnexoLvj3QtKiOb6J",
@@ -2359,11 +2334,6 @@
     "modifiedTime": "2026-11-24T12:47:28.539Z",
     "size": "1154140"
   },
-  "assets/satellite_dem_tiles/terrain_real_T_W01_N01.glb": {
-    "id": "1FPh8eej7WoZP_vtcNM6-UOO0FA6ZKc7k",
-    "modifiedTime": "2026-11-24T04:48:23.168Z",
-    "size": "972768"
-  },
   "assets/satellite_dem_tiles/terrain_real_T_W01_N04.glb": {
     "id": "18LLCxfMxZU2Mhj56mph8wOrfOC6IRJ1o",
     "modifiedTime": "2026-11-24T08:30:55.695Z",
@@ -2379,11 +2349,6 @@
     "modifiedTime": "2026-11-24T06:47:30.702Z",
     "size": "1011240"
   },
-  "assets/satellite_dem_tiles/terrain_real_T_W01_S01.glb": {
-    "id": "1JkYo1IHEpZgFZa4wQtrKDWINCTdUtQ68",
-    "modifiedTime": "2026-11-24T04:48:28.295Z",
-    "size": "964832"
-  },
   "assets/satellite_dem_tiles/terrain_real_T_W01_S04.glb": {
     "id": "1hVZ6VOsnkvrFS4HUkIUaCIL1mjza7vFE",
     "modifiedTime": "2026-11-24T10:26:38.808Z",
@@ -2393,11 +2358,6 @@
     "id": "1z1Mvvk_Y2_MM6jBwxlREB_qz1aL4HDFf",
     "modifiedTime": "2026-11-24T11:40:17.456Z",
     "size": "1106732"
-  },
-  "assets/satellite_dem_tiles/terrain_real_T_W02_N00.glb": {
-    "id": "1hbIDdNbpLz-2RITsr518RDDUMg4fFpht",
-    "modifiedTime": "2026-11-24T07:36:57.225Z",
-    "size": "1112996"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W02_N04.glb": {
     "id": "1zvDTIGOTLj9_uyPPfjoO9V8jparx9v-U",
@@ -3790,9 +3750,9 @@
     "size": "160648"
   },
   "assets/transport_infra/transport_infra_manifest.json": {
-    "id": "1Osg3_PfbaLzb5s8nXrkGQQz1zLINLAEB",
-    "modifiedTime": "2026-11-29T13:21:03.859Z",
-    "size": "289457"
+    "id": "1KNmZq48BExNxEh8OfdiLHkGyUT-DRdVz",
+    "modifiedTime": "2026-11-29T15:21:50.066Z",
+    "size": "293769"
   },
   "assets/transport_infra/vong_xoay_dai_phun_nuoc_va_cau_chu_y_hoa_binh.glb": {
     "id": "1lCok10FBovEIuiwC75TZCC5SUxCKgN-v",

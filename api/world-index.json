@@ -4,7 +4,7 @@
   "dem_source": "ESA Copernicus GLO-30 DEM + Official OSM API v0.6 + Esri World Imagery",
   "static_build": true,
   "has_real_assets": true,
-  "total_glb_count": 655,
+  "total_glb_count": 647,
   "discovered_tile_ids": [
     "T_E00_N00",
     "T_E00_N01",
@@ -319,7 +319,7 @@
     "tile_grid_spec_url": "./state/TILE_GRID_SPEC.json"
   },
   "counts": {
-    "terrain_tiles": 78,
+    "terrain_tiles": 70,
     "heightmaps": 0,
     "water_bodies": 54,
     "vegetation_models": 18,
@@ -342,76 +342,12 @@
         "is_backdrop": true
       },
       {
-        "id": "terrain_real_T_E00_S01",
-        "filename": "terrain_real_T_E00_S01.glb",
-        "ext": ".glb",
-        "tile_id": "T_E00_S01",
-        "url": "./assets/satellite_dem_tiles/terrain_real_T_E00_S01.glb",
-        "size_bytes": 3152992
-      },
-      {
-        "id": "terrain_real_T_E01_N01",
-        "filename": "terrain_real_T_E01_N01.glb",
-        "ext": ".glb",
-        "tile_id": "T_E01_N01",
-        "url": "./assets/satellite_dem_tiles/terrain_real_T_E01_N01.glb",
-        "size_bytes": 2990804
-      },
-      {
-        "id": "terrain_real_T_E01_S01",
-        "filename": "terrain_real_T_E01_S01.glb",
-        "ext": ".glb",
-        "tile_id": "T_E01_S01",
-        "url": "./assets/satellite_dem_tiles/terrain_real_T_E01_S01.glb",
-        "size_bytes": 3063488
-      },
-      {
-        "id": "terrain_real_T_W01_N01",
-        "filename": "terrain_real_T_W01_N01.glb",
-        "ext": ".glb",
-        "tile_id": "T_W01_N01",
-        "url": "./assets/satellite_dem_tiles/terrain_real_T_W01_N01.glb",
-        "size_bytes": 3084560
-      },
-      {
-        "id": "terrain_real_T_W01_S01",
-        "filename": "terrain_real_T_W01_S01.glb",
-        "ext": ".glb",
-        "tile_id": "T_W01_S01",
-        "url": "./assets/satellite_dem_tiles/terrain_real_T_W01_S01.glb",
-        "size_bytes": 3014776
-      },
-      {
-        "id": "terrain_real_T_E00_N02",
-        "filename": "terrain_real_T_E00_N02.glb",
-        "ext": ".glb",
-        "tile_id": "T_E00_N02",
-        "url": "./assets/satellite_dem_tiles/terrain_real_T_E00_N02.glb",
-        "size_bytes": 2455012
-      },
-      {
         "id": "terrain_real_T_E00_S02",
         "filename": "terrain_real_T_E00_S02.glb",
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/satellite_dem_tiles/terrain_real_T_E00_S02.glb",
         "size_bytes": 2497500
-      },
-      {
-        "id": "terrain_real_T_E02_N00",
-        "filename": "terrain_real_T_E02_N00.glb",
-        "ext": ".glb",
-        "tile_id": "T_E02_N00",
-        "url": "./assets/satellite_dem_tiles/terrain_real_T_E02_N00.glb",
-        "size_bytes": 2552184
-      },
-      {
-        "id": "terrain_real_T_W02_N00",
-        "filename": "terrain_real_T_W02_N00.glb",
-        "ext": ".glb",
-        "tile_id": "T_W02_N00",
-        "url": "./assets/satellite_dem_tiles/terrain_real_T_W02_N00.glb",
-        "size_bytes": 2481940
       },
       {
         "id": "terrain_real_T_E00_N04",
