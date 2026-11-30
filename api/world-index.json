@@ -6064,7 +6064,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/tourism_complexes/tc_08_thien_vien_van_hanh_linh_quang_and_clay_tunnel.glb",
-        "size_bytes": 716976,
+        "size_bytes": 998336,
         "gltf_position": [
           0.0,
           0.0,
@@ -6083,7 +6083,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/tourism_complexes/tc_09_chua_linh_son_linh_phong_and_la_phong_koi_garden.glb",
-        "size_bytes": 716928,
+        "size_bytes": 994812,
         "gltf_position": [
           0.0,
           0.0,
@@ -6102,7 +6102,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/tourism_complexes/tc_10_chua_thien_vuong_co_sat_and_van_thanh_flower_village.glb",
-        "size_bytes": 702936,
+        "size_bytes": 986356,
         "gltf_position": [
           0.0,
           0.0,
