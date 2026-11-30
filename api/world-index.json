@@ -5988,7 +5988,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/tourism_complexes/tc_01_thien_vien_truc_lam_complex.glb",
-        "size_bytes": 722208,
+        "size_bytes": 994152,
         "gltf_position": [
           -985.0,
           -76.378,
@@ -6007,7 +6007,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/tourism_complexes/tc_02_cap_treo_doi_robin_truc_lam.glb",
-        "size_bytes": 700524,
+        "size_bytes": 994996,
         "gltf_position": [
           0.0,
           0.0,
