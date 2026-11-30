@@ -3924,7 +3924,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/landmarks/lm_41_lang_biet_thu_co_cadasa.glb",
-        "size_bytes": 492008,
+        "size_bytes": 667812,
         "gltf_position": [
           1191.594,
           36.15,
@@ -3962,7 +3962,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N01",
         "url": "./assets/landmarks/lm_43_chua_linh_quang.glb",
-        "size_bytes": 468512,
+        "size_bytes": 644256,
         "gltf_position": [
           -1835.396,
           14.352,
