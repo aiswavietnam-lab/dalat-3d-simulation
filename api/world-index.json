@@ -3372,7 +3372,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_09_dinh_1_bao_dai.glb",
-        "size_bytes": 3851712,
+        "size_bytes": 914216,
         "gltf_position": [
           2313.376,
           -68.419,
@@ -3389,7 +3389,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_10_domaine_de_marie.glb",
-        "size_bytes": 3149632,
+        "size_bytes": 1135324,
         "gltf_position": [
           -1645.961,
           35.837,
@@ -3406,7 +3406,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_11_crazy_house.glb",
-        "size_bytes": 3160296,
+        "size_bytes": 885500,
         "gltf_position": [
           -1592.277,
           36.24,
@@ -3423,7 +3423,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_12_dalat_palace_heritage.glb",
-        "size_bytes": 2947760,
+        "size_bytes": 1129240,
         "gltf_position": [
           -531.788,
           30.358,
@@ -3440,7 +3440,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_13_bao_tang_lam_dong.glb",
-        "size_bytes": 2594844,
+        "size_bytes": 949620,
         "gltf_position": [
           1801.495,
           47.766,
@@ -3457,7 +3457,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_14_vuon_hoa_tp.glb",
-        "size_bytes": 3168300,
+        "size_bytes": 851560,
         "gltf_position": [
           478.228,
           1.422,
@@ -3474,7 +3474,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_15_thien_vien_truc_lam.glb",
-        "size_bytes": 3597532,
+        "size_bytes": 882292,
         "gltf_position": [
           -512.208,
           -59.727,
@@ -3491,7 +3491,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_16_chua_linh_phuoc.glb",
-        "size_bytes": 3622332,
+        "size_bytes": 959568,
         "gltf_position": [
           5906.896,
           64.886,
@@ -7203,7 +7203,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q1.glb",
-        "size_bytes": 3265312
+        "size_bytes": 3275828
       },
       {
         "id": "osm_buildings_T_E02_N00_Q2",
@@ -7211,7 +7211,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q2.glb",
-        "size_bytes": 3193228
+        "size_bytes": 3191416
       },
       {
         "id": "osm_buildings_T_E02_N00_Q3",
@@ -7219,7 +7219,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q3.glb",
-        "size_bytes": 3193024
+        "size_bytes": 3184220
       },
       {
         "id": "osm_buildings_T_E02_N00_Q4",
@@ -7227,7 +7227,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q4.glb",
-        "size_bytes": 3173664
+        "size_bytes": 3182560
       },
       {
         "id": "osm_buildings_T_W02_N00_Q1",
@@ -7235,7 +7235,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q1.glb",
-        "size_bytes": 3311144
+        "size_bytes": 3306348
       },
       {
         "id": "osm_buildings_T_W02_N00_Q2",
@@ -7243,7 +7243,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q2.glb",
-        "size_bytes": 3136864
+        "size_bytes": 3146468
       },
       {
         "id": "osm_buildings_T_W02_N00_Q3",
@@ -7251,7 +7251,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q3.glb",
-        "size_bytes": 3232060
+        "size_bytes": 3234932
       },
       {
         "id": "osm_buildings_T_W02_N00_Q4",
@@ -7259,7 +7259,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q4.glb",
-        "size_bytes": 3196960
+        "size_bytes": 3190088
       },
       {
         "id": "osm_buildings_T_E01_N02_Q1",
