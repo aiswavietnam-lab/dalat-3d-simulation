@@ -4746,7 +4746,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_hv_08_vien_pasteur_dalat_main.glb",
-        "size_bytes": 946832,
+        "size_bytes": 985028,
         "gltf_position": [
           -1285.0,
           7.935,
@@ -4764,7 +4764,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_hv_09_pasteur_director_residence.glb",
-        "size_bytes": 946860,
+        "size_bytes": 985068,
         "gltf_position": [
           -1368.0,
           12.591,
@@ -4782,7 +4782,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_hv_10_hung_vuong_phi_anh_manor.glb",
-        "size_bytes": 953520,
+        "size_bytes": 985060,
         "gltf_position": [
           1545.0,
           29.952,
@@ -4800,7 +4800,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_hv_11_hung_vuong_governor_chalet.glb",
-        "size_bytes": 946800,
+        "size_bytes": 984996,
         "gltf_position": [
           1765.0,
           -30.243,
@@ -4818,7 +4818,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_hv_12_hung_vuong_pine_ridge_manor.glb",
-        "size_bytes": 953572,
+        "size_bytes": 985100,
         "gltf_position": [
           1995.0,
           23.991,
@@ -4926,7 +4926,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_ll_02_ana_mandara_villa_03_normandy.glb",
-        "size_bytes": 946768,
+        "size_bytes": 984980,
         "gltf_position": [
           -1928.0,
           -3.656,
@@ -4944,7 +4944,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_ll_03_ana_mandara_villa_07_brittany_pool.glb",
-        "size_bytes": 946932,
+        "size_bytes": 985128,
         "gltf_position": [
           -1992.0,
           -1.079,
@@ -4962,7 +4962,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_ll_04_ana_mandara_villa_11_provence.glb",
-        "size_bytes": 946828,
+        "size_bytes": 985028,
         "gltf_position": [
           -2056.0,
           -3.341,
@@ -4980,7 +4980,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_ll_05_ana_mandara_villa_14_cochinchine_spa.glb",
-        "size_bytes": 946832,
+        "size_bytes": 985048,
         "gltf_position": [
           -2118.0,
           -1.783,
@@ -4998,7 +4998,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_ll_06_ana_mandara_villa_17_basque.glb",
-        "size_bytes": 946784,
+        "size_bytes": 984984,
         "gltf_position": [
           -2175.0,
           -8.502,
@@ -7179,7 +7179,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q2.glb",
-        "size_bytes": 3190652
+        "size_bytes": 3190656
       },
       {
         "id": "osm_buildings_T_E00_S02_Q3",
@@ -7299,7 +7299,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q1.glb",
-        "size_bytes": 3255956
+        "size_bytes": 3255960
       },
       {
         "id": "osm_buildings_T_E01_S02_Q2",
@@ -7363,7 +7363,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q1.glb",
-        "size_bytes": 3303980
+        "size_bytes": 3303984
       },
       {
         "id": "osm_buildings_T_E02_S01_Q2",
@@ -7435,7 +7435,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q2.glb",
-        "size_bytes": 1323584
+        "size_bytes": 1323588
       },
       {
         "id": "osm_buildings_T_W01_S02_Q3",
@@ -7555,7 +7555,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q1.glb",
-        "size_bytes": 3171384
+        "size_bytes": 3171388
       },
       {
         "id": "osm_buildings_T_E02_S02_Q2",
