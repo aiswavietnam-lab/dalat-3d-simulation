@@ -5574,7 +5574,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_thd_04_villa_16b_violet.glb",
-        "size_bytes": 946836,
+        "size_bytes": 983740,
         "gltf_position": [
           987.294,
           0.9,
@@ -5592,7 +5592,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_thd_05_villa_18_basque.glb",
-        "size_bytes": 946860,
+        "size_bytes": 983780,
         "gltf_position": [
           942.261,
           0.9,
@@ -5610,7 +5610,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_06_villa_17_savoy.glb",
-        "size_bytes": 946820,
+        "size_bytes": 983724,
         "gltf_position": [
           1033.337,
           -6.254,
@@ -5628,7 +5628,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_07_villa_20_normandy_turret.glb",
-        "size_bytes": 953540,
+        "size_bytes": 983784,
         "gltf_position": [
           1068.295,
           -25.698,
@@ -5646,7 +5646,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_08_villa_19_brittany_manor.glb",
-        "size_bytes": 946816,
+        "size_bytes": 983720,
         "gltf_position": [
           1118.767,
           -9.403,
@@ -5664,7 +5664,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_09_villa_22_provence.glb",
-        "size_bytes": 946832,
+        "size_bytes": 983736,
         "gltf_position": [
           1152.126,
           -29.827,
@@ -5682,7 +5682,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_10_villa_24_mansard.glb",
-        "size_bytes": 946784,
+        "size_bytes": 983684,
         "gltf_position": [
           1234.967,
           -42.457,
@@ -5700,7 +5700,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_11_villa_26_basque_veranda.glb",
-        "size_bytes": 946760,
+        "size_bytes": 983668,
         "gltf_position": [
           1207.441,
           -14.046,
@@ -5718,7 +5718,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_12_villa_28_art_deco_normandy.glb",
-        "size_bytes": 953460,
+        "size_bytes": 983692,
         "gltf_position": [
           1319.534,
           -37.876,
@@ -5736,7 +5736,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_13_villa_30_east_gate.glb",
-        "size_bytes": 953476,
+        "size_bytes": 983716,
         "gltf_position": [
           1299.829,
           -25.427,
@@ -6045,7 +6045,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N03",
         "url": "./assets/tourism_complexes/tc_07_thung_lung_vang_lang_cu_lan_and_linh_quy_phap_an.glb",
-        "size_bytes": 1547252,
+        "size_bytes": 1819624,
         "gltf_position": [
           0.0,
           0.0,
@@ -6064,7 +6064,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/tourism_complexes/tc_08_thien_vien_van_hanh_linh_quang_and_clay_tunnel.glb",
-        "size_bytes": 1548640,
+        "size_bytes": 1821012,
         "gltf_position": [
           0.0,
           0.0,
@@ -6083,7 +6083,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/tourism_complexes/tc_09_chua_linh_son_linh_phong_and_la_phong_koi_garden.glb",
-        "size_bytes": 1547556,
+        "size_bytes": 1819928,
         "gltf_position": [
           0.0,
           0.0,
@@ -6102,7 +6102,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/tourism_complexes/tc_10_chua_thien_vuong_co_sat_and_van_thanh_flower_village.glb",
-        "size_bytes": 1545624,
+        "size_bytes": 1817996,
         "gltf_position": [
           0.0,
           0.0,
