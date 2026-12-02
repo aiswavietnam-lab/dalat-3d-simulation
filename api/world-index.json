@@ -5988,7 +5988,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/tourism_complexes/tc_01_thien_vien_truc_lam_complex.glb",
-        "size_bytes": 1547252,
+        "size_bytes": 1819584,
         "gltf_position": [
           -985.0,
           -76.378,
@@ -6007,7 +6007,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/tourism_complexes/tc_02_cap_treo_doi_robin_truc_lam.glb",
-        "size_bytes": 1548688,
+        "size_bytes": 1821012,
         "gltf_position": [
           0.0,
           0.0,
@@ -6026,7 +6026,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_S06",
         "url": "./assets/tourism_complexes/tc_06_chua_linh_an_71m_and_samten_hills.glb",
-        "size_bytes": 1540724,
+        "size_bytes": 1813052,
         "gltf_position": [
           0.0,
           0.0,
