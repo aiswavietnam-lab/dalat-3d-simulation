@@ -4386,7 +4386,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_cg_01_co_giang_villa_01_03_grand_estate.glb",
-        "size_bytes": 953416,
+        "size_bytes": 1080964,
         "gltf_position": [
           1245.0,
           24.986,
@@ -5124,7 +5124,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_nb_09_doc_nha_bo_mid_slope_retaining_villas.glb",
-        "size_bytes": 955888,
+        "size_bytes": 1080968,
         "gltf_position": [
           -1342.0,
           -3.629,
@@ -5142,7 +5142,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_nb_10_doc_nha_bo_upper_crest_french_manor.glb",
-        "size_bytes": 953496,
+        "size_bytes": 1080964,
         "gltf_position": [
           -1396.0,
           3.737,
@@ -5160,7 +5160,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_nd_04_mercure_nguyen_du_main_chateau_03.glb",
-        "size_bytes": 946808,
+        "size_bytes": 1080964,
         "gltf_position": [
           1365.0,
           9.278,
@@ -5394,7 +5394,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_qt_08_quang_trung_basque_spanish_villa_03.glb",
-        "size_bytes": 946888,
+        "size_bytes": 1080964,
         "gltf_position": [
           1318.0,
           23.046,
@@ -5412,7 +5412,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_qt_09_quang_trung_railway_quarter_manor_07.glb",
-        "size_bytes": 946820,
+        "size_bytes": 1080968,
         "gltf_position": [
           1396.0,
           26.042,
@@ -5430,7 +5430,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_qt_10_quang_trung_yersin_junction_mansard_15.glb",
-        "size_bytes": 953580,
+        "size_bytes": 1080968,
         "gltf_position": [
           1474.0,
           25.502,
@@ -5754,7 +5754,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_tp_01_hotel_du_parc_heritage_annex_1932.glb",
-        "size_bytes": 946952,
+        "size_bytes": 1080964,
         "gltf_position": [
           -812.0,
           14.431,
@@ -5772,7 +5772,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_tp_02_sammy_tran_phu_normandy_grand_manor.glb",
-        "size_bytes": 953552,
+        "size_bytes": 1080964,
         "gltf_position": [
           -485.0,
           21.002,
@@ -5790,7 +5790,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_tp_03_toa_giam_muc_domaine_bishopric_manor.glb",
-        "size_bytes": 953528,
+        "size_bytes": 1080968,
         "gltf_position": [
           -1068.0,
           8.162,
