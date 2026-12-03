@@ -4000,7 +4000,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/landmarks/lm_45_nha_tho_chi_lang.glb",
-        "size_bytes": 567508,
+        "size_bytes": 585796,
         "gltf_position": [
           1583.673,
           41.53,
@@ -4152,7 +4152,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_bt_05_dinh_nguyen_huu_hao_nam_phuong_palace.glb",
-        "size_bytes": 946888,
+        "size_bytes": 985104,
         "gltf_position": [
           1456.0,
           12.554,
@@ -4170,7 +4170,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_bt_06_bao_tang_lam_dong_main_exhibition_hall.glb",
-        "size_bytes": 946856,
+        "size_bytes": 985060,
         "gltf_position": [
           1430.0,
           6.762,
@@ -4332,7 +4332,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_cd_07_nha_khach_cong_doan_son_cuoc_1_manor.glb",
-        "size_bytes": 946720,
+        "size_bytes": 984936,
         "gltf_position": [
           356.0,
           7.61,
@@ -4584,7 +4584,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_hb_02_doc_le_dai_hanh_stepped_mansard_row.glb",
-        "size_bytes": 955904,
+        "size_bytes": 985044,
         "gltf_position": [
           -792.0,
           0.744,
@@ -4602,7 +4602,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_hb_03_nguyet_vong_lau_corner_shophouse.glb",
-        "size_bytes": 955968,
+        "size_bytes": 985116,
         "gltf_position": [
           -914.0,
           6.948,
@@ -4620,7 +4620,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_hb_04_truong_cong_dinh_upper_stepped_shophouses.glb",
-        "size_bytes": 956028,
+        "size_bytes": 985128,
         "gltf_position": [
           -952.0,
           8.585,
@@ -4638,7 +4638,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_hb_05_truong_cong_dinh_lower_normandy_row.glb",
-        "size_bytes": 955944,
+        "size_bytes": 985096,
         "gltf_position": [
           -988.0,
           15.827,
@@ -4656,7 +4656,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_hb_06_tang_bat_ho_french_arcade_shophouses.glb",
-        "size_bytes": 955956,
+        "size_bytes": 985080,
         "gltf_position": [
           -918.0,
           4.412,
@@ -4674,7 +4674,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_hb_07_tang_bat_ho_doc_song_lo_stepped_villas.glb",
-        "size_bytes": 955944,
+        "size_bytes": 985080,
         "gltf_position": [
           -956.0,
           13.299,
@@ -5106,7 +5106,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_nb_08_doc_nha_bo_dao_duy_tu_lower_stair_shophouses.glb",
-        "size_bytes": 955948,
+        "size_bytes": 985044,
         "gltf_position": [
           -1285.0,
           3.47,
