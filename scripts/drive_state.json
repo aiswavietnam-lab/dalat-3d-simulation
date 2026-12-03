@@ -239,11 +239,6 @@
     "modifiedTime": "2026-11-23T21:14:27.851Z",
     "size": "1305096"
   },
-  "assets/building_tiles/buildings_T_E05_S04.glb": {
-    "id": "1vPyTFHLkBOWJIuY93laAytyitKNf_Yp_",
-    "modifiedTime": "2026-11-24T04:03:22.832Z",
-    "size": "1187780"
-  },
   "assets/building_tiles/buildings_T_E05_S07.glb": {
     "id": "1fkRrHWJMyTrpHsvTbx9IGp6XLYhKJTYC",
     "modifiedTime": "2026-11-24T09:14:55.492Z",
@@ -273,21 +268,6 @@
     "id": "1aK2DdTuxqzCZXp4IYv7cRh8sojg4c8ef",
     "modifiedTime": "2026-11-24T09:15:02.495Z",
     "size": "1389500"
-  },
-  "assets/building_tiles/buildings_T_E07_S03.glb": {
-    "id": "1fAheWoFhzrQC8svafJzfXZlPj-3ZjWZO",
-    "modifiedTime": "2026-11-24T03:09:57.640Z",
-    "size": "1220440"
-  },
-  "assets/building_tiles/buildings_T_E07_S04.glb": {
-    "id": "1EdD5V9Bg8XSiJTT0k2trMq850lEcNqOt",
-    "modifiedTime": "2026-11-23T21:14:30.157Z",
-    "size": "1259984"
-  },
-  "assets/building_tiles/buildings_T_E07_S05.glb": {
-    "id": "17NaRqxyt6eI6_ij1MEx_3i3MqgbeYazS",
-    "modifiedTime": "2026-11-23T23:50:48.756Z",
-    "size": "1158176"
   },
   "assets/building_tiles/buildings_T_E08_N05.glb": {
     "id": "18QH9D_aXGSFlA9R11c97v5YZ2dj7fPe8",
@@ -1799,11 +1779,6 @@
     "modifiedTime": "2026-11-24T11:37:29.198Z",
     "size": "5107620"
   },
-  "assets/osm_true_buildings/osm_buildings_T_E00_N05.glb": {
-    "id": "1m_f1UZezcbkCMHop6-ZmOJ-gMrnIwVq4",
-    "modifiedTime": "2026-11-24T08:01:38.386Z",
-    "size": "5282288"
-  },
   "assets/osm_true_buildings/osm_buildings_T_E00_S03.glb": {
     "id": "1xFyK-XrISdHBbSrPVe1S3ZhVj8SFNcLk",
     "modifiedTime": "2026-11-24T09:00:59.155Z",
@@ -1849,11 +1824,6 @@
     "modifiedTime": "2026-11-24T12:43:00.913Z",
     "size": "5095992"
   },
-  "assets/osm_true_buildings/osm_buildings_T_E04_S02.glb": {
-    "id": "1SZ-vuglgmXFxxTfQ6VPgSovKTSTe4wnS",
-    "modifiedTime": "2026-11-24T08:01:40.632Z",
-    "size": "5136232"
-  },
   "assets/osm_true_buildings/osm_buildings_T_E05_S03.glb": {
     "id": "1abbt2ifzoukK8RPVTQBiJdmGMlbPRhKj",
     "modifiedTime": "2026-11-24T09:38:32.470Z",
@@ -1873,11 +1843,6 @@
     "id": "1HmwpfR2KGwkpBZbBkXcK1SlN2AlMxIHM",
     "modifiedTime": "2026-11-24T12:42:52.332Z",
     "size": "5124620"
-  },
-  "assets/osm_true_buildings/osm_buildings_T_W01_N05.glb": {
-    "id": "1ngcLS0s1wI3vmbMbuC0OOVUZfY-bb0_w",
-    "modifiedTime": "2026-11-24T08:01:40.908Z",
-    "size": "5059044"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_S03.glb": {
     "id": "1Ojx5KzYEkTXw68tT-NUR09rErAhFsdLQ",
@@ -1899,21 +1864,6 @@
     "modifiedTime": "2026-11-24T09:38:34.647Z",
     "size": "4881056"
   },
-  "assets/osm_true_buildings/osm_buildings_T_W04_N03.glb": {
-    "id": "1q_CqX9WgQiM1VdI8yFPkXnkBJfiAyU5C",
-    "modifiedTime": "2026-11-24T10:34:11.020Z",
-    "size": "3722608"
-  },
-  "assets/osm_true_buildings/osm_buildings_T_W04_N04.glb": {
-    "id": "1aVPaHJ200o6qAYdde6qD7UgTEkCB5kZV",
-    "modifiedTime": "2026-11-24T10:34:12.928Z",
-    "size": "2608772"
-  },
-  "assets/osm_true_buildings/osm_buildings_T_W04_N05.glb": {
-    "id": "1lLC979pns6N7nqL49EFOWFGO_RQ9fyfi",
-    "modifiedTime": "2026-11-24T10:34:16.176Z",
-    "size": "4852868"
-  },
   "assets/osm_true_buildings/osm_buildings_T_W04_S01.glb": {
     "id": "1wwcHehsoTdMlzRTUx86iSQCqbqy6fiN-",
     "modifiedTime": "2026-11-24T09:38:36.080Z",
@@ -1928,11 +1878,6 @@
     "id": "12Rsbx7S9cF3S_Fgs6pOi7hY6TxLyuz2w",
     "modifiedTime": "2026-11-24T10:34:10.094Z",
     "size": "4715452"
-  },
-  "assets/osm_true_buildings/osm_buildings_T_W05_S02.glb": {
-    "id": "1bYh1AMXpa0XR3GfwY9VxHT3RGUWVBCoZ",
-    "modifiedTime": "2026-11-24T08:01:43.880Z",
-    "size": "3642688"
   },
   "assets/osm_true_roads_hydro/dalat_heritage_villa_driveways_courtyards_and_granite_taluy_walls_auto_b04.glb": {
     "id": "1WVSJJ1U-Q3euvTLhWchJOgNxL41svFgu",
@@ -2160,339 +2105,339 @@
     "size": "14915"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E00_N04.glb": {
-    "id": "1NA-jmsunCTaRjdzmXxRMf8GlNLW3kkdC",
-    "modifiedTime": "2026-11-24T08:30:57.828Z",
-    "size": "1003976"
+    "id": "1kqmlLQO7ypucgmeKo77zWeMJPq3XkMIK",
+    "modifiedTime": "2026-11-28T02:41:09.106Z",
+    "size": "4125740"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E00_N05.glb": {
-    "id": "1aygd9rp4aE2nam6xekRac_Z5N3VUNFs7",
-    "modifiedTime": "2026-11-24T06:47:28.967Z",
-    "size": "1049164"
+    "id": "1FLQMmLmDhS1GP-OMEkwyOg-KjYBgG5FB",
+    "modifiedTime": "2026-11-27T16:34:59.083Z",
+    "size": "4076312"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E00_N06.glb": {
-    "id": "1PPzBqUCpETtl0PeA8WrmR6UJnx6Dy9me",
-    "modifiedTime": "2026-11-24T06:47:32.338Z",
-    "size": "1017520"
+    "id": "1cg-Qd1mwcDeTZFw8PXcx0RTFHKT-8NzC",
+    "modifiedTime": "2026-11-24T19:48:27.120Z",
+    "size": "4359532"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E00_S04.glb": {
-    "id": "1_W2fwvIvBWgPkXhnUAX3SSQuksNqZimB",
-    "modifiedTime": "2026-11-24T10:26:38.762Z",
-    "size": "1013132"
+    "id": "1ORckrGRc83qdvtmzgwUMa9PJRPLrSGAn",
+    "modifiedTime": "2026-11-27T16:35:00.437Z",
+    "size": "4286596"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E00_S05.glb": {
-    "id": "1Hx38liWnQk6R3UdU0n-c_yHFvgQW9_pj",
-    "modifiedTime": "2026-11-24T11:40:18.858Z",
-    "size": "1073416"
+    "id": "14kG6mvtQLjFT_wktj9DMJmQ54PNhfNju",
+    "modifiedTime": "2026-11-27T18:24:42.377Z",
+    "size": "4385136"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E01_N04.glb": {
-    "id": "1AraOjCmsSSMZ4ZKVReS8ilS91YnuNBNy",
-    "modifiedTime": "2026-11-24T10:26:24.711Z",
-    "size": "1008808"
+    "id": "1wuGTdF5QGSwL2M3BR1PBApFylrcY6rCA",
+    "modifiedTime": "2026-11-27T15:31:22.271Z",
+    "size": "4113016"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E01_N05.glb": {
-    "id": "1mHfEiGa3SoT5vnIsBrDyGcRcCteC7KP8",
-    "modifiedTime": "2026-11-24T11:40:13.162Z",
-    "size": "1054996"
+    "id": "1OI5W5anOkPnypZz9ahW_Rvkgy3fGaLHf",
+    "modifiedTime": "2026-11-27T11:22:24.060Z",
+    "size": "4273784"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E01_N06.glb": {
-    "id": "1QzCsFyx_ZqO-BhFnus9VMw5ePtNug1o0",
-    "modifiedTime": "2026-11-24T06:47:33.104Z",
-    "size": "999608"
+    "id": "1kd6GR-F1fHRFEnj6w_kiE42IsKiE0CMm",
+    "modifiedTime": "2026-11-27T10:45:29.910Z",
+    "size": "4289384"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E01_S04.glb": {
-    "id": "1xgmvOUzzyxloJ8cqm4CcxPZvmK1oh495",
-    "modifiedTime": "2026-11-24T10:26:40.764Z",
-    "size": "1007396"
+    "id": "1wiflpkw24S2CRL0qIwDVDpsidZZHSInX",
+    "modifiedTime": "2026-11-28T03:25:28.088Z",
+    "size": "4228204"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E01_S05.glb": {
-    "id": "1K6ZYaakGNhv80MzmOWZciS0PJ7tvWMJ9",
-    "modifiedTime": "2026-11-24T11:40:22.010Z",
-    "size": "1101792"
+    "id": "16cbmRjf3d9RIfaXKF8FbsbholJudqaeg",
+    "modifiedTime": "2026-11-27T13:36:04.953Z",
+    "size": "4599312"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E02_N04.glb": {
-    "id": "1L2gcLUVugEDgs5JlnexoLvj3QtKiOb6J",
-    "modifiedTime": "2026-11-24T10:26:26.774Z",
-    "size": "1149040"
+    "id": "1qLADOkWjPjpb6GhNk2jC9DjMJsQuHc7k",
+    "modifiedTime": "2026-11-28T02:41:04.293Z",
+    "size": "4229204"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E02_S04.glb": {
-    "id": "1yf4IFbvuOVh7_4kVyVeM6XhmCRBVuGhF",
-    "modifiedTime": "2026-11-24T10:26:43.882Z",
-    "size": "994348"
+    "id": "1RmUqj98S88uPhfvqgvddJp6d3R25q-RG",
+    "modifiedTime": "2026-11-28T03:25:28.502Z",
+    "size": "4186772"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E03_N04.glb": {
-    "id": "1V8wTKT8xxNdKvkLDlEYo5miIUTWK-Kk8",
-    "modifiedTime": "2026-11-24T10:26:28.347Z",
-    "size": "1148292"
+    "id": "14YznPsFb2EwPQxi4eJ1Cd9uNz-7RUE1X",
+    "modifiedTime": "2026-11-27T19:32:44.146Z",
+    "size": "4132532"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E03_S04.glb": {
-    "id": "107a-CuKdBl5GfgLCrz_ptq5LQlqf8KTg",
-    "modifiedTime": "2026-11-24T11:40:11.261Z",
-    "size": "997636"
+    "id": "1K5BT3WXwii-Y_VRtiA92MLYWtD-Z0cl_",
+    "modifiedTime": "2026-11-27T22:47:23.251Z",
+    "size": "4138120"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E04_N00.glb": {
-    "id": "14VVRFQ2c_zIEtpE-2daj1w49WQGmTAkq",
-    "modifiedTime": "2026-11-24T08:30:51.792Z",
-    "size": "1015496"
+    "id": "1cG8mSCikAstqp5nYiN1Ydr6W39F_misp",
+    "modifiedTime": "2026-11-27T12:33:47.377Z",
+    "size": "4211472"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E04_N01.glb": {
-    "id": "1s9GcfTBCLQKH1GjXKunk16GJuFE5jUJX",
-    "modifiedTime": "2026-11-24T08:30:52.112Z",
-    "size": "998088"
+    "id": "1n2oPXOCZqdu34WTblMPlj7uYXQXDGr2T",
+    "modifiedTime": "2026-11-28T02:41:02.930Z",
+    "size": "4228720"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E04_N02.glb": {
-    "id": "1Uj160Hl2gw9B84CoeRyRPtg-p2dk4BEy",
-    "modifiedTime": "2026-11-24T10:26:29.277Z",
-    "size": "1144752"
+    "id": "11aezGQ0CfwWaiz0yXhCBXKSnLTs-9X4T",
+    "modifiedTime": "2026-11-27T20:31:55.776Z",
+    "size": "4112592"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E04_N03.glb": {
-    "id": "1pzxJVnMyTpDyPkKywjMNefBwhne4vhes",
-    "modifiedTime": "2026-11-24T11:40:06.859Z",
-    "size": "997480"
+    "id": "1gQK1GJnHYhdWWIcSKeHwPFRQaYHEeKVn",
+    "modifiedTime": "2026-11-27T22:47:20.480Z",
+    "size": "4086256"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E04_N04.glb": {
-    "id": "1hqBEdp9rUYbIxy4tTomdbbIGSvsgnKB0",
-    "modifiedTime": "2026-11-24T11:40:08.305Z",
-    "size": "1128304"
+    "id": "1EmtGWGua8hLiT_3ijF-CFJ5YYgeWwsbb",
+    "modifiedTime": "2026-11-28T00:45:47.088Z",
+    "size": "4142420"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E04_S01.glb": {
-    "id": "1juXWrFIwBlLroMUiCtY5nBOpo3wdSqJ_",
-    "modifiedTime": "2026-11-24T10:26:30.262Z",
-    "size": "1153188"
+    "id": "1D1rBlecS57jEOBenMLhdsPa3BapBnpdx",
+    "modifiedTime": "2026-11-27T13:36:11.282Z",
+    "size": "4287288"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E04_S02.glb": {
-    "id": "1eJuz4pa0kCCbdjPtuZdQSKUihIwaRqvd",
-    "modifiedTime": "2026-11-24T07:36:40.716Z",
-    "size": "1011652"
+    "id": "1GV3HTnlyJywEaJiz2KYRkbGKmM3aJQRa",
+    "modifiedTime": "2026-11-28T00:45:46.653Z",
+    "size": "4282724"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E04_S03.glb": {
-    "id": "1skxN05BpauXc-YAC90yqjfBmcQqmNof_",
-    "modifiedTime": "2026-11-24T11:40:07.866Z",
-    "size": "1130716"
+    "id": "1-_GQrxsU5BN0kLaUpn4p-nhU5yc7_5O_",
+    "modifiedTime": "2026-11-28T03:25:32.925Z",
+    "size": "4109192"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E04_S04.glb": {
-    "id": "1m5dzOIz0w8nBmpPyA_fT36jYuhVRZ9oi",
-    "modifiedTime": "2026-11-24T11:40:10.007Z",
-    "size": "1144592"
+    "id": "13R_cd5safjosnoXOqEkHK_WO1lSvRWVw",
+    "modifiedTime": "2026-11-27T17:46:31.494Z",
+    "size": "4178004"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E05_S01.glb": {
-    "id": "1nwceiHXmdVGjTyGiA5HGjVNtUQ9dauBN",
-    "modifiedTime": "2026-11-24T11:40:13.496Z",
-    "size": "1128880"
+    "id": "17JVaMB1-fzv7IzitlHd8TXwCtLa8q38N",
+    "modifiedTime": "2026-11-27T12:33:49.108Z",
+    "size": "4198904"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E05_S02.glb": {
-    "id": "11nfzvOcHSV5Y-VxueuS9rEiLQ9Ve4MlG",
-    "modifiedTime": "2026-11-24T10:26:32.484Z",
-    "size": "1026408"
+    "id": "1mDu2OmQZmSRbB6unGer5LYk2JKN5ETV6",
+    "modifiedTime": "2026-11-28T02:41:02.427Z",
+    "size": "4102156"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E05_S03.glb": {
-    "id": "10U6oXJqyN6KFyDinkiPgIQrz8MYq1CO2",
-    "modifiedTime": "2026-11-24T07:36:45.612Z",
-    "size": "1056156"
+    "id": "1qhbWACCY94JOTsuOKlwmMmwSIRS6_DzR",
+    "modifiedTime": "2026-11-24T19:48:24.918Z",
+    "size": "4168872"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E05_S04.glb": {
-    "id": "1qu8W54HtpyzndQIxllO2Q8sB5DR7mAKy",
-    "modifiedTime": "2026-11-24T11:40:16.375Z",
-    "size": "1148916"
+    "id": "10RzxFjrk25RDzz8nyHU7U9EAojhJdk6e",
+    "modifiedTime": "2026-11-27T23:27:42.241Z",
+    "size": "4081768"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E05_S05.glb": {
-    "id": "1VFImqtRyAyTNbUfbqR8dVWOD4ZFrVVK2",
-    "modifiedTime": "2026-11-24T12:47:22.874Z",
-    "size": "1128252"
+    "id": "1f5Oe8G357lb9uwxfPvHD05JFa6vf1Vce",
+    "modifiedTime": "2026-11-27T19:32:48.293Z",
+    "size": "4122708"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E06_S03.glb": {
-    "id": "11FPHJmYCHzcRfRjg2sM6FnEWmNrhrVy_",
-    "modifiedTime": "2026-11-24T07:36:49.546Z",
-    "size": "1056616"
+    "id": "1zrJD_krRx1yLviHSjcof14p1eOJ-S2uc",
+    "modifiedTime": "2026-11-28T00:45:43.850Z",
+    "size": "4029796"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E06_S04.glb": {
-    "id": "12wqEHXMzqLGKo3w-Dt6vcaFExAMM6uTz",
-    "modifiedTime": "2026-11-24T07:36:53.771Z",
-    "size": "1057952"
+    "id": "13fm7uy1Do2R7D0BC0D95SchI4aSu9EZi",
+    "modifiedTime": "2026-11-27T23:27:39.827Z",
+    "size": "4090320"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E06_S05.glb": {
-    "id": "1lX5tmyLioWW5DL1FHYFzTOKmxU0eo1wu",
-    "modifiedTime": "2026-11-24T12:47:22.692Z",
-    "size": "1135656"
+    "id": "1NCaL07j7qBWP_pXCcHRO-r5CV9RH5nbK",
+    "modifiedTime": "2026-11-28T01:46:40.723Z",
+    "size": "4106500"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E07_S03.glb": {
-    "id": "1ZDee-g02gfUw48oNqIdgS0V6_dP4hV24",
-    "modifiedTime": "2026-11-24T12:47:27.881Z",
-    "size": "1048328"
+    "id": "1eI82l3t2l3CUkDw3HdmQVfdg_85MPyF4",
+    "modifiedTime": "2026-11-27T20:31:57.980Z",
+    "size": "4095164"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E07_S04.glb": {
-    "id": "18vy8QrvdqVt2dePH4Rfr8JkV89G2pbIr",
-    "modifiedTime": "2026-11-24T12:47:28.062Z",
-    "size": "1154264"
+    "id": "1WXGD8nFCkiq9qEeuo3leCuZZaPmXv6tz",
+    "modifiedTime": "2026-11-28T01:46:46.257Z",
+    "size": "4162308"
   },
   "assets/satellite_dem_tiles/terrain_real_T_E07_S05.glb": {
-    "id": "1yea4EgbsnBuBwIF9l49BrUI1ZjWlC7Gn",
-    "modifiedTime": "2026-11-24T12:47:28.539Z",
-    "size": "1154140"
+    "id": "12U_NxnzoKyRBOUwdqxRmHVfjrZmEueRU",
+    "modifiedTime": "2026-11-27T20:31:57.882Z",
+    "size": "4083820"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W01_N04.glb": {
-    "id": "18LLCxfMxZU2Mhj56mph8wOrfOC6IRJ1o",
-    "modifiedTime": "2026-11-24T08:30:55.695Z",
-    "size": "1005792"
+    "id": "1QwGE6sy8RI9TVeSYQi5kqUZHoI2m5LhD",
+    "modifiedTime": "2026-11-27T21:39:18.702Z",
+    "size": "4170424"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W01_N05.glb": {
-    "id": "1Lvs96rDIhYeDVH5TpaCnNhqtgnziwwaj",
-    "modifiedTime": "2026-11-24T06:47:27.558Z",
-    "size": "1039908"
+    "id": "1aA6pmWJcDk_nLpnUIeADqbFWPmA1TGKJ",
+    "modifiedTime": "2026-11-28T01:46:38.724Z",
+    "size": "4073132"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W01_N06.glb": {
-    "id": "1dGmHrBiNRRdXUi44ZXvtZPmD3YbTr4fx",
-    "modifiedTime": "2026-11-24T06:47:30.702Z",
-    "size": "1011240"
+    "id": "1aF_LdZHHncmmeFByM1SzJvVGZZLoV9Bc",
+    "modifiedTime": "2026-11-24T19:48:29.583Z",
+    "size": "4437948"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W01_S04.glb": {
-    "id": "1hVZ6VOsnkvrFS4HUkIUaCIL1mjza7vFE",
-    "modifiedTime": "2026-11-24T10:26:38.808Z",
-    "size": "1006788"
+    "id": "1avhghqgN_sE_CCLutxsdXin2xt0avPno",
+    "modifiedTime": "2026-11-27T17:46:31.010Z",
+    "size": "4176132"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W01_S05.glb": {
-    "id": "1z1Mvvk_Y2_MM6jBwxlREB_qz1aL4HDFf",
-    "modifiedTime": "2026-11-24T11:40:17.456Z",
-    "size": "1106732"
+    "id": "1K6O6QbWXQPdH_GIJTmva4Z-B-NAwoBt8",
+    "modifiedTime": "2026-11-27T15:31:20.955Z",
+    "size": "4482536"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W02_N04.glb": {
-    "id": "1zvDTIGOTLj9_uyPPfjoO9V8jparx9v-U",
-    "modifiedTime": "2026-11-24T10:26:24.341Z",
-    "size": "1007020"
+    "id": "1lpI6kKmbqpA3PbTVVXMaxtdoAoW1wfIw",
+    "modifiedTime": "2026-11-28T01:46:42.318Z",
+    "size": "4161940"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W02_S04.glb": {
-    "id": "1YXZt79OwjcrCigmCD5pOoCKfzbzdRRx5",
-    "modifiedTime": "2026-11-24T10:26:36.939Z",
-    "size": "998340"
+    "id": "1vC8rOZXTvrbFccCbhV2bqs4gQvE8mT80",
+    "modifiedTime": "2026-11-27T21:39:20.680Z",
+    "size": "4187376"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W02_S05.glb": {
-    "id": "1hby3iwKIh_ACPReIS0EJPToJDIeqPiZZ",
-    "modifiedTime": "2026-11-24T12:47:21.484Z",
-    "size": "1075164"
+    "id": "1HL_NZRAFPmV0W_TfErOCLloHe54fqlSx",
+    "modifiedTime": "2026-11-27T12:33:44.152Z",
+    "size": "4566132"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W03_N04.glb": {
-    "id": "1H4peyhnFsfAh1ntaofcsgb0dp5cBfFgN",
-    "modifiedTime": "2026-11-24T06:47:36.528Z",
-    "size": "1006504"
+    "id": "1L1o5HBcbtYEgkEN1lAa7IAHGrDmjGTOh",
+    "modifiedTime": "2026-11-27T18:24:48.706Z",
+    "size": "4128484"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W03_N05.glb": {
-    "id": "1ZOYz1ut-OHWHF2RGL8zTh6apMXfM929d",
-    "modifiedTime": "2026-11-24T11:40:12.661Z",
-    "size": "998320"
+    "id": "1__0NgGEeVOX7oCvMqBDqyYbttU8AT6Gx",
+    "modifiedTime": "2026-11-27T12:33:41.035Z",
+    "size": "4155304"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W03_S04.glb": {
-    "id": "1p23oyuT0Zqlb2J6ISPHn8Dlp4stZw5oy",
-    "modifiedTime": "2026-11-24T10:26:35.721Z",
-    "size": "1004020"
+    "id": "1G6N5IuCrk15CKfdyDyKgdAKY2OFN3mig",
+    "modifiedTime": "2026-11-27T13:36:09.127Z",
+    "size": "4622580"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W03_S05.glb": {
-    "id": "1F-a9NqTyHobeo6FhZGAkL3FIDiWRKM3z",
-    "modifiedTime": "2026-11-24T12:47:19.937Z",
-    "size": "1084676"
+    "id": "19LztOBr_yolQ6kI-kFnstL2iFFGjBvaz",
+    "modifiedTime": "2026-11-27T14:25:43.276Z",
+    "size": "4528200"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_N00.glb": {
-    "id": "1lTqa_1HMyEfb9Y1M4lSI8WP-tIqs-NKh",
-    "modifiedTime": "2026-11-24T07:37:03.814Z",
-    "size": "997156"
+    "id": "1Pm39cB8vGk1IZ1ppg5DEziC9D0Zo2wIn",
+    "modifiedTime": "2026-11-27T17:46:11.601Z",
+    "size": "4121140"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_N01.glb": {
-    "id": "1yrqGUkjRZE_bBLbQ9XbP-fWfAzdFHID2",
-    "modifiedTime": "2026-11-24T11:40:03.379Z",
-    "size": "1115016"
+    "id": "1b70wAEkXUQnTf8pHMDVGln9ZeuLatRGE",
+    "modifiedTime": "2026-11-28T02:41:16.416Z",
+    "size": "4149484"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_N02.glb": {
-    "id": "1f10PRSoMiqjUpuD2tYlt9Pq4FxeomU_L",
-    "modifiedTime": "2026-11-24T11:40:03.765Z",
-    "size": "997516"
+    "id": "1E-WhmPg4l9OosOkG-3EQw1fjrKHj4XCh",
+    "modifiedTime": "2026-11-27T11:22:22.774Z",
+    "size": "4250508"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_N03.glb": {
-    "id": "1IB82OlSIxGsJaeZ1493kE3xI9RnbSCPJ",
-    "modifiedTime": "2026-11-24T06:47:34.010Z",
-    "size": "1020720"
+    "id": "1JsBsqYFWJRlaFGw6ZiRx89afbygeZuKb",
+    "modifiedTime": "2026-11-27T14:25:44.105Z",
+    "size": "4232380"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_N04.glb": {
-    "id": "1fa51uhWYcE77Umq14NUUyxmxN2RtVx54",
-    "modifiedTime": "2026-11-24T06:47:38.201Z",
-    "size": "1024624"
+    "id": "1OecLhCQKGmtNG_Ch7HauSmv-TDy_3jnt",
+    "modifiedTime": "2026-11-27T21:39:15.042Z",
+    "size": "4054468"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_N05.glb": {
-    "id": "1c8C8D6sNzYgaIQezMC-fD5sJZm3yn3fv",
-    "modifiedTime": "2026-11-24T06:47:40.398Z",
-    "size": "1013104"
+    "id": "1YAaseVAugfG0vvrfhISMAbcgcpjyuD4B",
+    "modifiedTime": "2026-11-27T21:39:13.797Z",
+    "size": "4145224"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_S01.glb": {
-    "id": "1eG1aqJiLrzvxlpZ38R9Ty2E3SRJu2igS",
-    "modifiedTime": "2026-11-24T07:37:08.070Z",
-    "size": "1004536"
+    "id": "1BEjntnNgr86LVWPQnOFyzklG3UVxvIN-",
+    "modifiedTime": "2026-11-27T18:24:43.383Z",
+    "size": "4139012"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_S02.glb": {
-    "id": "1vQtyMRXzaiGilW19WwMfOZiJb-q_UM49",
-    "modifiedTime": "2026-11-24T10:26:33.602Z",
-    "size": "997996"
+    "id": "14ozH8SWb2K69sEw3MFWBFKUERMLUm6dD",
+    "modifiedTime": "2026-11-27T17:46:10.462Z",
+    "size": "4241400"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_S03.glb": {
-    "id": "1gvOLN7uYo12CvEBc11KeqeRPj5dhDO_Z",
-    "modifiedTime": "2026-11-24T10:26:33.350Z",
-    "size": "994228"
+    "id": "1iJP58MjAuyfhqm6pjOFlNPjxmg7EvYNG",
+    "modifiedTime": "2026-11-27T15:31:23.043Z",
+    "size": "4193404"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_S04.glb": {
-    "id": "1ClRjFTuaHfjaS90Vab2NVdPigz0kgOpn",
-    "modifiedTime": "2026-11-24T11:40:04.406Z",
-    "size": "997620"
+    "id": "1-FZtUKC4Pl8fw4qm9mP7GbHNhUv06S2J",
+    "modifiedTime": "2026-11-27T12:33:46.437Z",
+    "size": "4572588"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W04_S05.glb": {
-    "id": "1EDjLxRH1-1yixGB7UDjbHCrKFGPOlC4L",
-    "modifiedTime": "2026-11-24T12:47:17.614Z",
-    "size": "997464"
+    "id": "1_UnSlJR3DrV_NdByQpqD2TIPgwZt39G_",
+    "modifiedTime": "2026-11-27T14:25:45.426Z",
+    "size": "4621488"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W05_N00.glb": {
-    "id": "163-ZLuBgIUFsuODRBsi0HBqy522gAxnN",
-    "modifiedTime": "2026-11-24T12:47:11.920Z",
-    "size": "1007172"
+    "id": "1pK4J5A1mKxu0DQcX-UmeIRKAzO7O3cLT",
+    "modifiedTime": "2026-11-27T22:47:26.532Z",
+    "size": "4118084"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W05_N01.glb": {
-    "id": "1oTB-Vec78cpss2yC-wK7S6g2prGTFTEp",
-    "modifiedTime": "2026-11-24T12:47:15.496Z",
-    "size": "997828"
+    "id": "1ggry_oo2Q96aYDUSQDzJ2rIdqI9tWvkU",
+    "modifiedTime": "2026-11-27T15:31:27.103Z",
+    "size": "4170780"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W05_N02.glb": {
-    "id": "14c5L5IpIZhX4FzDlxKbPZR1RnQz5BYAD",
-    "modifiedTime": "2026-11-24T12:47:14.357Z",
-    "size": "997764"
+    "id": "1EMQYCb29CdPQQwaBMjpruPcDEQ5RXjub",
+    "modifiedTime": "2026-11-28T00:45:52.595Z",
+    "size": "4175276"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W05_N03.glb": {
-    "id": "1n18Azs5J7L4m-WHNKdL9BF3kL9IU0cvC",
-    "modifiedTime": "2026-11-24T12:47:15.368Z",
-    "size": "997328"
+    "id": "1uM9PbfWtRihB3oZaf3u8nwL2DeGwsS44",
+    "modifiedTime": "2026-11-27T20:31:57.426Z",
+    "size": "4146300"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W05_N04.glb": {
-    "id": "1SJxQqGQijJy_5kjMUWqIXLSNFOS9SD5C",
-    "modifiedTime": "2026-11-24T06:47:38.215Z",
-    "size": "999604"
+    "id": "1H4zm8cS_LV4t5CMO4FNMwBUTkjs18IWh",
+    "modifiedTime": "2026-11-27T23:27:34.315Z",
+    "size": "4135652"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W05_S01.glb": {
-    "id": "1jlLEzhXbtPGdCD6SWDwmsyJHedlUsLkz",
-    "modifiedTime": "2026-11-24T07:37:11.647Z",
-    "size": "1004212"
+    "id": "1J-wbyouhaiapxEtCVYfj23dwz5Xy7pXl",
+    "modifiedTime": "2026-11-27T23:27:33.882Z",
+    "size": "4204188"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W05_S02.glb": {
-    "id": "1yCiUV5Dr6z_nCUgmY89Zsz_rQg8cjaCJ",
-    "modifiedTime": "2026-11-24T07:37:15.215Z",
-    "size": "1015952"
+    "id": "1wVPSY5_oC92qTFIOei0P5YyGAFg3dBZC",
+    "modifiedTime": "2026-11-25T08:24:36.271Z",
+    "size": "4630832"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W05_S03.glb": {
-    "id": "1PUa8OWXKBtijj8JBm-6KQTvOyohPWZuJ",
-    "modifiedTime": "2026-11-24T12:47:16.690Z",
-    "size": "1107708"
+    "id": "1OoztPbC7BjaKxKwAnh3YSleDQHzmsFgB",
+    "modifiedTime": "2026-11-27T14:25:48.407Z",
+    "size": "4412736"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W05_S04.glb": {
-    "id": "1NK4MW2XIR-TyGCHSdijf2OKg6AU6glW9",
-    "modifiedTime": "2026-11-24T12:47:16.861Z",
-    "size": "997232"
+    "id": "1yRZchJcddrZVcZF-yqFtYz2Wub-44AHQ",
+    "modifiedTime": "2026-11-28T03:25:33.588Z",
+    "size": "4319472"
   },
   "assets/satellite_dem_tiles/terrain_real_T_W06_S02.glb": {
-    "id": "11oYC-90iy12loOD15HwhFuaN7S_tzsvG",
-    "modifiedTime": "2026-11-24T12:47:14.150Z",
-    "size": "1097812"
+    "id": "1ZdBHUoF2PKZc27IOH8TmsVpndcdHfLwT",
+    "modifiedTime": "2026-11-27T22:47:26.167Z",
+    "size": "4451096"
   },
   "assets/scene/world_index.json": {
     "id": "1odxtF144aNkdpPcyWbjo2qyrDFwgJj9i",
@@ -3573,11 +3518,6 @@
     "id": "1iIms3ldRzyoJkXKgW6viGJVxm7jwqOAW",
     "modifiedTime": "2026-11-23T09:54:28.963Z",
     "size": "3896"
-  },
-  "assets/terrain_tiles/terrain_T_W02_N05.glb": {
-    "id": "1n0XOivMZUXS0QzuXwSa9f3fPoWAAwfMW",
-    "modifiedTime": "2026-11-24T13:00:45.101Z",
-    "size": "188592"
   },
   "assets/terrain_tiles/terrain_tiles_manifest.json": {
     "id": "1SHNY0L16O24rKd3N0-6zuVVivqgBQDdn",
@@ -5525,44 +5465,44 @@
     "size": "466680"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_N00_Q1.glb": {
-    "id": "1N2k-an53Z_lZZM6JHLTmaQv9UDH67S6t",
-    "modifiedTime": "2026-11-26T05:49:36.731Z",
-    "size": "2132456"
+    "id": "1FZUVVuH8zlnxFUCXdSXaulEzj9zt32vJ",
+    "modifiedTime": "2026-12-03T00:45:33.018Z",
+    "size": "2240924"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_N00_Q2.glb": {
-    "id": "1qqmWpf7kL_U9MMme2pkAxWy2vIPHBg8f",
-    "modifiedTime": "2026-11-26T05:49:34.452Z",
-    "size": "2042972"
+    "id": "1OC65go4t4rg3ykXXEhoYLMxaY5az8W4n",
+    "modifiedTime": "2026-12-03T00:45:34.965Z",
+    "size": "2074076"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_N00_Q3.glb": {
-    "id": "1yYz9yRnt_l75Qvzvf4O1ShK7MarDIn-I",
-    "modifiedTime": "2026-11-26T05:49:35.588Z",
-    "size": "2079508"
+    "id": "1YygX02Hhw5zzubAgPR_lLRUt6117Xt7E",
+    "modifiedTime": "2026-12-03T00:45:35.438Z",
+    "size": "2129604"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_N00_Q4.glb": {
-    "id": "1LsNKL1AxB1y3g1P1_pxopSOjnu6vIQGw",
-    "modifiedTime": "2026-11-26T05:49:38.161Z",
-    "size": "2431024"
+    "id": "1ekeqVx7QDRT5ftgGx8YLdRc1C9-pchfv",
+    "modifiedTime": "2026-12-03T00:45:36.670Z",
+    "size": "2459476"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_N01_Q1.glb": {
-    "id": "1FH16D1o5QSrblF1B6w7EonWs_M5wXDcx",
-    "modifiedTime": "2026-11-26T16:09:25.344Z",
-    "size": "3139408"
+    "id": "1ZFhjhCNoZu9RNqrQVfEmsjfEjYo7Mw1z",
+    "modifiedTime": "2026-12-03T00:46:12.253Z",
+    "size": "3138744"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_N01_Q2.glb": {
-    "id": "1XodY0mqT_SdBpI5UtLgy1gTHEW3lI4Y-",
-    "modifiedTime": "2026-11-26T16:09:24.954Z",
-    "size": "3285964"
+    "id": "1SN88FKu25Yk2dX43LFb2UklM0Riz_cet",
+    "modifiedTime": "2026-12-03T00:46:13.260Z",
+    "size": "3296932"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_N01_Q3.glb": {
-    "id": "1wsdPxXOX4gLJ9__92mclSy7MdZSlChkj",
-    "modifiedTime": "2026-11-26T16:09:26.120Z",
-    "size": "3214424"
+    "id": "1xKm4hhcgw9VkyWtZGtYTSUVPCC7mER2d",
+    "modifiedTime": "2026-12-03T00:46:15.143Z",
+    "size": "3228488"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_N01_Q4.glb": {
-    "id": "18eqaVJUDYKuz63ardcodXlZNvtZpZws-",
-    "modifiedTime": "2026-11-26T16:09:26.942Z",
-    "size": "2821668"
+    "id": "1cpGCKESyj05_6S8YV8Oc-ffTpwfvMHC6",
+    "modifiedTime": "2026-12-03T00:46:14.893Z",
+    "size": "2868196"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_N02_Q1.glb": {
     "id": "1GUX51xBGjDC972KfD7XSvem04wyeo1Pl",
@@ -5585,84 +5525,84 @@
     "size": "3311836"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_S01_Q1.glb": {
-    "id": "1CIZ-MGaCJYEWOsxYZGjnSuKri1YrLp16",
-    "modifiedTime": "2026-11-25T09:48:48.445Z",
-    "size": "3229252"
+    "id": "1pRwPqrKK4pFX12Ej44sB015-kPl9maP7",
+    "modifiedTime": "2026-12-03T00:46:24.288Z",
+    "size": "3197176"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_S01_Q2.glb": {
-    "id": "1gjGKKTlKmEpZJCifFf7UQQC_C61HBvs0",
-    "modifiedTime": "2026-11-25T09:48:49.780Z",
-    "size": "3113120"
+    "id": "1uHmb_lSUwsTJ4JipNLysj8cekn7uZLYU",
+    "modifiedTime": "2026-12-03T00:46:26.086Z",
+    "size": "3170716"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_S01_Q3.glb": {
-    "id": "1wftBwybhjYcd6WZQiadCJ3ejWH9OLgGS",
-    "modifiedTime": "2026-11-25T09:48:49.745Z",
-    "size": "3250428"
+    "id": "1a5eaXslqQ5yVMwWKYC53X0TYvpDpT0vG",
+    "modifiedTime": "2026-12-03T00:46:31.957Z",
+    "size": "3104644"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_S01_Q4.glb": {
-    "id": "1xK1yEJFycv4ZjcTsOts_XSjrDG9HXb4b",
-    "modifiedTime": "2026-11-25T09:48:51.333Z",
-    "size": "3201084"
+    "id": "1VmVu0_BhOJcaI0j4LIxyTxwckZRYRpYN",
+    "modifiedTime": "2026-12-03T00:47:15.486Z",
+    "size": "3162852"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_S02_Q1.glb": {
-    "id": "1wQwGNEz5qoCAox4r9S5M-3YdFRvXERWF",
-    "modifiedTime": "2026-12-02T20:59:39.975Z",
+    "id": "1ZZXu4-oEcGwe98SwIC0291TgrJHiCYpU",
+    "modifiedTime": "2026-12-03T03:05:19.695Z",
     "size": "3243624"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_S02_Q2.glb": {
-    "id": "1rU8-j-Mnc8goGWBDt7_GTOOjHbzmArkA",
-    "modifiedTime": "2026-12-02T20:59:37.179Z",
-    "size": "3190656"
+    "id": "1jeYHkTqIM5t_t7v60eccLv3itFUQnhJy",
+    "modifiedTime": "2026-12-03T03:05:21.245Z",
+    "size": "3190652"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_S02_Q3.glb": {
-    "id": "1fKIJdcpxm9ZWbfXFizexWUJ_C-hc5kLN",
-    "modifiedTime": "2026-12-02T20:59:43.883Z",
+    "id": "1efLhquM7RB2QL4PdYYEp3w4JbvhU1DUd",
+    "modifiedTime": "2026-12-03T03:05:21.970Z",
     "size": "3322016"
   },
   "assets/osm_true_buildings/osm_buildings_T_E00_S02_Q4.glb": {
-    "id": "1YS_nKcvP4SQQZdfpgBfKcPyaau7AdyN1",
-    "modifiedTime": "2026-12-02T20:59:41.408Z",
+    "id": "1JnI4YkJUnJ4nOupYq4W-gSRXID3ySzT2",
+    "modifiedTime": "2026-12-03T03:05:22.479Z",
     "size": "3219068"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_N00_Q1.glb": {
-    "id": "1PFakmDkL2aDcUcVqtZuVrT0u3uXPmENz",
-    "modifiedTime": "2026-11-25T09:48:44.070Z",
-    "size": "3109868"
+    "id": "1-YHfVoUPLFuy47aZAsJoLY6iIMek1oHr",
+    "modifiedTime": "2026-12-03T00:45:42.570Z",
+    "size": "2944524"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_N00_Q2.glb": {
-    "id": "1xgMI2N0fru01ONBnPEhdsELS6DoPGrv6",
-    "modifiedTime": "2026-11-25T09:48:44.139Z",
-    "size": "3192476"
+    "id": "1YXKJZr9wYidWoP_giDQrD_pxxj0oGGm_",
+    "modifiedTime": "2026-12-03T00:45:46.064Z",
+    "size": "3165844"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_N00_Q3.glb": {
-    "id": "1BiBH-JBA6Mdl_5NV68GIOtaXBdj5kDJr",
-    "modifiedTime": "2026-11-25T09:48:46.436Z",
-    "size": "3331620"
+    "id": "1R0oLW9xPBEyHK_TvzlzLq8oIdmJcVsq-",
+    "modifiedTime": "2026-12-03T00:45:45.604Z",
+    "size": "3018020"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_N00_Q4.glb": {
-    "id": "1yxtHfxQSibJmO_zfpV2iFM5kP9f3d5OV",
-    "modifiedTime": "2026-11-25T09:48:46.503Z",
-    "size": "3294620"
+    "id": "1Ns0E1j5LrCp0LUR912ZvoeP2WaNytHJa",
+    "modifiedTime": "2026-12-03T00:45:48.365Z",
+    "size": "3311124"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_N01_Q1.glb": {
-    "id": "1S0dzgqVxbdlguIx0_L2oTNXAXAsqWb2g",
-    "modifiedTime": "2026-11-26T07:05:00.405Z",
-    "size": "3237380"
+    "id": "1FewzUSYJ_uUjR_hRG3H4DaE40JTMgYhR",
+    "modifiedTime": "2026-12-03T00:46:15.882Z",
+    "size": "3229140"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_N01_Q2.glb": {
-    "id": "1-cKMnOcGAGTvz1uSgmmlRMxbFJ9ZQPt3",
-    "modifiedTime": "2026-11-26T07:05:00.993Z",
-    "size": "3258404"
+    "id": "1vaIEdUgdAAHBOj6Hw7y6hsuRH1XIgpgD",
+    "modifiedTime": "2026-12-03T00:46:16.708Z",
+    "size": "3238696"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_N01_Q3.glb": {
-    "id": "1bjuq7l1dQBjfHoDKNwPfiuAXxT7K56Rx",
-    "modifiedTime": "2026-11-26T07:05:06.001Z",
-    "size": "3269624"
+    "id": "14VV_4f3oQx99jay5sogG7uzSWmMwJZSX",
+    "modifiedTime": "2026-12-03T00:46:17.783Z",
+    "size": "3254284"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_N01_Q4.glb": {
-    "id": "1JjS9DaNBC7A-oCnGYbNHVZMqd1KI89d_",
-    "modifiedTime": "2026-11-26T07:05:04.555Z",
-    "size": "3257724"
+    "id": "1YTq6K7Zr_BZoB8ztknwJTwZRyz2Qf8Am",
+    "modifiedTime": "2026-12-03T00:46:18.948Z",
+    "size": "3276612"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_N02_Q1.glb": {
     "id": "1BRAaBPqMkvEeUEj9CrY2MzIM2UhjMm_t",
@@ -5685,63 +5625,63 @@
     "size": "3297200"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_S01_Q1.glb": {
-    "id": "15ZPMF1c8bBIvusFakZQl2d5vFt9lRc3s",
-    "modifiedTime": "2026-11-25T09:48:51.756Z",
-    "size": "3171688"
+    "id": "1IsAWJXRAPUrJq3kSTWQlw2tDTtIGjX6j",
+    "modifiedTime": "2026-12-03T01:52:22.460Z",
+    "size": "3217304"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_S01_Q2.glb": {
-    "id": "1cuMGYwtngs0hfDirWWRotyrpx_v-e6-O",
-    "modifiedTime": "2026-11-25T09:48:54.803Z",
-    "size": "3236424"
+    "id": "1Ktq6gglkv9Y4U-BQKcnTherPwa-mOOqG",
+    "modifiedTime": "2026-12-03T01:52:22.483Z",
+    "size": "3219728"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_S01_Q3.glb": {
-    "id": "15HyOLVHssCJ_YxVBUFgMlPwftWcaJaxD",
-    "modifiedTime": "2026-11-25T09:48:56.838Z",
-    "size": "2984988"
+    "id": "1OH4h5ZrDo6SWzqVsRtgv6rO765mykWmB",
+    "modifiedTime": "2026-12-03T01:52:22.586Z",
+    "size": "2766312"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_S01_Q4.glb": {
-    "id": "1qvUoYE6pCGZy-_U3bG8U1wwwkITaL4Ds",
-    "modifiedTime": "2026-11-25T09:48:55.338Z",
-    "size": "3179956"
+    "id": "1xEI_sOcuRk3Z7SbmE35DQidL0hDoVw-5",
+    "modifiedTime": "2026-12-03T01:52:24.801Z",
+    "size": "3204684"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_S02_Q1.glb": {
-    "id": "1tqq22NdBWWJXY5IZ-n6YYQHA12GBvQ8_",
-    "modifiedTime": "2026-12-02T20:59:44.319Z",
-    "size": "3255960"
+    "id": "1D98QTJt_HTVga818PWT8ARl1CKIZgBxD",
+    "modifiedTime": "2026-12-03T03:05:23.420Z",
+    "size": "3255956"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_S02_Q2.glb": {
-    "id": "11czoqVpQxxhRjjqzLXajen-AegTO5s53",
-    "modifiedTime": "2026-12-02T20:59:35.987Z",
+    "id": "1OPhA22JrNwF_kp3i-DmeIyNZ5ai2Mnn5",
+    "modifiedTime": "2026-12-03T03:05:25.974Z",
     "size": "3308216"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_S02_Q3.glb": {
-    "id": "1zNIy3IjI-1rfrdvGgNGcGJFCalmNPAHl",
-    "modifiedTime": "2026-12-02T20:59:45.948Z",
+    "id": "1GxOjOuiKp2DX8OTsHU3qYyXuEsq7SwJm",
+    "modifiedTime": "2026-12-03T03:05:33.728Z",
     "size": "3259648"
   },
   "assets/osm_true_buildings/osm_buildings_T_E01_S02_Q4.glb": {
-    "id": "1xfdU5ZV6u7spiNlg-t6-OOig4RUWR0aO",
-    "modifiedTime": "2026-12-02T20:59:44.944Z",
+    "id": "18ALijk9oA6P6eQbCcr76AZq42Gp17Mer",
+    "modifiedTime": "2026-12-03T03:06:19.049Z",
     "size": "3329884"
   },
   "assets/osm_true_buildings/osm_buildings_T_E02_N00_Q1.glb": {
-    "id": "167uaFcXQrS2nZtY1p5ZDoFEAEEpors0x",
-    "modifiedTime": "2026-12-02T20:59:03.082Z",
+    "id": "1BeN2d7yfk8B9RholA_e3d7CG61W4T5GW",
+    "modifiedTime": "2026-12-03T03:04:24.258Z",
     "size": "3275812"
   },
   "assets/osm_true_buildings/osm_buildings_T_E02_N00_Q2.glb": {
-    "id": "1iTMbsL-tA2J3JlwIPteA55KFbDJHVZ3-",
-    "modifiedTime": "2026-12-02T20:59:04.666Z",
+    "id": "1dHh1kg0aGBPil2DgTevYPOmq_LcJdhlY",
+    "modifiedTime": "2026-12-03T03:04:24.751Z",
     "size": "3191404"
   },
   "assets/osm_true_buildings/osm_buildings_T_E02_N00_Q3.glb": {
-    "id": "1pb0NzRQDkD4zsxR-6hnhMWIIpEmi7Obe",
-    "modifiedTime": "2026-12-02T20:58:55.041Z",
+    "id": "1VQuSuNnMBOiUWWpXSAyNwkqZFYi_7EyI",
+    "modifiedTime": "2026-12-03T03:04:27.021Z",
     "size": "3184204"
   },
   "assets/osm_true_buildings/osm_buildings_T_E02_N00_Q4.glb": {
-    "id": "1Y-MuQhSvtYh-c5vbJywEqV6eDQPj8rvQ",
-    "modifiedTime": "2026-12-02T20:59:03.052Z",
+    "id": "1ryulPlD0tHbEIXHOGsFFl_Snl4Q8rLue",
+    "modifiedTime": "2026-12-03T03:04:30.704Z",
     "size": "3182548"
   },
   "assets/osm_true_buildings/osm_buildings_T_E02_N01_Q1.glb": {
@@ -5785,23 +5725,23 @@
     "size": "3273540"
   },
   "assets/osm_true_buildings/osm_buildings_T_E02_S01_Q1.glb": {
-    "id": "1LaKtfBPjDR8FXwxFlU5x7EDDJSkyfQmg",
-    "modifiedTime": "2026-12-02T20:59:03.000Z",
-    "size": "3303984"
+    "id": "1nkDfin-0frkoAYb1wjyNbk8a7UWUpcFz",
+    "modifiedTime": "2026-12-03T03:05:06.711Z",
+    "size": "3303980"
   },
   "assets/osm_true_buildings/osm_buildings_T_E02_S01_Q2.glb": {
-    "id": "15pIc080A_H5INmaYNw8cv7435zZzbimu",
-    "modifiedTime": "2026-12-02T20:59:00.869Z",
+    "id": "1aJDQ7rYm_JdnmFC3x-a3Zr5ItAESsdiO",
+    "modifiedTime": "2026-12-03T03:05:08.169Z",
     "size": "3186384"
   },
   "assets/osm_true_buildings/osm_buildings_T_E02_S01_Q3.glb": {
-    "id": "1olv8tK4MKzRFJcg8sRebqMdS0xKZIzQj",
-    "modifiedTime": "2026-12-02T20:59:01.944Z",
+    "id": "1blmkOMmdPa4mvVH4OPscA8CIHVVEkOcf",
+    "modifiedTime": "2026-12-03T03:05:08.144Z",
     "size": "3193092"
   },
   "assets/osm_true_buildings/osm_buildings_T_E02_S01_Q4.glb": {
-    "id": "1Rw_nQckKtQjx6BmVD-tDjl8dfAHxobPG",
-    "modifiedTime": "2026-12-02T20:59:10.498Z",
+    "id": "1JolaniHK0MN8HI9qBkFNx7Eac06IfHc0",
+    "modifiedTime": "2026-12-03T03:05:09.488Z",
     "size": "3282856"
   },
   "assets/osm_true_buildings/osm_buildings_T_E02_S02_Q1.glb": {
@@ -5825,44 +5765,44 @@
     "size": "3368264"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_N00_Q1.glb": {
-    "id": "1nYRiykdcC7IFXYxE6c02n-sLITFeubLg",
-    "modifiedTime": "2026-11-26T09:50:29.500Z",
-    "size": "3071372"
+    "id": "1kKFIusVod11-k3sPvFLPeDwNjki5Zs0_",
+    "modifiedTime": "2026-12-03T00:45:37.498Z",
+    "size": "2821240"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_N00_Q2.glb": {
-    "id": "1tKEZWmDkFyLJTyknOgeRRRAtSR_8JhBb",
-    "modifiedTime": "2026-11-26T09:50:29.564Z",
-    "size": "3220168"
+    "id": "1I0YDXWi6CYEZ2L8ZgDDNrvHGFlQPESzW",
+    "modifiedTime": "2026-12-03T00:45:38.751Z",
+    "size": "3211016"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_N00_Q3.glb": {
-    "id": "1G2807KJkBcq8va8BA69xbwZrJ36yA6Ee",
-    "modifiedTime": "2026-11-26T09:50:31.385Z",
-    "size": "3215572"
+    "id": "1d5v0N2zWK_xwwVFZWPV0WGN9e1HFcx-f",
+    "modifiedTime": "2026-12-03T00:45:39.823Z",
+    "size": "3203796"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_N00_Q4.glb": {
-    "id": "1j4OyJTinK3weT0xVr_89aEcEazyM3Wrw",
-    "modifiedTime": "2026-11-26T09:50:32.728Z",
-    "size": "3213056"
+    "id": "1yuRRfGBfV6P-rhafxsn5eF0oEa8sJzdp",
+    "modifiedTime": "2026-12-03T00:45:41.607Z",
+    "size": "3035456"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_N01_Q1.glb": {
-    "id": "1GXXBOQOTcSyYXD00REjUxZEeRCSsgNnN",
-    "modifiedTime": "2026-11-26T07:04:34.514Z",
-    "size": "3187696"
+    "id": "11tVoBtLFQL_493y45iTdWDKuQPQbVFt3",
+    "modifiedTime": "2026-12-03T00:45:49.334Z",
+    "size": "3164428"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_N01_Q2.glb": {
-    "id": "1CLDQscqfKYHKJiw2_CHD3EyocLszizsh",
-    "modifiedTime": "2026-11-26T07:04:39.296Z",
-    "size": "3212672"
+    "id": "1-0HVaASCyM9h0PC92C1MO0ybNmO9LJN7",
+    "modifiedTime": "2026-12-03T00:45:52.328Z",
+    "size": "3231144"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_N01_Q3.glb": {
-    "id": "1GONHmVzYfHmDXivp_nKJoLG8ZYLWO-rS",
-    "modifiedTime": "2026-11-26T07:04:30.294Z",
-    "size": "3187520"
+    "id": "1VP8QkSPfV0ACXyJJtco4YKrbhzAHVeoJ",
+    "modifiedTime": "2026-12-03T00:45:53.132Z",
+    "size": "3126548"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_N01_Q4.glb": {
-    "id": "1Pi_KKDGDKDjCDD4ANflvZTqdt0iYReWA",
-    "modifiedTime": "2026-11-26T07:04:36.940Z",
-    "size": "3234200"
+    "id": "1WDuFCRsIm043SZL00fkHteOly6ersPKM",
+    "modifiedTime": "2026-12-03T00:45:53.527Z",
+    "size": "3234464"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_N02_Q1.glb": {
     "id": "1iHOgSY74s4U9CO4QsopAs6G_iQIS-1SN",
@@ -5885,63 +5825,63 @@
     "size": "3172276"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_S01_Q1.glb": {
-    "id": "1iU8cynjktxfD3PMhaQWDnYlR1hsN27u5",
-    "modifiedTime": "2026-11-25T09:50:59.730Z",
-    "size": "3256644"
+    "id": "18Fb-CS45OhcLVIxWd3IlrOwyLbWfKA9D",
+    "modifiedTime": "2026-12-03T00:46:19.571Z",
+    "size": "3280328"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_S01_Q2.glb": {
-    "id": "1Uu8lXlBFWyLOl-hPevZlp4M5JYLvOdyX",
-    "modifiedTime": "2026-11-25T09:51:05.286Z",
-    "size": "3161844"
+    "id": "1OkB-yyvFCYhAB3UaQl-iJdY4hj6GIZxT",
+    "modifiedTime": "2026-12-03T00:46:22.201Z",
+    "size": "3177176"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_S01_Q3.glb": {
-    "id": "19FGhIG72MKLK5UqVcXN7S2EL7TNOUzkD",
-    "modifiedTime": "2026-11-25T09:51:00.286Z",
-    "size": "1326016"
+    "id": "1rkOh958n_eoGAVoO4RpFjoAnL-xHN52F",
+    "modifiedTime": "2026-12-03T00:46:21.582Z",
+    "size": "1202188"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_S01_Q4.glb": {
-    "id": "1KnBI2EJkjRdUHf-Aiy_4U79nyGlkSNGu",
-    "modifiedTime": "2026-11-25T09:51:03.306Z",
-    "size": "3218684"
+    "id": "14YzcNkaVu03Skz_ThDjcrftfZ8PpKZjK",
+    "modifiedTime": "2026-12-03T00:46:23.311Z",
+    "size": "3187852"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_S02_Q1.glb": {
-    "id": "15Q1GaIHXggmUyH5yANgAoqi2uPy8sfI9",
-    "modifiedTime": "2026-12-02T20:59:32.601Z",
+    "id": "1dizdx7bvjE6qWbSaz8PXYV-KVkGJdWyB",
+    "modifiedTime": "2026-12-03T03:05:14.733Z",
     "size": "3147700"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_S02_Q2.glb": {
-    "id": "1oVg3oMCL8Hh1EwYBvG_nBapREvNcYLZI",
-    "modifiedTime": "2026-12-02T20:59:29.666Z",
-    "size": "1323588"
+    "id": "1_tNbChzgvSheeNfm9CKj_QJdM1XSUP-g",
+    "modifiedTime": "2026-12-03T03:05:13.238Z",
+    "size": "1323584"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_S02_Q3.glb": {
-    "id": "1MAUWNP20L4SashNhYSHm1r9oWVEBqOuO",
-    "modifiedTime": "2026-12-02T20:59:29.327Z",
+    "id": "1ngq8kUf2ZYkqzMcMGRczMyOOdeVKT2Ab",
+    "modifiedTime": "2026-12-03T03:05:15.469Z",
     "size": "2410244"
   },
   "assets/osm_true_buildings/osm_buildings_T_W01_S02_Q4.glb": {
-    "id": "1jSXtysIauXw3gHu9eI0ZzmPDfXqWpBul",
-    "modifiedTime": "2026-12-02T20:59:31.869Z",
+    "id": "1hVoIYU66ibKNq_U4zlyisQF7TD5T2srk",
+    "modifiedTime": "2026-12-03T03:05:14.238Z",
     "size": "884744"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_N00_Q1.glb": {
-    "id": "1AGhdJd9ZpRPrgsq-ceSP1N1pjX1VN0th",
-    "modifiedTime": "2026-12-02T19:44:17.607Z",
+    "id": "1je0Y_A0QDV_eXJ9gngjFyQOEvYtDafcL",
+    "modifiedTime": "2026-12-03T03:04:18.961Z",
     "size": "3306336"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_N00_Q2.glb": {
-    "id": "1O_IHapMup4UnsWAC6k0qE6wWnfzZvmRA",
-    "modifiedTime": "2026-12-02T19:44:19.152Z",
+    "id": "1qk9bzLY2itskHuK_YiRt46-975BT1do1",
+    "modifiedTime": "2026-12-03T03:04:19.818Z",
     "size": "3146456"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_N00_Q3.glb": {
-    "id": "1je7oJdx6F8UQn7DailUCPaD7K47pEZjq",
-    "modifiedTime": "2026-12-02T19:44:26.069Z",
+    "id": "18iSHJWOtnF4lfwd2VulSSA2WIu0lhPgo",
+    "modifiedTime": "2026-12-03T03:04:21.118Z",
     "size": "3234920"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_N00_Q4.glb": {
-    "id": "1KCi8R_Z_uggexrBBX1cwsTKICQKKEC7t",
-    "modifiedTime": "2026-12-02T19:44:43.774Z",
+    "id": "1eLmd7A1nJHNAbUSUJ7ipIzSaFVqm8-NX",
+    "modifiedTime": "2026-12-03T03:04:22.170Z",
     "size": "3190076"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_N01_Q1.glb": {
@@ -5985,43 +5925,508 @@
     "size": "3186008"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_S01_Q1.glb": {
-    "id": "1Fmzz71YjjAU6BN7YZnaM_0KkwRH8iqbV",
-    "modifiedTime": "2026-12-02T20:58:56.534Z",
+    "id": "1oR0Zmj5I1Yv9m_ZrSVuCAhOMepfg8ikG",
+    "modifiedTime": "2026-12-03T03:04:35.615Z",
     "size": "3243740"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_S01_Q2.glb": {
-    "id": "1Sw0ly7FC7Kh-kPgQj41bjpIHyI7TqPUv",
-    "modifiedTime": "2026-12-02T20:59:05.712Z",
+    "id": "1EAgaNPzrlZtUr86T4vZfW-wKfrKHSO8Y",
+    "modifiedTime": "2026-12-03T03:04:30.200Z",
     "size": "3209960"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_S01_Q3.glb": {
-    "id": "1DdZk2nQIMwHl64guwfRtYDSg-_r8sdbT",
-    "modifiedTime": "2026-12-02T20:59:03.667Z",
+    "id": "11naaF_1xtXimubOG-Iz5KqhOSKvwU1DI",
+    "modifiedTime": "2026-12-03T03:05:04.559Z",
     "size": "3302736"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_S01_Q4.glb": {
-    "id": "1qP1SXgo6GfGYIJMhlKG-X3xytaLTsStB",
-    "modifiedTime": "2026-12-02T20:59:07.461Z",
+    "id": "1FC-1w5C31sVKV9D8g7EOt_ozroHbsnci",
+    "modifiedTime": "2026-12-03T03:05:04.205Z",
     "size": "3233312"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_S02_Q1.glb": {
-    "id": "1YlNkxYDO7podpPcMkGLaae1e8HuM3lih",
-    "modifiedTime": "2026-12-02T20:59:13.146Z",
+    "id": "1mku5JtM-zmry9TLSHdf9X501hF37FaZq",
+    "modifiedTime": "2026-12-03T03:05:09.459Z",
     "size": "3220292"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_S02_Q2.glb": {
-    "id": "1PrO-tvsYLhuIJ9XzEMEvSKUNeYiIVRa_",
-    "modifiedTime": "2026-12-02T20:59:12.986Z",
+    "id": "1ZpvIkky0mVTm01ctbEvVTbigOHJnCj0T",
+    "modifiedTime": "2026-12-03T03:05:11.455Z",
     "size": "3191708"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_S02_Q3.glb": {
-    "id": "1oktFyHKV8iwCgjMSY8WcsateNwd4Ajyd",
-    "modifiedTime": "2026-12-02T20:59:05.540Z",
+    "id": "153ZvtkfEv1n7x_sjmBplQRfyu92_imal",
+    "modifiedTime": "2026-12-03T03:05:11.520Z",
     "size": "3155628"
   },
   "assets/osm_true_buildings/osm_buildings_T_W02_S02_Q4.glb": {
-    "id": "1sdNBegOq4LLP0p35gNczadU2wamUTJxi",
-    "modifiedTime": "2026-12-02T20:59:06.150Z",
+    "id": "1PfrnwDqC5FzCleXmgBDJbIE9Sb1vQ3d3",
+    "modifiedTime": "2026-12-03T03:05:12.890Z",
     "size": "3287720"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E00_N05_Q1.glb": {
+    "id": "1UYTGoAVImQobztmBhdNOfT_bvEbMpyGp",
+    "modifiedTime": "2026-11-27T19:44:17.774Z",
+    "size": "3190444"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E00_N05_Q2.glb": {
+    "id": "1eNA1aOL5W8JvCw2U9HD1QPMHr6doSrWn",
+    "modifiedTime": "2026-11-27T19:44:18.127Z",
+    "size": "3142188"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E00_N05_Q3.glb": {
+    "id": "1jrwfa_-NLgtlq-c8SYLcaGo5BtMVG923",
+    "modifiedTime": "2026-11-27T19:44:10.852Z",
+    "size": "3085984"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E00_N05_Q4.glb": {
+    "id": "1TDesBKFTiau160IhsCZDd-oMLOxOj7lE",
+    "modifiedTime": "2026-11-27T19:44:23.568Z",
+    "size": "3200952"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E04_S02_Q1.glb": {
+    "id": "1uk2lm9DHc2L5wdKPPLxouVFraqWVeX2s",
+    "modifiedTime": "2026-11-28T03:43:37.320Z",
+    "size": "3277352"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E04_S02_Q2.glb": {
+    "id": "1x9_FxfCEIhk_zq-egk45LW1Np9zT35uY",
+    "modifiedTime": "2026-11-28T03:43:39.710Z",
+    "size": "3248332"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E04_S02_Q3.glb": {
+    "id": "16SYX8yIRJRw8nts9zkoistkyKvBNOdsu",
+    "modifiedTime": "2026-11-28T03:43:39.672Z",
+    "size": "3186672"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E04_S02_Q4.glb": {
+    "id": "1kqa-ALUi5UjpH3RUZapSeyNjLdSZk071",
+    "modifiedTime": "2026-11-28T03:43:40.665Z",
+    "size": "3321288"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E05_S04_Q1.glb": {
+    "id": "1lbYtkm-mqYg_DNvzonRwG2em_neqLyfM",
+    "modifiedTime": "2026-11-28T03:04:39.729Z",
+    "size": "3131056"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E05_S04_Q2.glb": {
+    "id": "1p0-67ePQ1Jl2tUgI7Ibb-S-whr64Pp3f",
+    "modifiedTime": "2026-11-28T03:04:35.526Z",
+    "size": "3204408"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E05_S04_Q3.glb": {
+    "id": "1L1GBy6Iqco4NT333Hud-X16sHqZArAcC",
+    "modifiedTime": "2026-11-28T03:04:41.202Z",
+    "size": "3192560"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E05_S04_Q4.glb": {
+    "id": "1HudSv8_1w3Gocvf1hUICvBbLwkiq8D69",
+    "modifiedTime": "2026-11-28T03:04:43.028Z",
+    "size": "3178332"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S03_Q1.glb": {
+    "id": "1Cih7ja57c15Cy0-0NdPz7-Q_T2MEyEfN",
+    "modifiedTime": "2026-11-27T23:41:49.582Z",
+    "size": "3156232"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S03_Q2.glb": {
+    "id": "1fk_Oi-TU9vPSPZlo4tBALwzAE5_20BMP",
+    "modifiedTime": "2026-11-27T23:41:51.744Z",
+    "size": "3186156"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S03_Q3.glb": {
+    "id": "1ng76PqAiY-pc1161L1uDjQ1th9u_y3yG",
+    "modifiedTime": "2026-11-27T23:41:52.362Z",
+    "size": "3254912"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S03_Q4.glb": {
+    "id": "1bybBw5N6SQTfPt0wg_vCLxZAoE734koJ",
+    "modifiedTime": "2026-11-27T23:41:53.244Z",
+    "size": "3275784"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S04_Q1.glb": {
+    "id": "1hyl-CbL3ClqtxgD_8ETi2JAnW4eZYjFC",
+    "modifiedTime": "2026-11-27T13:45:49.052Z",
+    "size": "3168636"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S04_Q2.glb": {
+    "id": "1BzLNzvwartE5IjQV--wrqNWDL3fgU_sf",
+    "modifiedTime": "2026-11-27T13:45:50.317Z",
+    "size": "3300944"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S04_Q3.glb": {
+    "id": "1Gj3uEEfvWUW-EKiLnQ0VEWppgQT2_gTE",
+    "modifiedTime": "2026-11-27T13:45:51.360Z",
+    "size": "3198964"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S04_Q4.glb": {
+    "id": "1Yq-JUuSP2ZSND9W2__LIHDMeJoX3EF62",
+    "modifiedTime": "2026-11-27T13:45:52.715Z",
+    "size": "3313904"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S05_Q1.glb": {
+    "id": "1CimYsHmoSNX8xAFyaDQCYCB0DG1PEac0",
+    "modifiedTime": "2026-11-27T23:41:43.809Z",
+    "size": "3195268"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S05_Q2.glb": {
+    "id": "1TtDdbLqTMZqnvVQyIifRosx86cdEVkgQ",
+    "modifiedTime": "2026-11-27T23:41:44.190Z",
+    "size": "3271404"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S05_Q3.glb": {
+    "id": "1fNzGcFL9k1oe1Y_B_Cjo7XBuTfwfG7Sw",
+    "modifiedTime": "2026-11-27T23:41:46.742Z",
+    "size": "3203204"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_E07_S05_Q4.glb": {
+    "id": "14dCiC2CuS9eiZjRckBYWXC7kKOiUQvZK",
+    "modifiedTime": "2026-11-27T23:41:46.362Z",
+    "size": "3243828"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W01_N05_Q1.glb": {
+    "id": "1lQvj_YWcc29h5o5HnKC6YOhw5wKiZ8HQ",
+    "modifiedTime": "2026-11-28T03:43:48.129Z",
+    "size": "3286860"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W01_N05_Q2.glb": {
+    "id": "1IlztwR1jIvd0aSmuOkBBhovJDutTY7AU",
+    "modifiedTime": "2026-11-28T03:43:49.562Z",
+    "size": "3253548"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W01_N05_Q3.glb": {
+    "id": "1UR1OuFKk2DQZtSreoqB8KANNN_6aAJHS",
+    "modifiedTime": "2026-11-28T03:43:51.236Z",
+    "size": "3285584"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W01_N05_Q4.glb": {
+    "id": "158EbtOl8TDfa4gjMGz2z8SANF8_Mh6Iv",
+    "modifiedTime": "2026-11-28T03:43:53.718Z",
+    "size": "3162648"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N03_Q1.glb": {
+    "id": "1LgVdaVzgcFNOLx98WG1j0xR5FFxFUqGP",
+    "modifiedTime": "2026-11-27T17:53:13.658Z",
+    "size": "3096712"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N03_Q2.glb": {
+    "id": "1DYzXFQnK60FTVpRZUPsIOzc3Mmy2laPW",
+    "modifiedTime": "2026-11-27T17:53:19.887Z",
+    "size": "3204144"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N03_Q3.glb": {
+    "id": "1qvx4t1qpoPUTq-CJb1bBrmxzXkpsoBFj",
+    "modifiedTime": "2026-11-27T17:53:15.571Z",
+    "size": "3025268"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N03_Q4.glb": {
+    "id": "1pTSI_ywV034O-XPPeeo2nhRU7dAHDRg6",
+    "modifiedTime": "2026-11-27T17:53:17.628Z",
+    "size": "3273264"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N04_Q1.glb": {
+    "id": "11FBi0L86GrjAwA_8p4KuL6BGAKkhSO9n",
+    "modifiedTime": "2026-11-28T00:42:36.581Z",
+    "size": "3210892"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N04_Q2.glb": {
+    "id": "1ynMq9SbOxDZifAiai9_kTFyQ99zhC4pg",
+    "modifiedTime": "2026-11-28T00:42:38.160Z",
+    "size": "3188836"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N04_Q3.glb": {
+    "id": "1JeC-gKxSnf3wQhnlDzouQloOGkJ-k0Yk",
+    "modifiedTime": "2026-11-28T00:42:39.458Z",
+    "size": "3255800"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N04_Q4.glb": {
+    "id": "1N23Dlf0DWAVdbwRHK53k5WXyyaM9St6g",
+    "modifiedTime": "2026-11-28T00:42:40.117Z",
+    "size": "3199124"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N05_Q1.glb": {
+    "id": "1n3JMN4KVVzTKVxBWk7wcmu_pIZI-3saN",
+    "modifiedTime": "2026-11-28T00:42:32.179Z",
+    "size": "3264628"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N05_Q2.glb": {
+    "id": "15YLr76CjOVtR3RL2cMjL4QuQorVuXnSI",
+    "modifiedTime": "2026-11-28T00:42:34.314Z",
+    "size": "3192288"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N05_Q3.glb": {
+    "id": "14U_VVQ--18Yrr54gOD096SKihHrq3xoW",
+    "modifiedTime": "2026-11-28T00:42:34.265Z",
+    "size": "3279028"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W04_N05_Q4.glb": {
+    "id": "1PVey0xBjQG1rfdDSKJLNxz1vFzojiKGg",
+    "modifiedTime": "2026-11-28T00:42:35.560Z",
+    "size": "3216008"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W05_S02_Q1.glb": {
+    "id": "1sMomg9oGAqkEzfbF2XLeSDJZ1Te-bQPg",
+    "modifiedTime": "2026-11-25T09:04:42.858Z",
+    "size": "3200816"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W05_S02_Q2.glb": {
+    "id": "1nu7VIgVGb2QeobfxD58ktIEgG3zrkjsz",
+    "modifiedTime": "2026-11-25T09:04:42.932Z",
+    "size": "3153404"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W05_S02_Q3.glb": {
+    "id": "1TTfVCpIjLnHYLrIhLoYjJ3lkHtV57kWT",
+    "modifiedTime": "2026-11-25T09:04:48.996Z",
+    "size": "3198340"
+  },
+  "assets/osm_true_buildings/osm_buildings_T_W05_S02_Q4.glb": {
+    "id": "1ajGqCuRjBe1Q0ntmr8jWl_kLUrKeGANB",
+    "modifiedTime": "2026-11-25T09:04:46.646Z",
+    "size": "3187380"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E00_N00.glb": {
+    "id": "1CFbNQ5dgvQ5fkPjACOocFGNTOA1TAACG",
+    "modifiedTime": "2026-12-02T23:21:45.327Z",
+    "size": "4238656"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E00_N01.glb": {
+    "id": "1PxNWlWg2WkiuJvR_8vBovw8hG7G3zgrf",
+    "modifiedTime": "2026-12-02T23:21:54.234Z",
+    "size": "4092528"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E00_N02.glb": {
+    "id": "1KwRTjkD7uDOBt44YnHP2vvmhNtMHHQ93",
+    "modifiedTime": "2026-12-03T00:52:54.359Z",
+    "size": "4076844"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E00_N03.glb": {
+    "id": "1OWE1LpSQBWyYWi4GRRlFbSUBw75Binf5",
+    "modifiedTime": "2026-12-03T02:26:50.909Z",
+    "size": "4433972"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E00_S01.glb": {
+    "id": "1rTOh6WE8cqldTWz_NcQVGxOTYSAHAnv0",
+    "modifiedTime": "2026-12-02T23:21:56.437Z",
+    "size": "4054464"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E00_S02.glb": {
+    "id": "1TMIzWv2qlYCNbDtLdgRWuIg1d65GDWuL",
+    "modifiedTime": "2026-12-03T00:52:52.100Z",
+    "size": "4046620"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E00_S03.glb": {
+    "id": "1ulBhHQou9ZK2KjtO2cd-5NiscYm6f3Fi",
+    "modifiedTime": "2026-12-03T02:26:43.166Z",
+    "size": "4057220"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E01_N00.glb": {
+    "id": "1paMv0KrUds3oBmHGXC-6cWh5flY6n21c",
+    "modifiedTime": "2026-12-02T23:21:49.877Z",
+    "size": "4072548"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E01_N01.glb": {
+    "id": "1Ch2METwIFyRYXoeIQclEljFFp4PQer9u",
+    "modifiedTime": "2026-12-02T23:21:53.515Z",
+    "size": "4075220"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E01_N02.glb": {
+    "id": "1jLjYV7E41UliFkD0C4_O02f7xwvaOsbh",
+    "modifiedTime": "2026-12-03T00:52:51.788Z",
+    "size": "4341016"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E01_N03.glb": {
+    "id": "1q0vmY9R0XnHP-AW4yaELPxW_-z_o-MtN",
+    "modifiedTime": "2026-12-03T02:26:53.398Z",
+    "size": "4368608"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E01_S01.glb": {
+    "id": "1HdLfO9PPCGqj6yF0WdKdN4S7mIQzerjo",
+    "modifiedTime": "2026-12-03T00:52:49.833Z",
+    "size": "4096776"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E01_S02.glb": {
+    "id": "1cA6PgNiMJy2RFfaDe7SeRuUoV4n-oz4D",
+    "modifiedTime": "2026-12-03T00:53:01.250Z",
+    "size": "4060960"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E01_S03.glb": {
+    "id": "14cATilLYWgQMbxjj6oGeaiExmwWqCfEA",
+    "modifiedTime": "2026-12-02T22:32:06.962Z",
+    "size": "4086808"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E02_N00.glb": {
+    "id": "1W0iRXyY28y1uk4T5thQQsetOzVr-uUSe",
+    "modifiedTime": "2026-12-03T01:19:53.974Z",
+    "size": "4420760"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E02_N01.glb": {
+    "id": "1g8XCt8Wf-4swxf7hfHBDlJniVpnP6Z9L",
+    "modifiedTime": "2026-12-03T01:19:55.415Z",
+    "size": "4054428"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E02_N02.glb": {
+    "id": "1lmn4FCizjT2ji0Gca8RoaRy9z3pR2z_J",
+    "modifiedTime": "2026-12-03T01:20:00.225Z",
+    "size": "4069620"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E02_N03.glb": {
+    "id": "1ud4mN6tPvzl8S2vIYPE8_OKWhhBAzF2x",
+    "modifiedTime": "2026-12-02T20:27:41.782Z",
+    "size": "4337608"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E02_S01.glb": {
+    "id": "1cYUAtD9vURjWzv4ZPhAssGmU6krNARqz",
+    "modifiedTime": "2026-12-03T01:19:59.937Z",
+    "size": "4406536"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E02_S02.glb": {
+    "id": "16ZIj0ChbJjesObhSumT5SEQQnYhxjfcF",
+    "modifiedTime": "2026-12-03T02:26:51.987Z",
+    "size": "4474984"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E02_S03.glb": {
+    "id": "1RUNUshyHBZ759q1Ib9ssH7z9sfRYfiCf",
+    "modifiedTime": "2026-12-02T22:32:10.394Z",
+    "size": "4371984"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E03_N00.glb": {
+    "id": "1H6alAnO-s4ZD_64-M3Rl9mFU5Q3UMItW",
+    "modifiedTime": "2026-12-02T21:18:17.067Z",
+    "size": "4437460"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E03_N01.glb": {
+    "id": "19PkQeX6NAqdkO10-Sg80MNaaI0ndaWs3",
+    "modifiedTime": "2026-12-02T21:18:25.381Z",
+    "size": "4363440"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E03_N02.glb": {
+    "id": "19BRQjpxHuHB5vhr5k-4KMYU9P1q1ikI7",
+    "modifiedTime": "2026-12-02T21:18:29.181Z",
+    "size": "4410200"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E03_N03.glb": {
+    "id": "1MrqzZ18SX9USi8GcCcgx8-48DHm6qTsB",
+    "modifiedTime": "2026-12-02T22:32:13.831Z",
+    "size": "4358048"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E03_S01.glb": {
+    "id": "15ytbsxIO1qhQJPKzIzsuR2JGIwe3Cgz5",
+    "modifiedTime": "2026-12-02T21:18:20.518Z",
+    "size": "4404652"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E03_S02.glb": {
+    "id": "1GlCrUzyN9QVHOaBeiYHVMRvZcV-gdo5L",
+    "modifiedTime": "2026-12-02T22:32:05.900Z",
+    "size": "4451864"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_E03_S03.glb": {
+    "id": "1tLKZU9UL9_6DjQ7B2dR8rCqxoUhm_k7r",
+    "modifiedTime": "2026-12-02T22:32:18.570Z",
+    "size": "4360904"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W01_N00.glb": {
+    "id": "1vGIvrT0pUqC0J1G1qagKIGyBmABG6FuV",
+    "modifiedTime": "2026-12-02T23:21:47.829Z",
+    "size": "4048844"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W01_N01.glb": {
+    "id": "1geQegohnGMJmJRblbkk-JFOF-rvtoqL0",
+    "modifiedTime": "2026-12-02T23:21:59.679Z",
+    "size": "4083292"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W01_N02.glb": {
+    "id": "1R5lqdebMJn3PCS8RUgjNq-3G3FHUEBhA",
+    "modifiedTime": "2026-12-03T00:53:00.168Z",
+    "size": "4349484"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W01_N03.glb": {
+    "id": "1kae9aottB8cBg7GOUWdHhxLwBkaekTF8",
+    "modifiedTime": "2026-12-03T02:26:51.931Z",
+    "size": "4439580"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W01_S01.glb": {
+    "id": "1ZEW1NLsb3eq-gKpmdXPAEFBj2BfKjZH0",
+    "modifiedTime": "2026-12-02T23:22:02.090Z",
+    "size": "4088904"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W01_S02.glb": {
+    "id": "1zQxkQ9ACnbB6SMX9_LJNcp2b7lO7dvpY",
+    "modifiedTime": "2026-12-03T00:52:52.983Z",
+    "size": "4064776"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W01_S03.glb": {
+    "id": "19dPf0pZn5gtOpc_mJ1fojYoEjtuKpInd",
+    "modifiedTime": "2026-12-03T02:26:46.378Z",
+    "size": "4058604"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W02_N00.glb": {
+    "id": "1BVdjpL6LZnPjVaZ7veAvXqrYoJrPSE52",
+    "modifiedTime": "2026-12-03T01:19:53.026Z",
+    "size": "4420288"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W02_N01.glb": {
+    "id": "1w58gYt3_4sUddz4zMU0PXlSjSD0tSE8r",
+    "modifiedTime": "2026-12-03T01:19:55.351Z",
+    "size": "4436488"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W02_N02.glb": {
+    "id": "12_6IpNuDkEnN18OkVo3szGbMJha9h4tR",
+    "modifiedTime": "2026-12-03T01:20:00.802Z",
+    "size": "4431644"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W02_N03.glb": {
+    "id": "1m-QGrNxfF4ZYj-eSlIAmYQ31PMyK5TjX",
+    "modifiedTime": "2026-12-02T20:27:53.771Z",
+    "size": "4433288"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W02_S01.glb": {
+    "id": "1pRWkte2U8CU4ClP70Q_NJkQevFFfT9oY",
+    "modifiedTime": "2026-12-03T01:19:58.051Z",
+    "size": "4414392"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W02_S02.glb": {
+    "id": "1dGd9yqbK57Jy7YXb2NONsbz7B0BLCUvz",
+    "modifiedTime": "2026-12-03T00:52:55.554Z",
+    "size": "4078384"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W02_S03.glb": {
+    "id": "1Ai85eSdQYnNYbgihhzTYc3w1M1Ccr_10",
+    "modifiedTime": "2026-12-02T22:32:08.794Z",
+    "size": "4079008"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W03_N00.glb": {
+    "id": "1qRxgRV_yMLgv4b_S1hqaOjAIWapYoi_P",
+    "modifiedTime": "2026-12-02T20:27:56.944Z",
+    "size": "4457836"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W03_N01.glb": {
+    "id": "1HqWt5_T6peAqyW8sLcRLKj1QmpZ1w0mL",
+    "modifiedTime": "2026-12-03T02:26:49.897Z",
+    "size": "4439036"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W03_N02.glb": {
+    "id": "1vpOZMw9ejaLcijdY3Ly4vvZAL5eRJQgg",
+    "modifiedTime": "2026-12-03T02:26:50.936Z",
+    "size": "4422012"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W03_N03.glb": {
+    "id": "15BrMZVeh9WNygQN30C47IAvx__1M8fYU",
+    "modifiedTime": "2026-12-02T22:32:12.229Z",
+    "size": "4402164"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W03_S01.glb": {
+    "id": "189kPMVoP0b0-JcnIw09ptXjgyDPzWigS",
+    "modifiedTime": "2026-12-02T21:18:18.825Z",
+    "size": "4409544"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W03_S02.glb": {
+    "id": "1lr34GgEcl7M03YdCCIWBhe4KDkC4gtsq",
+    "modifiedTime": "2026-12-02T21:18:26.234Z",
+    "size": "4349812"
+  },
+  "assets/satellite_dem_tiles/terrain_real_T_W03_S03.glb": {
+    "id": "1GzhKScQji-e5_JtsCgeAmtXPbjWUqJDY",
+    "modifiedTime": "2026-12-02T22:32:15.423Z",
+    "size": "4516724"
   }
 }

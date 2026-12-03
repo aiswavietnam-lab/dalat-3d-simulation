@@ -62,6 +62,17 @@ RING0_TIDS = {
     for iy in (-1, 0, 1)
     for ix in (-1, 0, 1)
 }
+RING1_TIDS = {
+    f"T_{'W' if ix < 0 else 'E'}{abs(ix):02d}_{'S' if iy < 0 else 'N'}{abs(iy):02d}"
+    for iy in range(-3, 4)
+    for ix in range(-3, 4)
+}
+# Các ô ngoài CORE25 từng bị lệch cao độ hoặc vỡ địa hình Terrarium đã có bản _Q1.._Q4 chuẩn trên Drive
+OUTER_UPGRADED_QUAD_TIDS = {
+    "T_W05_S02", "T_E04_S02", "T_W01_N05", "T_E00_N05",
+    "T_W04_N03", "T_W04_N04", "T_W04_N05",
+    "T_E05_S04", "T_E07_S03", "T_E07_S04", "T_E07_S05",
+}
 
 DATA_FILES = {
     "data/world_ui_specs/camera_presets_dalat.json": ("1728JaLRrZa2Kbfj8NTPNlfn2-e_a269e", "camera_presets_dalat.json"),
@@ -381,6 +392,81 @@ def is_valid_glb(path: pathlib.Path) -> bool:
     return magic == b"glTF" and version == 2 and length <= path.stat().st_size + 4
 
 
+def is_valid_terrain_glb(path: pathlib.Path) -> bool:
+    if not is_valid_glb(path):
+        return False
+    try:
+        raw = path.read_bytes()
+        jlen = struct.unpack_from("<I", raw, 12)[0]
+        g = json.loads(raw[20 : 20 + jlen].decode("utf-8"))
+        gen = str(g.get("asset", {}).get("generator", ""))
+        if "SLOT20_T20_P2_FIX_W" in gen and ("_14795M_" in gen or "RING1_RING2_RING3" in gen):
+            return False
+        accs = g.get("accessors", [])
+        verts = 0
+        ymin, ymax = 1e18, -1e18
+        for m in g.get("meshes", []):
+            for pr in m.get("primitives", []):
+                pi = pr.get("attributes", {}).get("POSITION")
+                if pi is None:
+                    continue
+                pa = accs[pi]
+                verts += int(pa.get("count", 0))
+                if "min" in pa and "max" in pa:
+                    ymin = min(ymin, float(pa["min"][1]))
+                    ymax = max(ymax, float(pa["max"][1]))
+        if verts < 1000:
+            return False
+        if "backdrop" not in path.name.lower() and (ymin < -550.0 or ymax > 850.0):
+            return False
+        imgs = g.get("images", [])
+        if imgs and "backdrop" not in path.name.lower():
+            import io
+            import numpy as np
+            from PIL import Image
+            bo = 28 + jlen
+            bv = g["bufferViews"][imgs[0]["bufferView"]]
+            ib = raw[bo + bv.get("byteOffset", 0) : bo + bv.get("byteOffset", 0) + bv["byteLength"]]
+            arr = np.asarray(Image.open(io.BytesIO(ib)).convert("RGB").resize((128, 128)), dtype=np.float32)
+            dx = float(np.abs(arr[:, 1:] - arr[:, :-1]).mean())
+            sat = float((arr.max(axis=2) - arr.min(axis=2)).mean())
+            if dx > 22.0 and sat < 18.0:
+                return False
+        return True
+    except Exception:
+        return False
+
+
+def is_valid_pbr_building_glb(path: pathlib.Path) -> bool:
+    if not is_valid_glb(path):
+        return False
+    try:
+        raw = path.read_bytes()
+        jlen = struct.unpack_from("<I", raw, 12)[0]
+        g = json.loads(raw[20 : 20 + jlen].decode("utf-8"))
+        gen = str(g.get("asset", {}).get("generator", "")).lower()
+        # Reject legacy broken N09_W* stretched-wall generators if a quad/building file comes from them
+        if "n09_w" in gen and ("pipeline" in gen or "taluy" in gen or "zero-float" in gen):
+            return False
+        accs = g.get("accessors", [])
+        for m in g.get("meshes", []):
+            mn = str(m.get("name", "")).lower()
+            for pr in m.get("primitives", []):
+                pi = pr.get("attributes", {}).get("POSITION")
+                if pi is None:
+                    continue
+                pa = accs[pi]
+                if "min" in pa and "max" in pa:
+                    ymin, ymax = float(pa["min"][1]), float(pa["max"][1])
+                    if ymin < -550.0 or ymax > 850.0:
+                        return False
+                    if ("wall" in mn or "greenhouse" in mn) and (ymax - ymin) > 650.0:
+                        return False
+        return True
+    except Exception:
+        return False
+
+
 def scan_dir(subdir, exts, name_filter=None):
     d = ASSETS / subdir
     items = []
@@ -409,7 +495,9 @@ def _resolve_pbr_building_tids(scope: str) -> set[str] | None:
     if scope == "ring0":
         return set(RING0_TIDS)
     if scope == "core25":
-        return set(CORE25_TIDS)
+        return set(CORE25_TIDS) | set(OUTER_UPGRADED_QUAD_TIDS)
+    if scope == "ring1":
+        return set(RING1_TIDS) | set(OUTER_UPGRADED_QUAD_TIDS)
     if scope == "all":
         return None  # None means allow all tiles that have _Q1.._Q4
     return set()
@@ -475,12 +563,21 @@ def compute_shadowed_paths(folder_cache: dict, pbr_buildings_scope: str = "core2
 
     for subdirs, exts, pred in DEDUPE_PRIORITY_GROUPS:
         is_bldg_group = subdirs[0] == "osm_true_buildings"
+        is_ter_group = subdirs[0] == "satellite_dem_tiles"
         seen_tids = set()
         for sub in subdirs:
             fid = fid_by_sub.get(sub)
             if not fid or fid not in folder_cache:
                 continue
-            for fn in sorted(folder_cache[fid].keys()):
+            keys_sorted = (
+                sorted(
+                    folder_cache[fid].keys(),
+                    key=lambda n: (0 if "backdrop" in n.lower() else (1 if n.startswith("terrain_real_") else (2 if n.startswith("terrain_") else 3)), n),
+                )
+                if is_ter_group
+                else sorted(folder_cache[fid].keys())
+            )
+            for fn in keys_sorted:
                 if not fn.lower().endswith(exts):
                     continue
                 if pred and not pred(fn):
@@ -776,7 +873,7 @@ def reclamp_pbr_building_glb_to_terrain(bldg_path: pathlib.Path, terrain_glb: pa
         if ra != rb:
             parent[rb] = ra
 
-    xz_buckets = {}
+    xyz_buckets = {}
     for idx_r, mn, pa, poff, pos, ioff, dt, tris in mesh_records:
         off = offsets[idx_r]
         if tris is not None:
@@ -785,14 +882,14 @@ def reclamp_pbr_building_glb_to_terrain(bldg_path: pathlib.Path, terrain_glb: pa
                     continue
                 union(off + int(a), off + int(b))
                 union(off + int(b), off + int(c))
-        qxz = np.round(pos[:, [0, 2]] * 50.0).astype(np.int64)
+        qxyz = np.round(pos * 20.0).astype(np.int64)
         for i in range(len(pos)):
-            k = (int(qxz[i, 0]), int(qxz[i, 1]))
+            k = (int(qxyz[i, 0]), int(qxyz[i, 1]), int(qxyz[i, 2]))
             gi = off + i
-            if k in xz_buckets:
-                union(gi, xz_buckets[k])
+            if k in xyz_buckets:
+                union(gi, xyz_buckets[k])
             else:
-                xz_buckets[k] = gi
+                xyz_buckets[k] = gi
 
     comps = defaultdict(list)
     for idx_r, mn, pa, poff, pos, ioff, dt, tris in mesh_records:
@@ -810,15 +907,23 @@ def reclamp_pbr_building_glb_to_terrain(bldg_path: pathlib.Path, terrain_glb: pa
 
     for root, items in comps.items():
         pts = np.array([mesh_records[ir][4][vi] for ir, vi, _, _ in items])
-        wall_ys = [mesh_records[ir][4][vi, 1] for ir, vi, w, _ in items if w]
+        wall_pts = np.array([mesh_records[ir][4][vi] for ir, vi, w, _ in items if w])
         if lake_data is not None:
             cx_m, cz_m = float(pts[:, 0].mean()), float(pts[:, 2].mean())
             if _point_in_lake_tris(cx_m, cz_m, lake_data):
                 lake_roots.add(root)
-        if wall_ys:
-            gy = sampler(pts[:, 0], pts[:, 2])
+        if len(wall_pts) > 0:
+            cur_wall_bot = float(wall_pts[:, 1].min())
+            gy = sampler(wall_pts[:, 0], wall_pts[:, 2])
             new_wall_bot = float(np.max(gy) + 0.18)
-            dy = new_wall_bot - float(min(wall_ys))
+            dy = new_wall_bot - cur_wall_bot
+            # Guard: if a wide merged block spans a steep cliff (>20m shift) and base already sits near DEM, do not launch uphill roof into the sky
+            if abs(dy) > 20.0:
+                gy_bot = sampler(wall_pts[:, 0], wall_pts[:, 2])
+                med_dy = float(np.median(gy_bot) + 0.18 - np.median(wall_pts[:, 1]))
+                if abs(med_dy) < abs(dy) * 0.5:
+                    dy = med_dy
+                    new_wall_bot = cur_wall_bot + dy
             comp_dy[root] = dy
             comp_wall_bot[root] = new_wall_bot
             x0, x1 = float(pts[:, 0].min()) - 1.5, float(pts[:, 0].max()) + 1.5
@@ -1025,8 +1130,12 @@ def rebuild_world_index():
     globals()["math"] = _math
 
     # 1. Terrain tiles (+ seamless 60km Copernicus GLO-30 horizon backdrop first!)
+    sat_scanned = sorted(
+        scan_dir("satellite_dem_tiles", {".glb", ".gltf"}),
+        key=lambda it: (0 if "backdrop" in it["filename"].lower() else (1 if it["filename"].startswith("terrain_real_") else 2), it["filename"]),
+    )
     raw_terrain = dedupe_by_tile(
-        scan_dir("satellite_dem_tiles", {".glb", ".gltf"})
+        sat_scanned
         + scan_dir("terrain_tiles", {".glb", ".gltf"})
         + scan_dir("terrain_tiles_ring1_ext", {".glb", ".gltf"})
         + scan_dir("terrain_tiles_ring2", {".glb", ".gltf"})
@@ -1263,9 +1372,9 @@ def main():
     parser.add_argument("--rebuild-index-only", action="store_true", help="Chỉ xây dựng lại api/world-index.json từ thư mục assets cục bộ")
     parser.add_argument(
         "--pbr-buildings-scope",
-        choices=["core25", "ring0", "all", "none"],
+        choices=["core25", "ring1", "ring0", "all", "none"],
         default="core25",
-        help="Phạm vi đồng bộ nhà PBR 4 mảnh _Q1.._Q4 từ ĐÀ LẠT - 20 (mặc định core25 = 25 ô 10x10km)",
+        help="Phạm vi đồng bộ nhà PBR 4 mảnh _Q1.._Q4 từ ĐÀ LẠT - 20 (mặc định core25 = 25 ô + các ô ngoài đã hiệu chỉnh)",
     )
     parser.add_argument(
         "--sync-mode",
@@ -1308,18 +1417,15 @@ def main():
     targets = {}
     only_folders = {s.strip() for s in args.folders.split(",") if s.strip()}
 
-    # Bảo vệ các tệp lõi chuẩn ESA Copernicus GLO-30, OSM API v0.6, đường PBR, urban_life_props & nhà PBR RING_0 có ban công 3D khỏi bị ghi đè bởi dữ liệu cũ từ Drive
+    # Bảo vệ các tệp lõi chuẩn đường OSM, mặt hồ, đồ trang trí, PBR & 4 manifest vị trí công trình khỏi bị ghi đè sai lệch;
+    # địa hình terrain_real_* & nhà osm_buildings_* được kiểm định bằng Copernicus/height guard khi đồng bộ thay vì khóa cứng bản cũ.
     protected_core_tids = set(CORE25_TIDS)
     ring0_tids = set(RING0_TIDS)
     protected_paths = (
-        {f"assets/satellite_dem_tiles/{p.name}" for p in (ASSETS / "satellite_dem_tiles").glob("terrain_real_*.glb")}
-        | {f"assets/satellite_dem_tiles/terrain_{tid}.glb" for tid in protected_core_tids}
-        | {"assets/satellite_dem_tiles/terrain_backdrop_dalat_60km.glb"}
+        {"assets/satellite_dem_tiles/terrain_backdrop_dalat_60km.glb"}
         | {"assets/water_bodies/water_ho_xuan_huong.glb", "assets/water_bodies/water_ring0_osm_lakes.glb"}
         | {f"assets/osm_true_roads_hydro/osm_real_roads_{tid}.glb" for tid in ring0_tids}
         | {f"assets/osm_true_roads_hydro/{p.name}" for p in (ASSETS / "osm_true_roads_hydro").glob("osm_real_roads_*.glb")}
-        | {f"assets/osm_true_buildings/osm_buildings_{tid}.glb" for tid in ring0_tids}
-        | {f"assets/osm_true_buildings/osm_buildings_{tid}_Q{q}.glb" for tid in ring0_tids for q in (1, 2, 3, 4)}
         | {f"assets/vegetation/instances_{tid}.json" for tid in ring0_tids}
         | {f"assets/urban_life_props/{p.name}" for p in (ASSETS / "urban_life_props").glob("*.glb")}
         | {f"assets/pbr/{p.name}" for p in (ASSETS / "pbr").glob("*")}
@@ -1365,9 +1471,17 @@ def main():
                 continue
             if args.sync_mode == "web_curated" and not only_folders:
                 is_already_tracked = (rel in old_state) or (ROOT / rel).exists()
+                m_sat = TILE_ID_REGEX.search(fn) if subdir == "satellite_dem_tiles" else None
                 is_curated_new = (
                     (subdir == "foliage_pbr_ultra" and fn in FOLIAGE_PBR_CORE_FILES)
                     or (subdir == "osm_true_buildings" and bool(QUARTER_SUFFIX_RE.search(fn)))
+                    or (
+                        subdir == "satellite_dem_tiles"
+                        and fn.startswith("terrain_real_")
+                        and fn.endswith(".glb")
+                        and m_sat is not None
+                        and (m_sat.group(1) in RING1_TIDS)
+                    )
                 )
                 if not (is_already_tracked or is_curated_new):
                     continue
@@ -1403,6 +1517,11 @@ def main():
         new_state[rel_path] = sig
         if args.init_baseline and local_file.exists():
             continue
+        if rel_path.startswith("assets/terrain_tiles/") and rel_path.endswith(".glb"):
+            m_leg_t = TILE_ID_REGEX.search(rel_path)
+            if m_leg_t and (ASSETS / "satellite_dem_tiles" / f"terrain_real_{m_leg_t.group(1)}.glb").exists():
+                new_state.pop(rel_path, None)
+                continue
         if (not is_same_local_mount and old_sig != sig) or not local_file.exists():
             dl_ref = it.get("local_path") or it["id"]
             changed.append((rel_path, dl_ref))
@@ -1429,8 +1548,15 @@ def main():
             with tempfile.TemporaryDirectory() as td:
                 tmp_path = pathlib.Path(td) / dest.name
                 client.download(fid, tmp_path)
-                if rel_path.endswith(".glb") and not is_valid_glb(tmp_path):
-                    return (rel_path, False, "invalid glTF 2.0 header")
+                if rel_path.endswith(".glb"):
+                    if rel_path.startswith("assets/satellite_dem_tiles/"):
+                        if not is_valid_terrain_glb(tmp_path):
+                            return (rel_path, False, "invalid or out-of-range terrain glTF 2.0")
+                    elif rel_path.startswith("assets/osm_true_buildings/"):
+                        if not is_valid_pbr_building_glb(tmp_path):
+                            return (rel_path, False, "rejected broken/stretched building glTF 2.0")
+                    elif not is_valid_glb(tmp_path):
+                        return (rel_path, False, "invalid glTF 2.0 header")
                 if rel_path.endswith(".json"):
                     json.loads(tmp_path.read_text(encoding="utf-8"))
                 dest.parent.mkdir(parents=True, exist_ok=True)
