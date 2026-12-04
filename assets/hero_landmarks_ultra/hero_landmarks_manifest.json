@@ -21,13 +21,13 @@
     "glass_water_blend_alpha": 0.85
   },
   "summary_metrics": {
-    "completed_landmarks_count": 36,
-    "target_total_landmarks": 36,
-    "registry_coverage_percent": 100.0,
+    "completed_landmarks_count": 44,
+    "target_total_landmarks": 52,
+    "registry_coverage_percent": 84.6,
     "wave10_new_triangles": 101858,
     "wave10_new_vertices": 130398,
-    "cumulative_total_triangles": 969217,
-    "cumulative_total_vertices": 1219225,
+    "cumulative_total_triangles": 1182277,
+    "cumulative_total_vertices": 1494833,
     "cumulative_embedded_512_pbr_textures": 226,
     "khr_materials_transmission_count": 0,
     "nan_inf_errors": 0
@@ -2591,6 +2591,462 @@
           19.55,
           89.0
         ]
+      }
+    },
+    {
+      "id": "ultra_lm_37_biet_dien_tran_le_xuan",
+      "short_label": "Biet Dien Tran Le Xuan",
+      "replaces_slot4_id": "lm_37_biet_dien_tran_le_xuan",
+      "name_vi": "Biệt điện Trần Lệ Xuân — Trung tâm Lưu trữ Quốc gia IV & Mộc bản Triều Nguyễn UNESCO (1958)",
+      "name_en": "Tran Le Xuan Palace — National Archives Center IV & UNESCO Woodblocks (1958)",
+      "wave": 11,
+      "slot": 22,
+      "tile_id": "T_W01_N00",
+      "ring": 0,
+      "lat": 11.9435,
+      "lon": 108.4265,
+      "elev_msl_m": 1487.658,
+      "x_m": -2043.06,
+      "y_m": 342.975,
+      "z_local_m": 9.658,
+      "gltf_position": [
+        -2043.06,
+        9.658,
+        -342.975
+      ],
+      "heading_deg": 140.0,
+      "rotation_y_rad": -2.443461,
+      "architectural_style": "French-Modernist First-Republic Palace Ensemble & Japanese Zen Garden Architecture (1958-1962)",
+      "year_completed": "1962",
+      "description_vi": "Khởi công năm 1958 trên đồi thông số 2 Yết Kiêu rộng 13.000 m², Biệt điện Trần Lệ Xuân gồm 3 tòa biệt thự Bạch Ngọc, Lam Ngọc, Hồng Ngọc kết hợp hồ bơi nước nóng và Vườn Nhật Bản; hiện là Trung tâm Lưu trữ Quốc gia IV bảo quản khối Mộc bản Triều Nguyễn – Di sản Tư liệu Thế giới đầu tiên của Việt Nam được UNESCO vinh danh.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_37_biet_dien_tran_le_xuan.glb",
+      "sha256": "b5985db0c293fe529d1a0013273eafc2b619f82e4944a2fbf2c4786f12468844",
+      "qa": {
+        "file_name": "ultra_lm_37_biet_dien_tran_le_xuan.glb",
+        "size_bytes": 2581764,
+        "triangles": 31948,
+        "vertices": 42010,
+        "meshes_count": 11,
+        "materials_count": 11,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -51.0,
+          -3.0,
+          -43.0
+        ],
+        "bbox_max_m": [
+          51.0,
+          14.0,
+          43.0
+        ],
+        "dimensions_xyz_m": [
+          102.0,
+          17.0,
+          86.0
+        ],
+        "sha256": "b5985db0c293fe529d1a0013273eafc2b619f82e4944a2fbf2c4786f12468844",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_38_giao_hoang_hoc_vien",
+      "short_label": "Giao Hoang Hoc Vien",
+      "replaces_slot4_id": "lm_38_giao_hoang_hoc_vien",
+      "name_vi": "Giáo hoàng Học viện Thánh Piô X Đà Lạt — Di Sản Kiến Trúc Đại Học Triết Học & Thần Học Dòng Tên (Pontificium Collegium Pii X Dalat — Societas Jesu SJ, Thành Lập Ngày 13/09/1958 & Xây Dựng Năm 1961–1963 Theo Đồ Án KTS Tô Công Văn Trên Khuôn Viên Đồi Thông 8 Hecta Đường Phù Đổng Thiên Vương – Đinh Tiên Hoàng, Phường 8 / Phường Lâm Viên, TP. Đà Lạt — Khu Nguyện Đường & Học Viện Kiến Trúc Hiện Đại Cao Nguyên Phối Đá Cắt Pháp Kem Ngà, Hệ Lam Chắn Nắng Brise-Soleil, Tháp Chuông Cao 32.3m Gắn Huy Hiệu Mặt Trời Tỏa Sáng IHS Dòng Tên & Thư Viện 50,000 Đầu Sách — VÒNG 2 DEEP POLISH LÔ SỐ CHÍNH PHƯƠNG 49: CÁN MỐC #202 [= 2×101] MANIFEST, 194/344 [= 97/172 = 56.40%] MÔ HÌNH VÒNG 2 & CHÍNH THỨC VƯỢT >57.5% VÙNG LÕI RING_0+1 VỚI 194/336 [= 57.74% > 57.5%]!)",
+      "name_en": "Pontifical College of St. Pius X Da Lat — Historic Jesuit Theological & Philosophical Institute (Societas Jesu - SJ, Established 1958, Ward 8, Da Lat)",
+      "wave": 11,
+      "slot": 22,
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "lat": 11.948926,
+      "lon": 108.4420729,
+      "elev_msl_m": 1505.781,
+      "x_m": -347.0,
+      "y_m": 947.0,
+      "z_local_m": 27.781,
+      "gltf_position": [
+        -347.0,
+        27.781,
+        -947.0
+      ],
+      "heading_deg": 165.0,
+      "rotation_y_rad": -2.879793,
+      "architectural_style": "Mid-Century Vietnamese Modernist Religious-Academic & Brise-Soleil Architecture (1957-1959)",
+      "year_completed": "1959",
+      "description_vi": "Tọa lạc uy nghi trên Đồi Thánh Tâm (đường Phù Đổng Thiên Vương), Giáo hoàng Học viện Thánh Piô X Đà Lạt do KTS Tô Công Văn thiết kế (1957–1959) là biểu tượng tiêu biểu của kiến trúc Hiện đại miền Nam thế kỷ XX với hệ lam đứng chắn nắng bê tông nhịp nhàng và tháp chuông cao vút giữa đồi thông.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_38_giao_hoang_hoc_vien.glb",
+      "sha256": "1a8dc40522195d99cb6c1d7a0905f1fdfa8ee366b739242493ba14253bd2b673",
+      "qa": {
+        "file_name": "ultra_lm_38_giao_hoang_hoc_vien.glb",
+        "size_bytes": 2196864,
+        "triangles": 27244,
+        "vertices": 33308,
+        "meshes_count": 9,
+        "materials_count": 9,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -38.0,
+          -3.5,
+          -34.0
+        ],
+        "bbox_max_m": [
+          38.0,
+          32.3,
+          34.0
+        ],
+        "dimensions_xyz_m": [
+          76.0,
+          35.8,
+          68.0
+        ],
+        "sha256": "1a8dc40522195d99cb6c1d7a0905f1fdfa8ee366b739242493ba14253bd2b673",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_39_lang_nguyen_huu_hao",
+      "short_label": "Lang Nguyen Huu Hao",
+      "replaces_slot4_id": "lm_39_lang_nguyen_huu_hao",
+      "name_vi": "Lăng Nguyễn Hữu Hào — Quần thể Lăng mộ Thân phụ Nam Phương Hoàng hậu (1937–1941, Đồi thông Hoàng Văn Thụ)",
+      "name_en": "Duke Nguyen Huu Hao Imperial Mausoleum (1937-1941, Father of Empress Nam Phuong)",
+      "wave": 11,
+      "slot": 22,
+      "tile_id": "T_W02_N00",
+      "ring": 1,
+      "lat": 11.9362,
+      "lon": 108.4168,
+      "elev_msl_m": 1528.754,
+      "x_m": -3099.495,
+      "y_m": -469.657,
+      "z_local_m": 50.754,
+      "gltf_position": [
+        -3099.495,
+        50.754,
+        469.657
+      ],
+      "heading_deg": 170.0,
+      "rotation_y_rad": -2.96706,
+      "architectural_style": "Hue Imperial Mausoleum & Early Modern Neo-Classical Architecture (1939-1941)",
+      "year_completed": "1941",
+      "description_vi": "Được xây dựng từ năm 1939 đến 1941 trên đỉnh đồi thông nhìn xuống thác Cam Ly để an táng Quốc công Nguyễn Hữu Hào (thân phụ Nam Phương Hoàng hậu), khu lăng mộ gây ấn tượng với 158 bậc thang đá 'Nhất chính đạo', 4 trụ biểu hoa sen và tòa Chính tẩm mái lưu ly cung đình Huế trầm mặc.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_39_lang_nguyen_huu_hao.glb",
+      "sha256": "aa7d9ac098e867c39954d21f7e431c99f451f556755362e99fbe253dae5d6989",
+      "qa": {
+        "file_name": "ultra_lm_39_lang_nguyen_huu_hao.glb",
+        "size_bytes": 2114844,
+        "triangles": 25422,
+        "vertices": 33081,
+        "meshes_count": 10,
+        "materials_count": 10,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -48.0,
+          -3.0,
+          -54.0
+        ],
+        "bbox_max_m": [
+          48.0,
+          17.4,
+          54.0
+        ],
+        "dimensions_xyz_m": [
+          96.0,
+          20.4,
+          108.0
+        ],
+        "sha256": "aa7d9ac098e867c39954d21f7e431c99f451f556755362e99fbe253dae5d6989",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_40_thien_vuong_co_sat",
+      "short_label": "Thien Vuong Co Sat",
+      "replaces_slot4_id": "lm_40_thien_vuong_co_sat",
+      "name_vi": "Chùa Thiên Vương Cổ Sát — Chùa Tàu Phật Trầm Đồi Rồng 1958 (385 Khe Sanh)",
+      "name_en": "Thien Vuong Co Sat Chinese Pagoda & Agarwood Buddhas 1958 (Dragon Hill)",
+      "wave": 11,
+      "slot": 22,
+      "tile_id": "T_E01_S01",
+      "ring": 0,
+      "lat": 11.9265,
+      "lon": 108.4685,
+      "elev_msl_m": 1412.75,
+      "x_m": 2531.198,
+      "y_m": -1549.456,
+      "z_local_m": -65.25,
+      "gltf_position": [
+        2531.198,
+        -65.25,
+        1549.456
+      ],
+      "heading_deg": 215.0,
+      "rotation_y_rad": -3.752458,
+      "architectural_style": "Chinese-Vietnamese Octagonal Pagoda & Monastery Architecture (Monk Tho Da, 1958)",
+      "year_completed": "1958",
+      "description_vi": "Tọa lạc trên Đồi Rồng (385 Khe Sanh), Chùa Thiên Vương Cổ Sát (Chùa Tàu) do Hòa thượng Thọ Dã khởi dựng năm 1958 nổi tiếng với tòa Quang Minh Bảo Điện bát giác ở trung tâm, bộ Tam Thế Phật bằng gỗ trầm hương cao 4m quý hiếm trong Từ Bi Bảo Điện, chiếc Bàn Xoay Kỳ Diệu và tượng Phật Thích Ca lộ thiên uy nghiêm.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_40_thien_vuong_co_sat.glb",
+      "sha256": "0444680dfad429dd668843fc9c8216ce8d6ca739d0ce0eb15995bc4ee304b0ea",
+      "qa": {
+        "file_name": "ultra_lm_40_thien_vuong_co_sat.glb",
+        "size_bytes": 2445360,
+        "triangles": 28990,
+        "vertices": 37123,
+        "meshes_count": 11,
+        "materials_count": 11,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -47.0,
+          -3.0,
+          -45.2
+        ],
+        "bbox_max_m": [
+          47.0,
+          17.8,
+          41.0
+        ],
+        "dimensions_xyz_m": [
+          94.0,
+          20.8,
+          86.2
+        ],
+        "sha256": "0444680dfad429dd668843fc9c8216ce8d6ca739d0ce0eb15995bc4ee304b0ea",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_41_lang_biet_thu_co_cadasa",
+      "short_label": "Biet Thu Co Cadasa",
+      "replaces_slot4_id": "lm_41_lang_biet_thu_co_cadasa",
+      "name_vi": "Quần thể Biệt thự Cổ Pháp Đường Trần Hưng Đạo — Dalat Cadasa Resort (1920s–1930s, 16 Trần Hưng Đạo)",
+      "name_en": "Tran Hung Dao Heritage French Colonial Villa Ensemble — Dalat Cadasa Resort (1920s)",
+      "wave": 11,
+      "slot": 22,
+      "tile_id": "T_E01_N00",
+      "ring": 0,
+      "lat": 11.9395,
+      "lon": 108.4562,
+      "elev_msl_m": 1514.15,
+      "x_m": 1191.594,
+      "y_m": -102.303,
+      "z_local_m": 36.15,
+      "gltf_position": [
+        1191.594,
+        36.15,
+        102.303
+      ],
+      "heading_deg": 165.0,
+      "rotation_y_rad": -2.879793,
+      "architectural_style": "1920s-1930s Northern French Regional Normandy Colombage, Basque & Mansard Villa Ensemble",
+      "year_completed": "1932",
+      "description_vi": "Trải dài dưới tán thông cổ thụ dọc đại lộ di sản Trần Hưng Đạo, Làng Biệt thự Pháp cổ Cadasa (số 14–16–18 Trần Hưng Đạo) quy tụ những tuyệt tác kiến trúc biệt thự miền Bắc nước Pháp thập niên 1920–1930 với khung gỗ colombage vùng Normandy, mái lệch Basque, lò sưởi ống khói đá chẻ và vườn hoa hồng cổ điển.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_41_lang_biet_thu_co_cadasa.glb",
+      "sha256": "7112c37a59a72696087d0c1483d661cc695899e61a9957621dbe224cfa831c5f",
+      "qa": {
+        "file_name": "ultra_lm_41_lang_biet_thu_co_cadasa.glb",
+        "size_bytes": 2390044,
+        "triangles": 27682,
+        "vertices": 34185,
+        "meshes_count": 9,
+        "materials_count": 9,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -36.0,
+          -3.5,
+          -30.0
+        ],
+        "bbox_max_m": [
+          36.0,
+          14.5,
+          30.0
+        ],
+        "dimensions_xyz_m": [
+          72.0,
+          18.0,
+          60.0
+        ],
+        "sha256": "7112c37a59a72696087d0c1483d661cc695899e61a9957621dbe224cfa831c5f",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_42_nha_tho_thanh_mau",
+      "short_label": "Nha Tho Thanh Mau",
+      "replaces_slot4_id": "lm_42_nha_tho_thanh_mau",
+      "name_vi": "Nhà thờ Giáo xứ Thánh Mẫu Đà Lạt (1964, Số 89/117 Đường Thánh Mẫu, Phường 7)",
+      "name_en": "Thanh Mau Parish Church (1964, 89/117 Thanh Mau Street, Ward 7, Da Lat)",
+      "wave": 11,
+      "slot": 22,
+      "tile_id": "T_W01_N02",
+      "ring": 1,
+      "lat": 11.9728,
+      "lon": 108.4275,
+      "elev_msl_m": 1530.089,
+      "x_m": -1934.149,
+      "y_m": 3604.636,
+      "z_local_m": 52.089,
+      "gltf_position": [
+        -1934.149,
+        52.089,
+        -3604.636
+      ],
+      "heading_deg": 150.0,
+      "rotation_y_rad": -2.617994,
+      "architectural_style": "Mid-Century Vietnamese Modernist-Gothic Pink Sanctuary & Praying-Hands Bell Tower (1964)",
+      "year_completed": "1964",
+      "description_vi": "Khánh thành vào mùa xuân năm Giáp Thìn 1964 trên đồi cao đường Thánh Mẫu (Phường 7) theo phác thảo của KTS danh tiếng Ngô Viết Thụ, Nhà thờ Thánh Mẫu nổi bật với sắc hồng phấn dịu dàng và tòa tháp chuông cao 25m vươn lên trời xanh tựa đôi bàn tay chắp cầu nguyện.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_42_nha_tho_thanh_mau.glb",
+      "sha256": "8b6fc9a6db28747bb0b23e8a3405a77ecf41bd80950e5042bda0d790bc5065b7",
+      "qa": {
+        "file_name": "ultra_lm_42_nha_tho_thanh_mau.glb",
+        "size_bytes": 1967232,
+        "triangles": 22054,
+        "vertices": 30214,
+        "meshes_count": 9,
+        "materials_count": 9,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -50.0,
+          -3.0,
+          -44.0
+        ],
+        "bbox_max_m": [
+          50.0,
+          33.125,
+          44.0
+        ],
+        "dimensions_xyz_m": [
+          100.0,
+          36.12,
+          88.0
+        ],
+        "sha256": "8b6fc9a6db28747bb0b23e8a3405a77ecf41bd80950e5042bda0d790bc5065b7",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_43_chua_linh_quang",
+      "short_label": "Chua Linh Quang",
+      "replaces_slot4_id": "lm_43_chua_linh_quang",
+      "name_vi": "Chùa Linh Quang — Linh Quang Tổ Đình Sắc Tứ 1931 (133 Hai Bà Trưng)",
+      "name_en": "Linh Quang Ancestral Pagoda 1931 (First Buddhist Pagoda of Dalat)",
+      "wave": 11,
+      "slot": 22,
+      "tile_id": "T_W01_N01",
+      "ring": 0,
+      "lat": 11.956929,
+      "lon": 108.4284067,
+      "elev_msl_m": 1492.352,
+      "x_m": -1835.396,
+      "y_m": 1837.884,
+      "z_local_m": 14.352,
+      "gltf_position": [
+        -1835.396,
+        14.352,
+        -1837.884
+      ],
+      "heading_deg": 210.0,
+      "rotation_y_rad": -3.665191,
+      "architectural_style": "Traditional Vietnamese Imperial Sắc Tứ Pagoda & Ceramic Mosaic Dragon Architecture (1931-1938)",
+      "year_completed": "1931",
+      "description_vi": "Được Hòa thượng Thích Nhân Thứ khai sơn năm 1931 tại số 133 Hai Bà Trưng và được vua Bảo Đại ban biển 'Sắc tứ Linh Quang Tự' năm 1938, Chùa Linh Quang là ngôi tổ đình Phật giáo đầu tiên đặt nền móng tại Đà Lạt với nghệ thuật khảm sành sứ tứ linh tinh xảo, bảo tháp 3 tầng và tượng Quán Thế Âm cưỡi voi trắng.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_43_chua_linh_quang.glb",
+      "sha256": "bdb86b59ecd87f572d76630a37da114c2709c41df81f590ce497b79c3d36fc8c",
+      "qa": {
+        "file_name": "ultra_lm_43_chua_linh_quang.glb",
+        "size_bytes": 2725896,
+        "triangles": 27322,
+        "vertices": 34556,
+        "meshes_count": 11,
+        "materials_count": 11,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -45.0,
+          -3.0,
+          -44.2
+        ],
+        "bbox_max_m": [
+          45.0,
+          16.75,
+          39.0
+        ],
+        "dimensions_xyz_m": [
+          90.0,
+          19.75,
+          83.2
+        ],
+        "sha256": "bdb86b59ecd87f572d76630a37da114c2709c41df81f590ce497b79c3d36fc8c",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_44_hoc_vien_luc_quan_dalat",
+      "short_label": "Hoc Vien Luc Quan",
+      "replaces_slot4_id": "lm_44_hoc_vien_luc_quan_dalat",
+      "name_vi": "Học viện Lục quân Đà Lạt & Vũ đình trường Duyệt binh (02B Lữ Gia, Phường 9)",
+      "name_en": "Da Lat Army Academy & Ceremonial Parade Ground (02B Lu Gia, Ward 9)",
+      "wave": 11,
+      "slot": 22,
+      "tile_id": "T_E01_N00",
+      "ring": 0,
+      "lat": 11.9488,
+      "lon": 108.4632,
+      "elev_msl_m": 1512.196,
+      "x_m": 1953.97,
+      "y_m": 932.969,
+      "z_local_m": 34.196,
+      "gltf_position": [
+        1953.97,
+        34.196,
+        -932.969
+      ],
+      "heading_deg": 175.0,
+      "rotation_y_rad": -3.054326,
+      "architectural_style": "Monumental Vietnamese Military-Academic Neoclassical & Modernist Hilltop Campus Architecture",
+      "year_completed": "1950",
+      "description_vi": "Tọa lạc trên đồi thông rộng lớn tại số 2B đường Lữ Gia (Phường 9), Học viện Lục quân Đà Lạt là trung tâm đào tạo sĩ quan chỉ huy tham mưu cao cấp và nghiên cứu khoa học nghệ thuật quân sự hàng đầu, nổi bật với tòa nhà chỉ huy 3 tầng uy nghiêm, quảng trường duyệt binh và đại lộ thông xanh.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_44_hoc_vien_luc_quan_dalat.glb",
+      "sha256": "899e69a65f643204364af6a2283943117ebef80fbc0b117f12c5cd2036e0b2cf",
+      "qa": {
+        "file_name": "ultra_lm_44_hoc_vien_luc_quan_dalat.glb",
+        "size_bytes": 2074092,
+        "triangles": 22398,
+        "vertices": 31131,
+        "meshes_count": 10,
+        "materials_count": 10,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -59.0,
+          -3.0,
+          -49.0
+        ],
+        "bbox_max_m": [
+          59.0,
+          29.2,
+          49.0
+        ],
+        "dimensions_xyz_m": [
+          118.0,
+          32.2,
+          98.0
+        ],
+        "sha256": "899e69a65f643204364af6a2283943117ebef80fbc0b117f12c5cd2036e0b2cf",
+        "local_pivot_compatible": true
       }
     }
   ]
