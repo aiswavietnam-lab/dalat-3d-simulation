@@ -29,9 +29,10 @@ import numpy as np
 import tifffile
 from PIL import Image, ImageDraw, ImageEnhance
 
-ROOT = pathlib.Path("/home/antigravity/dalat-3d-simulation")
+ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
-CACHE = pathlib.Path("/tmp/dalat_real_cache")
+_DEFAULT_CACHE = r"D:\MAA\DALAT_3D_SIMULATION\INPUT\dalat_real_cache" if os.name == "nt" else "/tmp/dalat_real_cache"
+CACHE = pathlib.Path(os.environ.get("DALAT_CACHE_DIR", _DEFAULT_CACHE))
 CLEAN_GT_DIR = CACHE / "clean_gt"
 CLEAN_GT_DIR.mkdir(parents=True, exist_ok=True)
 

@@ -26,9 +26,11 @@ import time
 import numpy as np
 from PIL import Image, ImageEnhance, ImageFilter
 
-ROOT = pathlib.Path("/home/antigravity/dalat-3d-simulation")
+import os
+ROOT = pathlib.Path(__file__).resolve().parent.parent
 SAT_DIR = ROOT / "assets" / "satellite_dem_tiles"
-CACHE_G = pathlib.Path("/tmp/dalat_real_cache/google")
+_DEFAULT_CACHE = r"D:\MAA\DALAT_3D_SIMULATION\INPUT\dalat_real_cache" if os.name == "nt" else "/tmp/dalat_real_cache"
+CACHE_G = pathlib.Path(os.environ.get("DALAT_CACHE_DIR", _DEFAULT_CACHE)) / "google"
 CACHE_G.mkdir(parents=True, exist_ok=True)
 
 LAT0 = 11.940419

@@ -30,10 +30,12 @@ from collections import defaultdict
 import numpy as np
 from PIL import Image, ImageDraw
 
+import os
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 API_DIR = ROOT / "api"
-CACHE = pathlib.Path("/tmp/dalat_real_cache")
+_DEFAULT_CACHE = r"D:\MAA\DALAT_3D_SIMULATION\INPUT\dalat_real_cache" if os.name == "nt" else "/tmp/dalat_real_cache"
+CACHE = pathlib.Path(os.environ.get("DALAT_CACHE_DIR", _DEFAULT_CACHE))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from rebuild_real_dalat_core import (
@@ -1144,7 +1146,7 @@ def main():
     cop_dir = CACHE / "copernicus"
     osm_fp = CACHE / "osm_ring0_real.json"
     if not (cop_dir / "N11_E108.tif").exists() or not osm_fp.exists():
-        raise FileNotFoundError("Missing /tmp/dalat_real_cache/copernicus or osm_ring0_real.json!")
+        raise FileNotFoundError(f"Missing {cop_dir} or {osm_fp}!")
 
     cop = CopernicusGlo30Mosaic(cop_dir)
     osm_data = json.loads(osm_fp.read_text(encoding="utf-8"))

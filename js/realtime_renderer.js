@@ -96,10 +96,13 @@
       horizonHazeFactor: 0.44,
       starIntensity: 0.0,
       exposure: 1.08,
-      bloomThreshold: 0.80,
+      bloomThreshold: 0.78,
       sunShaftStrength: 0.22,
       waterNightGlow: 0.08,
       waterReflectColor: '#FFE8C2',
+      gradeTint: '#F4F9FF',
+      gradeContrast: 1.04,
+      gradeSaturation: 1.06,
     },
     highland_noon: {
       skyId: 'day',
@@ -114,10 +117,13 @@
       horizonHazeFactor: 0.44,
       starIntensity: 0.0,
       exposure: 1.04,
-      bloomThreshold: 0.84,
+      bloomThreshold: 0.82,
       sunShaftStrength: 0.12,
       waterNightGlow: 0.0,
       waterReflectColor: '#FFFFFF',
+      gradeTint: '#FFFDF8',
+      gradeContrast: 1.06,
+      gradeSaturation: 1.08,
     },
     sunset_lake: {
       skyId: 'sunset',
@@ -132,10 +138,13 @@
       horizonHazeFactor: 0.58,
       starIntensity: 0.14,
       exposure: 1.08,
-      bloomThreshold: 0.66,
+      bloomThreshold: 0.65,
       sunShaftStrength: 0.3,
       waterNightGlow: 0.42,
       waterReflectColor: '#FFB870',
+      gradeTint: '#FFEAD6',
+      gradeContrast: 1.07,
+      gradeSaturation: 1.12,
     },
     mountain_night: {
       skyId: 'night',
@@ -149,11 +158,14 @@
       cloudOpacity: 0.08,
       horizonHazeFactor: 0.68,
       starIntensity: 0.95,
-      exposure: 1.12,
-      bloomThreshold: 0.46,
+      exposure: 1.14,
+      bloomThreshold: 0.45,
       sunShaftStrength: 0.08,
       waterNightGlow: 1.0,
       waterReflectColor: '#FFC266',
+      gradeTint: '#DCE8FF',
+      gradeContrast: 1.08,
+      gradeSaturation: 1.1,
     },
   };
 
@@ -331,55 +343,118 @@
     'uniform float uThreshold;',
     'uniform vec2 uTexelSize;',
     'varying vec2 vUv;',
+    'float dlLuma(vec3 c) { return dot(c, vec3(0.2126, 0.7152, 0.0722)); }',
+    'vec3 karisSample(vec2 uv) {',
+    '  vec3 c = max(texture2D(tDiffuse, uv).rgb, vec3(0.0));',
+    '  return c / (1.0 + dlLuma(c) * 0.35);',
+    '}',
     'void main() {',
-    '  vec3 c0 = texture2D(tDiffuse, vUv + vec2(-0.5, -0.5) * uTexelSize).rgb;',
-    '  vec3 c1 = texture2D(tDiffuse, vUv + vec2( 0.5, -0.5) * uTexelSize).rgb;',
-    '  vec3 c2 = texture2D(tDiffuse, vUv + vec2(-0.5,  0.5) * uTexelSize).rgb;',
-    '  vec3 c3 = texture2D(tDiffuse, vUv + vec2( 0.5,  0.5) * uTexelSize).rgb;',
+    '  vec3 c0 = karisSample(vUv + vec2(-0.5, -0.5) * uTexelSize);',
+    '  vec3 c1 = karisSample(vUv + vec2( 0.5, -0.5) * uTexelSize);',
+    '  vec3 c2 = karisSample(vUv + vec2(-0.5,  0.5) * uTexelSize);',
+    '  vec3 c3 = karisSample(vUv + vec2( 0.5,  0.5) * uTexelSize);',
     '  vec3 col = 0.25 * (c0 + c1 + c2 + c3);',
-    '  float lum = dot(col, vec3(0.2126, 0.7152, 0.0722));',
+    '  float lum = dlLuma(col);',
     '  float warmth = max(0.0, (col.r * 0.7 + col.g * 0.3) - col.b * 0.95);',
-    '  float effectiveLum = lum + warmth * 0.22;',
-    '  float knee = uThreshold * 0.35 + 0.001;',
+    '  float effectiveLum = lum + warmth * 0.24;',
+    '  float knee = uThreshold * 0.36 + 0.001;',
     '  float soft = clamp(effectiveLum - uThreshold + knee, 0.0, 2.0 * knee);',
     '  soft = (soft * soft) / (4.0 * knee);',
     '  float contrib = max(soft, effectiveLum - uThreshold) / max(effectiveLum, 0.001);',
-    '  gl_FragColor = vec4(clamp(col * clamp(contrib, 0.0, 1.65), 0.0, 1.0), 1.0);',
+    '  gl_FragColor = vec4(clamp(col * clamp(contrib, 0.0, 2.2), 0.0, 4.0), 1.0);',
     '}',
   ].join('\n');
 
-  const BLOOM_BLUR_FRAGMENT = [
+  const KAWASE_DOWN_FRAGMENT = [
     'uniform sampler2D tDiffuse;',
-    'uniform vec2 uDirection;',
+    'uniform vec2 uTexelSize;',
     'varying vec2 vUv;',
     'void main() {',
-    '  vec3 sum = texture2D(tDiffuse, vUv).rgb * 0.227027;',
-    '  vec2 off1 = uDirection * 1.384615;',
-    '  vec2 off2 = uDirection * 3.230769;',
-    '  sum += texture2D(tDiffuse, vUv + off1).rgb * 0.316216;',
-    '  sum += texture2D(tDiffuse, vUv - off1).rgb * 0.316216;',
-    '  sum += texture2D(tDiffuse, vUv + off2).rgb * 0.070270;',
-    '  sum += texture2D(tDiffuse, vUv - off2).rgb * 0.070270;',
-    '  gl_FragColor = vec4(sum, 1.0);',
+    '  vec2 h = uTexelSize;',
+    '  vec3 sum = texture2D(tDiffuse, vUv).rgb * 4.0;',
+    '  sum += texture2D(tDiffuse, vUv - h).rgb;',
+    '  sum += texture2D(tDiffuse, vUv + vec2(h.x, -h.y)).rgb;',
+    '  sum += texture2D(tDiffuse, vUv + vec2(-h.x, h.y)).rgb;',
+    '  sum += texture2D(tDiffuse, vUv + h).rgb;',
+    '  gl_FragColor = vec4(sum * 0.125, 1.0);',
+    '}',
+  ].join('\n');
+
+  const KAWASE_UP_FRAGMENT = [
+    'uniform sampler2D tDiffuse;',
+    'uniform sampler2D tBase;',
+    'uniform vec2 uTexelSize;',
+    'uniform float uScatter;',
+    'varying vec2 vUv;',
+    'void main() {',
+    '  vec2 d = uTexelSize * uScatter;',
+    '  vec3 up = texture2D(tDiffuse, vUv + vec2(-d.x, -d.y)).rgb;',
+    '  up += texture2D(tDiffuse, vUv + vec2(0.0, -d.y)).rgb * 2.0;',
+    '  up += texture2D(tDiffuse, vUv + vec2(d.x, -d.y)).rgb;',
+    '  up += texture2D(tDiffuse, vUv + vec2(-d.x, 0.0)).rgb * 2.0;',
+    '  up += texture2D(tDiffuse, vUv).rgb * 4.0;',
+    '  up += texture2D(tDiffuse, vUv + vec2(d.x, 0.0)).rgb * 2.0;',
+    '  up += texture2D(tDiffuse, vUv + vec2(-d.x, d.y)).rgb;',
+    '  up += texture2D(tDiffuse, vUv + vec2(0.0, d.y)).rgb * 2.0;',
+    '  up += texture2D(tDiffuse, vUv + vec2(d.x, d.y)).rgb;',
+    '  vec3 baseCol = texture2D(tBase, vUv).rgb;',
+    '  gl_FragColor = vec4(baseCol + up * 0.0625, 1.0);',
     '}',
   ].join('\n');
 
   const COMPOSITE_FRAGMENT = [
     'uniform sampler2D tScene;',
     'uniform sampler2D tBloom;',
+    'uniform vec2 uInvScreenSize;',
+    'uniform float uFxaaEnabled;',
     'uniform float uBloomStrength;',
     'uniform vec2 uSunScreenPos;',
     'uniform float uSunVisible;',
     'uniform vec3 uSunGlowColor;',
     'uniform float uAspect;',
+    'uniform vec3 uGradeTint;',
+    'uniform float uGradeContrast;',
+    'uniform float uGradeSaturation;',
     'varying vec2 vUv;',
     '',
+    'float fxaaLuma(vec3 rgb) {',
+    '  return dot(rgb, vec3(0.299, 0.587, 0.114));',
+    '}',
+    '',
+    'vec3 sampleFxaa(sampler2D tex, vec2 uv, vec2 rcp) {',
+    '  vec3 rgbM = texture2D(tex, uv).rgb;',
+    '  if (uFxaaEnabled < 0.5) return rgbM;',
+    '  vec3 rgbNW = texture2D(tex, uv + vec2(-1.0, -1.0) * rcp).rgb;',
+    '  vec3 rgbNE = texture2D(tex, uv + vec2( 1.0, -1.0) * rcp).rgb;',
+    '  vec3 rgbSW = texture2D(tex, uv + vec2(-1.0,  1.0) * rcp).rgb;',
+    '  vec3 rgbSE = texture2D(tex, uv + vec2( 1.0,  1.0) * rcp).rgb;',
+    '  float lumaNW = fxaaLuma(rgbNW);',
+    '  float lumaNE = fxaaLuma(rgbNE);',
+    '  float lumaSW = fxaaLuma(rgbSW);',
+    '  float lumaSE = fxaaLuma(rgbSE);',
+    '  float lumaM  = fxaaLuma(rgbM);',
+    '  float lumaMin = min(lumaM, min(min(lumaNW, lumaNE), min(lumaSW, lumaSE)));',
+    '  float lumaMax = max(lumaM, max(max(lumaNW, lumaNE), max(lumaSW, lumaSE)));',
+    '  float range = lumaMax - lumaMin;',
+    '  if (range < max(0.0312, lumaMax * 0.125)) return rgbM;',
+    '  vec2 dir;',
+    '  dir.x = -((lumaNW + lumaNE) - (lumaSW + lumaSE));',
+    '  dir.y =  ((lumaNW + lumaSW) - (lumaNE + lumaSE));',
+    '  float dirReduce = max((lumaNW + lumaNE + lumaSW + lumaSE) * 0.03125, 1.0 / 128.0);',
+    '  float rcpDirMin = 1.0 / (min(abs(dir.x), abs(dir.y)) + dirReduce);',
+    '  dir = clamp(dir * rcpDirMin, vec2(-6.0), vec2(6.0)) * rcp;',
+    '  vec3 rgbA = 0.5 * (texture2D(tex, uv + dir * (1.0 / 3.0 - 0.5)).rgb + texture2D(tex, uv + dir * (2.0 / 3.0 - 0.5)).rgb);',
+    '  vec3 rgbB = rgbA * 0.5 + 0.25 * (texture2D(tex, uv + dir * -0.5).rgb + texture2D(tex, uv + dir * 0.5).rgb);',
+    '  float lumaB = fxaaLuma(rgbB);',
+    '  if (lumaB < lumaMin || lumaB > lumaMax) return rgbA;',
+    '  return rgbB;',
+    '}',
+    '',
     'void main() {',
-    '  vec3 col = texture2D(tScene, vUv).rgb;',
+    '  vec3 col = sampleFxaa(tScene, vUv, uInvScreenSize);',
     '  if (uBloomStrength > 0.001) {',
     '    vec3 bloom = texture2D(tBloom, vUv).rgb;',
-    '    // Soft screen-like additive blend chống cháy sáng trắng',
-    '    col += bloom * uBloomStrength * (vec3(1.0) - col * 0.35);',
+    '    col += bloom * (uBloomStrength * 0.55) * (vec3(1.0) - clamp(col, 0.0, 1.0) * 0.35);',
     '  }',
     '',
     '  if (uSunVisible > 0.001) {',
@@ -387,8 +462,14 @@
     '    delta.x *= uAspect;',
     '    float dist = length(delta);',
     '    float radialGlow = exp(-dist * 3.4) * 0.14 + exp(-dist * 9.5) * 0.09;',
-    '    col += uSunGlowColor * radialGlow * uSunVisible * (vec3(1.0) - col * 0.3);',
+    '    col += uSunGlowColor * radialGlow * uSunVisible * (vec3(1.0) - clamp(col, 0.0, 1.0) * 0.3);',
     '  }',
+    '',
+    '  // Filmic Color Grading nhẹ theo khí hậu Đà Lạt',
+    '  col *= uGradeTint;',
+    '  float lumG = dot(col, vec3(0.2126, 0.7152, 0.0722));',
+    '  col = mix(vec3(lumG), col, uGradeSaturation);',
+    '  col = (col - 0.5) * uGradeContrast + 0.5;',
     '',
     '  vec2 centered = vUv - 0.5;',
     '  float vig = 1.0 - dot(centered, centered) * 0.14;',
@@ -463,8 +544,18 @@
       this._skyPlaceholderTex.needsUpdate = true;
 
       this._sceneRT = null;
-      this._bloomRTA = null;
-      this._bloomRTB = null;
+      this._bloomMips = [];
+      this._bloomUpMips = [];
+      this._lastSceneCalls = 0;
+      this._lastSceneTriangles = 0;
+      const glCtx = this.renderer.getContext();
+      this._isWebGL2 = Boolean(this.renderer.capabilities && this.renderer.capabilities.isWebGL2);
+      this._canHalfFloat = Boolean(
+        this._isWebGL2 &&
+          glCtx &&
+          (glCtx.getExtension('EXT_color_buffer_half_float') ||
+            glCtx.getExtension('EXT_color_buffer_float'))
+      );
       this._postCamera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
       this._postQuadGeo = new THREE.PlaneGeometry(2, 2);
       this._sunProjVec = new THREE.Vector3();
@@ -631,29 +722,49 @@
       });
       this._prefilterScene.add(new THREE.Mesh(this._postQuadGeo, this._prefilterMat));
 
-      this._blurScene = new THREE.Scene();
-      this._blurMat = new THREE.ShaderMaterial({
+      this._kawaseDownScene = new THREE.Scene();
+      this._kawaseDownMat = new THREE.ShaderMaterial({
         uniforms: {
           tDiffuse: { value: null },
-          uDirection: { value: new THREE.Vector2(1 / 256, 0) },
+          uTexelSize: { value: new THREE.Vector2(1 / 512, 1 / 512) },
         },
         vertexShader: POST_QUAD_VERTEX,
-        fragmentShader: BLOOM_BLUR_FRAGMENT,
+        fragmentShader: KAWASE_DOWN_FRAGMENT,
         depthTest: false,
         depthWrite: false,
       });
-      this._blurScene.add(new THREE.Mesh(this._postQuadGeo, this._blurMat));
+      this._kawaseDownScene.add(new THREE.Mesh(this._postQuadGeo, this._kawaseDownMat));
+
+      this._kawaseUpScene = new THREE.Scene();
+      this._kawaseUpMat = new THREE.ShaderMaterial({
+        uniforms: {
+          tDiffuse: { value: null },
+          tBase: { value: null },
+          uTexelSize: { value: new THREE.Vector2(1 / 512, 1 / 512) },
+          uScatter: { value: 1.0 },
+        },
+        vertexShader: POST_QUAD_VERTEX,
+        fragmentShader: KAWASE_UP_FRAGMENT,
+        depthTest: false,
+        depthWrite: false,
+      });
+      this._kawaseUpScene.add(new THREE.Mesh(this._postQuadGeo, this._kawaseUpMat));
 
       this._compositeScene = new THREE.Scene();
       this._compositeMat = new THREE.ShaderMaterial({
         uniforms: {
           tScene: { value: null },
           tBloom: { value: null },
+          uInvScreenSize: { value: new THREE.Vector2(1 / 1440, 1 / 900) },
+          uFxaaEnabled: { value: 1.0 },
           uBloomStrength: { value: 0.28 },
           uSunScreenPos: { value: new THREE.Vector2(0.5, 0.5) },
           uSunVisible: { value: 0.0 },
           uSunGlowColor: { value: new THREE.Color('#FFE6BE') },
           uAspect: { value: window.innerWidth / Math.max(1, window.innerHeight) },
+          uGradeTint: { value: new THREE.Color('#F4F9FF') },
+          uGradeContrast: { value: 1.04 },
+          uGradeSaturation: { value: 1.06 },
         },
         vertexShader: POST_QUAD_VERTEX,
         fragmentShader: COMPOSITE_FRAGMENT,
@@ -664,39 +775,62 @@
     }
 
     _allocateRenderTargets() {
-      const w = Math.max(2, Math.floor(window.innerWidth * this.currentDpr));
-      const h = Math.max(2, Math.floor(window.innerHeight * this.currentDpr));
-      const bw = Math.max(2, Math.floor(w * 0.28));
-      const bh = Math.max(2, Math.floor(h * 0.28));
+      const w = Math.max(4, Math.floor(window.innerWidth * this.currentDpr));
+      const h = Math.max(4, Math.floor(window.innerHeight * this.currentDpr));
 
-      // Dùng RGBA8 chuẩn phần cứng đảm bảo 100% alpha blending mượt cho mặt nước/nhãn/kính & giảm 50% băng thông VRAM
+      if (this._sceneRT) {
+        if (this._sceneRT.depthTexture) this._sceneRT.depthTexture.dispose();
+        this._sceneRT.dispose();
+      }
+      for (const rt of this._bloomMips) rt.dispose();
+      for (const rt of this._bloomUpMips) rt.dispose();
+      this._bloomMips = [];
+      this._bloomUpMips = [];
+
+      const rtType = this._canHalfFloat ? THREE.HalfFloatType : THREE.UnsignedByteType;
       const sceneParams = {
         minFilter: THREE.LinearFilter,
         magFilter: THREE.LinearFilter,
         format: THREE.RGBAFormat,
-        type: THREE.UnsignedByteType,
+        type: rtType,
         encoding: THREE.sRGBEncoding,
         depthBuffer: true,
         stencilBuffer: false,
       };
+
+      const canMsaa =
+        this._isWebGL2 && typeof THREE.WebGLMultisampleRenderTarget === 'function';
+      if (canMsaa) {
+        const msaa = new THREE.WebGLMultisampleRenderTarget(w, h, sceneParams);
+        msaa.samples = window.innerWidth <= 640 ? 2 : 4;
+        this._sceneRT = msaa;
+      } else {
+        this._sceneRT = new THREE.WebGLRenderTarget(w, h, sceneParams);
+      }
+
+      const bloomType = this._canHalfFloat ? THREE.HalfFloatType : THREE.UnsignedByteType;
       const bloomParams = {
         minFilter: THREE.LinearFilter,
         magFilter: THREE.LinearFilter,
         format: THREE.RGBAFormat,
-        type: THREE.UnsignedByteType,
+        type: bloomType,
         depthBuffer: false,
         stencilBuffer: false,
       };
-
-      if (this._sceneRT) this._sceneRT.dispose();
-      if (this._bloomRTA) this._bloomRTA.dispose();
-      if (this._bloomRTB) this._bloomRTB.dispose();
-
-      this._sceneRT = new THREE.WebGLRenderTarget(w, h, sceneParams);
-      this._bloomRTA = new THREE.WebGLRenderTarget(bw, bh, bloomParams);
-      this._bloomRTB = new THREE.WebGLRenderTarget(bw, bh, bloomParams);
+      // 3 tầng mip Kawase: 1/2, 1/4, 1/8
+      let mw = Math.max(2, Math.floor(w * 0.5));
+      let mh = Math.max(2, Math.floor(h * 0.5));
+      for (let i = 0; i < 3; i++) {
+        this._bloomMips.push(new THREE.WebGLRenderTarget(mw, mh, bloomParams));
+        if (i < 2) {
+          this._bloomUpMips.push(new THREE.WebGLRenderTarget(mw, mh, bloomParams));
+        }
+        mw = Math.max(2, Math.floor(mw * 0.5));
+        mh = Math.max(2, Math.floor(mh * 0.5));
+      }
 
       this._prefilterMat.uniforms.uTexelSize.value.set(1.0 / w, 1.0 / h);
+      this._compositeMat.uniforms.uInvScreenSize.value.set(1.0 / w, 1.0 / h);
       this._compositeMat.uniforms.uAspect.value = window.innerWidth / Math.max(1, window.innerHeight);
     }
 
@@ -920,6 +1054,9 @@
       this.renderer.toneMappingExposure = pal.exposure;
       this._prefilterMat.uniforms.uThreshold.value = pal.bloomThreshold;
       this._compositeMat.uniforms.uSunGlowColor.value.set(pal.sunGlow);
+      this._compositeMat.uniforms.uGradeTint.value.set(pal.gradeTint || '#FFFFFF');
+      this._compositeMat.uniforms.uGradeContrast.value = pal.gradeContrast != null ? pal.gradeContrast : 1.04;
+      this._compositeMat.uniforms.uGradeSaturation.value = pal.gradeSaturation != null ? pal.gradeSaturation : 1.05;
       this._currentSunShaftStrength = pal.sunShaftStrength;
 
       this._refreshEnvironmentBinding(pal, sunDir, preset.sun_hex || pal.sunGlow);
@@ -1199,50 +1336,59 @@
         this._updateStabilizedSunShadows(sunOffsetVec);
       }
 
-      const usePost = Boolean(this.bloomEnabled && this._sceneRT);
+      const usePost = Boolean((this.bloomEnabled || this.qualityId !== 'fast') && this._sceneRT);
       if (!usePost) {
         this.renderer.setRenderTarget(null);
         this.renderer.render(this.scene, this.camera);
+        this._lastSceneCalls = this.renderer.info.render.calls;
+        this._lastSceneTriangles = this.renderer.info.render.triangles;
         return;
       }
 
-      // 1. Vẽ cảnh 3D vào _sceneRT (sRGB + ACESFilmic giữ nguyên 100%, không bao giờ recompile shader)
+      // 1. Vẽ cảnh 3D vào _sceneRT (MSAA 4x + HDR HalfFloat + sRGBEncoding => 0ms shader recompile)
       this.renderer.setRenderTarget(this._sceneRT);
       this.renderer.clear();
       this.renderer.render(this.scene, this.camera);
+      this._lastSceneCalls = this.renderer.info.render.calls;
+      this._lastSceneTriangles = this.renderer.info.render.triangles;
 
-      // 2. Trích xuất vùng sáng (Bloom Prefilter) ở độ phân giải 1/4
-      this._prefilterMat.uniforms.tDiffuse.value = this._sceneRT.texture;
-      this.renderer.setRenderTarget(this._bloomRTA);
-      this.renderer.render(this._prefilterScene, this._postCamera);
+      // 2. Multi-mip Dual Kawase Bloom (1/2 -> 1/4 -> 1/8 -> Up 1/4 -> Up 1/2)
+      let bloomOutTex = this._bloomMips[0].texture;
+      if (this.bloomEnabled && this._bloomMips.length >= 3) {
+        this._prefilterMat.uniforms.tDiffuse.value = this._sceneRT.texture;
+        this.renderer.setRenderTarget(this._bloomMips[0]);
+        this.renderer.render(this._prefilterScene, this._postCamera);
 
-      // 3. Làm mờ Gaussian tách trục ngang + dọc
-      const bw = this._bloomRTA.width;
-      const bh = this._bloomRTA.height;
+        for (let i = 1; i < this._bloomMips.length; i++) {
+          const src = this._bloomMips[i - 1];
+          const dst = this._bloomMips[i];
+          this._kawaseDownMat.uniforms.tDiffuse.value = src.texture;
+          this._kawaseDownMat.uniforms.uTexelSize.value.set(1.0 / src.width, 1.0 / src.height);
+          this.renderer.setRenderTarget(dst);
+          this.renderer.render(this._kawaseDownScene, this._postCamera);
+        }
 
-      this._blurMat.uniforms.tDiffuse.value = this._bloomRTA.texture;
-      this._blurMat.uniforms.uDirection.value.set(1.0 / bw, 0.0);
-      this.renderer.setRenderTarget(this._bloomRTB);
-      this.renderer.render(this._blurScene, this._postCamera);
+        const scatterVal = this.qualityId === 'ultra' ? 1.25 : 0.95;
+        this._kawaseUpMat.uniforms.uScatter.value = scatterVal;
 
-      this._blurMat.uniforms.tDiffuse.value = this._bloomRTB.texture;
-      this._blurMat.uniforms.uDirection.value.set(0.0, 1.0 / bh);
-      this.renderer.setRenderTarget(this._bloomRTA);
-      this.renderer.render(this._blurScene, this._postCamera);
+        // Upsample 1/8 -> 1/4
+        this._kawaseUpMat.uniforms.tDiffuse.value = this._bloomMips[2].texture;
+        this._kawaseUpMat.uniforms.tBase.value = this._bloomMips[1].texture;
+        this._kawaseUpMat.uniforms.uTexelSize.value.set(1.0 / this._bloomMips[2].width, 1.0 / this._bloomMips[2].height);
+        this.renderer.setRenderTarget(this._bloomUpMips[1]);
+        this.renderer.render(this._kawaseUpScene, this._postCamera);
 
-      if (this.qualityId === 'ultra') {
-        this._blurMat.uniforms.tDiffuse.value = this._bloomRTA.texture;
-        this._blurMat.uniforms.uDirection.value.set(1.85 / bw, 0.0);
-        this.renderer.setRenderTarget(this._bloomRTB);
-        this.renderer.render(this._blurScene, this._postCamera);
+        // Upsample 1/4 -> 1/2
+        this._kawaseUpMat.uniforms.tDiffuse.value = this._bloomUpMips[1].texture;
+        this._kawaseUpMat.uniforms.tBase.value = this._bloomMips[0].texture;
+        this._kawaseUpMat.uniforms.uTexelSize.value.set(1.0 / this._bloomUpMips[1].width, 1.0 / this._bloomUpMips[1].height);
+        this.renderer.setRenderTarget(this._bloomUpMips[0]);
+        this.renderer.render(this._kawaseUpScene, this._postCamera);
 
-        this._blurMat.uniforms.tDiffuse.value = this._bloomRTB.texture;
-        this._blurMat.uniforms.uDirection.value.set(0.0, 1.85 / bh);
-        this.renderer.setRenderTarget(this._bloomRTA);
-        this.renderer.render(this._blurScene, this._postCamera);
+        bloomOutTex = this._bloomUpMips[0].texture;
       }
 
-      // 4. Tính vị trí Mặt trời trên màn hình cho quầng nắng khí quyển nhẹ
+      // 3. Tính vị trí Mặt trời trên màn hình cho quầng nắng khí quyển nhẹ
       const sunDir = this.skyUniforms.uSunDir.value;
       this._sunProjVec.copy(this.camera.position).addScaledVector(sunDir, 10000.0);
       const camForward = this._sunCheckDir || (this._sunCheckDir = new THREE.Vector3());
@@ -1255,10 +1401,11 @@
       this._compositeMat.uniforms.uSunScreenPos.value.set(sunUvX, sunUvY);
       this._compositeMat.uniforms.uSunVisible.value =
         facingSun > 0.15 ? Math.pow(facingSun, 2.2) * this._currentSunShaftStrength : 0.0;
+      this._compositeMat.uniforms.uFxaaEnabled.value = this.qualityId === 'fast' ? 0.0 : 1.0;
 
-      // 5. Ghép ảnh cuối ra màn hình
+      // 4. Ghép ảnh cuối (FXAA 3.11 + Dual Kawase Bloom + Filmic Color Grading) ra màn hình
       this._compositeMat.uniforms.tScene.value = this._sceneRT.texture;
-      this._compositeMat.uniforms.tBloom.value = this._bloomRTA.texture;
+      this._compositeMat.uniforms.tBloom.value = bloomOutTex;
       this.renderer.setRenderTarget(null);
       this.renderer.render(this._compositeScene, this._postCamera);
     }

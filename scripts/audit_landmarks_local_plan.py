@@ -42,9 +42,11 @@ def _detect_root() -> pathlib.Path:
     return pathlib.Path.cwd()
 
 
+import os
 ROOT = _detect_root()
 ASSETS = ROOT / "assets"
-CACHE_DIR = pathlib.Path("/tmp/dalat_real_cache")
+_DEFAULT_CACHE = r"D:\MAA\DALAT_3D_SIMULATION\INPUT\dalat_real_cache" if os.name == "nt" else "/tmp/dalat_real_cache"
+CACHE_DIR = pathlib.Path(os.environ.get("DALAT_CACHE_DIR", _DEFAULT_CACHE))
 CACHE_G = CACHE_DIR / "google"
 CACHE_G.mkdir(parents=True, exist_ok=True)
 OSM_LM_CACHE = CACHE_DIR / "osm_buildings_v2.json"
@@ -749,8 +751,8 @@ def main():
     ap.add_argument("--mode", choices=["audit", "fix", "audit_and_fix"], default="audit")
     ap.add_argument("--batch", default="B01_HERO_T_E00_N00")
     ap.add_argument("--list-batches", action="store_true")
-    ap.add_argument("--out-img", default="/tmp/dalat_real_cache/qa_landmark_local_test.jpg")
-    ap.add_argument("--out-ticket", default="/tmp/dalat_real_cache/landmark_plan_fix_ticket_test.json")
+    ap.add_argument("--out-img", default=str(CACHE_DIR / "qa_landmark_local_test.jpg"))
+    ap.add_argument("--out-ticket", default=str(CACHE_DIR / "landmark_plan_fix_ticket_test.json"))
     ap.add_argument("--out-fix-img", default="")
     ap.add_argument("--ticket", default="")
     ap.add_argument("--out-report", default="")
