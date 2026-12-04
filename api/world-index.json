@@ -7172,132 +7172,132 @@
         "size_bytes": 4507072
       },
       {
-        "id": "cau_can_dien_gio_cau_dat_va_deo_doi_che_tram_hanh",
-        "filename": "cau_can_dien_gio_cau_dat_va_deo_doi_che_tram_hanh.glb",
+        "id": "osm_real_roads_T_E00_N02",
+        "filename": "osm_real_roads_T_E00_N02.glb",
         "ext": ".glb",
-        "tile_id": "T_E03_S02",
-        "url": "./assets/transport_infra/cau_can_dien_gio_cau_dat_va_deo_doi_che_tram_hanh.glb",
-        "size_bytes": 7052056
+        "tile_id": "T_E00_N02",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E00_N02.glb",
+        "size_bytes": 3232704
       },
       {
-        "id": "cau_da_vom_ankroet_1942_va_deo_cam_ly_ankroet",
-        "filename": "cau_da_vom_ankroet_1942_va_deo_cam_ly_ankroet.glb",
-        "ext": ".glb",
-        "tile_id": "T_W03_N01",
-        "url": "./assets/transport_infra/cau_da_vom_ankroet_1942_va_deo_cam_ly_ankroet.glb",
-        "size_bytes": 7102064
-      },
-      {
-        "id": "cau_treo_suoi_vang_dap_dankia_dt722",
-        "filename": "cau_treo_suoi_vang_dap_dankia_dt722.glb",
-        "ext": ".glb",
-        "tile_id": "T_W02_N03",
-        "url": "./assets/transport_infra/cau_treo_suoi_vang_dap_dankia_dt722.glb",
-        "size_bytes": 6545392
-      },
-      {
-        "id": "cau_treo_thac_voi_nam_ban_va_deo_linh_an_cam_ly_ha",
-        "filename": "cau_treo_thac_voi_nam_ban_va_deo_linh_an_cam_ly_ha.glb",
-        "ext": ".glb",
-        "tile_id": "T_W03_S01",
-        "url": "./assets/transport_infra/cau_treo_thac_voi_nam_ban_va_deo_linh_an_cam_ly_ha.glb",
-        "size_bytes": 6551360
-      },
-      {
-        "id": "dap_tran_cau_day_vang_va_deo_ven_ho_tuyen_lam",
-        "filename": "dap_tran_cau_day_vang_va_deo_ven_ho_tuyen_lam.glb",
-        "ext": ".glb",
-        "tile_id": "T_W01_S03",
-        "url": "./assets/transport_infra/dap_tran_cau_day_vang_va_deo_ven_ho_tuyen_lam.glb",
-        "size_bytes": 7013844
-      },
-      {
-        "id": "deo_dran_ngoan_muc_va_deo_khanh_le_lac_duong",
-        "filename": "deo_dran_ngoan_muc_va_deo_khanh_le_lac_duong.glb",
-        "ext": ".glb",
-        "tile_id": "T_E02_N01",
-        "url": "./assets/transport_infra/deo_dran_ngoan_muc_va_deo_khanh_le_lac_duong.glb",
-        "size_bytes": 6753360
-      },
-      {
-        "id": "deo_jeep_dinh_radar_langbiang_va_deo_lac_duong",
-        "filename": "deo_jeep_dinh_radar_langbiang_va_deo_lac_duong.glb",
-        "ext": ".glb",
-        "tile_id": "T_E00_N05",
-        "url": "./assets/transport_infra/deo_jeep_dinh_radar_langbiang_va_deo_lac_duong.glb",
-        "size_bytes": 6901576
-      },
-      {
-        "id": "deo_me_linh_nam_ban_ca_phe_chon_va_cau_can_ta_nung_ha",
-        "filename": "deo_me_linh_nam_ban_ca_phe_chon_va_cau_can_ta_nung_ha.glb",
-        "ext": ".glb",
-        "tile_id": "T_W04_S02",
-        "url": "./assets/transport_infra/deo_me_linh_nam_ban_ca_phe_chon_va_cau_can_ta_nung_ha.glb",
-        "size_bytes": 5486116
-      },
-      {
-        "id": "deo_mimosa_mountain_pass",
-        "filename": "deo_mimosa_mountain_pass.glb",
-        "ext": ".glb",
-        "tile_id": "T_E01_S02",
-        "url": "./assets/transport_infra/deo_mimosa_mountain_pass.glb",
-        "size_bytes": 5549740
-      },
-      {
-        "id": "deo_prenn_4lanes_viaducts",
-        "filename": "deo_prenn_4lanes_viaducts.glb",
+        "id": "osm_real_roads_T_E00_S02",
+        "filename": "osm_real_roads_T_E00_S02.glb",
         "ext": ".glb",
         "tile_id": "T_E00_S02",
-        "url": "./assets/transport_infra/deo_prenn_4lanes_viaducts.glb",
-        "size_bytes": 5513068
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E00_S02.glb",
+        "size_bytes": 1756568
       },
       {
-        "id": "deo_ql20_trai_mat_cau_dat_cloud_deck",
-        "filename": "deo_ql20_trai_mat_cau_dat_cloud_deck.glb",
-        "ext": ".glb",
-        "tile_id": "T_E02_S01",
-        "url": "./assets/transport_infra/deo_ql20_trai_mat_cau_dat_cloud_deck.glb",
-        "size_bytes": 6920012
-      },
-      {
-        "id": "deo_ta_nung_dt725_mountain_pass",
-        "filename": "deo_ta_nung_dt725_mountain_pass.glb",
-        "ext": ".glb",
-        "tile_id": "T_W02_N00",
-        "url": "./assets/transport_infra/deo_ta_nung_dt725_mountain_pass.glb",
-        "size_bytes": 6537492
-      },
-      {
-        "id": "deo_trai_mat_da_sar_da_nhim_va_cau_can_rung_thong",
-        "filename": "deo_trai_mat_da_sar_da_nhim_va_cau_can_rung_thong.glb",
-        "ext": ".glb",
-        "tile_id": "T_E02_N02",
-        "url": "./assets/transport_infra/deo_trai_mat_da_sar_da_nhim_va_cau_can_rung_thong.glb",
-        "size_bytes": 6659572
-      },
-      {
-        "id": "nut_giao_cau_vuot_va_cao_toc_lien_khuong_prenn",
-        "filename": "nut_giao_cau_vuot_va_cao_toc_lien_khuong_prenn.glb",
-        "ext": ".glb",
-        "tile_id": "T_E00_S04",
-        "url": "./assets/transport_infra/nut_giao_cau_vuot_va_cao_toc_lien_khuong_prenn.glb",
-        "size_bytes": 6211116
-      },
-      {
-        "id": "railway_dalat_traimat_7km",
-        "filename": "railway_dalat_traimat_7km.glb",
+        "id": "osm_real_roads_T_E02_N00",
+        "filename": "osm_real_roads_T_E02_N00.glb",
         "ext": ".glb",
         "tile_id": "T_E02_N00",
-        "url": "./assets/transport_infra/railway_dalat_traimat_7km.glb",
-        "size_bytes": 3936804
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E02_N00.glb",
+        "size_bytes": 4520296
       },
       {
-        "id": "train_dalat_steam_3coaches",
-        "filename": "train_dalat_steam_3coaches.glb",
+        "id": "osm_real_roads_T_W02_N00",
+        "filename": "osm_real_roads_T_W02_N00.glb",
+        "ext": ".glb",
+        "tile_id": "T_W02_N00",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_W02_N00.glb",
+        "size_bytes": 3538456
+      },
+      {
+        "id": "osm_real_roads_T_E01_N02",
+        "filename": "osm_real_roads_T_E01_N02.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_N02",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E01_N02.glb",
+        "size_bytes": 1938756
+      },
+      {
+        "id": "osm_real_roads_T_E01_S02",
+        "filename": "osm_real_roads_T_E01_S02.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_S02",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E01_S02.glb",
+        "size_bytes": 1787180
+      },
+      {
+        "id": "osm_real_roads_T_E02_N01",
+        "filename": "osm_real_roads_T_E02_N01.glb",
+        "ext": ".glb",
+        "tile_id": "T_E02_N01",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E02_N01.glb",
+        "size_bytes": 4455824
+      },
+      {
+        "id": "osm_real_roads_T_W01_N02",
+        "filename": "osm_real_roads_T_W01_N02.glb",
+        "ext": ".glb",
+        "tile_id": "T_W01_N02",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_W01_N02.glb",
+        "size_bytes": 3599928
+      },
+      {
+        "id": "osm_real_roads_T_W01_S02",
+        "filename": "osm_real_roads_T_W01_S02.glb",
+        "ext": ".glb",
+        "tile_id": "T_W01_S02",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_W01_S02.glb",
+        "size_bytes": 1859392
+      },
+      {
+        "id": "osm_real_roads_T_W02_N01",
+        "filename": "osm_real_roads_T_W02_N01.glb",
+        "ext": ".glb",
+        "tile_id": "T_W02_N01",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_W02_N01.glb",
+        "size_bytes": 2195060
+      },
+      {
+        "id": "osm_real_roads_T_W02_S01",
+        "filename": "osm_real_roads_T_W02_S01.glb",
+        "ext": ".glb",
+        "tile_id": "T_W02_S01",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_W02_S01.glb",
+        "size_bytes": 1797848
+      },
+      {
+        "id": "osm_real_roads_T_E00_N03",
+        "filename": "osm_real_roads_T_E00_N03.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N03",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E00_N03.glb",
+        "size_bytes": 946892
+      },
+      {
+        "id": "osm_real_roads_T_E00_S03",
+        "filename": "osm_real_roads_T_E00_S03.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_S03",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E00_S03.glb",
+        "size_bytes": 1668644
+      },
+      {
+        "id": "osm_real_roads_T_E03_N00",
+        "filename": "osm_real_roads_T_E03_N00.glb",
         "ext": ".glb",
         "tile_id": "T_E03_N00",
-        "url": "./assets/transport_infra/train_dalat_steam_3coaches.glb",
-        "size_bytes": 160648
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E03_N00.glb",
+        "size_bytes": 4233644
+      },
+      {
+        "id": "osm_real_roads_T_W03_N00",
+        "filename": "osm_real_roads_T_W03_N00.glb",
+        "ext": ".glb",
+        "tile_id": "T_W03_N00",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_W03_N00.glb",
+        "size_bytes": 763996
+      },
+      {
+        "id": "osm_real_roads_T_E04_N00",
+        "filename": "osm_real_roads_T_E04_N00.glb",
+        "ext": ".glb",
+        "tile_id": "T_E04_N00",
+        "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E04_N00.glb",
+        "size_bytes": 2831064
       }
     ],
     "buildings": [

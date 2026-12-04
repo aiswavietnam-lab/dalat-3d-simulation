@@ -1284,16 +1284,8 @@ def rebuild_world_index():
         scan_dir("osm_true_roads_hydro", {".glb", ".gltf"}, lambda n: n.startswith("osm_real_roads_")),
         key=tile_dist_key,
     )
-    # Also allow localized verified non-RING_0 mountain passes (outside 3km core) with exact bbox tile_id
-    for it in scan_dir("transport_infra", {".glb", ".gltf"}):
-        fn = it["filename"]
-        if any(skip in fn for skip in ("ke_ho_lan_can_da", "taluy_da_che_xanh", "cau_ong_dao", "vong_xoay_dai_phun_nuoc")):
-            continue
-        p = ROOT / urllib.parse.unquote(it["url"].lstrip("./"))
-        bb = read_glb_bbox_center(p)
-        if bb and _math.hypot(bb[0], bb[2]) > 3400.0:
-            it["tile_id"] = xy_to_tile_id(bb[0], -bb[2])
-            roads_glb.append(it)
+    # Toàn bộ 25 ô lõi + RING_1 đã có đường nhựa OpenStreetMap 3D thật (osm_real_roads_T_*.glb) bám sát
+    # ESA Copernicus GLO-30 DEM -> ngưng nạp các spline đèo giả lơ lửng cũ trong transport_infra.
 
     # 5. Buildings (deduplicated by (tile, quadrant), osm_true_buildings wins over legacy building_tiles)
     buildings_glb = sorted(dedupe_by_tile(
