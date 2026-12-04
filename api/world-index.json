@@ -3645,7 +3645,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_02_ga_da_lat.glb",
-        "size_bytes": 954712,
+        "size_bytes": 2325224,
         "gltf_position": [
           1060.901,
           15.536,
@@ -3662,7 +3662,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_03_nha_tho_con_ga.glb",
-        "size_bytes": 926208,
+        "size_bytes": 2535388,
         "gltf_position": [
           -829.787,
           15.413,
@@ -3679,7 +3679,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_04_truong_cdsp_dalat.glb",
-        "size_bytes": 869232,
+        "size_bytes": 2513044,
         "gltf_position": [
           823.329,
           29.98,
@@ -3730,7 +3730,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_07_dinh_3_bao_dai.glb",
-        "size_bytes": 944476,
+        "size_bytes": 2782432,
         "gltf_position": [
           -1693.379,
           63.905,
@@ -3747,7 +3747,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_08_dinh_2_bao_dai.glb",
-        "size_bytes": 858160,
+        "size_bytes": 2858376,
         "gltf_position": [
           295.599,
           61.643,
@@ -3764,7 +3764,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_09_dinh_1_bao_dai.glb",
-        "size_bytes": 914216,
+        "size_bytes": 2469844,
         "gltf_position": [
           2313.376,
           -68.419,
@@ -3781,7 +3781,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_10_domaine_de_marie.glb",
-        "size_bytes": 1135324,
+        "size_bytes": 2159044,
         "gltf_position": [
           -1645.961,
           35.837,
@@ -3798,7 +3798,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_11_crazy_house.glb",
-        "size_bytes": 885500,
+        "size_bytes": 2584820,
         "gltf_position": [
           -1592.277,
           36.24,
@@ -3866,7 +3866,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_15_thien_vien_truc_lam.glb",
-        "size_bytes": 882292,
+        "size_bytes": 2942352,
         "gltf_position": [
           -512.208,
           -59.727,
@@ -3883,7 +3883,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_16_chua_linh_phuoc.glb",
-        "size_bytes": 959568,
+        "size_bytes": 2290052,
         "gltf_position": [
           5906.896,
           64.886,

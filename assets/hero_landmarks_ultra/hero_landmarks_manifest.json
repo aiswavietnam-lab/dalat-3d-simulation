@@ -26,8 +26,8 @@
     "registry_coverage_percent": 100.0,
     "wave10_new_triangles": 101858,
     "wave10_new_vertices": 130398,
-    "cumulative_total_triangles": 1307329,
-    "cumulative_total_vertices": 1648634,
+    "cumulative_total_triangles": 1329717,
+    "cumulative_total_vertices": 1676485,
     "cumulative_embedded_512_pbr_textures": 226,
     "khr_materials_transmission_count": 0,
     "nan_inf_errors": 0
@@ -250,14 +250,14 @@
         "cog_railway_system": "Abt rack-and-pinion meter-gauge (SLM Winterthur HG 4/4 steam locomotive)"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_02_ga_da_lat.glb",
-      "sha256": "ffb7824fa1fbbcd17f219b2b766b09f6267105edc9743e183c585939b1c53615",
+      "sha256": "285b761d362b33c71f4c8411010eec95be742c05394f6ac0a9a7206ff7021146",
       "qa": {
         "file_name": "ultra_lm_02_ga_da_lat.glb",
-        "size_bytes": 1718388,
-        "triangles": 25196,
-        "vertices": 35250,
-        "meshes_count": 11,
-        "materials_count": 11,
+        "size_bytes": 2325224,
+        "triangles": 25492,
+        "vertices": 34969,
+        "meshes_count": 12,
+        "materials_count": 12,
         "embedded_jpeg_textures": 6,
         "blend_materials": [
           "Normandy_Polychrome_StainedGlass"
@@ -273,7 +273,7 @@
         "bbox_min_m": [
           -42.0,
           -3.0,
-          -17.4
+          -17.6
         ],
         "bbox_max_m": [
           42.0,
@@ -283,8 +283,10 @@
         "dimensions_xyz_m": [
           84.0,
           17.02,
-          38.4
-        ]
+          38.6
+        ],
+        "embedded_textures": 16,
+        "sha256": "285b761d362b33c71f4c8411010eec95be742c05394f6ac0a9a7206ff7021146"
       }
     },
     {
@@ -330,12 +332,12 @@
         "brick_origin": "Toulouse exposed red brick & French ardoise slate roof"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_04_truong_cdsp_dalat.glb",
-      "sha256": "2ca501770c0eaa1c47224fa14c068ed9d6b9bc22acfb9fcbc8e7adba75d1c21e",
+      "sha256": "1950d56220b7986e2c0aebedf45d85be6a5f8abf0bc7f086ddef16d69f69993f",
       "qa": {
         "file_name": "ultra_lm_04_truong_cdsp_dalat.glb",
-        "size_bytes": 1752732,
-        "triangles": 26306,
-        "vertices": 37391,
+        "size_bytes": 2513044,
+        "triangles": 27202,
+        "vertices": 38613,
         "meshes_count": 12,
         "materials_count": 12,
         "embedded_jpeg_textures": 5,
@@ -364,7 +366,9 @@
           104.0,
           57.0,
           74.53
-        ]
+        ],
+        "embedded_textures": 16,
+        "sha256": "1950d56220b7986e2c0aebedf45d85be6a5f8abf0bc7f086ddef16d69f69993f"
       },
       "plan_audit_fixed_by": "slot29"
     },
@@ -411,14 +415,14 @@
         "rooster_weathercock": "Hollow alloy bronze rooster (length 0.66m, height 0.58m) on rotating ball-bearing lightning rod"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_03_nha_tho_con_ga.glb",
-      "sha256": "111c3234e18c7fb167ef093b9ccb8f883050dc71aef2b5702246cbfccba47153",
+      "sha256": "413c7e207988c09ca70fd57ab69af0696d5d6221220e8313e1637aae6d79f3ed",
       "qa": {
         "file_name": "ultra_lm_03_nha_tho_con_ga.glb",
-        "size_bytes": 1803340,
-        "triangles": 29242,
-        "vertices": 37332,
-        "meshes_count": 11,
-        "materials_count": 11,
+        "size_bytes": 2535388,
+        "triangles": 29412,
+        "vertices": 37420,
+        "meshes_count": 12,
+        "materials_count": 12,
         "embedded_jpeg_textures": 5,
         "blend_materials": [
           "LouisBalmet_Grenoble_70_StainedGlass"
@@ -445,7 +449,9 @@
           46.0,
           50.0,
           82.0
-        ]
+        ],
+        "embedded_textures": 16,
+        "sha256": "413c7e207988c09ca70fd57ab69af0696d5d6221220e8313e1637aae6d79f3ed"
       }
     },
     {
@@ -561,12 +567,12 @@
         "style": "International Style / French Streamline Moderne (25 rooms, golden pebble-wash, semi-cylindrical glass stair tower)"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_07_dinh_3_bao_dai.glb",
-      "sha256": "573ba1ed31217f56da65a22b9ecb51938bae95d6eaefb7abd0bc3841e8108dcd",
+      "sha256": "dec9e2d2136a28ea20f04ac7574d79124335f2e23c052897084115a1dc6c2550",
       "qa": {
         "file_name": "ultra_lm_07_dinh_3_bao_dai.glb",
-        "size_bytes": 1863108,
-        "triangles": 32166,
-        "vertices": 40890,
+        "size_bytes": 2782432,
+        "triangles": 32362,
+        "vertices": 41184,
         "meshes_count": 11,
         "materials_count": 11,
         "embedded_jpeg_textures": 5,
@@ -595,7 +601,9 @@
           76.0,
           18.35,
           68.0
-        ]
+        ],
+        "embedded_textures": 16,
+        "sha256": "dec9e2d2136a28ea20f04ac7574d79124335f2e23c052897084115a1dc6c2550"
       },
       "plan_audit_fixed_by": "slot29"
     },
@@ -635,12 +643,12 @@
         "style": "French Colonial Modernist Limestone & Golden Pebble-Wash Villa (25 rooms, double honor staircase)"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_08_dinh_2_bao_dai.glb",
-      "sha256": "5e9aff1d8b0ae4962f57d71956613d50da73b8ee60c0d8f44cf3b13005707038",
+      "sha256": "7b894eabdf99646a6b6366fa252c1525321838106f2aac5290ca5b3a56e2c533",
       "qa": {
         "file_name": "ultra_lm_08_dinh_2_bao_dai.glb",
-        "size_bytes": 1938972,
-        "triangles": 34332,
-        "vertices": 42861,
+        "size_bytes": 2858376,
+        "triangles": 34528,
+        "vertices": 43155,
         "meshes_count": 11,
         "materials_count": 11,
         "embedded_jpeg_textures": 5,
@@ -667,9 +675,11 @@
         ],
         "dimensions_xyz_m": [
           78.0,
-          18.66,
+          18.65,
           68.0
-        ]
+        ],
+        "embedded_textures": 16,
+        "sha256": "7b894eabdf99646a6b6366fa252c1525321838106f2aac5290ca5b3a56e2c533"
       },
       "plan_audit_fixed_by": "slot29"
     },
@@ -705,12 +715,12 @@
         "style": "French Neoclassical Hipped-Roof Villa with white-bark Melaleuca leucadendra avenue"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_09_dinh_1_bao_dai.glb",
-      "sha256": "3aa28e9dba4ad70a897f3d2e3ba46195df131d0a84255c2cd86e85434855031c",
+      "sha256": "452de5d0aca8b69aee7317c098063f4f9695a8fe6c8b446e62540d0fbecf4a8e",
       "qa": {
         "file_name": "ultra_lm_09_dinh_1_bao_dai.glb",
-        "size_bytes": 1684848,
-        "triangles": 28972,
-        "vertices": 36483,
+        "size_bytes": 2469844,
+        "triangles": 29168,
+        "vertices": 36777,
         "meshes_count": 11,
         "materials_count": 11,
         "embedded_jpeg_textures": 5,
@@ -737,9 +747,11 @@
         ],
         "dimensions_xyz_m": [
           76.0,
-          17.64,
+          17.65,
           74.0
-        ]
+        ],
+        "embedded_textures": 16,
+        "sha256": "452de5d0aca8b69aee7317c098063f4f9695a8fe6c8b446e62540d0fbecf4a8e"
       }
     },
     {
@@ -851,10 +863,10 @@
         "style": "Vietnamese Ornate Porcelain & Glass-Bottle Mosaic Buddhist Architecture (11 Vietnam Records)"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_16_chua_linh_phuoc.glb",
-      "sha256": "576aa725e1befbeb072df816cf7d18008d602a3b3046c06d4100b929a44dd3f2",
+      "sha256": "baf399b3925fa4ae030bae9eeeeae9c2769c1188e98aaf35333f0ed333ade832",
       "qa": {
         "file_name": "ultra_lm_16_chua_linh_phuoc.glb",
-        "size_bytes": 2308860,
+        "size_bytes": 2290052,
         "triangles": 38478,
         "vertices": 43112,
         "meshes_count": 13,
@@ -885,7 +897,9 @@
           86.0,
           43.9,
           50.8
-        ]
+        ],
+        "embedded_textures": 6,
+        "sha256": "baf399b3925fa4ae030bae9eeeeae9c2769c1188e98aaf35333f0ed333ade832"
       },
       "plan_audit_fixed_by": "slot29"
     },
@@ -922,13 +936,13 @@
         "style": "Traditional Vietnamese Zen Buddhist Monastery overlooking Tuyen Lam Lake"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_15_thien_vien_truc_lam.glb",
-      "sha256": "11b48129cf4c297d609894468ae7c14de323be74a01317e5dd465bc5d7b3e00a",
+      "sha256": "95b4924013ea0a2b234d52143927efd58c966214157f815923bd3d9cd9461e95",
       "qa": {
         "file_name": "ultra_lm_15_thien_vien_truc_lam.glb",
-        "size_bytes": 1365364,
-        "triangles": 21526,
-        "vertices": 26831,
-        "meshes_count": 10,
+        "size_bytes": 2942352,
+        "triangles": 38986,
+        "vertices": 47054,
+        "meshes_count": 11,
         "materials_count": 11,
         "embedded_jpeg_textures": 6,
         "blend_materials": [
@@ -942,20 +956,22 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -54.0,
-          -3.0,
-          -44.0
+          -52.0,
+          -3.5,
+          -42.0
         ],
         "bbox_max_m": [
-          54.0,
-          18.996,
-          44.0
+          52.0,
+          17.4,
+          42.0
         ],
         "dimensions_xyz_m": [
-          108.0,
-          22.0,
-          88.0
-        ]
+          104.0,
+          20.9,
+          84.0
+        ],
+        "embedded_textures": 16,
+        "sha256": "95b4924013ea0a2b234d52143927efd58c966214157f815923bd3d9cd9461e95"
       }
     },
     {
@@ -992,14 +1008,14 @@
         "style": "Organic Expressionist / Surrealist Freeform Sculptural Architecture"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_11_crazy_house.glb",
-      "sha256": "6aade6758c6c26d424af79fc72f772bb44550bb9e93af7579de657da83b7b590",
+      "sha256": "254f7cac760e896965192ef6d52ecaaf88a439cd94583e12cd34d9d4f06217ce",
       "qa": {
         "file_name": "ultra_lm_11_crazy_house.glb",
-        "size_bytes": 1828712,
-        "triangles": 31606,
-        "vertices": 33962,
-        "meshes_count": 7,
-        "materials_count": 8,
+        "size_bytes": 2584820,
+        "triangles": 34312,
+        "vertices": 39449,
+        "meshes_count": 9,
+        "materials_count": 9,
         "embedded_jpeg_textures": 5,
         "blend_materials": [
           "Freeform_Cave_AmberWindow_Blend085"
@@ -1012,20 +1028,22 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -23.0,
-          -3.0,
-          -19.0
+          -19.5,
+          -3.5,
+          -16.5
         ],
         "bbox_max_m": [
-          23.0,
-          18.772,
-          19.0
+          19.5,
+          20.97,
+          16.5
         ],
         "dimensions_xyz_m": [
-          46.0,
-          21.77,
-          38.0
-        ]
+          39.0,
+          24.47,
+          33.0
+        ],
+        "embedded_textures": 16,
+        "sha256": "254f7cac760e896965192ef6d52ecaaf88a439cd94583e12cd34d9d4f06217ce"
       }
     },
     {
@@ -1061,12 +1079,12 @@
         "style": "Normandy Split-Stone & Central Highlands Rong-Roof Fusion Architecture"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_10_domaine_de_marie.glb",
-      "sha256": "15114801cb756af3b369a7e1a6bf004d37309a9085633b21f241a3d9b334e384",
+      "sha256": "fa2c117a9a7ed1f5d56433f4c96e73577ed285e2a374f4114cc33509341d762d",
       "qa": {
         "file_name": "ultra_lm_10_domaine_de_marie.glb",
-        "size_bytes": 1398056,
-        "triangles": 18000,
-        "vertices": 24429,
+        "size_bytes": 2159044,
+        "triangles": 18272,
+        "vertices": 24659,
         "meshes_count": 11,
         "materials_count": 11,
         "embedded_jpeg_textures": 7,
@@ -1094,7 +1112,9 @@
           57.2,
           24.0,
           89.39
-        ]
+        ],
+        "embedded_textures": 16,
+        "sha256": "fa2c117a9a7ed1f5d56433f4c96e73577ed285e2a374f4114cc33509341d762d"
       },
       "plan_audit_fixed_by": "slot29"
     },
