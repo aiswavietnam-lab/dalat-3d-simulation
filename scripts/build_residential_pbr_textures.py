@@ -217,10 +217,11 @@ def paint_louvered_shutter(
 
 
 def build_facade_3x3(variant: str) -> None:
-    """Sinh mặt đứng 3 gian x 3 tầng (9.6m x 9.9m) cho 3 phong cách kiến trúc Đà Lạt."""
+    """Sinh mặt đứng 3 gian x 3 tầng (9.6m x 9.9m) cho 6 phong cách kiến trúc Đà Lạt."""
     sz = WORK_SZ
-    n_micro = make_tileable_noise((sz, sz), [(64, 0.55), (128, 0.32), (256, 0.18)], seed=101 if variant == "cream" else (202 if variant == "ochre" else 303))
-    n_macro = make_tileable_noise((sz, sz), [(6, 0.5), (12, 0.35), (24, 0.25)], seed=404 if variant == "cream" else (505 if variant == "ochre" else 606))
+    seed_map = {"cream": 101, "ochre": 202, "modern": 303, "brick": 407, "rose": 509, "chalet": 613}
+    n_micro = make_tileable_noise((sz, sz), [(64, 0.55), (128, 0.32), (256, 0.18)], seed=seed_map.get(variant, 101))
+    n_macro = make_tileable_noise((sz, sz), [(6, 0.5), (12, 0.35), (24, 0.25)], seed=seed_map.get(variant, 101) + 300)
 
     if variant == "cream":
         base_wall = np.array([234.0, 224.0, 200.0], dtype=np.float32)  # #EAE0C8
@@ -248,6 +249,45 @@ def build_facade_3x3(variant: str) -> None:
             [0.95, 0.45, 0.84],
             [0.64, 0.92, 0.04],
         ]
+    elif variant == "brick":
+        base_wall = np.array([174.0, 96.0, 72.0], dtype=np.float32)  # Gạch trần đất nung Đà Lạt ấm
+        cornice_col = np.array([236.0, 226.0, 208.0], dtype=np.float32)
+        sill_col = np.array([218.0, 208.0, 192.0], dtype=np.float32)
+        frame_col = (238, 230, 214)
+        shutter_col = (68, 46, 34)  # Gỗ sẫm nổi trên nền gạch
+        out_prefix = "dalat_facade_terracotta_brick"
+        wall_rough = 226.0
+        night_grid = [
+            [0.84, 0.38, 0.03],
+            [0.03, 0.92, 0.68],
+            [0.90, 0.72, 0.04],
+        ]
+    elif variant == "rose":
+        base_wall = np.array([228.0, 194.0, 186.0], dtype=np.float32)  # Hồng phấn cổ điển Domaine
+        cornice_col = np.array([248.0, 242.0, 232.0], dtype=np.float32)
+        sill_col = np.array([238.0, 228.0, 218.0], dtype=np.float32)
+        frame_col = (248, 244, 236)
+        shutter_col = (54, 82, 74)  # Lá sách xanh rêu dịu
+        out_prefix = "dalat_facade_pastel_rose"
+        wall_rough = 212.0
+        night_grid = [
+            [0.65, 0.94, 0.04],
+            [0.88, 0.03, 0.82],
+            [0.04, 0.78, 0.92],
+        ]
+    elif variant == "chalet":
+        base_wall = np.array([154.0, 108.0, 72.0], dtype=np.float32)  # Ván gỗ thông cao nguyên ấm
+        cornice_col = np.array([112.0, 74.0, 44.0], dtype=np.float32)
+        sill_col = np.array([124.0, 86.0, 54.0], dtype=np.float32)
+        frame_col = (234, 224, 206)
+        shutter_col = (72, 48, 30)
+        out_prefix = "dalat_facade_pine_chalet"
+        wall_rough = 176.0
+        night_grid = [
+            [0.94, 0.62, 0.88],
+            [0.04, 0.92, 0.54],
+            [0.82, 0.95, 0.03],
+        ]
     else:  # modern shophouse
         base_wall = np.array([240.0, 236.0, 228.0], dtype=np.float32)  # #F0ECE4 trắng ấm hiện đại
         cornice_col = np.array([212.0, 208.0, 200.0], dtype=np.float32)
@@ -270,6 +310,35 @@ def build_facade_3x3(variant: str) -> None:
     height = (0.04 * n_micro + 0.02 * n_macro).astype(np.float32)
     rough = np.full((sz, sz), wall_rough, dtype=np.float32) + n_micro * 16.0
     emissive = np.zeros((sz, sz, 3), dtype=np.float32)
+
+    # Thêm vân gạch nung hoặc ván gỗ ngang tự nhiên cho brick / chalet (tuần hoàn 100%)
+    if variant == "brick":
+        # Gạch chạy hàng ngang đều với mạch vữa sáng nhẹ
+        brick_h = 32
+        row_idx = np.arange(sz) // brick_h
+        is_mortar_h = (np.arange(sz) % brick_h) < 4
+        # Mạch dọc so le theo từng hàng gạch
+        col_arr = np.arange(sz)[None, :]
+        offset_arr = ((row_idx % 2) * 48)[:, None]
+        is_mortar_v = ((col_arr + offset_arr) % 96) < 4
+        mortar = is_mortar_h[:, None] | is_mortar_v
+        cell_hash = (((row_idx[:, None] * 131 + ((col_arr + offset_arr) // 96) * 197) % 17) - 8) * 2.2
+        albedo[..., 0] = np.where(mortar, 212.0, np.clip(albedo[..., 0] + cell_hash, 90, 235))
+        albedo[..., 1] = np.where(mortar, 204.0, np.clip(albedo[..., 1] + cell_hash * 0.65, 50, 180))
+        albedo[..., 2] = np.where(mortar, 192.0, np.clip(albedo[..., 2] + cell_hash * 0.45, 40, 150))
+        height = np.where(mortar, -0.06, height + 0.08)
+    elif variant == "chalet":
+        # Ván gỗ thông nằm ngang cao nguyên (mỗi tấm ván ~18cm -> ~37 px ở 2K)
+        plank_h = 36
+        py_mod = np.arange(sz) % plank_h
+        plank_idx = np.arange(sz) // plank_h
+        groove = py_mod < 4
+        plank_tone = (((plank_idx * 47) % 9) - 4) * 3.5
+        plank_grad = (1.05 - (py_mod / float(plank_h)) * 0.14)[:, None, None]
+        albedo = albedo * plank_grad + plank_tone[:, None, None]
+        albedo[groove] *= 0.66
+        height[groove, :] = -0.09
+        height[~groove, :] += (0.06 * (1.0 - py_mod[~groove] / float(plank_h)))[:, None]
 
     # Tạo độ chuyển sáng nhẹ theo tầng + gờ chỉ chân tầng lặp tuần hoàn mượt
     for fi in range(3):
@@ -336,7 +405,7 @@ def build_facade_3x3(variant: str) -> None:
                 height[gy1 : gy1 + 24, gx0 - 22 : gx1 + 22] = 0.30
                 rough[gy1 : gy1 + 24, gx0 - 22 : gx1 + 22] = 165.0
 
-            elif variant == "cream":
+            elif variant in ("cream", "brick", "rose", "chalet"):
                 ww, wh = 250, 316
                 gx0, gx1 = xc - ww // 2, xc + ww // 2
                 gy1 = y_bot - 196
@@ -350,11 +419,11 @@ def build_facade_3x3(variant: str) -> None:
                 paint_window_glass_and_night(
                     albedo, rough, height, emissive,
                     gx0, gy0, gx1, gy1, frame_col, night_lvl, seed_win,
-                    arched=False, n_cols=2, n_rows=3, frame_w=13, mullion_w=7,
+                    arched=(variant == "rose"), n_cols=2, n_rows=3, frame_w=13, mullion_w=7,
                 )
                 sh_w = 106
-                paint_louvered_shutter(albedo, rough, height, gx0 - sh_w - 4, gy0, gx0 - 4, gy1, shutter_col)
-                paint_louvered_shutter(albedo, rough, height, gx1 + 4, gy0, gx1 + 4 + sh_w, gy1, shutter_col)
+                paint_louvered_shutter(albedo, rough, height, gx0 - sh_w - 4, gy0 + (28 if variant == "rose" else 0), gx0 - 4, gy1, shutter_col)
+                paint_louvered_shutter(albedo, rough, height, gx1 + 4, gy0 + (28 if variant == "rose" else 0), gx1 + 4 + sh_w, gy1, shutter_col)
                 albedo[gy1 : gy1 + 22, gx0 - 20 : gx1 + 20] = sill_col
                 albedo[gy1 + 14 : gy1 + 22, gx0 - 20 : gx1 + 20] *= 0.84
                 height[gy1 : gy1 + 22, gx0 - 20 : gx1 + 20] = 0.30
@@ -540,7 +609,7 @@ def build_balcony_railing() -> None:
 
 def main() -> int:
     PBR_DIR.mkdir(parents=True, exist_ok=True)
-    for var in ("cream", "ochre", "modern"):
+    for var in ("cream", "ochre", "modern", "brick", "rose", "chalet"):
         build_facade_3x3(var)
         print(f"[PBR] Sinh xong mặt đứng {var}", flush=True)
     build_shopfront_ground()

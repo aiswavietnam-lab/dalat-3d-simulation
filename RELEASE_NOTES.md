@@ -1,3 +1,15 @@
+# DALAT 3D SIMULATION v2.3 — Ghi Chú Phát Hành Chính Thức (Phủ Kín 190 Ô Nhà Dân 6 Phong Cách PBR Toàn Đà Lạt)
+
+- **Ngày đóng gói**: 04/12/2026
+- **Quy mô xử lý song song**: Điều phối **20 nhóm tác vụ song song** (Shards 01–19 dựng hình, Shard 20 kiểm định thị giác) nâng cấp toàn diện **190/190 ô nhà dân** toàn thành phố Đà Lạt và vùng phụ cận (`57` ô lõi đô thị `osm_true_buildings` + `133` ô vùng ven `building_tiles`).
+- **Hạng mục nâng cấp chính**:
+  - **6 phong cách mặt đứng PBR 3×3 (`1024×1024`)**: Bổ sung 3 bộ vật liệu mới (`facade_terracotta_brick`, `facade_pastel_rose`, `facade_pine_chalet`) cùng bộ kênh Albedo/Normal/Roughness/Emissive mới, đăng ký đầy đủ vào `js/pbr_material_library.js` giữ nguyên màu sắc thật (`preserveAlbedoColor: true`) và bảo toàn tọa độ UV kiến trúc (`^Dalat_Arch_`).
+  - **Nâng cấp chi tiết 57 ô lõi (`70.552` căn nhà, `5.065.705` tam giác)**: Phân tách 228 mảnh GLB (`_Q1..Q4`), tăng mật độ lấp đầy nhà phố bám đường ở vùng lõi (`+8.745` căn mới, gồm `+850` căn tại `T_E00_N00`), bổ sung bồn hoa cây xanh ban công, cột gỗ đỡ mái hiên trệt, tường rào đá thấp trước sân biệt thự và dọn tự động `2.614` cây xanh xuyên mái.
+  - **Nâng cấp triệt để 133 ô vùng ven `building_tiles` (`68.471` căn nhà, `3.580.754` tam giác)**: Thay thế toàn bộ hộp màu trơn cũ tại Lạc Dương, Tà Nung, Nam Ban, Cầu Đất, Xuân Trường, Đức Trọng, Đơn Dương bằng kiến trúc Đà Lạt 6 phong cách chuẩn mét thực (UV khớp từng tầng/gian, đầu hồi đặc không cắt cửa sổ, mái dốc có diềm & bề dày thật, móng đá chẻ bám Copernicus GLO-30 DEM, ban công tầng 2 và bảo toàn nguyên vẹn `133` cụm nhà kính).
+  - **Ngân sách & Hiệu năng WebGL**: Tổng `139.023` căn nhà chi tiết trên toàn bộ `190` ô, không có tệp GLB đơn lẻ vượt `25 MB` (lớn nhất `9.473 MB`), tổng dung lượng `assets/` gọn ở mức `1.3365 GB`. Kiểm định Playwright 12 góc nhà dân (8 trung tâm + 4 vùng ven `53–60 FPS`) và 16 góc chuẩn vàng + UI Atlas (`55–60 FPS`) đều đạt **0 lỗi**.
+
+---
+
 # DALAT 3D SIMULATION v2.2 — Ghi Chú Phát Hành Chính Thức (Kiến Trúc Nhà Dân Chi Tiết & Đô Thị Phố Dốc)
 
 - **Ngày đóng gói**: 04/12/2026

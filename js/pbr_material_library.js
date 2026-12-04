@@ -328,6 +328,54 @@
       alphaTest: 0.45,
       doubleSide: true,
     },
+    facade_terracotta_brick: {
+      albedo: 'dalat_facade_terracotta_brick_albedo.jpg',
+      normal: 'dalat_facade_terracotta_brick_normal.jpg',
+      rough: 'dalat_facade_terracotta_brick_rough.jpg',
+      emissive: 'dalat_facade_terracotta_brick_emissive.jpg',
+      emissiveHex: '#FFB454',
+      emissiveIntensity: 0.95,
+      tileScaleM: 9.9,
+      roughness: 0.88,
+      metalness: 0.03,
+      normalScale: 0.98,
+      envIntensity: 0.78,
+      minLum: 0.08,
+      colorBoost: 1.02,
+      preserveAlbedoColor: true,
+    },
+    facade_pastel_rose: {
+      albedo: 'dalat_facade_pastel_rose_albedo.jpg',
+      normal: 'dalat_facade_pastel_rose_normal.jpg',
+      rough: 'dalat_facade_pastel_rose_rough.jpg',
+      emissive: 'dalat_facade_pastel_rose_emissive.jpg',
+      emissiveHex: '#FFB454',
+      emissiveIntensity: 0.95,
+      tileScaleM: 9.9,
+      roughness: 0.84,
+      metalness: 0.04,
+      normalScale: 0.92,
+      envIntensity: 0.84,
+      minLum: 0.08,
+      colorBoost: 1.02,
+      preserveAlbedoColor: true,
+    },
+    facade_pine_chalet: {
+      albedo: 'dalat_facade_pine_chalet_albedo.jpg',
+      normal: 'dalat_facade_pine_chalet_normal.jpg',
+      rough: 'dalat_facade_pine_chalet_rough.jpg',
+      emissive: 'dalat_facade_pine_chalet_emissive.jpg',
+      emissiveHex: '#FFB454',
+      emissiveIntensity: 0.95,
+      tileScaleM: 9.9,
+      roughness: 0.72,
+      metalness: 0.05,
+      normalScale: 0.96,
+      envIntensity: 0.82,
+      minLum: 0.08,
+      colorBoost: 1.02,
+      preserveAlbedoColor: true,
+    },
   };
 
   class DalatPbrMaterialLibrary {
@@ -570,6 +618,21 @@
       }
       if (/water|ho_xuan_huong|settlingbasin|retention_water/.test(n)) {
         return 'water_ripple';
+      }
+      if (/dalat_arch_facade_brick/.test(n)) {
+        return 'facade_terracotta_brick';
+      }
+      if (/dalat_arch_facade_rose/.test(n)) {
+        return 'facade_pastel_rose';
+      }
+      if (/dalat_arch_facade_chalet/.test(n)) {
+        return 'facade_pine_chalet';
+      }
+      if (/dalat_arch_planter_foliage/.test(n)) {
+        return 'foliage_canopy';
+      }
+      if (/dalat_arch_timber_post/.test(n)) {
+        return 'fine_wood';
       }
       if (/dalat_arch_facade_cream|dalat_wall_wall_dalat_cream_stucco/.test(n)) {
         return 'facade_cream_shutters';
