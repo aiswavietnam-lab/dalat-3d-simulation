@@ -293,13 +293,13 @@ def run_visual_qa(
                     )
                     core_ready_ms = round((time.time() - t_nav) * 1000.0, 1)
 
-                    # Chờ stream queue của RING_0 ổn định tối đa 18s
+                    # Chờ stream queue của RING_0 ổn định tối đa 25s
                     page.wait_for_function(
                         """() => {
                             const s = window.dalatEngine && window.dalatEngine.streamer;
                             if (!s) return false;
-                            const active = s.activeStreams || 0;
-                            const q = (s.streamQueue && s.streamQueue.length) || 0;
+                            const active = s._activeStreams || 0;
+                            const q = (s._streamQueue && s._streamQueue.length) || 0;
                             return active === 0 && q === 0;
                         }""",
                         timeout=25000,
@@ -374,9 +374,9 @@ def run_visual_qa(
                                 """() => {
                                     const s = window.dalatEngine && window.dalatEngine.streamer;
                                     if (!s) return true;
-                                    return (s.activeStreams || 0) === 0 && ((s.streamQueue && s.streamQueue.length) || 0) === 0;
+                                    return (s._activeStreams || 0) === 0 && ((s._streamQueue && s._streamQueue.length) || 0) === 0;
                                 }""",
-                                timeout=12000,
+                                timeout=22000,
                             )
                         except Exception:
                             pass

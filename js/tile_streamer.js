@@ -384,6 +384,7 @@
       this._completedStreamCount = 0;
       this._lastRebuildCount = 0;
       this.emissiveMaterials = [];
+      this._currentEmissiveScale = 0.25;
       this.terrainMaterials = [];
       this.waterMaterials = [];
       this.waterMeshes = [];
@@ -575,7 +576,12 @@
             }
           }
           if (mat.emissive && (mat.emissive.r > 0 || mat.emissive.g > 0 || mat.emissive.b > 0)) {
-            this.registerEmissiveMaterial(mat, mat.emissiveIntensity || 1.0);
+            let baseEi = mat.emissiveIntensity || 1.0;
+            if (/growlight|night_growlight/i.test(mName)) {
+              mat.emissive.set('#FF5500');
+              baseEi = 1.25;
+            }
+            this.registerEmissiveMaterial(mat, baseEi);
           }
           mat.needsUpdate = true;
         });
@@ -592,14 +598,32 @@
       mat.userData = mat.userData || {};
       if (mat.userData.baseEmissiveIntensity == null) {
         mat.userData.baseEmissiveIntensity = baseIntensity;
+        if (mat.color && !mat.userData.dayColorHex) {
+          mat.userData.dayColorHex = mat.color.getHex();
+        }
         this.emissiveMaterials.push(mat);
+      }
+      const sc = this._currentEmissiveScale != null ? this._currentEmissiveScale : 1.0;
+      mat.emissiveIntensity = mat.userData.baseEmissiveIntensity * sc;
+      if (mat.userData.isGreenhousePoly && mat.color) {
+        const nightBlend = Math.min(1.0, Math.max(0.0, (sc - 0.15) / 0.85));
+        const dayCol = new THREE.Color(mat.userData.dayColorHex || 0xdce6ee);
+        const nightCol = new THREE.Color(0x522a08);
+        mat.color.copy(dayCol).lerp(nightCol, nightBlend);
       }
     }
 
     applyEmissiveScale(scale) {
+      this._currentEmissiveScale = scale;
       for (const mat of this.emissiveMaterials) {
         const base = (mat.userData && mat.userData.baseEmissiveIntensity) || 1.0;
         mat.emissiveIntensity = base * scale;
+        if (mat.userData && mat.userData.isGreenhousePoly && mat.color) {
+          const nightBlend = Math.min(1.0, Math.max(0.0, (scale - 0.15) / 0.85));
+          const dayCol = new THREE.Color(mat.userData.dayColorHex || 0xdce6ee);
+          const nightCol = new THREE.Color(0x522a08);
+          mat.color.copy(dayCol).lerp(nightCol, nightBlend);
+        }
       }
     }
 

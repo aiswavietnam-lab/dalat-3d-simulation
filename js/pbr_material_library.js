@@ -710,14 +710,30 @@
         } else {
           mat.envMapIntensity = mat.envMapIntensity != null ? mat.envMapIntensity : 0.75;
         }
+        const matName = String(mat.name || '');
+        if (/foliage|canopy|pine|blossom|flower|petal|hydrangea|fern|willow|cypress|jacaranda|da_quy|tea_bush|leaf|leaves/i.test(matName)) {
+          this.applyFoliageWindShader(mat, null);
+        }
         return { material: mat, tileScaleM: null };
       }
 
-      // Kính màu (Hoa Dã Quỳ, Nụ Atiso), cửa sổ biệt thự, màng nhà kính -> tăng phản xạ bầu trời
+      // Kính màu (Hoa Dã Quỳ, Nụ Atiso), cửa sổ biệt thự, màng nhà kính -> tăng phản xạ bầu trời & phát sáng đêm nhà kính
       if (!isWaterLayer && (mat.transparent || (typeof mat.opacity === 'number' && mat.opacity < 0.96))) {
-        mat.roughness = Math.min(mat.roughness != null ? mat.roughness : 0.22, 0.26);
-        mat.metalness = Math.max(mat.metalness != null ? mat.metalness : 0.12, 0.12);
-        mat.envMapIntensity = 1.35;
+        const mn = String(mat.name || '');
+        if (/greenhouse|nha_kinh|poly_film|glasshouse/i.test(mn)) {
+          mat.roughness = 0.36;
+          mat.metalness = 0.04;
+          mat.envMapIntensity = 0.35;
+          mat.opacity = 0.72;
+          mat.depthWrite = false;
+          mat.emissive = new THREE.Color('#FF6E08');
+          mat.emissiveIntensity = 1.25;
+          mat.userData = Object.assign(mat.userData || {}, { isGreenhousePoly: true });
+        } else {
+          mat.roughness = Math.min(mat.roughness != null ? mat.roughness : 0.22, 0.26);
+          mat.metalness = Math.max(mat.metalness != null ? mat.metalness : 0.12, 0.12);
+          mat.envMapIntensity = 1.35;
+        }
         mat.needsUpdate = true;
         return { material: mat, tileScaleM: null };
       }

@@ -4,7 +4,7 @@
   "dem_source": "ESA Copernicus GLO-30 DEM + Official OSM API v0.6 + Esri World Imagery",
   "static_build": true,
   "has_real_assets": true,
-  "total_glb_count": 791,
+  "total_glb_count": 796,
   "discovered_tile_ids": [
     "T_E00_N00",
     "T_E00_N01",
@@ -324,7 +324,7 @@
     "water_bodies": 54,
     "vegetation_models": 18,
     "vegetation_instances": 220,
-    "landmarks": 185,
+    "landmarks": 190,
     "lakeside_props": 6,
     "urban_props": 30,
     "roads_infrastructure": 25,
@@ -6508,12 +6508,52 @@
         "description_vi": "Tổ hợp quần thể tâm linh kiến trúc Hoa Nghiêm Tông và làng hoa du lịch sinh thái nhà kính cấp LOD0: (1) Quần thể Chùa Thiên Vương Cổ Sát (Chùa Tàu / Chùa Phật Trầm, số 385 Khe Sanh, Đồi Rồng — ô T_E01_S01) khởi dựng năm 1958 bởi Hòa thượng Thọ Dã với Cổng Tam Quan ngói lưu ly vàng, Từ Bi Bảo Điện thờ Phật Di Lặc cao 3m, Tứ Đại Thiên Vương và Chiếc Bàn Xoay Kỳ Diệu bằng gỗ, Quang Minh Bảo Điện hình tứ giác 12x12m cao 2 tầng (12m) tôn trí 3 pho tượng Tây Phương Tam Thánh bằng gỗ Trầm Hương cao 4m nặng 1.500kg mỗi pho thỉnh từ Hồng Kông năm 1958, cùng Đại tượng Phật Thích Ca lộ thiên cao trên 10m ngự đài sen trước bức phù điêu Cửu Long (9 rồng); (2) Quần thể Làng Hoa Truyền Thống Vạn Thành (200ha, 300 hộ trồng hoa) & KDL Fresh Garden Đà Lạt (40 - 90B Vạn Thành — ô T_W02_N00) với hệ thống nhà lồng kính vòm thép trồng hoa hồng/đồng tiền phát sáng 2700K ban đêm (alphaMode BLEND), Cối Xay Gió Hà Lan khổng lồ kết hoa Ngọc Thảo, Ngôi Nhà Hoa, Cổng Trời Âu, Hồ Nước Xanh và Động Băng Thiên Thần."
       },
       {
+        "id": "agri_greenhouses_east_T_E02_N00",
+        "filename": "agri_greenhouses_east_T_E02_N00.glb",
+        "ext": ".glb",
+        "tile_id": "T_E02_N00",
+        "url": "./assets/agri_landscapes/agri_greenhouses_east_T_E02_N00.glb",
+        "size_bytes": 305716
+      },
+      {
+        "id": "agri_greenhouses_east_T_E02_N01",
+        "filename": "agri_greenhouses_east_T_E02_N01.glb",
+        "ext": ".glb",
+        "tile_id": "T_E02_N01",
+        "url": "./assets/agri_landscapes/agri_greenhouses_east_T_E02_N01.glb",
+        "size_bytes": 754648
+      },
+      {
+        "id": "agri_greenhouses_east_T_E03_N00",
+        "filename": "agri_greenhouses_east_T_E03_N00.glb",
+        "ext": ".glb",
+        "tile_id": "T_E03_N00",
+        "url": "./assets/agri_landscapes/agri_greenhouses_east_T_E03_N00.glb",
+        "size_bytes": 754644
+      },
+      {
+        "id": "agri_greenhouses_east_T_E03_N01",
+        "filename": "agri_greenhouses_east_T_E03_N01.glb",
+        "ext": ".glb",
+        "tile_id": "T_E03_N01",
+        "url": "./assets/agri_landscapes/agri_greenhouses_east_T_E03_N01.glb",
+        "size_bytes": 754656
+      },
+      {
+        "id": "agri_greenhouses_east_T_E04_N00",
+        "filename": "agri_greenhouses_east_T_E04_N00.glb",
+        "ext": ".glb",
+        "tile_id": "T_E04_N00",
+        "url": "./assets/agri_landscapes/agri_greenhouses_east_T_E04_N00.glb",
+        "size_bytes": 754648
+      },
+      {
         "id": "agri_w1_da_thien_valley_T_E01_N02",
         "filename": "agri_w1_da_thien_valley_T_E01_N02.glb",
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/agri_landscapes/agri_w1_da_thien_valley_T_E01_N02.glb",
-        "size_bytes": 7465076
+        "size_bytes": 7465524
       },
       {
         "id": "agri_w1_thai_phien_central_T_E02_N01",
@@ -6521,7 +6561,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/agri_landscapes/agri_w1_thai_phien_central_T_E02_N01.glb",
-        "size_bytes": 3427432
+        "size_bytes": 3427848
       },
       {
         "id": "agri_w1_thai_phien_north_T_E02_N01",
@@ -6529,7 +6569,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/agri_landscapes/agri_w1_thai_phien_north_T_E02_N01.glb",
-        "size_bytes": 5139684
+        "size_bytes": 5140104
       },
       {
         "id": "agri_w1_thai_phien_south_view_T_E02_N00",
@@ -6537,7 +6577,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/agri_landscapes/agri_w1_thai_phien_south_view_T_E02_N00.glb",
-        "size_bytes": 4230264
+        "size_bytes": 4230788
       },
       {
         "id": "ring3_auto_b01_don_duong_thanh_my_town_and_tu_tra_dairy_plateau",
