@@ -82,7 +82,9 @@
         '    float mistLayer = smoothstep(48.0, -4.0, vDalatFogWorldPos.y);',
         '    float distRamp = smoothstep(140.0, 1450.0, fogDepth);',
         '    float valleyExtra = mistLayer * distRamp * uDalatMistStrength * min(1.0, fogDensity * 5200.0);',
-        '    float fogFactor = clamp(max(baseFog, baseFog + valleyExtra * (1.0 - baseFog)), 0.0, 0.985);',
+        '    float fogFactor = clamp(max(baseFog, baseFog + valleyExtra * (1.0 - baseFog)), 0.0, 1.0);',
+        '    float horizonFade = smoothstep(9500.0, 26000.0, fogDepth) * step(0.00001, fogDensity);',
+        '    fogFactor = mix(fogFactor, 1.0, horizonFade);',
         '  #else',
         '    float fogFactor = smoothstep( fogNear, fogFar, fogDepth );',
         '  #endif',
@@ -486,8 +488,11 @@
   const COMPOSITE_FRAGMENT = [
     'uniform sampler2D tScene;',
     'uniform sampler2D tBloom;',
+    'uniform sampler2D tDepth;',
     'uniform vec2 uInvScreenSize;',
+    'uniform vec2 uCamNearFar;',
     'uniform float uFxaaEnabled;',
+    'uniform float uSsaoStrength;',
     'uniform float uBloomStrength;',
     'uniform vec2 uSunScreenPos;',
     'uniform float uSunVisible;',
@@ -497,6 +502,40 @@
     'uniform float uGradeContrast;',
     'uniform float uGradeSaturation;',
     'varying vec2 vUv;',
+    '',
+    'float dlLinearDepth(vec2 uv) {',
+    '  float z = texture2D(tDepth, uv).r * 2.0 - 1.0;',
+    '  float n = uCamNearFar.x;',
+    '  float f = uCamNearFar.y;',
+    '  return (2.0 * n * f) / max(0.001, f + n - z * (f - n));',
+    '}',
+    '',
+    'float dlSampleSsao(vec2 uv, vec2 rcp) {',
+    '  float rawZ = texture2D(tDepth, uv).r;',
+    '  if (rawZ >= 0.9999) return 1.0;',
+    '  float cDepth = dlLinearDepth(uv);',
+    '  if (cDepth > 1800.0) return 1.0;',
+    '  float distFade = 1.0 - smoothstep(420.0, 1750.0, cDepth);',
+    '  if (distFade <= 0.01) return 1.0;',
+    '  float ign = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(0.06711056, 0.00583715))));',
+    '  float ang0 = ign * 6.2831853;',
+    '  float radPx = clamp(42.0 / max(cDepth, 6.0), 1.8, 11.5);',
+    '  float bias = clamp(cDepth * 0.0035, 0.08, 1.4);',
+    '  float maxRange = clamp(cDepth * 0.075, 2.2, 16.0);',
+    '  float occ = 0.0;',
+    '  for (int i = 0; i < 8; i++) {',
+    '    float fi = float(i);',
+    '    float r = sqrt((fi + 0.5) / 8.0) * radPx;',
+    '    float a = ang0 + fi * 2.3999632;',
+    '    vec2 suv = clamp(uv + vec2(cos(a), sin(a)) * r * rcp, vec2(0.002), vec2(0.998));',
+    '    float sDepth = dlLinearDepth(suv);',
+    '    float diff = cDepth - sDepth;',
+    '    float rangeCheck = smoothstep(0.0, 1.0, maxRange / max(abs(diff), 0.001));',
+    '    occ += step(bias, diff) * rangeCheck;',
+    '  }',
+    '  occ = clamp(occ * 0.125, 0.0, 0.85);',
+    '  return 1.0 - occ * uSsaoStrength * distFade;',
+    '}',
     '',
     'float fxaaLuma(vec3 rgb) {',
     '  return dot(rgb, vec3(0.299, 0.587, 0.114));',
@@ -533,6 +572,9 @@
     '',
     'void main() {',
     '  vec3 col = sampleFxaa(tScene, vUv, uInvScreenSize);',
+    '  if (uSsaoStrength > 0.005) {',
+    '    col *= dlSampleSsao(vUv, uInvScreenSize);',
+    '  }',
     '  if (uBloomStrength > 0.001) {',
     '    vec3 bloom = texture2D(tBloom, vUv).rgb;',
     '    col += bloom * (uBloomStrength * 0.55) * (vec3(1.0) - clamp(col, 0.0, 1.0) * 0.35);',
@@ -584,6 +626,14 @@
       this._highFpsStreakSec = 0;
       this._lowFpsCooldownSec = 0;
 
+      const waterNrmTex =
+        (engine.pbrLibrary && engine.pbrLibrary.waterNormalMap) ||
+        (() => {
+          const dt = new THREE.DataTexture(new Uint8Array([128, 128, 255, 255]), 1, 1, THREE.RGBAFormat);
+          dt.needsUpdate = true;
+          return dt;
+        })();
+
       // Shared uniforms cho toàn bộ mặt nước GLB & Fallback (cập nhật 1 lần/frame trên GPU)
       this.waterSharedUniforms = {
         uWaterTime: { value: 0.0 },
@@ -593,6 +643,7 @@
         uWaterQuality: { value: 1.0 },
         uWaterNightGlow: { value: 0.08 },
         uWaterReflectColor: { value: new THREE.Color(0xffc266) },
+        uWaterNormalMap: { value: waterNrmTex },
       };
 
       this._lastShadowFocus = new THREE.Vector3(999999, 999999, 999999);
@@ -639,6 +690,12 @@
           (glCtx.getExtension('EXT_color_buffer_half_float') ||
             glCtx.getExtension('EXT_color_buffer_float'))
       );
+      this._useDepthTexture = Boolean(
+        this._isWebGL2 && typeof THREE.DepthTexture === 'function'
+      );
+      this._depthProbeDone = false;
+      this._fallbackDepthTex = new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1, THREE.RGBAFormat);
+      this._fallbackDepthTex.needsUpdate = true;
       this._postCamera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
       this._postQuadGeo = new THREE.PlaneGeometry(2, 2);
       this._sunProjVec = new THREE.Vector3();
@@ -839,8 +896,11 @@
         uniforms: {
           tScene: { value: null },
           tBloom: { value: null },
+          tDepth: { value: this._fallbackDepthTex },
           uInvScreenSize: { value: new THREE.Vector2(1 / 1440, 1 / 900) },
+          uCamNearFar: { value: new THREE.Vector2(1.0, 45000.0) },
           uFxaaEnabled: { value: 1.0 },
+          uSsaoStrength: { value: 0.28 },
           uBloomStrength: { value: 0.28 },
           uSunScreenPos: { value: new THREE.Vector2(0.5, 0.5) },
           uSunVisible: { value: 0.0 },
@@ -881,6 +941,13 @@
         depthBuffer: true,
         stencilBuffer: false,
       };
+      if (this._useDepthTexture) {
+        const dt = new THREE.DepthTexture(w, h, THREE.UnsignedIntType);
+        dt.format = THREE.DepthFormat;
+        dt.minFilter = THREE.NearestFilter;
+        dt.magFilter = THREE.NearestFilter;
+        sceneParams.depthTexture = dt;
+      }
 
       const canMsaa =
         this._isWebGL2 && typeof THREE.WebGLMultisampleRenderTarget === 'function';
@@ -931,7 +998,7 @@
 
       const shared = this.waterSharedUniforms;
       mat.customProgramCacheKey = function () {
-        return 'dalat_realtime_water_v4';
+        return 'dalat_realtime_water_v5';
       };
 
       mat.onBeforeCompile = function (shader) {
@@ -948,6 +1015,7 @@
         shader.uniforms.uWaterQuality = shared.uWaterQuality;
         shader.uniforms.uWaterNightGlow = shared.uWaterNightGlow;
         shader.uniforms.uWaterReflectColor = shared.uWaterReflectColor;
+        shader.uniforms.uWaterNormalMap = shared.uWaterNormalMap;
 
         shader.vertexShader =
           [
@@ -960,7 +1028,7 @@
             '#include <project_vertex>',
             [
               'vec4 dalatWp0 = modelMatrix * vec4(transformed, 1.0);',
-              'float dalatWave = sin(dalatWp0.x * 0.035 + uWaterTime * 1.35) * 0.06 + cos(dalatWp0.z * 0.042 - uWaterTime * 1.05) * 0.05;',
+              'float dalatWave = sin(dalatWp0.x * 0.035 + uWaterTime * 1.35) * 0.045 + cos(dalatWp0.z * 0.042 - uWaterTime * 1.05) * 0.04;',
               'transformed.y += dalatWave * step(0.5, uWaterQuality);',
               '#include <project_vertex>',
               'vDalatWaterWorldPos = (modelMatrix * vec4(transformed, 1.0)).xyz;',
@@ -976,31 +1044,43 @@
             'uniform float uWaterQuality;',
             'uniform float uWaterNightGlow;',
             'uniform vec3 uWaterReflectColor;',
+            'uniform sampler2D uWaterNormalMap;',
             'varying vec3 vDalatWaterWorldPos;',
           ].join('\n') +
           '\n' +
           shader.fragmentShader.replace(
             '#include <tonemapping_fragment>',
             [
-              'vec3 wViewDir = normalize(cameraPosition - vDalatWaterWorldPos);',
+              'vec3 wToCam = cameraPosition - vDalatWaterWorldPos;',
+              'float wCamDist = length(wToCam);',
+              'vec3 wViewDir = wToCam / max(wCamDist, 0.001);',
               'vec2 wCoord = vDalatWaterWorldPos.xz;',
-              'float w1 = sin(wCoord.x * 0.19 + wCoord.y * 0.11 + uWaterTime * 1.85);',
-              'float w2 = cos(wCoord.x * 0.13 - wCoord.y * 0.23 - uWaterTime * 1.45);',
-              'float w3 = sin((wCoord.x - wCoord.y) * 0.41 + uWaterTime * 2.55) * clamp(uWaterQuality - 0.3, 0.0, 1.0);',
-              'vec3 wNormal = normalize(vec3((w1 + w3 * 0.55) * 0.055, 1.0, (w2 - w3 * 0.55) * 0.055));',
+              'float distAtten = smoothstep(140.0, 1450.0, wCamDist);',
+              'vec2 uvA = wCoord * 0.022 + vec2(uWaterTime * 0.014, uWaterTime * 0.009);',
+              'vec3 nmA = texture2D(uWaterNormalMap, uvA).xyz * 2.0 - 1.0;',
+              'vec2 rotCoord = vec2(wCoord.x * 0.78 - wCoord.y * 0.62, wCoord.x * 0.62 + wCoord.y * 0.78);',
+              'vec2 uvB = rotCoord * 0.057 + nmA.xy * 0.14 - vec2(uWaterTime * 0.011, uWaterTime * 0.017);',
+              'vec3 nmB = texture2D(uWaterNormalMap, uvB).xyz * 2.0 - 1.0;',
+              'float ripAmp = mix(0.26, 0.055, distAtten) * clamp(uWaterQuality, 0.45, 1.35);',
+              'vec3 wNormal = normalize(vec3((nmA.x + nmB.x * 0.65) * ripAmp, 1.0, (nmA.y + nmB.y * 0.65) * ripAmp));',
               'float fresnelBase = clamp(1.0 - max(dot(wNormal, wViewDir), 0.0), 0.0001, 1.0);',
-              'float fresnel = 0.02 + 0.98 * pow(fresnelBase, 4.0);',
-              'vec3 deepWaterCol = mix(gl_FragColor.rgb * 0.72, vec3(0.032, 0.142, 0.172), 0.55);',
-              'gl_FragColor.rgb = mix(deepWaterCol, uWaterSkyColor * 0.92, clamp(0.16 + fresnel * 0.70, 0.0, 0.76));',
+              'float fresnel = 0.02 + 0.98 * pow(fresnelBase, 4.2);',
+              'vec3 shallowCol = mix(gl_FragColor.rgb * 0.72, vec3(0.058, 0.215, 0.242), 0.52);',
+              'vec3 deepCol = vec3(0.022, 0.105, 0.138);',
+              'vec3 bodyWaterCol = mix(deepCol, shallowCol, clamp(max(dot(wNormal, wViewDir), 0.0), 0.0, 1.0));',
+              'gl_FragColor.rgb = mix(bodyWaterCol, uWaterSkyColor * 0.92, clamp(0.14 + fresnel * 0.74, 0.0, 0.78));',
               'vec3 halfVec = normalize(normalize(uWaterSunDir) + wViewDir);',
               'float specDot = max(dot(wNormal, halfVec), 0.0001);',
-              'float specGlint = pow(specDot, 128.0) * 1.45 * clamp(uWaterQuality, 0.4, 1.35);',
+              'float specPow = mix(175.0, 32.0, distAtten);',
+              'float specAmp = mix(1.45, 0.42, distAtten);',
+              'float specGlint = pow(specDot, specPow) * specAmp * clamp(uWaterQuality, 0.4, 1.35);',
               'gl_FragColor.rgb += uWaterSunColor * specGlint;',
               'if (uWaterNightGlow > 0.01) {',
-              '  float shimmerBand = 0.5 + 0.5 * sin(wCoord.x * 0.068 + wCoord.y * 0.052 + w1 * 1.45);',
-              '  float shimmerRip = pow(max(0.0, 0.5 + 0.5 * cos(wCoord.x * 0.27 - wCoord.y * 0.34 - uWaterTime * 1.65)), 3.0);',
-              '  float nightMask = uWaterNightGlow * (0.35 + 0.65 * fresnelBase) * shimmerBand;',
-              '  gl_FragColor.rgb += uWaterReflectColor * (0.09 + 0.24 * shimmerRip) * nightMask;',
+              '  float orgSparkle = clamp((nmA.x * nmB.y + 0.35) * 1.4, 0.0, 1.0);',
+              '  float ripPath = pow(max(0.0, 0.5 + 0.5 * (nmA.y - nmB.x)), 2.2);',
+              '  float nightFade = (1.0 - smoothstep(450.0, 2600.0, wCamDist));',
+              '  float nightMask = uWaterNightGlow * (0.28 + 0.72 * fresnelBase) * nightFade;',
+              '  gl_FragColor.rgb += uWaterReflectColor * (0.045 + 0.19 * orgSparkle * ripPath) * nightMask;',
               '}',
               '#include <tonemapping_fragment>',
             ].join('\n')
@@ -1429,8 +1509,8 @@
       const cfg = QUALITY_PRESETS[this.qualityId] || QUALITY_PRESETS.balanced;
       const camPos = this.camera.position;
       const camDist = camPos.distanceTo(this.engine.target);
-      const minSpan = this.qualityId === 'fast' ? 520 : 240;
-      const halfSpan = THREE.MathUtils.clamp(camDist * 1.05, minSpan, 1750);
+      const minSpan = this.qualityId === 'fast' ? 520 : 85;
+      const halfSpan = THREE.MathUtils.clamp(camDist * 0.82, minSpan, 1650);
 
       if (!sun.target.parent) {
         this.scene.add(sun.target);
@@ -1590,11 +1670,31 @@
         facingSun > 0.15 ? Math.pow(facingSun, 2.2) * this._currentSunShaftStrength : 0.0;
       this._compositeMat.uniforms.uFxaaEnabled.value = this.qualityId === 'fast' ? 0.0 : 1.0;
 
-      // 4. Ghép ảnh cuối (FXAA 3.11 + Dual Kawase Bloom + Filmic Color Grading) ra màn hình
+      const hasDepth = Boolean(this._useDepthTexture && this._sceneRT && this._sceneRT.depthTexture);
+      const allowSsao = hasDepth && this.qualityId !== 'fast' && this.currentFps >= 40;
+      this._compositeMat.uniforms.tDepth.value = hasDepth ? this._sceneRT.depthTexture : this._fallbackDepthTex;
+      this._compositeMat.uniforms.uCamNearFar.value.set(this.camera.near || 1.0, this.camera.far || 45000.0);
+      this._compositeMat.uniforms.uSsaoStrength.value = allowSsao
+        ? (this.qualityId === 'ultra' ? 0.38 : 0.24)
+        : 0.0;
+
+      // 4. Ghép ảnh cuối (FXAA 3.11 + SSAO Lite + Dual Kawase Bloom + Filmic Color Grading) ra màn hình
       this._compositeMat.uniforms.tScene.value = this._sceneRT.texture;
       this._compositeMat.uniforms.tBloom.value = bloomOutTex;
       this.renderer.setRenderTarget(null);
       this.renderer.render(this._compositeScene, this._postCamera);
+
+      if (!this._depthProbeDone && hasDepth) {
+        this._depthProbeDone = true;
+        const glCtx = this.renderer.getContext();
+        if (glCtx && glCtx.getError() !== 0) {
+          console.warn('[RealtimeRenderer] DepthTexture MSAA blit không được hỗ trợ trên driver này -> tự động tắt SSAO.');
+          this._useDepthTexture = false;
+          this._compositeMat.uniforms.uSsaoStrength.value = 0.0;
+          this._compositeMat.uniforms.tDepth.value = this._fallbackDepthTex;
+          this._allocateRenderTargets();
+        }
+      }
     }
 
     getStatusSummary() {
