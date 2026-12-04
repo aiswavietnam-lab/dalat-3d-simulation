@@ -33,7 +33,10 @@
     <div class="tour-banner-top">
       <span class="tour-live-dot"></span>
       <strong id="tour-step-title">Chặng 1/15: Toàn cảnh Hồ Xuân Hương</strong>
-      <button id="next-tour-step-btn" class="tour-mini-btn" type="button" title="Chuyển nhanh sang chặng kế tiếp">Chặng kế ⏭</button>
+      <button id="next-tour-step-btn" class="tour-mini-btn" type="button" title="Chuyển nhanh sang chặng kế tiếp">
+        <span>Chặng kế</span>
+        <svg class="ui-svg-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+      </button>
     </div>
     <p id="tour-step-caption" class="tour-caption">Đang bay tự động quanh thung lũng Đà Lạt...</p>
     <div class="tour-progress-track">
@@ -52,45 +55,97 @@
       <span id="quick-fog-label">Sương mù: BẬT</span>
     </button>
     <button id="quick-quality-btn" class="glass-btn quick-pill-btn" type="button" title="Chuyển nhanh chế độ đồ họa Realtime (Phím G)">
-      <span id="quick-quality-label">✦ Đồ họa: Cân bằng</span>
+      <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3z"/></svg>
+      <span id="quick-quality-label">Đồ họa: Cân bằng</span>
+    </button>
+    <button id="open-atlas-search-btn" class="glass-btn quick-pill-btn" type="button" title="Tìm nhanh 250+ địa danh Đà Lạt (Ctrl+K)">
+      <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <span class="atlas-hide-xs">Tìm địa danh</span><kbd class="kbd-tag atlas-hide-sm">Ctrl+K</kbd>
+    </button>
+    <button id="capture-4k-btn" class="glass-btn quick-pill-btn" type="button" title="Xuất ảnh chụp 4K PNG (Phím P)">
+      <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+      <span class="atlas-hide-sm">4K</span>
+    </button>
+    <button id="cinema-mode-btn" class="glass-btn quick-pill-btn" type="button" title="Ẩn toàn bộ HUD chế độ điện ảnh (Phím H)">
+      <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2"/><path d="M4 16v2a2 2 0 0 0 2 2h2"/><path d="M16 4h2a2 2 0 0 1 2 2v2"/><path d="M16 20h2a2 2 0 0 0 2-2v-2"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg>
+      <span class="atlas-hide-sm">Cinema</span>
     </button>
     <button id="quick-flypad-btn" class="glass-btn quick-pill-btn mobile-only-btn" type="button" title="Bật / Tắt cần bay cảm ứng trên điện thoại" aria-pressed="false">
-      <span>🕹 Bay</span>
+      <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M12 11v6"/><path d="M6 19a6 6 0 0 1 12 0"/><path d="M4 21h16"/></svg>
+      <span>Bay</span>
     </button>
     <button id="toggle-panel-btn" class="glass-btn toggle-panel-btn" type="button" title="Ẩn/hiện bảng điều khiển">
-      ☰ Điều khiển
+      <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+      <span>Điều khiển</span>
     </button>
   </div>
 
+  <!-- Nút thoát chế độ điện ảnh (Cinema Mode) -->
+  <button id="exit-cinema-btn" class="exit-cinema-pill glass-panel hidden" type="button">Thoát Cinema (H / Esc)</button>
+
   <!-- Bảng điều khiển Glassmorphism Tiếng Việt bên phải -->
   <aside id="control-panel" class="control-panel glass-panel" aria-label="Bảng điều khiển Đà Lạt 3D">
-    <section class="panel-section">
+    <div id="panel-sheet-grabber" class="sheet-grabber" aria-hidden="true"><span></span></div>
+    <div id="atlas-panel-tabs" class="atlas-panel-tabs" role="tablist" aria-label="Phân nhóm điều khiển">
+      <button type="button" class="atlas-tab active" data-atlas-tab="all" role="tab" aria-selected="true">Tất cả</button>
+      <button type="button" class="atlas-tab" data-atlas-tab="gfx" role="tab" aria-selected="false">Đồ họa</button>
+      <button type="button" class="atlas-tab" data-atlas-tab="layers" role="tab" aria-selected="false">Lớp 3D</button>
+      <button type="button" class="atlas-tab" data-atlas-tab="places" role="tab" aria-selected="false">Địa danh</button>
+    </div>
+
+    <section class="panel-section" data-atlas-section="places">
       <h2 class="section-title">Tour Tham Quan &amp; Trải Nghiệm</h2>
       <div class="tour-controls-row">
-        <button id="start-tour-btn" class="tour-btn" type="button">▶ Tour Bay Tự Động Quanh Đà Lạt</button>
-        <button id="stop-tour-btn" class="tour-stop-btn hidden" type="button" title="Dừng Tour">■</button>
+        <button id="start-tour-btn" class="tour-btn" type="button">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+          <span>Tour Bay Tự Động Quanh Đà Lạt</span>
+        </button>
+        <button id="stop-tour-btn" class="tour-stop-btn hidden" type="button" title="Dừng Tour" aria-label="Dừng Tour">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+        </button>
       </div>
     </section>
 
-    <section class="panel-section">
+    <section class="panel-section" data-atlas-section="layers">
       <h2 class="section-title">Chế Độ Thao Tác (Song Song)</h2>
       <div class="nav-mode-grid" role="group" aria-label="Chọn chế độ thao tác">
-        <button id="mode-btn-default" class="preset-btn active" type="button" title="Chuột trái Orbit, Phải Pan, W/A/S/D+Q/E Flycam">🖱 Mặc định Đà Lạt</button>
-        <button id="mode-btn-sketchup" class="preset-btn" type="button" title="Chuột giữa Orbit, Shift+Giữa/Phải Pan và toàn bộ phím tắt SketchUp trên máy">📐 Chuẩn SketchUp</button>
+        <button id="mode-btn-default" class="preset-btn active" type="button" title="Chuột trái Orbit, Phải Pan, W/A/S/D+Q/E Flycam">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 7v4"/></svg>
+          <span>Mặc định Đà Lạt</span>
+        </button>
+        <button id="mode-btn-sketchup" class="preset-btn" type="button" title="Chuột giữa Orbit, Shift+Giữa/Phải Pan và toàn bộ phím tắt SketchUp trên máy">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18L3 4v16z"/><path d="M7 16h6l-6-6v6z"/></svg>
+          <span>Chuẩn SketchUp</span>
+        </button>
       </div>
       <div id="su-panel-extras" class="su-panel-extras hidden">
-        <button id="open-su-shortcuts-btn" class="su-mini-action-btn" type="button">⌨ Phím tắt SketchUp (Shift+S)</button>
-        <button id="open-su-pie-btn" class="su-mini-action-btn" type="button">◔ Pie Menu View (Alt+1)</button>
+        <button id="open-su-shortcuts-btn" class="su-mini-action-btn" type="button">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.01"/><path d="M10 9h.01"/><path d="M14 9h.01"/><path d="M18 9h.01"/><path d="M6 13h.01"/><path d="M18 13h.01"/><path d="M8 15h8"/></svg>
+          <span>Phím tắt SketchUp (Shift+S)</span>
+        </button>
+        <button id="open-su-pie-btn" class="su-mini-action-btn" type="button">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+          <span>Pie Menu View (Alt+1)</span>
+        </button>
       </div>
     </section>
 
-    <section class="panel-section">
+    <section class="panel-section" data-atlas-section="gfx">
       <h2 class="section-title">Hiệu Ứng Render Realtime &amp; Sương Mù</h2>
 
       <div id="quality-grid" class="quality-grid" role="group" aria-label="Mức chất lượng đồ họa">
-        <button class="quality-btn" data-quality="fast" type="button" title="Ưu tiên 60 FPS tối đa cho máy cấu hình nhẹ">⚡ Siêu mượt</button>
-        <button class="quality-btn active" data-quality="balanced" type="button" title="Cân bằng hiệu ứng PBR, bóng mềm thông minh và FPS mượt">✦ Cân bằng</button>
-        <button class="quality-btn" data-quality="ultra" type="button" title="Bóng đổ 2K sắc nét, mặt nước Fresnel &amp; Bloom tối đa">💎 Ultra</button>
+        <button class="quality-btn" data-quality="fast" type="button" title="Ưu tiên 60 FPS tối đa cho máy cấu hình nhẹ">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Siêu mượt</span>
+        </button>
+        <button class="quality-btn active" data-quality="balanced" type="button" title="Cân bằng hiệu ứng PBR, bóng mềm thông minh và FPS mượt">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3z"/></svg>
+          <span>Cân bằng</span>
+        </button>
+        <button class="quality-btn" data-quality="ultra" type="button" title="Bóng đổ 2K sắc nét, mặt nước Fresnel &amp; Bloom tối đa">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9l4-6z"/><path d="M2 9h20"/><path d="m10 3-2 6 4 12 4-12-2-6"/></svg>
+          <span>Ultra</span>
+        </button>
       </div>
       <p id="quality-desc" class="quality-desc">PBR Sky IBL • Bóng mềm thông minh • Hậu kỳ Bloom nhẹ GPU</p>
 
@@ -113,7 +168,9 @@
       <div class="fog-control-card" id="fog-control-card">
         <div class="fog-card-header">
           <div class="fog-title-wrap">
-            <span class="fog-icon" aria-hidden="true">☁</span>
+            <span class="fog-icon" aria-hidden="true">
+              <svg class="ui-svg-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            </span>
             <span class="fog-card-title">Chế độ Sương mù</span>
             <kbd class="kbd-tag" title="Phím tắt F">F</kbd>
           </div>
@@ -137,7 +194,7 @@
       </div>
     </section>
 
-    <section class="panel-section">
+    <section class="panel-section" data-atlas-section="gfx">
       <h2 class="section-title">Khí Hậu &amp; Thời Gian Đà Lạt</h2>
       <div id="climate-grid" class="preset-grid">
         <button class="preset-btn active" data-climate="early_mist" type="button">Sương sớm (06:15)</button>
@@ -168,7 +225,7 @@
       </div>
     </section>
 
-    <section class="panel-section">
+    <section class="panel-section" data-atlas-section="layers">
       <h2 class="section-title">Các Lớp Dữ Liệu 3D</h2>
       <div class="layer-list">
         <label class="layer-item">
@@ -216,7 +273,7 @@
       </div>
     </section>
 
-    <section class="panel-section">
+    <section class="panel-section" data-atlas-section="places">
       <div class="section-header-row">
         <h2 class="section-title">Bay Camera Tới Địa Danh</h2>
       </div>
@@ -224,8 +281,14 @@
     </section>
 
     <section class="panel-section panel-footer-actions">
-      <button id="refresh-index-btn" class="action-btn" type="button">↻ Tải lại dữ liệu 3D</button>
-      <button id="reset-view-btn" class="action-btn action-btn-secondary" type="button">⌖ Về tâm Hồ Xuân Hương</button>
+      <button id="refresh-index-btn" class="action-btn" type="button">
+        <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+        <span>Tải lại dữ liệu 3D</span>
+      </button>
+      <button id="reset-view-btn" class="action-btn action-btn-secondary" type="button">
+        <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><circle cx="12" cy="12" r="2"/></svg>
+        <span>Về tâm Hồ Xuân Hương</span>
+      </button>
     </section>
   </aside>
 
@@ -250,13 +313,16 @@
 
   <!-- Popup Thông Tin Kiến Trúc khi click vào công trình nổi bật -->
   <article id="landmark-info-popup" class="landmark-popup glass-panel hidden" aria-live="polite">
+    <div id="popup-sheet-grabber" class="sheet-grabber" aria-hidden="true"><span></span></div>
     <div class="popup-header">
       <div>
         <span id="popup-lm-status" class="chip chip-emerald">LOD3/4 GLB Thực Tế</span>
         <h3 id="popup-lm-title">Quảng trường Lâm Viên</h3>
         <p id="popup-lm-en" class="popup-sub">Lam Vien Square</p>
       </div>
-      <button id="landmark-popup-close" class="popup-close-btn" type="button" title="Đóng">✕</button>
+      <button id="landmark-popup-close" class="popup-close-btn" type="button" title="Đóng" aria-label="Đóng">
+        <svg class="ui-svg-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
     </div>
     <div class="popup-meta-grid">
       <div class="meta-box">
@@ -280,7 +346,10 @@
       Thông tin chi tiết về kiến trúc và lịch sử công trình biểu tượng Đà Lạt.
     </p>
     <div class="popup-actions">
-      <button id="landmark-popup-focus" class="action-btn" type="button">⌖ Cận cảnh công trình</button>
+      <button id="landmark-popup-focus" class="action-btn" type="button">
+        <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><circle cx="12" cy="12" r="2"/></svg>
+        <span>Cận cảnh công trình</span>
+      </button>
     </div>
   </article>
 
@@ -339,7 +408,9 @@
           <h3 id="su-modal-title">Phím Tắt SketchUp 2023 (Đồng Bộ Từ Máy Tính Của Bạn)</h3>
           <p class="su-modal-sub">Bao gồm chuẩn chuột SketchUp, 197 lệnh tùy chỉnh (.bak) &amp; Curic Pie Menu View</p>
         </div>
-        <button id="su-shortcuts-close" class="popup-close-btn" type="button" title="Đóng (Esc)">✕</button>
+        <button id="su-shortcuts-close" class="popup-close-btn" type="button" title="Đóng (Esc)" aria-label="Đóng">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
       </div>
       <input id="su-shortcuts-search" class="su-search-input" type="search" placeholder="Tìm nhanh phím tắt hoặc tên lệnh (VD: Top, X-Ray, Monochrome, Measure, Look...)" />
       <div class="su-table-wrap">
@@ -364,10 +435,46 @@
       <div id="dalat-joy-knob" class="touch-joy-knob"></div>
     </div>
     <div class="touch-elev-stack">
-      <button id="dalat-elev-up" class="touch-action-btn" type="button" aria-label="Bay lên cao">▲ Cao</button>
-      <button id="dalat-elev-down" class="touch-action-btn" type="button" aria-label="Hạ độ cao">▼ Thấp</button>
+      <button id="dalat-elev-up" class="touch-action-btn" type="button" aria-label="Bay lên cao">
+        <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+        <span>Cao</span>
+      </button>
+      <button id="dalat-elev-down" class="touch-action-btn" type="button" aria-label="Hạ độ cao">
+        <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        <span>Thấp</span>
+      </button>
     </div>
   </div>
+
+  <!-- Modal Tìm kiếm Atlas địa danh Đà Lạt (Ctrl+K) -->
+  <div id="atlas-search-modal" class="atlas-modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="atlas-modal-title">
+    <div class="atlas-modal-card glass-panel">
+      <div class="atlas-modal-head">
+        <div>
+          <h3 id="atlas-modal-title">Chỉ Dẫn Kiến Trúc &amp; Địa Danh Đà Lạt</h3>
+          <p class="atlas-modal-sub">Tra cứu nhanh 250+ công trình biểu tượng, biệt thự Pháp, hồ thác, hành trình &amp; khu vực</p>
+        </div>
+        <button id="atlas-search-close" class="popup-close-btn" type="button" title="Đóng (Esc)" aria-label="Đóng">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="atlas-search-box-wrap">
+        <svg class="ui-svg-icon atlas-search-box-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="atlas-search-input" class="atlas-search-input" type="search" placeholder="Nhập tên địa danh, biệt thự Pháp, hồ thác, khu vực..." autocomplete="off" />
+        <span id="atlas-result-count" class="atlas-result-count">0 địa danh</span>
+      </div>
+      <div id="atlas-category-chips" class="atlas-category-chips" role="tablist" aria-label="Phân loại địa danh">
+        <button type="button" class="atlas-cat-chip active" data-atlas-cat="all">Tất cả</button>
+        <button type="button" class="atlas-cat-chip" data-atlas-cat="landmark">Biểu tượng</button>
+        <button type="button" class="atlas-cat-chip" data-atlas-cat="villa">Biệt thự Pháp</button>
+        <button type="button" class="atlas-cat-chip" data-atlas-cat="water">Hồ &amp; Thác</button>
+        <button type="button" class="atlas-cat-chip" data-atlas-cat="tour">Hành trình</button>
+        <button type="button" class="atlas-cat-chip" data-atlas-cat="district">Khu vực</button>
+      </div>
+      <div id="atlas-search-results" class="atlas-search-results" role="listbox" aria-label="Kết quả tìm kiếm địa danh"></div>
+    </div>
+  </div>
+  <div id="atlas-toast" class="su-toast hidden" role="status" aria-live="polite"></div>
 
   <!-- Thông báo lỗi nếu thiếu WebGL / CDN -->
   <div id="error-overlay" class="error-overlay hidden" role="alert"></div>
@@ -383,5 +490,6 @@
   <script src="./js/minimap_hud.js"></script>
   <script src="./js/sketchup_controls.js"></script>
   <script src="./js/dalat_world_engine.js"></script>
+  <script src="./js/atlas_hud.js"></script>
 </body>
 </html>

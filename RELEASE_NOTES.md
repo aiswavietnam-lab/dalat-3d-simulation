@@ -1,36 +1,38 @@
-# DALAT 3D SIMULATION v2.0 — Ghi Chú Phát Hành Chính Thức
+# DALAT 3D SIMULATION v2.1 — Ghi Chú Phát Hành Chính Thức (Hoàn Tất Wave 1 → Wave 6)
 
 - **Ngày đóng gói**: 04/12/2026
 - **Gốc tọa độ chuẩn**: Hồ Xuân Hương (`LAT 11.940419°N`, `LON 108.445259°E`, cao độ mặt nước `1478.0m MSL`), toàn bộ địa hình & công trình bám sát dữ liệu cao độ vệ tinh ESA Copernicus GLO-30.
-- **Trạng thái kiểm định**: Đạt **13/13** góc nhìn chuẩn vàng (Desktop `1440×900` & Mobile `390×844`) ở **60 FPS**, **0 lỗi JavaScript**, **0 lỗi mạng**, **0 lỗi đồ họa WebGL**.
+- **Trạng thái kiểm định**: Đạt **16/16** góc nhìn chuẩn vàng (Desktop `1440×900` & Mobile `390×844`) ở **57–61 FPS**, vượt qua kiểm thử giao diện Architectural Atlas (`Ctrl+K`, chế độ Cinema, Mobile Bottom Sheet), **0 lỗi JavaScript**, **0 lỗi mạng**, **0 lỗi đồ họa WebGL**.
 
 ---
 
-## 1. Những Nâng Cấp Trọng Tâm (Từ Baseline `1417282` lên `v2.0`)
+## 1. Toàn Bộ Nâng Cấp Hoàn Thiện Trong Phiên Bản `v2.1`
 
-1. **Đồ họa Thời gian thực & Khí quyển Đà Lạt (`Wave 1`)**
-   - Bổ sung khử răng cưa đa mẫu kết hợp làm mịn hậu kỳ, đổ sáng HDR mềm mại và tông màu điện ảnh theo từng khung giờ.
-   - Tái tạo sương mù tích tụ dưới thung lũng Hồ Xuân Hương theo độ cao thực địa (`early_mist`), ráng chiều hoàng hôn (`sunset_lake`), nắng cao nguyên (`highland_noon`) và ánh đèn phố núi ban đêm (`mountain_night`), kèm thanh trượt quỹ đạo Mặt trời `05:00–23:00`.
-   - Nâng cấp mặt nước hồ thế hệ mới xóa sạch vệt sọc ban đêm, tăng độ sắc nét bóng đổ cận cảnh và chiều sâu tiếp xúc giữa công trình với mặt đất.
+1. **Đồ họa Realtime WebGL & Khí quyển Đà Lạt (`Wave 1` + Tối ưu GPU VRAM)**
+   - Khử răng cưa MSAA 4x + HDR + FXAA 3.11 + Dual Kawase Bloom 3-mip + SSAO Lite (`DepthTexture`) + Sương mù thung lũng theo độ cao và thanh trượt quỹ đạo Mặt trời `05:00–23:00`.
+   - Bổ sung bộ khử trùng lặp vật liệu & texture dùng chung (`sharedNamedMatPool`) cùng dọn hàng đợi tải theo khoảng cách camera, triệt tiêu hoàn toàn nguy cơ tràn VRAM khi bay xuyên vùng qua nhiều ô tile.
 
-2. **Kiến trúc Biểu tượng & Di sản Pháp (`Wave 2`)**
-   - Hoàn thiện **52/52 (100%)** công trình biểu tượng chi tiết cao (`hero_landmarks_ultra`): khôi phục trọn vẹn Nụ Atiso & Hoa Dã Quỳ (Quảng trường Lâm Viên), Chợ Đà Lạt, Nhà thờ Con Gà, Nhà Ga Đà Lạt, Trường Cao đẳng Sư phạm Đà Lạt (Lycée Yersin), Nhà hàng Thủy Tạ, Thiền viện Trúc Lâm, Khu Hòa Bình, Sân vận động Đà Lạt, Kinh luân Samten Hills, Nhà thờ Ka Đơn...
-   - Dọn bỏ `1,201` khối nhà hộp thô đè lấp lên các điểm di tích, căn chỉnh lại cao độ nền cho nhóm biệt thự Pháp Trần Hưng Đạo và 7 quần thể du lịch.
+2. **52 Biểu tượng Ultra-LOD0, 102 Biệt thự Pháp & 21 Ô PBR 4 Mảnh (`Wave 2 & Wave 3`)**
+   - Hoàn thiện **52/52 (100%)** công trình biểu tượng chi tiết cao, khôi phục Hoa Dã Quỳ & Nụ Atiso Quảng trường Lâm Viên, dọn sạch khối hộp đè lấp.
+   - Dựng mới **`2,290`** cụm nhà kính Đông/Tây Đà Lạt rực sáng ánh vàng ấm 2700K ban đêm; tách PBR 4 mảnh cho toàn bộ 21 ô trung tâm còn lại.
 
-3. **Nhà dân PBR 4 Mảnh & Thung lũng Nhà kính Đêm (`Wave 3`)**
-   - Nâng cấp toàn bộ **21 ô** nhà dân còn lại sang cấu trúc vật liệu PBR 4 mảnh (`_Q1..Q4.glb`) bám địa hình Copernicus DEM.
-   - Giải cứu độ cao cho khu nông nghiệp `agri_w1` và dựng mới **`2,290`** cụm nhà kính (`1,585` cụm khu Đông Thái Phiên – Trại Mát & `705` cụm khu Tây Vạn Thành – Tà Nung) rực sáng ánh vàng ấm 2700K khi về đêm.
+3. **Rừng Thông 18 Loài, Đường Phố Ring 1, 54 Hồ & Thác Nước Động (`Wave 4`)**
+   - Tối ưu 18 loài cây qua Blender 5.3, lọc bỏ `42,419` cây mọc lấn hồ/đường/nhà.
+   - Dựng 16 ô đường nhựa PBR 3D Ring 1 (`25` ô đường chính, `87` tuyến giao thông), loại bỏ toàn bộ spline đèo bay lơ lửng.
+   - **Thủy văn & Thác PBR (`W4_T3`)**: Căn chỉnh toàn bộ 52 tệp hồ/suối/thác trong `assets/water_bodies/` và 2 cụm thác có sẵn (`Datanla`, `Prenn`) bám khít lưới địa hình Copernicus GLO-30 thực địa (`Hồ Tuyền Lâm +3.83m`, `Datanla +64.23m`, `Prenn -19.21m`, `Cam Ly +55.83m`), dựng mới 2 quần thể vách đá thác PBR (`Thác Cam Ly` 4.488 tris & `Thác Voi Liêng Rơwoa` 4.484 tris) kèm shader dòng chảy thác & bọt trắng chuyển động trên GPU.
 
-4. **Rừng Thông, Thực vật & Đường phố Ring 1 (`Wave 4`)**
-   - Tối ưu **18 loài cây** tiêu chuẩn (`foliage_pbr_ultra`) qua Blender 5.3 làm mượt tán lá và lọc sạch `42,419` cây mọc lấn mặt hồ, lòng đường, công trình.
-   - Dựng mới **16 ô** đường nhựa 3D Ring 1 (`osm_real_roads_T_*.glb`) bám khít địa hình, nâng tổng mạng đường chính lên 25 ô kèm **87 tuyến** giao thông, đồng thời loại bỏ hoàn toàn các đoạn đường đèo spline cũ bay lơ lửng tại Trúc Lâm, Đèo Prenn Nam và Tà Nung.
+4. **Địa Hình Liền Mép, Căn Chỉnh Vùng Ven, Đạo Cụ & Giao Diện Architectural Atlas (`Wave 5`)**
+   - **Hòa sắc 117 ô địa hình (`W5_T1`)**: Cân bằng màu biên toàn bộ 207 cặp ranh giới (`max edge RGB diff` giảm từ `14.81` xuống **`5.27`**), đạt `117/117` chuẩn JPEG `4:4:4` và `0.0000m` khe hở hình học.
+   - **Giải cứu công trình vùng ven & Ring 3 (`W5_T2`)**: Căn chỉnh lại 41 ô `buildings_T_E*` (`32,516` cụm nhà), 69/69 ô `buildings_T_W*` (`0` nhà bay), 20/20 cụm quận `ring3_districts_ultra`, 4 cụm `urban_life_props`, và bố cục **30 đạo cụ** chọn lọc quanh Hồ Xuân Hương, Hồ Tuyền Lâm, Chợ Đêm, Đèo Prenn/Tà Nung và Cầu Đất.
+   - **Giao diện Architectural Atlas (`W5_T3`)**: Nâng cấp 26 icon SVG nét mảnh, thanh Tab gọn, hộp thoại tìm kiếm nhanh **`Ctrl+K` cho 463 địa danh** không dấu/có dấu Tiếng Việt, chế độ **Cinema (`H`)**, xuất **ảnh chụp 4K PNG (`3840×2160`, phím `P`)**, và **Bottom Sheet** vuốt chạm trên điện thoại.
 
-5. **Tối ưu Dung lượng & Đóng gói Sạch (`Release Clean`)**
-   - Sao lưu an toàn lên Google Drive cục bộ và dọn sạch **261 tệp 3D cũ / bị cách ly** (`231.75 MB`), đưa tổng dung lượng kho `assets/` từ `1.745 GB` xuống còn **`1.5188 GB`** (`882` tệp `.glb`, tệp lớn nhất chỉ `9.47 MB`), đảm bảo **0 đường dẫn hỏng** trên toàn bộ `1,020` tài nguyên được chỉ mục.
+5. **Tối Ưu Dung Lượng & Kiểm Định 16 Góc Vàng (`Wave 6`)**
+   - Tổng kho `assets/`: **`1.5299 GB`** (`884` tệp `.glb`, tệp lớn nhất `9.47 MB`), **`1,031`** đường dẫn tài nguyên trong `api/world-index.json` đạt **`0` lỗi hỏng**, **`9/9`** mô-đun JavaScript hợp lệ.
 
 ---
 
-## 2. Hướng Dẫn Chạy & Đẩy Bản Live
+## 2. Hướng Dẫn Sử Dụng
 
-- **Chạy Offline 1-Click tại máy**: Nhấp đúp [RUN_LOCAL_VIEWER.cmd](RUN_LOCAL_VIEWER.cmd) — hệ thống tự khởi chạy máy chủ cục bộ tại `http://127.0.0.1:8088/` và mở ngay trình duyệt web mặc định.
-- **Đẩy lên GitHub Pages Live**: Nhấp đúp [PUSH_ALL_TO_GITHUB.cmd](PUSH_ALL_TO_GITHUB.cmd) để đồng bộ rebase an toàn và đẩy các commit cục bộ lên nhánh `main` cho trang web chính thức `https://aiswavietnam-lab.github.io/dalat-3d-simulation/`.
+- **Xem trực tiếp trên Web Live**: https://aiswavietnam-lab.github.io/dalat-3d-simulation/
+- **Chạy Offline 1-Click tại máy**: Nhấp đúp [RUN_LOCAL_VIEWER.cmd](RUN_LOCAL_VIEWER.cmd) (`http://127.0.0.1:8088/`).
+- **Đồng bộ & Đẩy bản mới lên GitHub**: Nhấp đúp [PUSH_ALL_TO_GITHUB.cmd](PUSH_ALL_TO_GITHUB.cmd).
