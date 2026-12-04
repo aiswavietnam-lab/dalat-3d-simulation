@@ -1305,7 +1305,18 @@ def rebuild_world_index():
         print(f"[WORLD-INDEX] Quarantined {quarantined_origin} unplaced local-origin GLBs (protected Ho Xuan Huong).", flush=True)
 
     props = []
-    if (ASSETS / "sourced_library/urban_props/prop_01_hxh_pedal_duck_boat.glb").exists():
+    curated_props_fp = ROOT / "data" / "world_ui_specs" / "curated_lakeside_pass_props.json"
+    if curated_props_fp.exists():
+        try:
+            curated_doc = json.loads(curated_props_fp.read_text(encoding="utf-8"))
+            raw_props = curated_doc if isinstance(curated_doc, list) else curated_doc.get("props", [])
+            for p_it in raw_props:
+                rel_u = urllib.parse.unquote(str(p_it.get("url", "")).lstrip("./"))
+                if rel_u and (ROOT / rel_u).exists():
+                    props.append(p_it)
+        except Exception as exc:
+            print(f"[WORLD-INDEX] Cảnh báo không nạp được curated_lakeside_pass_props.json: {exc}", flush=True)
+    if not props and (ASSETS / "sourced_library/urban_props/prop_01_hxh_pedal_duck_boat.glb").exists():
         for i, (gx, gy, gz, ry) in enumerate([
             (-520.0, 0.08, -75.0, 0.6), (-485.0, 0.08, -92.0, 1.9), (-445.0, 0.08, -62.0, -0.8),
             (-110.0, 0.08, 15.0, 2.4), (-65.0, 0.08, 35.0, -1.2), (180.0, 0.08, -30.0, 0.9),

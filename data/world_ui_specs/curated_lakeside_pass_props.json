@@ -1,0 +1,369 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DALAT_3D_SIMULATION",
+  "generator": "scripts/build_curated_props_placements.py",
+  "updated_at_utc": "2026-12-04T09:54:18.014909+00:00",
+  "count": 30,
+  "props": [
+    {
+      "id": "hxh_duck_boat_1",
+      "url": "./assets/sourced_library/urban_props/prop_01_hxh_pedal_duck_boat.glb",
+      "gltf_position": [
+        -520.0,
+        0.08,
+        -75.0
+      ],
+      "rotation_y_rad": 0.6,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "hxh_duck_boat_2",
+      "url": "./assets/sourced_library/urban_props/prop_01_hxh_pedal_duck_boat.glb",
+      "gltf_position": [
+        -485.0,
+        0.08,
+        -92.0
+      ],
+      "rotation_y_rad": 1.9,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "hxh_duck_boat_3",
+      "url": "./assets/sourced_library/urban_props/prop_01_hxh_pedal_duck_boat.glb",
+      "gltf_position": [
+        -445.0,
+        0.08,
+        -62.0
+      ],
+      "rotation_y_rad": -0.8,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "hxh_duck_boat_4",
+      "url": "./assets/sourced_library/urban_props/prop_01_hxh_pedal_duck_boat.glb",
+      "gltf_position": [
+        -110.0,
+        0.08,
+        15.0
+      ],
+      "rotation_y_rad": 2.4,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "hxh_duck_boat_5",
+      "url": "./assets/sourced_library/urban_props/prop_01_hxh_pedal_duck_boat.glb",
+      "gltf_position": [
+        -65.0,
+        0.08,
+        35.0
+      ],
+      "rotation_y_rad": -1.2,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "hxh_duck_boat_6",
+      "url": "./assets/sourced_library/urban_props/prop_01_hxh_pedal_duck_boat.glb",
+      "gltf_position": [
+        180.0,
+        0.08,
+        -30.0
+      ],
+      "rotation_y_rad": 0.9,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "tuyen_lam_boat_1",
+      "url": "./assets/sourced_library/urban_props/prop_02_tuyen_lam_wooden_boat.glb",
+      "gltf_position": [
+        -1420.0,
+        -98.95,
+        4210.0
+      ],
+      "rotation_y_rad": 0.85,
+      "tile_id": "T_W01_S02",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "tuyen_lam_boat_2",
+      "url": "./assets/sourced_library/urban_props/prop_02_tuyen_lam_wooden_boat.glb",
+      "gltf_position": [
+        -1280.0,
+        -98.95,
+        4450.0
+      ],
+      "rotation_y_rad": -0.45,
+      "tile_id": "T_W01_S02",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "tuyen_lam_boat_3",
+      "url": "./assets/sourced_library/urban_props/prop_02_tuyen_lam_wooden_boat.glb",
+      "gltf_position": [
+        -1040.0,
+        -98.95,
+        4880.0
+      ],
+      "rotation_y_rad": 2.35,
+      "tile_id": "T_W01_S02",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "tuyen_lam_boat_4",
+      "url": "./assets/sourced_library/urban_props/prop_02_tuyen_lam_wooden_boat.glb",
+      "gltf_position": [
+        -1150.0,
+        -98.95,
+        4720.0
+      ],
+      "rotation_y_rad": -1.15,
+      "tile_id": "T_W01_S02",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "tuyen_lam_boat_5",
+      "url": "./assets/sourced_library/urban_props/prop_02_tuyen_lam_wooden_boat.glb",
+      "gltf_position": [
+        -2150.0,
+        -98.95,
+        3980.0
+      ],
+      "rotation_y_rad": 1.4,
+      "tile_id": "T_W01_S02",
+      "category": "lakeside_watercraft"
+    },
+    {
+      "id": "hxh_pier_yersin",
+      "url": "./assets/sourced_library/urban_props/prop_03_lakeside_wooden_pier.glb",
+      "gltf_position": [
+        409.0,
+        -0.1617,
+        33.9
+      ],
+      "rotation_y_rad": -0.39,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_pier"
+    },
+    {
+      "id": "hxh_pier_thuy_ta",
+      "url": "./assets/sourced_library/urban_props/prop_03_lakeside_wooden_pier.glb",
+      "gltf_position": [
+        -401.2,
+        -0.0504,
+        144.1
+      ],
+      "rotation_y_rad": -3.13,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_pier"
+    },
+    {
+      "id": "tuyen_lam_pier_east",
+      "url": "./assets/sourced_library/urban_props/prop_03_lakeside_wooden_pier.glb",
+      "gltf_position": [
+        -725.6,
+        -98.4701,
+        3936.7
+      ],
+      "rotation_y_rad": -0.4,
+      "tile_id": "T_E00_S02",
+      "category": "lakeside_pier"
+    },
+    {
+      "id": "lam_vien_park_bench_1",
+      "url": "./assets/sourced_library/urban_props/prop_06_dalat_wooden_park_bench.glb",
+      "gltf_position": [
+        -85.0,
+        1.0169,
+        130.0
+      ],
+      "rotation_y_rad": -3.01,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_park_furniture"
+    },
+    {
+      "id": "yersin_park_bench_1",
+      "url": "./assets/sourced_library/urban_props/prop_06_dalat_wooden_park_bench.glb",
+      "gltf_position": [
+        160.0,
+        2.2473,
+        55.0
+      ],
+      "rotation_y_rad": -2.47,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_park_furniture"
+    },
+    {
+      "id": "thuy_ta_park_bench_1",
+      "url": "./assets/sourced_library/urban_props/prop_06_dalat_wooden_park_bench.glb",
+      "gltf_position": [
+        -300.0,
+        2.2006,
+        160.0
+      ],
+      "rotation_y_rad": -3.05,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_park_furniture"
+    },
+    {
+      "id": "lam_vien_flower_pergola_1",
+      "url": "./assets/sourced_library/urban_props/prop_07_dalat_flower_pergola_arch.glb",
+      "gltf_position": [
+        25.0,
+        1.8457,
+        115.0
+      ],
+      "rotation_y_rad": -1.02,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_floral_arch"
+    },
+    {
+      "id": "yersin_flower_pergola_1",
+      "url": "./assets/sourced_library/urban_props/prop_07_dalat_flower_pergola_arch.glb",
+      "gltf_position": [
+        385.0,
+        2.0808,
+        115.0
+      ],
+      "rotation_y_rad": -1.38,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_floral_arch"
+    },
+    {
+      "id": "yersin_horse_carriage_1",
+      "url": "./assets/sourced_library/urban_props/prop_13_dalat_horse_carriage_and_vintage_car.glb",
+      "gltf_position": [
+        530.0,
+        0.7707,
+        100.0
+      ],
+      "rotation_y_rad": -0.04,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_heritage_transport"
+    },
+    {
+      "id": "thuy_ta_horse_carriage_1",
+      "url": "./assets/sourced_library/urban_props/prop_13_dalat_horse_carriage_and_vintage_car.glb",
+      "gltf_position": [
+        -335.0,
+        3.7688,
+        175.0
+      ],
+      "rotation_y_rad": -1.67,
+      "tile_id": "T_E00_N00",
+      "category": "lakeside_heritage_transport"
+    },
+    {
+      "id": "lam_vien_festival_arch_1",
+      "url": "./assets/sourced_library/urban_props/prop_20_dalat_flower_festival_arch_and_wooden_signpost.glb",
+      "gltf_position": [
+        -20.0,
+        2.2269,
+        115.0
+      ],
+      "rotation_y_rad": -2.75,
+      "tile_id": "T_E00_N00",
+      "category": "festival_welcome_arch"
+    },
+    {
+      "id": "yersin_festival_arch_1",
+      "url": "./assets/sourced_library/urban_props/prop_20_dalat_flower_festival_arch_and_wooden_signpost.glb",
+      "gltf_position": [
+        475.0,
+        1.0382,
+        100.0
+      ],
+      "rotation_y_rad": -1.67,
+      "tile_id": "T_E00_N00",
+      "category": "festival_welcome_arch"
+    },
+    {
+      "id": "cho_da_lat_soy_milk_1",
+      "url": "./assets/sourced_library/urban_props/prop_15_dalat_night_market_soy_milk_stall_and_umbrella_set.glb",
+      "gltf_position": [
+        -860.0,
+        5.4717,
+        -182.0
+      ],
+      "rotation_y_rad": 0.25,
+      "tile_id": "T_E00_N00",
+      "category": "night_market_stall"
+    },
+    {
+      "id": "cho_da_lat_soy_milk_2",
+      "url": "./assets/sourced_library/urban_props/prop_15_dalat_night_market_soy_milk_stall_and_umbrella_set.glb",
+      "gltf_position": [
+        -896.0,
+        2.8158,
+        -122.0
+      ],
+      "rotation_y_rad": -0.35,
+      "tile_id": "T_E00_N00",
+      "category": "night_market_stall"
+    },
+    {
+      "id": "prenn_pass_mirror_1",
+      "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
+      "gltf_position": [
+        674.3,
+        -115.5572,
+        4241.1
+      ],
+      "rotation_y_rad": 0.92,
+      "tile_id": "T_E00_S02",
+      "category": "mountain_pass_safety"
+    },
+    {
+      "id": "prenn_pass_mirror_2",
+      "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
+      "gltf_position": [
+        561.8,
+        -119.5584,
+        4293.5
+      ],
+      "rotation_y_rad": 0.61,
+      "tile_id": "T_E00_S02",
+      "category": "mountain_pass_safety"
+    },
+    {
+      "id": "ta_nung_pass_mirror_1",
+      "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
+      "gltf_position": [
+        -4447.1,
+        49.7614,
+        2712.1
+      ],
+      "rotation_y_rad": 0.7,
+      "tile_id": "T_W02_S01",
+      "category": "mountain_pass_safety"
+    },
+    {
+      "id": "ta_nung_pass_mirror_2",
+      "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
+      "gltf_position": [
+        -3697.0,
+        -40.9545,
+        2218.2
+      ],
+      "rotation_y_rad": 2.32,
+      "tile_id": "T_W02_S01",
+      "category": "mountain_pass_safety"
+    },
+    {
+      "id": "cau_dat_cloud_deck_1",
+      "url": "./assets/sourced_library/urban_props/prop_10_cau_dat_wooden_cloud_hunting_deck.glb",
+      "gltf_position": [
+        9820.0,
+        -30.1247,
+        2660.0
+      ],
+      "rotation_y_rad": 0.52,
+      "tile_id": "T_E05_S01",
+      "category": "cloud_hunting_deck"
+    }
+  ]
+}
