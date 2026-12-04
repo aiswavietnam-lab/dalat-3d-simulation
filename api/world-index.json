@@ -1720,7 +1720,15 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/cam_tu_cau_bush.glb",
-        "size_bytes": 388512
+        "size_bytes": 155476
+      },
+      {
+        "id": "cypress_heritage",
+        "filename": "cypress_heritage.glb",
+        "ext": ".glb",
+        "tile_id": null,
+        "url": "./assets/foliage_pbr_ultra/cypress_heritage.glb",
+        "size_bytes": 12580
       },
       {
         "id": "cypress_villa_park_dalat",
@@ -1728,7 +1736,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/cypress_villa_park_dalat.glb",
-        "size_bytes": 436692
+        "size_bytes": 203508
       },
       {
         "id": "da_quy_bush",
@@ -1736,7 +1744,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/da_quy_bush.glb",
-        "size_bytes": 396200
+        "size_bytes": 276708
       },
       {
         "id": "forest_fern_clump",
@@ -1744,7 +1752,15 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/forest_fern_clump.glb",
-        "size_bytes": 369812
+        "size_bytes": 253752
+      },
+      {
+        "id": "hydrangea_bush",
+        "filename": "hydrangea_bush.glb",
+        "ext": ".glb",
+        "tile_id": null,
+        "url": "./assets/foliage_pbr_ultra/hydrangea_bush.glb",
+        "size_bytes": 13788
       },
       {
         "id": "jacaranda_purple",
@@ -1752,7 +1768,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/jacaranda_purple.glb",
-        "size_bytes": 385628
+        "size_bytes": 153924
       },
       {
         "id": "mai_anh_dao",
@@ -1760,7 +1776,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/mai_anh_dao.glb",
-        "size_bytes": 374472
+        "size_bytes": 261688
       },
       {
         "id": "phuong_tim_dalat",
@@ -1768,7 +1784,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/phuong_tim_dalat.glb",
-        "size_bytes": 386060
+        "size_bytes": 155024
       },
       {
         "id": "pine_dalat_medium",
@@ -1776,7 +1792,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/pine_dalat_medium.glb",
-        "size_bytes": 643244
+        "size_bytes": 371544
       },
       {
         "id": "pine_dalat_medium_lod1",
@@ -1784,7 +1800,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/pine_dalat_medium_lod1.glb",
-        "size_bytes": 498932
+        "size_bytes": 318272
       },
       {
         "id": "pine_dalat_tall",
@@ -1792,7 +1808,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/pine_dalat_tall.glb",
-        "size_bytes": 731260
+        "size_bytes": 415148
       },
       {
         "id": "pine_dalat_tall_lod1",
@@ -1800,7 +1816,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/pine_dalat_tall_lod1.glb",
-        "size_bytes": 513948
+        "size_bytes": 323556
       },
       {
         "id": "pine_dalat_windswept",
@@ -1808,7 +1824,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/pine_dalat_windswept.glb",
-        "size_bytes": 644792
+        "size_bytes": 372592
       },
       {
         "id": "pine_dalat_young",
@@ -1816,7 +1832,23 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/pine_dalat_young.glb",
-        "size_bytes": 509028
+        "size_bytes": 326428
+      },
+      {
+        "id": "tea_bush_row_lod",
+        "filename": "tea_bush_row_lod.glb",
+        "ext": ".glb",
+        "tile_id": null,
+        "url": "./assets/foliage_pbr_ultra/tea_bush_row_lod.glb",
+        "size_bytes": 7924
+      },
+      {
+        "id": "tree_fern",
+        "filename": "tree_fern.glb",
+        "ext": ".glb",
+        "tile_id": null,
+        "url": "./assets/foliage_pbr_ultra/tree_fern.glb",
+        "size_bytes": 18740
       },
       {
         "id": "weeping_willow",
@@ -1824,39 +1856,7 @@
         "ext": ".glb",
         "tile_id": null,
         "url": "./assets/foliage_pbr_ultra/weeping_willow.glb",
-        "size_bytes": 466680
-      },
-      {
-        "id": "tea_bush_row_lod",
-        "filename": "tea_bush_row_lod.glb",
-        "ext": ".glb",
-        "tile_id": null,
-        "url": "./assets/vegetation/tea_bush_row_lod.glb",
-        "size_bytes": 7860
-      },
-      {
-        "id": "cypress_heritage",
-        "filename": "cypress_heritage.glb",
-        "ext": ".glb",
-        "tile_id": null,
-        "url": "./assets/vegetation_expanded/cypress_heritage.glb",
-        "size_bytes": 12536
-      },
-      {
-        "id": "hydrangea_bush",
-        "filename": "hydrangea_bush.glb",
-        "ext": ".glb",
-        "tile_id": null,
-        "url": "./assets/vegetation_expanded/hydrangea_bush.glb",
-        "size_bytes": 13716
-      },
-      {
-        "id": "tree_fern",
-        "filename": "tree_fern.glb",
-        "ext": ".glb",
-        "tile_id": null,
-        "url": "./assets/vegetation_expanded/tree_fern.glb",
-        "size_bytes": 18688
+        "size_bytes": 337060
       }
     ],
     "vegetation_instances": [
@@ -1866,7 +1866,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N00",
         "url": "./assets/vegetation/instances_T_E00_N00.json",
-        "size_bytes": 113392
+        "size_bytes": 104888
       },
       {
         "id": "instances_T_E00_N01",
@@ -1874,7 +1874,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N01",
         "url": "./assets/vegetation/instances_T_E00_N01.json",
-        "size_bytes": 197476
+        "size_bytes": 187620
       },
       {
         "id": "instances_T_E00_S01",
@@ -1882,7 +1882,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S01",
         "url": "./assets/vegetation/instances_T_E00_S01.json",
-        "size_bytes": 319067
+        "size_bytes": 309264
       },
       {
         "id": "instances_T_E01_N00",
@@ -1890,7 +1890,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N00",
         "url": "./assets/vegetation/instances_T_E01_N00.json",
-        "size_bytes": 223364
+        "size_bytes": 214424
       },
       {
         "id": "instances_T_W01_N00",
@@ -1898,7 +1898,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N00",
         "url": "./assets/vegetation/instances_T_W01_N00.json",
-        "size_bytes": 190762
+        "size_bytes": 180106
       },
       {
         "id": "instances_T_E01_N01",
@@ -1906,7 +1906,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N01",
         "url": "./assets/vegetation/instances_T_E01_N01.json",
-        "size_bytes": 52848
+        "size_bytes": 50851
       },
       {
         "id": "instances_T_E01_S01",
@@ -1914,7 +1914,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S01",
         "url": "./assets/vegetation/instances_T_E01_S01.json",
-        "size_bytes": 258379
+        "size_bytes": 254124
       },
       {
         "id": "instances_T_W01_N01",
@@ -1922,7 +1922,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N01",
         "url": "./assets/vegetation/instances_T_W01_N01.json",
-        "size_bytes": 215786
+        "size_bytes": 206708
       },
       {
         "id": "instances_T_W01_S01",
@@ -1930,7 +1930,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S01",
         "url": "./assets/vegetation/instances_T_W01_S01.json",
-        "size_bytes": 227244
+        "size_bytes": 218422
       },
       {
         "id": "instances_T_E00_N02",
@@ -1938,7 +1938,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N02",
         "url": "./assets/vegetation/instances_T_E00_N02.json",
-        "size_bytes": 423133
+        "size_bytes": 337701
       },
       {
         "id": "instances_T_E00_S02",
@@ -1946,7 +1946,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S02",
         "url": "./assets/vegetation/instances_T_E00_S02.json",
-        "size_bytes": 428644
+        "size_bytes": 342724
       },
       {
         "id": "instances_T_E02_N00",
@@ -1954,7 +1954,7 @@
         "ext": ".json",
         "tile_id": "T_E02_N00",
         "url": "./assets/vegetation/instances_T_E02_N00.json",
-        "size_bytes": 554265
+        "size_bytes": 436316
       },
       {
         "id": "instances_T_W02_N00",
@@ -1962,7 +1962,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N00",
         "url": "./assets/vegetation/instances_T_W02_N00.json",
-        "size_bytes": 599447
+        "size_bytes": 472607
       },
       {
         "id": "instances_T_E01_N02",
@@ -1970,7 +1970,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N02",
         "url": "./assets/vegetation/instances_T_E01_N02.json",
-        "size_bytes": 542334
+        "size_bytes": 424413
       },
       {
         "id": "instances_T_E01_S02",
@@ -1978,7 +1978,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S02",
         "url": "./assets/vegetation/instances_T_E01_S02.json",
-        "size_bytes": 565405
+        "size_bytes": 455878
       },
       {
         "id": "instances_T_E02_N01",
@@ -1986,7 +1986,7 @@
         "ext": ".json",
         "tile_id": "T_E02_N01",
         "url": "./assets/vegetation/instances_T_E02_N01.json",
-        "size_bytes": 352461
+        "size_bytes": 267728
       },
       {
         "id": "instances_T_E02_S01",
@@ -1994,7 +1994,7 @@
         "ext": ".json",
         "tile_id": "T_E02_S01",
         "url": "./assets/vegetation/instances_T_E02_S01.json",
-        "size_bytes": 688973
+        "size_bytes": 559294
       },
       {
         "id": "instances_T_W01_N02",
@@ -2002,7 +2002,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N02",
         "url": "./assets/vegetation/instances_T_W01_N02.json",
-        "size_bytes": 336465
+        "size_bytes": 268598
       },
       {
         "id": "instances_T_W01_S02",
@@ -2010,7 +2010,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S02",
         "url": "./assets/vegetation/instances_T_W01_S02.json",
-        "size_bytes": 155630
+        "size_bytes": 119376
       },
       {
         "id": "instances_T_W02_N01",
@@ -2018,7 +2018,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N01",
         "url": "./assets/vegetation/instances_T_W02_N01.json",
-        "size_bytes": 602425
+        "size_bytes": 484826
       },
       {
         "id": "instances_T_W02_S01",
@@ -2026,7 +2026,7 @@
         "ext": ".json",
         "tile_id": "T_W02_S01",
         "url": "./assets/vegetation/instances_T_W02_S01.json",
-        "size_bytes": 604342
+        "size_bytes": 491013
       },
       {
         "id": "instances_T_E02_N02",
@@ -2034,7 +2034,7 @@
         "ext": ".json",
         "tile_id": "T_E02_N02",
         "url": "./assets/vegetation/instances_T_E02_N02.json",
-        "size_bytes": 539487
+        "size_bytes": 432820
       },
       {
         "id": "instances_T_E02_S02",
@@ -2042,7 +2042,7 @@
         "ext": ".json",
         "tile_id": "T_E02_S02",
         "url": "./assets/vegetation/instances_T_E02_S02.json",
-        "size_bytes": 588116
+        "size_bytes": 474578
       },
       {
         "id": "instances_T_W02_N02",
@@ -2050,7 +2050,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N02",
         "url": "./assets/vegetation/instances_T_W02_N02.json",
-        "size_bytes": 368848
+        "size_bytes": 296118
       },
       {
         "id": "instances_T_W02_S02",
@@ -2058,7 +2058,7 @@
         "ext": ".json",
         "tile_id": "T_W02_S02",
         "url": "./assets/vegetation/instances_T_W02_S02.json",
-        "size_bytes": 653225
+        "size_bytes": 528678
       },
       {
         "id": "instances_T_E00_N03",
@@ -2066,7 +2066,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N03",
         "url": "./assets/vegetation/instances_T_E00_N03.json",
-        "size_bytes": 356026
+        "size_bytes": 286397
       },
       {
         "id": "instances_T_E00_S03",
@@ -2074,7 +2074,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S03",
         "url": "./assets/vegetation/instances_T_E00_S03.json",
-        "size_bytes": 603850
+        "size_bytes": 490373
       },
       {
         "id": "instances_T_E03_N00",
@@ -2082,7 +2082,7 @@
         "ext": ".json",
         "tile_id": "T_E03_N00",
         "url": "./assets/vegetation/instances_T_E03_N00.json",
-        "size_bytes": 600832
+        "size_bytes": 474104
       },
       {
         "id": "instances_T_W03_N00",
@@ -2090,7 +2090,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N00",
         "url": "./assets/vegetation/instances_T_W03_N00.json",
-        "size_bytes": 594328
+        "size_bytes": 474813
       },
       {
         "id": "instances_T_E01_N03",
@@ -2098,7 +2098,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N03",
         "url": "./assets/vegetation/instances_T_E01_N03.json",
-        "size_bytes": 589639
+        "size_bytes": 473720
       },
       {
         "id": "instances_T_E01_S03",
@@ -2106,7 +2106,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S03",
         "url": "./assets/vegetation/instances_T_E01_S03.json",
-        "size_bytes": 600017
+        "size_bytes": 522589
       },
       {
         "id": "instances_T_E03_N01",
@@ -2114,7 +2114,7 @@
         "ext": ".json",
         "tile_id": "T_E03_N01",
         "url": "./assets/vegetation/instances_T_E03_N01.json",
-        "size_bytes": 626581
+        "size_bytes": 495878
       },
       {
         "id": "instances_T_E03_S01",
@@ -2122,7 +2122,7 @@
         "ext": ".json",
         "tile_id": "T_E03_S01",
         "url": "./assets/vegetation/instances_T_E03_S01.json",
-        "size_bytes": 659916
+        "size_bytes": 535730
       },
       {
         "id": "instances_T_W01_N03",
@@ -2130,7 +2130,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N03",
         "url": "./assets/vegetation/instances_T_W01_N03.json",
-        "size_bytes": 676565
+        "size_bytes": 545894
       },
       {
         "id": "instances_T_W01_S03",
@@ -2138,7 +2138,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S03",
         "url": "./assets/vegetation/instances_T_W01_S03.json",
-        "size_bytes": 503818
+        "size_bytes": 407420
       },
       {
         "id": "instances_T_W03_N01",
@@ -2146,7 +2146,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N01",
         "url": "./assets/vegetation/instances_T_W03_N01.json",
-        "size_bytes": 594352
+        "size_bytes": 515383
       },
       {
         "id": "instances_T_W03_S01",
@@ -2154,7 +2154,7 @@
         "ext": ".json",
         "tile_id": "T_W03_S01",
         "url": "./assets/vegetation/instances_T_W03_S01.json",
-        "size_bytes": 380216
+        "size_bytes": 330976
       },
       {
         "id": "instances_T_E02_N03",
@@ -2162,7 +2162,7 @@
         "ext": ".json",
         "tile_id": "T_E02_N03",
         "url": "./assets/vegetation/instances_T_E02_N03.json",
-        "size_bytes": 372804
+        "size_bytes": 300332
       },
       {
         "id": "instances_T_E02_S03",
@@ -2170,7 +2170,7 @@
         "ext": ".json",
         "tile_id": "T_E02_S03",
         "url": "./assets/vegetation/instances_T_E02_S03.json",
-        "size_bytes": 417572
+        "size_bytes": 363669
       },
       {
         "id": "instances_T_E03_N02",
@@ -2178,7 +2178,7 @@
         "ext": ".json",
         "tile_id": "T_E03_N02",
         "url": "./assets/vegetation/instances_T_E03_N02.json",
-        "size_bytes": 437560
+        "size_bytes": 351459
       },
       {
         "id": "instances_T_E03_S02",
@@ -2186,7 +2186,7 @@
         "ext": ".json",
         "tile_id": "T_E03_S02",
         "url": "./assets/vegetation/instances_T_E03_S02.json",
-        "size_bytes": 483265
+        "size_bytes": 420628
       },
       {
         "id": "instances_T_W02_N03",
@@ -2194,7 +2194,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N03",
         "url": "./assets/vegetation/instances_T_W02_N03.json",
-        "size_bytes": 703189
+        "size_bytes": 609175
       },
       {
         "id": "instances_T_W02_S03",
@@ -2202,7 +2202,7 @@
         "ext": ".json",
         "tile_id": "T_W02_S03",
         "url": "./assets/vegetation/instances_T_W02_S03.json",
-        "size_bytes": 618757
+        "size_bytes": 538469
       },
       {
         "id": "instances_T_W03_N02",
@@ -2210,7 +2210,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N02",
         "url": "./assets/vegetation/instances_T_W03_N02.json",
-        "size_bytes": 463074
+        "size_bytes": 401045
       },
       {
         "id": "instances_T_W03_S02",
@@ -2218,7 +2218,7 @@
         "ext": ".json",
         "tile_id": "T_W03_S02",
         "url": "./assets/vegetation/instances_T_W03_S02.json",
-        "size_bytes": 344884
+        "size_bytes": 300305
       },
       {
         "id": "instances_T_E00_N04",
@@ -2226,7 +2226,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N04",
         "url": "./assets/vegetation/instances_T_E00_N04.json",
-        "size_bytes": 579635
+        "size_bytes": 499003
       },
       {
         "id": "instances_T_E00_S04",
@@ -2234,7 +2234,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S04",
         "url": "./assets/vegetation/instances_T_E00_S04.json",
-        "size_bytes": 378058
+        "size_bytes": 328449
       },
       {
         "id": "instances_T_E04_N00",
@@ -2242,7 +2242,7 @@
         "ext": ".json",
         "tile_id": "T_E04_N00",
         "url": "./assets/vegetation/instances_T_E04_N00.json",
-        "size_bytes": 354813
+        "size_bytes": 280586
       },
       {
         "id": "instances_T_W04_N00",
@@ -2250,7 +2250,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N00",
         "url": "./assets/vegetation/instances_T_W04_N00.json",
-        "size_bytes": 598534
+        "size_bytes": 486121
       },
       {
         "id": "instances_T_E01_N04",
@@ -2258,7 +2258,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N04",
         "url": "./assets/vegetation/instances_T_E01_N04.json",
-        "size_bytes": 575717
+        "size_bytes": 496688
       },
       {
         "id": "instances_T_E01_S04",
@@ -2266,7 +2266,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S04",
         "url": "./assets/vegetation/instances_T_E01_S04.json",
-        "size_bytes": 662522
+        "size_bytes": 576982
       },
       {
         "id": "instances_T_E04_N01",
@@ -2274,7 +2274,7 @@
         "ext": ".json",
         "tile_id": "T_E04_N01",
         "url": "./assets/vegetation/instances_T_E04_N01.json",
-        "size_bytes": 462195
+        "size_bytes": 372016
       },
       {
         "id": "instances_T_E04_S01",
@@ -2282,7 +2282,7 @@
         "ext": ".json",
         "tile_id": "T_E04_S01",
         "url": "./assets/vegetation/instances_T_E04_S01.json",
-        "size_bytes": 375665
+        "size_bytes": 326659
       },
       {
         "id": "instances_T_W01_N04",
@@ -2290,7 +2290,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N04",
         "url": "./assets/vegetation/instances_T_W01_N04.json",
-        "size_bytes": 369760
+        "size_bytes": 320236
       },
       {
         "id": "instances_T_W01_S04",
@@ -2298,7 +2298,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S04",
         "url": "./assets/vegetation/instances_T_W01_S04.json",
-        "size_bytes": 381095
+        "size_bytes": 331381
       },
       {
         "id": "instances_T_W04_N01",
@@ -2306,7 +2306,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N01",
         "url": "./assets/vegetation/instances_T_W04_N01.json",
-        "size_bytes": 429671
+        "size_bytes": 372726
       },
       {
         "id": "instances_T_W04_S01",
@@ -2314,7 +2314,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S01",
         "url": "./assets/vegetation/instances_T_W04_S01.json",
-        "size_bytes": 491043
+        "size_bytes": 401325
       },
       {
         "id": "instances_T_E03_N03",
@@ -2322,7 +2322,7 @@
         "ext": ".json",
         "tile_id": "T_E03_N03",
         "url": "./assets/vegetation/instances_T_E03_N03.json",
-        "size_bytes": 428763
+        "size_bytes": 369919
       },
       {
         "id": "instances_T_E03_S03",
@@ -2330,7 +2330,7 @@
         "ext": ".json",
         "tile_id": "T_E03_S03",
         "url": "./assets/vegetation/instances_T_E03_S03.json",
-        "size_bytes": 474917
+        "size_bytes": 413623
       },
       {
         "id": "instances_T_W03_N03",
@@ -2338,7 +2338,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N03",
         "url": "./assets/vegetation/instances_T_W03_N03.json",
-        "size_bytes": 631182
+        "size_bytes": 546104
       },
       {
         "id": "instances_T_W03_S03",
@@ -2346,7 +2346,7 @@
         "ext": ".json",
         "tile_id": "T_W03_S03",
         "url": "./assets/vegetation/instances_T_W03_S03.json",
-        "size_bytes": 490684
+        "size_bytes": 426904
       },
       {
         "id": "instances_T_E02_N04",
@@ -2354,7 +2354,7 @@
         "ext": ".json",
         "tile_id": "T_E02_N04",
         "url": "./assets/vegetation/instances_T_E02_N04.json",
-        "size_bytes": 460700
+        "size_bytes": 397235
       },
       {
         "id": "instances_T_E02_S04",
@@ -2362,7 +2362,7 @@
         "ext": ".json",
         "tile_id": "T_E02_S04",
         "url": "./assets/vegetation/instances_T_E02_S04.json",
-        "size_bytes": 666994
+        "size_bytes": 580883
       },
       {
         "id": "instances_T_E04_N02",
@@ -2370,7 +2370,7 @@
         "ext": ".json",
         "tile_id": "T_E04_N02",
         "url": "./assets/vegetation/instances_T_E04_N02.json",
-        "size_bytes": 596171
+        "size_bytes": 514411
       },
       {
         "id": "instances_T_E04_S02",
@@ -2378,7 +2378,7 @@
         "ext": ".json",
         "tile_id": "T_E04_S02",
         "url": "./assets/vegetation/instances_T_E04_S02.json",
-        "size_bytes": 606749
+        "size_bytes": 492637
       },
       {
         "id": "instances_T_W02_N04",
@@ -2386,7 +2386,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N04",
         "url": "./assets/vegetation/instances_T_W02_N04.json",
-        "size_bytes": 610402
+        "size_bytes": 529314
       },
       {
         "id": "instances_T_W02_S04",
@@ -2394,7 +2394,7 @@
         "ext": ".json",
         "tile_id": "T_W02_S04",
         "url": "./assets/vegetation/instances_T_W02_S04.json",
-        "size_bytes": 489780
+        "size_bytes": 426489
       },
       {
         "id": "instances_T_W04_N02",
@@ -2402,7 +2402,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N02",
         "url": "./assets/vegetation/instances_T_W04_N02.json",
-        "size_bytes": 470435
+        "size_bytes": 407152
       },
       {
         "id": "instances_T_W04_S02",
@@ -2410,7 +2410,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S02",
         "url": "./assets/vegetation/instances_T_W04_S02.json",
-        "size_bytes": 371493
+        "size_bytes": 324586
       },
       {
         "id": "instances_T_E00_N05",
@@ -2418,7 +2418,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N05",
         "url": "./assets/vegetation/instances_T_E00_N05.json",
-        "size_bytes": 595706
+        "size_bytes": 481106
       },
       {
         "id": "instances_T_E00_S05",
@@ -2426,7 +2426,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S05",
         "url": "./assets/vegetation/instances_T_E00_S05.json",
-        "size_bytes": 378395
+        "size_bytes": 328818
       },
       {
         "id": "instances_T_E03_N04",
@@ -2434,7 +2434,7 @@
         "ext": ".json",
         "tile_id": "T_E03_N04",
         "url": "./assets/vegetation/instances_T_E03_N04.json",
-        "size_bytes": 462650
+        "size_bytes": 399167
       },
       {
         "id": "instances_T_E03_S04",
@@ -2442,7 +2442,7 @@
         "ext": ".json",
         "tile_id": "T_E03_S04",
         "url": "./assets/vegetation/instances_T_E03_S04.json",
-        "size_bytes": 481358
+        "size_bytes": 419177
       },
       {
         "id": "instances_T_E04_N03",
@@ -2450,7 +2450,7 @@
         "ext": ".json",
         "tile_id": "T_E04_N03",
         "url": "./assets/vegetation/instances_T_E04_N03.json",
-        "size_bytes": 389861
+        "size_bytes": 336715
       },
       {
         "id": "instances_T_E04_S03",
@@ -2458,7 +2458,7 @@
         "ext": ".json",
         "tile_id": "T_E04_S03",
         "url": "./assets/vegetation/instances_T_E04_S03.json",
-        "size_bytes": 626250
+        "size_bytes": 545173
       },
       {
         "id": "instances_T_E05_N00",
@@ -2474,7 +2474,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N04",
         "url": "./assets/vegetation/instances_T_W03_N04.json",
-        "size_bytes": 349734
+        "size_bytes": 282759
       },
       {
         "id": "instances_T_W03_S04",
@@ -2482,7 +2482,7 @@
         "ext": ".json",
         "tile_id": "T_W03_S04",
         "url": "./assets/vegetation/instances_T_W03_S04.json",
-        "size_bytes": 489019
+        "size_bytes": 425735
       },
       {
         "id": "instances_T_W04_N03",
@@ -2490,7 +2490,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N03",
         "url": "./assets/vegetation/instances_T_W04_N03.json",
-        "size_bytes": 307257
+        "size_bytes": 248157
       },
       {
         "id": "instances_T_W04_S03",
@@ -2498,7 +2498,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S03",
         "url": "./assets/vegetation/instances_T_W04_S03.json",
-        "size_bytes": 492235
+        "size_bytes": 429896
       },
       {
         "id": "instances_T_W05_N00",
@@ -2506,7 +2506,7 @@
         "ext": ".json",
         "tile_id": "T_W05_N00",
         "url": "./assets/vegetation/instances_T_W05_N00.json",
-        "size_bytes": 711070
+        "size_bytes": 619017
       },
       {
         "id": "instances_T_E01_N05",
@@ -2514,7 +2514,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N05",
         "url": "./assets/vegetation/instances_T_E01_N05.json",
-        "size_bytes": 591991
+        "size_bytes": 511739
       },
       {
         "id": "instances_T_E01_S05",
@@ -2522,7 +2522,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S05",
         "url": "./assets/vegetation/instances_T_E01_S05.json",
-        "size_bytes": 489664
+        "size_bytes": 427176
       },
       {
         "id": "instances_T_E05_N01",
@@ -2538,7 +2538,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S01",
         "url": "./assets/vegetation/instances_T_E05_S01.json",
-        "size_bytes": 369363
+        "size_bytes": 321532
       },
       {
         "id": "instances_T_W01_N05",
@@ -2546,7 +2546,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N05",
         "url": "./assets/vegetation/instances_T_W01_N05.json",
-        "size_bytes": 599919
+        "size_bytes": 486417
       },
       {
         "id": "instances_T_W01_S05",
@@ -2554,7 +2554,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S05",
         "url": "./assets/vegetation/instances_T_W01_S05.json",
-        "size_bytes": 494156
+        "size_bytes": 430807
       },
       {
         "id": "instances_T_W05_N01",
@@ -2562,7 +2562,7 @@
         "ext": ".json",
         "tile_id": "T_W05_N01",
         "url": "./assets/vegetation/instances_T_W05_N01.json",
-        "size_bytes": 710228
+        "size_bytes": 618880
       },
       {
         "id": "instances_T_W05_S01",
@@ -2570,7 +2570,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S01",
         "url": "./assets/vegetation/instances_T_W05_S01.json",
-        "size_bytes": 570571
+        "size_bytes": 465194
       },
       {
         "id": "instances_T_E02_S05",
@@ -2594,7 +2594,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S02",
         "url": "./assets/vegetation/instances_T_E05_S02.json",
-        "size_bytes": 626666
+        "size_bytes": 544595
       },
       {
         "id": "instances_T_W02_N05",
@@ -2602,7 +2602,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N05",
         "url": "./assets/vegetation/instances_T_W02_N05.json",
-        "size_bytes": 481311
+        "size_bytes": 418051
       },
       {
         "id": "instances_T_W02_S05",
@@ -2610,7 +2610,7 @@
         "ext": ".json",
         "tile_id": "T_W02_S05",
         "url": "./assets/vegetation/instances_T_W02_S05.json",
-        "size_bytes": 497734
+        "size_bytes": 433939
       },
       {
         "id": "instances_T_W05_N02",
@@ -2618,7 +2618,7 @@
         "ext": ".json",
         "tile_id": "T_W05_N02",
         "url": "./assets/vegetation/instances_T_W05_N02.json",
-        "size_bytes": 689410
+        "size_bytes": 597835
       },
       {
         "id": "instances_T_W05_S02",
@@ -2626,7 +2626,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S02",
         "url": "./assets/vegetation/instances_T_W05_S02.json",
-        "size_bytes": 292982
+        "size_bytes": 237571
       },
       {
         "id": "instances_T_E04_N04",
@@ -2634,7 +2634,7 @@
         "ext": ".json",
         "tile_id": "T_E04_N04",
         "url": "./assets/vegetation/instances_T_E04_N04.json",
-        "size_bytes": 585401
+        "size_bytes": 505530
       },
       {
         "id": "instances_T_E04_S04",
@@ -2642,7 +2642,7 @@
         "ext": ".json",
         "tile_id": "T_E04_S04",
         "url": "./assets/vegetation/instances_T_E04_S04.json",
-        "size_bytes": 727962
+        "size_bytes": 631874
       },
       {
         "id": "instances_T_W04_N04",
@@ -2650,7 +2650,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N04",
         "url": "./assets/vegetation/instances_T_W04_N04.json",
-        "size_bytes": 152252
+        "size_bytes": 121726
       },
       {
         "id": "instances_T_W04_S04",
@@ -2658,7 +2658,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S04",
         "url": "./assets/vegetation/instances_T_W04_S04.json",
-        "size_bytes": 490058
+        "size_bytes": 428050
       },
       {
         "id": "instances_T_E03_S05",
@@ -2682,7 +2682,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S03",
         "url": "./assets/vegetation/instances_T_E05_S03.json",
-        "size_bytes": 649719
+        "size_bytes": 527355
       },
       {
         "id": "instances_T_W03_N05",
@@ -2690,7 +2690,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N05",
         "url": "./assets/vegetation/instances_T_W03_N05.json",
-        "size_bytes": 249671
+        "size_bytes": 216866
       },
       {
         "id": "instances_T_W03_S05",
@@ -2698,7 +2698,7 @@
         "ext": ".json",
         "tile_id": "T_W03_S05",
         "url": "./assets/vegetation/instances_T_W03_S05.json",
-        "size_bytes": 513897
+        "size_bytes": 449674
       },
       {
         "id": "instances_T_W05_N03",
@@ -2706,7 +2706,7 @@
         "ext": ".json",
         "tile_id": "T_W05_N03",
         "url": "./assets/vegetation/instances_T_W05_N03.json",
-        "size_bytes": 460654
+        "size_bytes": 400526
       },
       {
         "id": "instances_T_W05_S03",
@@ -2714,7 +2714,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S03",
         "url": "./assets/vegetation/instances_T_W05_S03.json",
-        "size_bytes": 394641
+        "size_bytes": 345347
       },
       {
         "id": "instances_T_E00_N06",
@@ -2722,7 +2722,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N06",
         "url": "./assets/vegetation/instances_T_E00_N06.json",
-        "size_bytes": 590076
+        "size_bytes": 511324
       },
       {
         "id": "instances_T_E01_N06",
@@ -2730,7 +2730,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N06",
         "url": "./assets/vegetation/instances_T_E01_N06.json",
-        "size_bytes": 603052
+        "size_bytes": 522803
       },
       {
         "id": "instances_T_E06_N01",
@@ -2746,7 +2746,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N06",
         "url": "./assets/vegetation/instances_T_W01_N06.json",
-        "size_bytes": 619820
+        "size_bytes": 539591
       },
       {
         "id": "instances_T_E06_N02",
@@ -2770,7 +2770,7 @@
         "ext": ".json",
         "tile_id": "T_W06_S02",
         "url": "./assets/vegetation/instances_T_W06_S02.json",
-        "size_bytes": 617280
+        "size_bytes": 540938
       },
       {
         "id": "instances_T_E04_S05",
@@ -2794,7 +2794,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S04",
         "url": "./assets/vegetation/instances_T_E05_S04.json",
-        "size_bytes": 472974
+        "size_bytes": 383656
       },
       {
         "id": "instances_T_W04_N05",
@@ -2802,7 +2802,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N05",
         "url": "./assets/vegetation/instances_T_W04_N05.json",
-        "size_bytes": 320828
+        "size_bytes": 257636
       },
       {
         "id": "instances_T_W04_S05",
@@ -2810,7 +2810,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S05",
         "url": "./assets/vegetation/instances_T_W04_S05.json",
-        "size_bytes": 509235
+        "size_bytes": 445603
       },
       {
         "id": "instances_T_W05_N04",
@@ -2818,7 +2818,7 @@
         "ext": ".json",
         "tile_id": "T_W05_N04",
         "url": "./assets/vegetation/instances_T_W05_N04.json",
-        "size_bytes": 475012
+        "size_bytes": 386670
       },
       {
         "id": "instances_T_W05_S04",
@@ -2826,7 +2826,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S04",
         "url": "./assets/vegetation/instances_T_W05_S04.json",
-        "size_bytes": 609257
+        "size_bytes": 533118
       },
       {
         "id": "instances_T_E06_S03",
@@ -2834,7 +2834,7 @@
         "ext": ".json",
         "tile_id": "T_E06_S03",
         "url": "./assets/vegetation/instances_T_E06_S03.json",
-        "size_bytes": 800768
+        "size_bytes": 649678
       },
       {
         "id": "instances_T_W03_N06",
@@ -2850,7 +2850,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S05",
         "url": "./assets/vegetation/instances_T_E05_S05.json",
-        "size_bytes": 713640
+        "size_bytes": 621273
       },
       {
         "id": "instances_T_E07_N01",
@@ -2890,7 +2890,7 @@
         "ext": ".json",
         "tile_id": "T_E06_S04",
         "url": "./assets/vegetation/instances_T_E06_S04.json",
-        "size_bytes": 651003
+        "size_bytes": 520170
       },
       {
         "id": "instances_T_W04_S06",
@@ -2930,7 +2930,7 @@
         "ext": ".json",
         "tile_id": "T_E07_S03",
         "url": "./assets/vegetation/instances_T_E07_S03.json",
-        "size_bytes": 823019
+        "size_bytes": 662107
       },
       {
         "id": "instances_T_E05_S06",
@@ -2946,7 +2946,7 @@
         "ext": ".json",
         "tile_id": "T_E06_S05",
         "url": "./assets/vegetation/instances_T_E06_S05.json",
-        "size_bytes": 712047
+        "size_bytes": 620327
       },
       {
         "id": "instances_T_W05_S06",
@@ -2978,7 +2978,7 @@
         "ext": ".json",
         "tile_id": "T_E07_S04",
         "url": "./assets/vegetation/instances_T_E07_S04.json",
-        "size_bytes": 701408
+        "size_bytes": 566559
       },
       {
         "id": "instances_T_E02_S08",
@@ -3042,7 +3042,7 @@
         "ext": ".json",
         "tile_id": "T_E07_S05",
         "url": "./assets/vegetation/instances_T_E07_S05.json",
-        "size_bytes": 816249
+        "size_bytes": 660663
       },
       {
         "id": "instances_T_E08_N04",

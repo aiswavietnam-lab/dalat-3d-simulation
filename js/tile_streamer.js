@@ -1305,6 +1305,8 @@
             spKey = 'cypress_villa_park_dalat';
           } else if (speciesName.includes('willow')) {
             spKey = 'weeping_willow';
+          } else if (speciesName.includes('tree_fern')) {
+            spKey = 'tree_fern';
           } else if (speciesName.includes('fern')) {
             spKey = 'forest_fern_clump';
           } else if (speciesName.includes('windswept')) {
@@ -1313,7 +1315,9 @@
             spKey = idx % 7 === 0 ? 'pine_dalat_windswept' : 'pine_dalat_tall';
           } else if (speciesName.includes('young')) {
             spKey = 'pine_dalat_young';
-          } else if (speciesName.includes('bush') || speciesName.includes('tea')) {
+          } else if (speciesName.includes('tea')) {
+            spKey = 'tea_bush_row_lod';
+          } else if (speciesName.includes('bush')) {
             spKey = 'forest_fern_clump';
           } else {
             spKey = idx % 9 === 0 ? 'pine_dalat_windswept' : 'pine_dalat_medium';
@@ -1623,9 +1627,13 @@
         phuong_tim_dalat: './assets/foliage_pbr_ultra/phuong_tim_dalat.glb',
         cam_tu_cau_bush: './assets/foliage_pbr_ultra/cam_tu_cau_bush.glb',
         cypress_villa_park_dalat: './assets/foliage_pbr_ultra/cypress_villa_park_dalat.glb',
+        cypress_heritage: './assets/foliage_pbr_ultra/cypress_heritage.glb',
         jacaranda_purple: './assets/foliage_pbr_ultra/jacaranda_purple.glb',
         weeping_willow: './assets/foliage_pbr_ultra/weeping_willow.glb',
         forest_fern_clump: './assets/foliage_pbr_ultra/forest_fern_clump.glb',
+        tree_fern: './assets/foliage_pbr_ultra/tree_fern.glb',
+        hydrangea_bush: './assets/foliage_pbr_ultra/hydrangea_bush.glb',
+        tea_bush_row_lod: './assets/foliage_pbr_ultra/tea_bush_row_lod.glb',
       };
       if ((!isCoreTile || this.qualityId !== 'ultra') && lod1Map[speciesKey]) {
         return lod1Map[speciesKey];

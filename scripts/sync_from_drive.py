@@ -50,6 +50,10 @@ FOLIAGE_PBR_CORE_FILES = {
     "jacaranda_purple.glb",
     "weeping_willow.glb",
     "forest_fern_clump.glb",
+    "tea_bush_row_lod.glb",
+    "cypress_heritage.glb",
+    "hydrangea_bush.glb",
+    "tree_fern.glb",
 }
 
 CORE25_TIDS = {
