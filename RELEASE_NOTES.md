@@ -1,3 +1,28 @@
+# DALAT 3D SIMULATION v2.2 — Ghi Chú Phát Hành Chính Thức (Kiến Trúc Nhà Dân Chi Tiết & Đô Thị Phố Dốc)
+
+- **Ngày đóng gói**: 04/12/2026
+- **Gốc tọa độ chuẩn**: Hồ Xuân Hương (`LAT 11.940419°N`, `LON 108.445259°E`, cao độ mặt nước `1478.0m MSL`), toàn bộ địa hình & công trình bám sát dữ liệu cao độ vệ tinh ESA Copernicus GLO-30.
+- **Trạng thái kiểm định**: Đạt **16/16** góc nhìn chuẩn vàng + **4/4** góc cận cảnh khu dân cư (Desktop `1440×900` & Mobile `390×844`) ở **56–60 FPS**, **0 lỗi JavaScript**, **0 lỗi mạng**, **0 lỗi đồ họa WebGL**; kho tài nguyên gọn nhẹ còn **`1.2183 GB`**.
+
+---
+
+## Điểm Nổi Bật Của Phiên Bản `v2.2`
+
+1. **Tái Dựng 69.306 Công Trình Nhà Dân Với Kiến Trúc Phố Núi Chi Tiết (`228` mảnh `osm_true_buildings`)**
+   - Thay thế hoàn toàn các khối hộp đơn điệu dán cửa sổ kéo giãn bằng **6 mẫu hình kiến trúc Đà Lạt**: nhà phố thương mại (`shophouse`), nhà phố mái ngói 2 dốc (`townhouse_gable`), biệt thự đồi chữ L (`villa_l_wing`), biệt thự Pháp mái Mansard 2 độ dốc (`villa_mansard`), khách sạn sân thượng có lan can sê-nô (`hotel_parapet`), và nhà vườn sườn dốc (`hillside_bungalow`).
+   - Đầy đủ chi tiết hình khối 3D: móng đá chẻ taluy vát loe + bậc tam cấp đá, tầng trệt cửa tiệm cafe/cửa hàng & mái đón nhô `0.92m`, ban công nhô `0.88m` kèm lan can sắt mỹ thuật tay vịn gỗ nhìn xuyên thấu (`alphaTest`), gờ phào chỉ phân tầng, diềm mái thật nhô `0.36–0.48m`, tường đầu hồi tam giác & hông sát vách đặc sạch sẽ, cửa sổ áp mái (`Dormer`), ống khói đá/gạch, tum cầu thang sân thượng, bồn nước Inox và tấm thu nhiệt mặt trời.
+
+2. **Bộ 19 Texture Mặt Đứng PBR Chuẩn Mét Thực & Lấp Đầy `+7.499` Nhà Phố Bám Đường**
+   - Sinh 3 bộ mặt đứng 3 tầng × 3 gian (`9.6m × 9.9m`), mặt tiền tầng trệt (`9.6m × 3.8m`) và lan can ban công kèm Normal Map, Roughness Map phản xạ bầu trời lên kính và Emissive Map ánh sáng đèn phòng 2700K biến thiên sáng/tắt tự nhiên khi về đêm (`assets/pbr/dalat_*`).
+   - Phủ đồng bộ UV chuẩn mét thực lên cả `133` tệp nhà dân vùng ven (`building_tiles`).
+   - Chia lô các dãy nhà dài và bổ sung **`+7.499`** căn nhà phố quay mặt tiền thẳng ra đường trên `25` ô trung tâm `RING_0 + RING_1`, đồng thời lọc ảnh vệ tinh tránh hoàn toàn hồ, đường, 193 di tích/biệt thự, Đồi Cù, Vườn Hoa TP & rừng thông xanh; dọn sạch `2.339` cây thông mọc lấn mái.
+
+3. **Sửa Lỗi Thủy Văn Suối Cam Ly & Giảm Hơn 319 MB Dung Lượng Gói**
+   - Cắt bỏ `604` tam giác đoạn cống ngầm nổi lơ lửng (`x > -1550m`) của `water_suoi_cam_ly.glb` chắn trước Chợ Đà Lạt – Khu Hòa Bình.
+   - Gỡ bỏ `142 MB` ảnh Atlas nhúng trùng lặp khỏi `228` tệp GLB nhà dân và dùng chung bộ texture PBR nhẹ trên `DalatPbrMaterialLibrary`, giúp tổng dung lượng `assets/` giảm từ `1.5299 GB` xuống **`1.2183 GB`** (`-319 MB`).
+
+---
+
 # DALAT 3D SIMULATION v2.1 — Ghi Chú Phát Hành Chính Thức (Hoàn Tất Wave 1 → Wave 6)
 
 - **Ngày đóng gói**: 04/12/2026

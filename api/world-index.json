@@ -1502,7 +1502,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/water_bodies/water_suoi_cam_ly.glb",
-        "size_bytes": 63220
+        "size_bytes": 46984
       },
       {
         "id": "water_suoi_da_hoa_vinh_nam_tuyen_lam",
@@ -1882,7 +1882,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N00",
         "url": "./assets/vegetation/instances_T_E00_N00.json",
-        "size_bytes": 104888
+        "size_bytes": 101489
       },
       {
         "id": "instances_T_E00_N01",
@@ -1890,7 +1890,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N01",
         "url": "./assets/vegetation/instances_T_E00_N01.json",
-        "size_bytes": 187620
+        "size_bytes": 182899
       },
       {
         "id": "instances_T_E00_S01",
@@ -1898,7 +1898,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S01",
         "url": "./assets/vegetation/instances_T_E00_S01.json",
-        "size_bytes": 309264
+        "size_bytes": 305086
       },
       {
         "id": "instances_T_E01_N00",
@@ -1906,7 +1906,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N00",
         "url": "./assets/vegetation/instances_T_E01_N00.json",
-        "size_bytes": 214424
+        "size_bytes": 209996
       },
       {
         "id": "instances_T_W01_N00",
@@ -1914,7 +1914,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N00",
         "url": "./assets/vegetation/instances_T_W01_N00.json",
-        "size_bytes": 180106
+        "size_bytes": 175573
       },
       {
         "id": "instances_T_E01_N01",
@@ -1922,7 +1922,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N01",
         "url": "./assets/vegetation/instances_T_E01_N01.json",
-        "size_bytes": 50851
+        "size_bytes": 49911
       },
       {
         "id": "instances_T_E01_S01",
@@ -1930,7 +1930,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S01",
         "url": "./assets/vegetation/instances_T_E01_S01.json",
-        "size_bytes": 254124
+        "size_bytes": 249381
       },
       {
         "id": "instances_T_W01_N01",
@@ -1938,7 +1938,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N01",
         "url": "./assets/vegetation/instances_T_W01_N01.json",
-        "size_bytes": 206708
+        "size_bytes": 202177
       },
       {
         "id": "instances_T_W01_S01",
@@ -1946,7 +1946,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S01",
         "url": "./assets/vegetation/instances_T_W01_S01.json",
-        "size_bytes": 218422
+        "size_bytes": 214605
       },
       {
         "id": "instances_T_E00_N02",
@@ -1954,7 +1954,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N02",
         "url": "./assets/vegetation/instances_T_E00_N02.json",
-        "size_bytes": 337701
+        "size_bytes": 334683
       },
       {
         "id": "instances_T_E00_S02",
@@ -1962,7 +1962,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S02",
         "url": "./assets/vegetation/instances_T_E00_S02.json",
-        "size_bytes": 342724
+        "size_bytes": 339527
       },
       {
         "id": "instances_T_E02_N00",
@@ -1970,7 +1970,7 @@
         "ext": ".json",
         "tile_id": "T_E02_N00",
         "url": "./assets/vegetation/instances_T_E02_N00.json",
-        "size_bytes": 436316
+        "size_bytes": 431794
       },
       {
         "id": "instances_T_W02_N00",
@@ -1978,7 +1978,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N00",
         "url": "./assets/vegetation/instances_T_W02_N00.json",
-        "size_bytes": 472607
+        "size_bytes": 468348
       },
       {
         "id": "instances_T_E01_N02",
@@ -1986,7 +1986,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N02",
         "url": "./assets/vegetation/instances_T_E01_N02.json",
-        "size_bytes": 424413
+        "size_bytes": 420554
       },
       {
         "id": "instances_T_E01_S02",
@@ -1994,7 +1994,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S02",
         "url": "./assets/vegetation/instances_T_E01_S02.json",
-        "size_bytes": 455878
+        "size_bytes": 450245
       },
       {
         "id": "instances_T_E02_N01",
@@ -2002,7 +2002,7 @@
         "ext": ".json",
         "tile_id": "T_E02_N01",
         "url": "./assets/vegetation/instances_T_E02_N01.json",
-        "size_bytes": 267728
+        "size_bytes": 265252
       },
       {
         "id": "instances_T_E02_S01",
@@ -2018,7 +2018,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N02",
         "url": "./assets/vegetation/instances_T_W01_N02.json",
-        "size_bytes": 268598
+        "size_bytes": 265402
       },
       {
         "id": "instances_T_W01_S02",
@@ -2026,7 +2026,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S02",
         "url": "./assets/vegetation/instances_T_W01_S02.json",
-        "size_bytes": 119376
+        "size_bytes": 118331
       },
       {
         "id": "instances_T_W02_N01",
@@ -2034,7 +2034,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N01",
         "url": "./assets/vegetation/instances_T_W02_N01.json",
-        "size_bytes": 484826
+        "size_bytes": 480465
       },
       {
         "id": "instances_T_W02_S01",
@@ -2042,7 +2042,7 @@
         "ext": ".json",
         "tile_id": "T_W02_S01",
         "url": "./assets/vegetation/instances_T_W02_S01.json",
-        "size_bytes": 491013
+        "size_bytes": 486929
       },
       {
         "id": "instances_T_E02_N02",
@@ -2082,7 +2082,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N03",
         "url": "./assets/vegetation/instances_T_E00_N03.json",
-        "size_bytes": 286397
+        "size_bytes": 283323
       },
       {
         "id": "instances_T_E00_S03",
@@ -2090,7 +2090,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S03",
         "url": "./assets/vegetation/instances_T_E00_S03.json",
-        "size_bytes": 490373
+        "size_bytes": 483962
       },
       {
         "id": "instances_T_E03_N00",
@@ -2098,7 +2098,7 @@
         "ext": ".json",
         "tile_id": "T_E03_N00",
         "url": "./assets/vegetation/instances_T_E03_N00.json",
-        "size_bytes": 474104
+        "size_bytes": 469964
       },
       {
         "id": "instances_T_W03_N00",
@@ -2106,7 +2106,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N00",
         "url": "./assets/vegetation/instances_T_W03_N00.json",
-        "size_bytes": 474813
+        "size_bytes": 473986
       },
       {
         "id": "instances_T_E01_N03",
@@ -7623,7 +7623,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N00_Q1.glb",
-        "size_bytes": 2241956
+        "size_bytes": 3124620
       },
       {
         "id": "osm_buildings_T_E00_N00_Q2",
@@ -7631,7 +7631,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N00_Q2.glb",
-        "size_bytes": 2075104
+        "size_bytes": 1676600
       },
       {
         "id": "osm_buildings_T_E00_N00_Q3",
@@ -7639,7 +7639,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N00_Q3.glb",
-        "size_bytes": 2130580
+        "size_bytes": 3942376
       },
       {
         "id": "osm_buildings_T_E00_N00_Q4",
@@ -7647,7 +7647,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N00_Q4.glb",
-        "size_bytes": 2460492
+        "size_bytes": 3094876
       },
       {
         "id": "osm_buildings_T_E00_N01_Q1",
@@ -7655,7 +7655,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N01_Q1.glb",
-        "size_bytes": 3139692
+        "size_bytes": 3964888
       },
       {
         "id": "osm_buildings_T_E00_N01_Q2",
@@ -7663,7 +7663,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N01_Q2.glb",
-        "size_bytes": 3297880
+        "size_bytes": 3822384
       },
       {
         "id": "osm_buildings_T_E00_N01_Q3",
@@ -7671,7 +7671,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N01_Q3.glb",
-        "size_bytes": 3229464
+        "size_bytes": 3595536
       },
       {
         "id": "osm_buildings_T_E00_N01_Q4",
@@ -7679,7 +7679,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N01_Q4.glb",
-        "size_bytes": 2869232
+        "size_bytes": 2650988
       },
       {
         "id": "osm_buildings_T_E00_S01_Q1",
@@ -7687,7 +7687,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S01_Q1.glb",
-        "size_bytes": 3198136
+        "size_bytes": 4930748
       },
       {
         "id": "osm_buildings_T_E00_S01_Q2",
@@ -7695,7 +7695,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S01_Q2.glb",
-        "size_bytes": 3171716
+        "size_bytes": 3850956
       },
       {
         "id": "osm_buildings_T_E00_S01_Q3",
@@ -7703,7 +7703,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S01_Q3.glb",
-        "size_bytes": 3105592
+        "size_bytes": 2959336
       },
       {
         "id": "osm_buildings_T_E00_S01_Q4",
@@ -7711,7 +7711,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S01_Q4.glb",
-        "size_bytes": 3163812
+        "size_bytes": 2793868
       },
       {
         "id": "osm_buildings_T_E01_N00_Q1",
@@ -7719,7 +7719,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N00_Q1.glb",
-        "size_bytes": 2945484
+        "size_bytes": 4296208
       },
       {
         "id": "osm_buildings_T_E01_N00_Q2",
@@ -7727,7 +7727,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N00_Q2.glb",
-        "size_bytes": 3166812
+        "size_bytes": 3714032
       },
       {
         "id": "osm_buildings_T_E01_N00_Q3",
@@ -7735,7 +7735,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N00_Q3.glb",
-        "size_bytes": 3019056
+        "size_bytes": 3224588
       },
       {
         "id": "osm_buildings_T_E01_N00_Q4",
@@ -7743,7 +7743,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N00_Q4.glb",
-        "size_bytes": 3312096
+        "size_bytes": 3083000
       },
       {
         "id": "osm_buildings_T_W01_N00_Q1",
@@ -7751,7 +7751,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N00_Q1.glb",
-        "size_bytes": 2822212
+        "size_bytes": 2773336
       },
       {
         "id": "osm_buildings_T_W01_N00_Q2",
@@ -7759,7 +7759,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N00_Q2.glb",
-        "size_bytes": 3211940
+        "size_bytes": 3911796
       },
       {
         "id": "osm_buildings_T_W01_N00_Q3",
@@ -7767,7 +7767,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N00_Q3.glb",
-        "size_bytes": 3204756
+        "size_bytes": 3855296
       },
       {
         "id": "osm_buildings_T_W01_N00_Q4",
@@ -7775,7 +7775,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N00_Q4.glb",
-        "size_bytes": 3036436
+        "size_bytes": 3539404
       },
       {
         "id": "osm_buildings_T_E01_N01_Q1",
@@ -7783,7 +7783,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N01_Q1.glb",
-        "size_bytes": 3230048
+        "size_bytes": 3446496
       },
       {
         "id": "osm_buildings_T_E01_N01_Q2",
@@ -7791,7 +7791,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N01_Q2.glb",
-        "size_bytes": 3239608
+        "size_bytes": 3404384
       },
       {
         "id": "osm_buildings_T_E01_N01_Q3",
@@ -7799,7 +7799,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N01_Q3.glb",
-        "size_bytes": 3255208
+        "size_bytes": 3963028
       },
       {
         "id": "osm_buildings_T_E01_N01_Q4",
@@ -7807,7 +7807,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N01_Q4.glb",
-        "size_bytes": 3277508
+        "size_bytes": 3985164
       },
       {
         "id": "osm_buildings_T_E01_S01_Q1",
@@ -7815,7 +7815,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S01_Q1.glb",
-        "size_bytes": 3218276
+        "size_bytes": 4549972
       },
       {
         "id": "osm_buildings_T_E01_S01_Q2",
@@ -7823,7 +7823,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S01_Q2.glb",
-        "size_bytes": 3220680
+        "size_bytes": 3619036
       },
       {
         "id": "osm_buildings_T_E01_S01_Q3",
@@ -7831,7 +7831,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S01_Q3.glb",
-        "size_bytes": 2767280
+        "size_bytes": 2660092
       },
       {
         "id": "osm_buildings_T_E01_S01_Q4",
@@ -7839,7 +7839,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S01_Q4.glb",
-        "size_bytes": 3205596
+        "size_bytes": 3368704
       },
       {
         "id": "osm_buildings_T_W01_N01_Q1",
@@ -7847,7 +7847,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N01_Q1.glb",
-        "size_bytes": 3165344
+        "size_bytes": 3742880
       },
       {
         "id": "osm_buildings_T_W01_N01_Q2",
@@ -7855,7 +7855,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N01_Q2.glb",
-        "size_bytes": 3232044
+        "size_bytes": 3717304
       },
       {
         "id": "osm_buildings_T_W01_N01_Q3",
@@ -7863,7 +7863,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N01_Q3.glb",
-        "size_bytes": 3127488
+        "size_bytes": 3460352
       },
       {
         "id": "osm_buildings_T_W01_N01_Q4",
@@ -7871,7 +7871,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N01_Q4.glb",
-        "size_bytes": 3235428
+        "size_bytes": 3869260
       },
       {
         "id": "osm_buildings_T_W01_S01_Q1",
@@ -7879,7 +7879,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S01_Q1.glb",
-        "size_bytes": 3281224
+        "size_bytes": 3964420
       },
       {
         "id": "osm_buildings_T_W01_S01_Q2",
@@ -7887,7 +7887,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S01_Q2.glb",
-        "size_bytes": 3178072
+        "size_bytes": 4426980
       },
       {
         "id": "osm_buildings_T_W01_S01_Q3",
@@ -7895,7 +7895,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S01_Q3.glb",
-        "size_bytes": 1203112
+        "size_bytes": 583436
       },
       {
         "id": "osm_buildings_T_W01_S01_Q4",
@@ -7903,7 +7903,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S01_Q4.glb",
-        "size_bytes": 3188772
+        "size_bytes": 3539560
       },
       {
         "id": "osm_buildings_T_E00_N02_Q1",
@@ -7911,7 +7911,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N02_Q1.glb",
-        "size_bytes": 3208792
+        "size_bytes": 1170360
       },
       {
         "id": "osm_buildings_T_E00_N02_Q2",
@@ -7919,7 +7919,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N02_Q2.glb",
-        "size_bytes": 3327108
+        "size_bytes": 1303116
       },
       {
         "id": "osm_buildings_T_E00_N02_Q3",
@@ -7927,7 +7927,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N02_Q3.glb",
-        "size_bytes": 3277000
+        "size_bytes": 1506952
       },
       {
         "id": "osm_buildings_T_E00_N02_Q4",
@@ -7935,7 +7935,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N02_Q4.glb",
-        "size_bytes": 3312804
+        "size_bytes": 1397680
       },
       {
         "id": "osm_buildings_T_E00_S02_Q1",
@@ -7943,7 +7943,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q1.glb",
-        "size_bytes": 3244604
+        "size_bytes": 2828732
       },
       {
         "id": "osm_buildings_T_E00_S02_Q2",
@@ -7951,7 +7951,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q2.glb",
-        "size_bytes": 3191620
+        "size_bytes": 4060788
       },
       {
         "id": "osm_buildings_T_E00_S02_Q3",
@@ -7959,7 +7959,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q3.glb",
-        "size_bytes": 3322952
+        "size_bytes": 2900784
       },
       {
         "id": "osm_buildings_T_E00_S02_Q4",
@@ -7967,7 +7967,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q4.glb",
-        "size_bytes": 3220024
+        "size_bytes": 2893932
       },
       {
         "id": "osm_buildings_T_E02_N00_Q1",
@@ -7975,7 +7975,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q1.glb",
-        "size_bytes": 3276776
+        "size_bytes": 1436024
       },
       {
         "id": "osm_buildings_T_E02_N00_Q2",
@@ -7983,7 +7983,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q2.glb",
-        "size_bytes": 3192324
+        "size_bytes": 1335252
       },
       {
         "id": "osm_buildings_T_E02_N00_Q3",
@@ -7991,7 +7991,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q3.glb",
-        "size_bytes": 3185184
+        "size_bytes": 1315768
       },
       {
         "id": "osm_buildings_T_E02_N00_Q4",
@@ -7999,7 +7999,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q4.glb",
-        "size_bytes": 3183496
+        "size_bytes": 1318528
       },
       {
         "id": "osm_buildings_T_W02_N00_Q1",
@@ -8007,7 +8007,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q1.glb",
-        "size_bytes": 3307324
+        "size_bytes": 2993216
       },
       {
         "id": "osm_buildings_T_W02_N00_Q2",
@@ -8015,7 +8015,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q2.glb",
-        "size_bytes": 3147448
+        "size_bytes": 3280572
       },
       {
         "id": "osm_buildings_T_W02_N00_Q3",
@@ -8023,7 +8023,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q3.glb",
-        "size_bytes": 3235904
+        "size_bytes": 2917420
       },
       {
         "id": "osm_buildings_T_W02_N00_Q4",
@@ -8031,7 +8031,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q4.glb",
-        "size_bytes": 3191056
+        "size_bytes": 3546604
       },
       {
         "id": "osm_buildings_T_E01_N02_Q1",
@@ -8039,7 +8039,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q1.glb",
-        "size_bytes": 2812660
+        "size_bytes": 1164148
       },
       {
         "id": "osm_buildings_T_E01_N02_Q2",
@@ -8047,7 +8047,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q2.glb",
-        "size_bytes": 3009656
+        "size_bytes": 1151236
       },
       {
         "id": "osm_buildings_T_E01_N02_Q3",
@@ -8055,7 +8055,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q3.glb",
-        "size_bytes": 3247508
+        "size_bytes": 1474900
       },
       {
         "id": "osm_buildings_T_E01_N02_Q4",
@@ -8063,7 +8063,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q4.glb",
-        "size_bytes": 3298132
+        "size_bytes": 1282844
       },
       {
         "id": "osm_buildings_T_E01_S02_Q1",
@@ -8071,7 +8071,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q1.glb",
-        "size_bytes": 3256872
+        "size_bytes": 1359116
       },
       {
         "id": "osm_buildings_T_E01_S02_Q2",
@@ -8079,7 +8079,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q2.glb",
-        "size_bytes": 3309104
+        "size_bytes": 1408796
       },
       {
         "id": "osm_buildings_T_E01_S02_Q3",
@@ -8087,7 +8087,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q3.glb",
-        "size_bytes": 3260584
+        "size_bytes": 1136912
       },
       {
         "id": "osm_buildings_T_E01_S02_Q4",
@@ -8095,7 +8095,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q4.glb",
-        "size_bytes": 3330808
+        "size_bytes": 1481220
       },
       {
         "id": "osm_buildings_T_E02_N01_Q1",
@@ -8103,7 +8103,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N01_Q1.glb",
-        "size_bytes": 3188004
+        "size_bytes": 3295312
       },
       {
         "id": "osm_buildings_T_E02_N01_Q2",
@@ -8111,7 +8111,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N01_Q2.glb",
-        "size_bytes": 3253832
+        "size_bytes": 2941940
       },
       {
         "id": "osm_buildings_T_E02_N01_Q3",
@@ -8119,7 +8119,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N01_Q3.glb",
-        "size_bytes": 3219692
+        "size_bytes": 3153836
       },
       {
         "id": "osm_buildings_T_E02_N01_Q4",
@@ -8127,7 +8127,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N01_Q4.glb",
-        "size_bytes": 3303860
+        "size_bytes": 3233348
       },
       {
         "id": "osm_buildings_T_E02_S01_Q1",
@@ -8135,7 +8135,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q1.glb",
-        "size_bytes": 3304884
+        "size_bytes": 1121472
       },
       {
         "id": "osm_buildings_T_E02_S01_Q2",
@@ -8143,7 +8143,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q2.glb",
-        "size_bytes": 3187336
+        "size_bytes": 1146012
       },
       {
         "id": "osm_buildings_T_E02_S01_Q3",
@@ -8151,7 +8151,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q3.glb",
-        "size_bytes": 3194036
+        "size_bytes": 1117544
       },
       {
         "id": "osm_buildings_T_E02_S01_Q4",
@@ -8159,7 +8159,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q4.glb",
-        "size_bytes": 3283760
+        "size_bytes": 1146364
       },
       {
         "id": "osm_buildings_T_W01_N02_Q1",
@@ -8167,7 +8167,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N02_Q1.glb",
-        "size_bytes": 3266504
+        "size_bytes": 1283392
       },
       {
         "id": "osm_buildings_T_W01_N02_Q2",
@@ -8175,7 +8175,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N02_Q2.glb",
-        "size_bytes": 3294184
+        "size_bytes": 1324408
       },
       {
         "id": "osm_buildings_T_W01_N02_Q3",
@@ -8183,7 +8183,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N02_Q3.glb",
-        "size_bytes": 3215244
+        "size_bytes": 1401708
       },
       {
         "id": "osm_buildings_T_W01_N02_Q4",
@@ -8191,7 +8191,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N02_Q4.glb",
-        "size_bytes": 3173172
+        "size_bytes": 1411896
       },
       {
         "id": "osm_buildings_T_W01_S02_Q1",
@@ -8199,7 +8199,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q1.glb",
-        "size_bytes": 3148576
+        "size_bytes": 1199956
       },
       {
         "id": "osm_buildings_T_W01_S02_Q2",
@@ -8207,7 +8207,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q2.glb",
-        "size_bytes": 1324460
+        "size_bytes": 263780
       },
       {
         "id": "osm_buildings_T_W01_S02_Q3",
@@ -8215,7 +8215,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q3.glb",
-        "size_bytes": 2411060
+        "size_bytes": 828944
       },
       {
         "id": "osm_buildings_T_W01_S02_Q4",
@@ -8223,7 +8223,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q4.glb",
-        "size_bytes": 885460
+        "size_bytes": 38220
       },
       {
         "id": "osm_buildings_T_W02_N01_Q1",
@@ -8231,7 +8231,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q1.glb",
-        "size_bytes": 3152484
+        "size_bytes": 1150312
       },
       {
         "id": "osm_buildings_T_W02_N01_Q2",
@@ -8239,7 +8239,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q2.glb",
-        "size_bytes": 3244352
+        "size_bytes": 1378160
       },
       {
         "id": "osm_buildings_T_W02_N01_Q3",
@@ -8247,7 +8247,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q3.glb",
-        "size_bytes": 3204632
+        "size_bytes": 1321132
       },
       {
         "id": "osm_buildings_T_W02_N01_Q4",
@@ -8255,7 +8255,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q4.glb",
-        "size_bytes": 3251440
+        "size_bytes": 1534016
       },
       {
         "id": "osm_buildings_T_W02_S01_Q1",
@@ -8263,7 +8263,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q1.glb",
-        "size_bytes": 3244624
+        "size_bytes": 1197808
       },
       {
         "id": "osm_buildings_T_W02_S01_Q2",
@@ -8271,7 +8271,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q2.glb",
-        "size_bytes": 3210852
+        "size_bytes": 1567568
       },
       {
         "id": "osm_buildings_T_W02_S01_Q3",
@@ -8279,7 +8279,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q3.glb",
-        "size_bytes": 3303632
+        "size_bytes": 1193372
       },
       {
         "id": "osm_buildings_T_W02_S01_Q4",
@@ -8287,7 +8287,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q4.glb",
-        "size_bytes": 3234204
+        "size_bytes": 1489100
       },
       {
         "id": "osm_buildings_T_E02_N02_Q1",
@@ -8295,7 +8295,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q1.glb",
-        "size_bytes": 3183864
+        "size_bytes": 1124408
       },
       {
         "id": "osm_buildings_T_E02_N02_Q2",
@@ -8303,7 +8303,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q2.glb",
-        "size_bytes": 3237856
+        "size_bytes": 1139480
       },
       {
         "id": "osm_buildings_T_E02_N02_Q3",
@@ -8311,7 +8311,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q3.glb",
-        "size_bytes": 3172656
+        "size_bytes": 1136944
       },
       {
         "id": "osm_buildings_T_E02_N02_Q4",
@@ -8319,7 +8319,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q4.glb",
-        "size_bytes": 3274392
+        "size_bytes": 1147496
       },
       {
         "id": "osm_buildings_T_E02_S02_Q1",
@@ -8327,7 +8327,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q1.glb",
-        "size_bytes": 3172280
+        "size_bytes": 1133208
       },
       {
         "id": "osm_buildings_T_E02_S02_Q2",
@@ -8335,7 +8335,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q2.glb",
-        "size_bytes": 3322400
+        "size_bytes": 1135180
       },
       {
         "id": "osm_buildings_T_E02_S02_Q3",
@@ -8343,7 +8343,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q3.glb",
-        "size_bytes": 3330892
+        "size_bytes": 1134452
       },
       {
         "id": "osm_buildings_T_E02_S02_Q4",
@@ -8351,7 +8351,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q4.glb",
-        "size_bytes": 3369156
+        "size_bytes": 1115884
       },
       {
         "id": "osm_buildings_T_W02_N02_Q1",
@@ -8359,7 +8359,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N02_Q1.glb",
-        "size_bytes": 3244044
+        "size_bytes": 1104908
       },
       {
         "id": "osm_buildings_T_W02_N02_Q2",
@@ -8367,7 +8367,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N02_Q2.glb",
-        "size_bytes": 3346980
+        "size_bytes": 1143916
       },
       {
         "id": "osm_buildings_T_W02_N02_Q3",
@@ -8375,7 +8375,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N02_Q3.glb",
-        "size_bytes": 3240656
+        "size_bytes": 1137124
       },
       {
         "id": "osm_buildings_T_W02_N02_Q4",
@@ -8383,7 +8383,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N02_Q4.glb",
-        "size_bytes": 3186904
+        "size_bytes": 1140392
       },
       {
         "id": "osm_buildings_T_W02_S02_Q1",
@@ -8391,7 +8391,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q1.glb",
-        "size_bytes": 3221160
+        "size_bytes": 1127136
       },
       {
         "id": "osm_buildings_T_W02_S02_Q2",
@@ -8399,7 +8399,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q2.glb",
-        "size_bytes": 3192612
+        "size_bytes": 1121428
       },
       {
         "id": "osm_buildings_T_W02_S02_Q3",
@@ -8407,7 +8407,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q3.glb",
-        "size_bytes": 3156488
+        "size_bytes": 1115468
       },
       {
         "id": "osm_buildings_T_W02_S02_Q4",
@@ -8415,7 +8415,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q4.glb",
-        "size_bytes": 3288556
+        "size_bytes": 1127344
       },
       {
         "id": "osm_buildings_T_E00_N03_Q1",
@@ -8423,7 +8423,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N03_Q1.glb",
-        "size_bytes": 2653492
+        "size_bytes": 1259720
       },
       {
         "id": "osm_buildings_T_E00_N03_Q2",
@@ -8431,7 +8431,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N03_Q2.glb",
-        "size_bytes": 2798780
+        "size_bytes": 1253760
       },
       {
         "id": "osm_buildings_T_E00_N03_Q3",
@@ -8439,7 +8439,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N03_Q3.glb",
-        "size_bytes": 2728904
+        "size_bytes": 1627428
       },
       {
         "id": "osm_buildings_T_E00_N03_Q4",
@@ -8447,7 +8447,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N03_Q4.glb",
-        "size_bytes": 2700428
+        "size_bytes": 1222544
       },
       {
         "id": "osm_buildings_T_E00_S03_Q1",
@@ -8455,7 +8455,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S03_Q1.glb",
-        "size_bytes": 2488264
+        "size_bytes": 1100908
       },
       {
         "id": "osm_buildings_T_E00_S03_Q2",
@@ -8463,7 +8463,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S03_Q2.glb",
-        "size_bytes": 2538524
+        "size_bytes": 1016548
       },
       {
         "id": "osm_buildings_T_E00_S03_Q3",
@@ -8471,7 +8471,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S03_Q3.glb",
-        "size_bytes": 2623880
+        "size_bytes": 1176448
       },
       {
         "id": "osm_buildings_T_E00_S03_Q4",
@@ -8479,7 +8479,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S03_Q4.glb",
-        "size_bytes": 2814804
+        "size_bytes": 1711020
       },
       {
         "id": "osm_buildings_T_E03_N00_Q1",
@@ -8487,7 +8487,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N00_Q1.glb",
-        "size_bytes": 2734288
+        "size_bytes": 1456324
       },
       {
         "id": "osm_buildings_T_E03_N00_Q2",
@@ -8495,7 +8495,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N00_Q2.glb",
-        "size_bytes": 2807180
+        "size_bytes": 1523340
       },
       {
         "id": "osm_buildings_T_E03_N00_Q3",
@@ -8503,7 +8503,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N00_Q3.glb",
-        "size_bytes": 2787860
+        "size_bytes": 1179088
       },
       {
         "id": "osm_buildings_T_E03_N00_Q4",
@@ -8511,7 +8511,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N00_Q4.glb",
-        "size_bytes": 2704736
+        "size_bytes": 1212616
       },
       {
         "id": "osm_buildings_T_W03_N00_Q1",
@@ -8519,7 +8519,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N00_Q1.glb",
-        "size_bytes": 2785920
+        "size_bytes": 1115272
       },
       {
         "id": "osm_buildings_T_W03_N00_Q2",
@@ -8527,7 +8527,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N00_Q2.glb",
-        "size_bytes": 2609056
+        "size_bytes": 1245484
       },
       {
         "id": "osm_buildings_T_W03_N00_Q3",
@@ -8535,7 +8535,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N00_Q3.glb",
-        "size_bytes": 2749152
+        "size_bytes": 1124676
       },
       {
         "id": "osm_buildings_T_W03_N00_Q4",
@@ -8543,7 +8543,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N00_Q4.glb",
-        "size_bytes": 2774272
+        "size_bytes": 1185136
       },
       {
         "id": "osm_buildings_T_E01_N03_Q1",
@@ -8551,7 +8551,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N03_Q1.glb",
-        "size_bytes": 2800608
+        "size_bytes": 1132940
       },
       {
         "id": "osm_buildings_T_E01_N03_Q2",
@@ -8559,7 +8559,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N03_Q2.glb",
-        "size_bytes": 2816768
+        "size_bytes": 1106632
       },
       {
         "id": "osm_buildings_T_E01_N03_Q3",
@@ -8567,7 +8567,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N03_Q3.glb",
-        "size_bytes": 2759896
+        "size_bytes": 1113104
       },
       {
         "id": "osm_buildings_T_E01_N03_Q4",
@@ -8575,7 +8575,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N03_Q4.glb",
-        "size_bytes": 2768080
+        "size_bytes": 1135324
       },
       {
         "id": "osm_buildings_T_E03_N01_Q1",
@@ -8583,7 +8583,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N01_Q1.glb",
-        "size_bytes": 2742928
+        "size_bytes": 1119600
       },
       {
         "id": "osm_buildings_T_E03_N01_Q2",
@@ -8591,7 +8591,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N01_Q2.glb",
-        "size_bytes": 2789428
+        "size_bytes": 1121824
       },
       {
         "id": "osm_buildings_T_E03_N01_Q3",
@@ -8599,7 +8599,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N01_Q3.glb",
-        "size_bytes": 2690428
+        "size_bytes": 1095968
       },
       {
         "id": "osm_buildings_T_E03_N01_Q4",
@@ -8607,7 +8607,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N01_Q4.glb",
-        "size_bytes": 2722984
+        "size_bytes": 1120508
       },
       {
         "id": "osm_buildings_T_E03_S01_Q1",
@@ -8615,7 +8615,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_S01_Q1.glb",
-        "size_bytes": 2726464
+        "size_bytes": 1083268
       },
       {
         "id": "osm_buildings_T_E03_S01_Q2",
@@ -8623,7 +8623,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_S01_Q2.glb",
-        "size_bytes": 2761840
+        "size_bytes": 1120296
       },
       {
         "id": "osm_buildings_T_E03_S01_Q3",
@@ -8631,7 +8631,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_S01_Q3.glb",
-        "size_bytes": 2901616
+        "size_bytes": 1136072
       },
       {
         "id": "osm_buildings_T_E03_S01_Q4",
@@ -8639,7 +8639,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_S01_Q4.glb",
-        "size_bytes": 2878736
+        "size_bytes": 1141996
       },
       {
         "id": "osm_buildings_T_W01_N03_Q1",
@@ -8647,7 +8647,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N03_Q1.glb",
-        "size_bytes": 2661100
+        "size_bytes": 1126564
       },
       {
         "id": "osm_buildings_T_W01_N03_Q2",
@@ -8655,7 +8655,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N03_Q2.glb",
-        "size_bytes": 2743364
+        "size_bytes": 1141216
       },
       {
         "id": "osm_buildings_T_W01_N03_Q3",
@@ -8663,7 +8663,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N03_Q3.glb",
-        "size_bytes": 2812224
+        "size_bytes": 1115936
       },
       {
         "id": "osm_buildings_T_W01_N03_Q4",
@@ -8671,7 +8671,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N03_Q4.glb",
-        "size_bytes": 2689016
+        "size_bytes": 1145776
       },
       {
         "id": "osm_buildings_T_W01_S03_Q1",
@@ -8679,7 +8679,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S03_Q1.glb",
-        "size_bytes": 2688732
+        "size_bytes": 1124368
       },
       {
         "id": "osm_buildings_T_W01_S03_Q2",
@@ -8687,7 +8687,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S03_Q2.glb",
-        "size_bytes": 2671288
+        "size_bytes": 1130976
       },
       {
         "id": "osm_buildings_T_W01_S03_Q3",
@@ -8695,7 +8695,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S03_Q3.glb",
-        "size_bytes": 2575920
+        "size_bytes": 1134056
       },
       {
         "id": "osm_buildings_T_W01_S03_Q4",
@@ -8703,7 +8703,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S03_Q4.glb",
-        "size_bytes": 1673360
+        "size_bytes": 619300
       },
       {
         "id": "buildings_T_E01_S03",
@@ -8735,7 +8735,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N03_Q1.glb",
-        "size_bytes": 2807548
+        "size_bytes": 1126912
       },
       {
         "id": "osm_buildings_T_E02_N03_Q2",
@@ -8743,7 +8743,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N03_Q2.glb",
-        "size_bytes": 2722120
+        "size_bytes": 1103984
       },
       {
         "id": "osm_buildings_T_E02_N03_Q3",
@@ -8751,7 +8751,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N03_Q3.glb",
-        "size_bytes": 2765640
+        "size_bytes": 1130592
       },
       {
         "id": "osm_buildings_T_E02_N03_Q4",
@@ -8759,7 +8759,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N03_Q4.glb",
-        "size_bytes": 2794328
+        "size_bytes": 1131616
       },
       {
         "id": "osm_buildings_T_E03_N02_Q1",
@@ -8767,7 +8767,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N02_Q1.glb",
-        "size_bytes": 2792984
+        "size_bytes": 1139624
       },
       {
         "id": "osm_buildings_T_E03_N02_Q2",
@@ -8775,7 +8775,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N02_Q2.glb",
-        "size_bytes": 2696412
+        "size_bytes": 1127696
       },
       {
         "id": "osm_buildings_T_E03_N02_Q3",
@@ -8783,7 +8783,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N02_Q3.glb",
-        "size_bytes": 2765016
+        "size_bytes": 1142216
       },
       {
         "id": "osm_buildings_T_E03_N02_Q4",
@@ -8791,7 +8791,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N02_Q4.glb",
-        "size_bytes": 2718576
+        "size_bytes": 1131500
       },
       {
         "id": "buildings_T_E02_S03",
@@ -8847,7 +8847,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N00_Q1.glb",
-        "size_bytes": 2723704
+        "size_bytes": 784324
       },
       {
         "id": "osm_buildings_T_E04_N00_Q2",
@@ -8855,7 +8855,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N00_Q2.glb",
-        "size_bytes": 2730584
+        "size_bytes": 791684
       },
       {
         "id": "osm_buildings_T_E04_N00_Q3",
@@ -8863,7 +8863,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N00_Q3.glb",
-        "size_bytes": 2673632
+        "size_bytes": 749588
       },
       {
         "id": "osm_buildings_T_E04_N00_Q4",
@@ -8871,7 +8871,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N00_Q4.glb",
-        "size_bytes": 2615784
+        "size_bytes": 741060
       },
       {
         "id": "osm_buildings_T_W04_N00_Q1",
@@ -8879,7 +8879,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N00_Q1.glb",
-        "size_bytes": 2376272
+        "size_bytes": 643444
       },
       {
         "id": "osm_buildings_T_W04_N00_Q2",
@@ -8887,7 +8887,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N00_Q2.glb",
-        "size_bytes": 2788176
+        "size_bytes": 799040
       },
       {
         "id": "osm_buildings_T_W04_N00_Q3",
@@ -8895,7 +8895,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N00_Q3.glb",
-        "size_bytes": 2692720
+        "size_bytes": 785216
       },
       {
         "id": "osm_buildings_T_W04_N00_Q4",
@@ -8903,7 +8903,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N00_Q4.glb",
-        "size_bytes": 2672680
+        "size_bytes": 680344
       },
       {
         "id": "buildings_T_E00_N04",
@@ -8927,7 +8927,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N01_Q1.glb",
-        "size_bytes": 2723124
+        "size_bytes": 780288
       },
       {
         "id": "osm_buildings_T_E04_N01_Q2",
@@ -8935,7 +8935,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N01_Q2.glb",
-        "size_bytes": 2846724
+        "size_bytes": 778248
       },
       {
         "id": "osm_buildings_T_E04_N01_Q3",
@@ -8943,7 +8943,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N01_Q3.glb",
-        "size_bytes": 2750256
+        "size_bytes": 776028
       },
       {
         "id": "osm_buildings_T_E04_N01_Q4",
@@ -8951,7 +8951,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N01_Q4.glb",
-        "size_bytes": 2760712
+        "size_bytes": 788224
       },
       {
         "id": "osm_buildings_T_W04_S01_Q1",
@@ -8959,7 +8959,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_S01_Q1.glb",
-        "size_bytes": 2772804
+        "size_bytes": 779980
       },
       {
         "id": "osm_buildings_T_W04_S01_Q2",
@@ -8967,7 +8967,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_S01_Q2.glb",
-        "size_bytes": 2798744
+        "size_bytes": 777500
       },
       {
         "id": "osm_buildings_T_W04_S01_Q3",
@@ -8975,7 +8975,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_S01_Q3.glb",
-        "size_bytes": 2702400
+        "size_bytes": 781700
       },
       {
         "id": "osm_buildings_T_W04_S01_Q4",
@@ -8983,7 +8983,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_S01_Q4.glb",
-        "size_bytes": 2816408
+        "size_bytes": 777024
       },
       {
         "id": "buildings_T_E01_N04",
@@ -9071,7 +9071,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_S02_Q1.glb",
-        "size_bytes": 3278196
+        "size_bytes": 776968
       },
       {
         "id": "osm_buildings_T_E04_S02_Q2",
@@ -9079,7 +9079,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_S02_Q2.glb",
-        "size_bytes": 3249184
+        "size_bytes": 782292
       },
       {
         "id": "osm_buildings_T_E04_S02_Q3",
@@ -9087,7 +9087,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_S02_Q3.glb",
-        "size_bytes": 3187560
+        "size_bytes": 788108
       },
       {
         "id": "osm_buildings_T_E04_S02_Q4",
@@ -9095,7 +9095,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_S02_Q4.glb",
-        "size_bytes": 3322100
+        "size_bytes": 783044
       },
       {
         "id": "buildings_T_E02_N04",
@@ -9135,7 +9135,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N05_Q1.glb",
-        "size_bytes": 3191284
+        "size_bytes": 778956
       },
       {
         "id": "osm_buildings_T_E00_N05_Q2",
@@ -9143,7 +9143,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N05_Q2.glb",
-        "size_bytes": 3143064
+        "size_bytes": 723480
       },
       {
         "id": "osm_buildings_T_E00_N05_Q3",
@@ -9151,7 +9151,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N05_Q3.glb",
-        "size_bytes": 3086876
+        "size_bytes": 774604
       },
       {
         "id": "osm_buildings_T_E00_N05_Q4",
@@ -9159,7 +9159,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N05_Q4.glb",
-        "size_bytes": 3201904
+        "size_bytes": 785484
       },
       {
         "id": "osm_buildings_T_W03_N04_Q1",
@@ -9167,7 +9167,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N04_Q1.glb",
-        "size_bytes": 2649708
+        "size_bytes": 778420
       },
       {
         "id": "osm_buildings_T_W03_N04_Q2",
@@ -9175,7 +9175,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N04_Q2.glb",
-        "size_bytes": 2735980
+        "size_bytes": 787276
       },
       {
         "id": "osm_buildings_T_W03_N04_Q3",
@@ -9183,7 +9183,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N04_Q3.glb",
-        "size_bytes": 2767848
+        "size_bytes": 782476
       },
       {
         "id": "osm_buildings_T_W03_N04_Q4",
@@ -9191,7 +9191,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N04_Q4.glb",
-        "size_bytes": 2730076
+        "size_bytes": 781012
       },
       {
         "id": "osm_buildings_T_W04_N03_Q1",
@@ -9199,7 +9199,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N03_Q1.glb",
-        "size_bytes": 3097532
+        "size_bytes": 783800
       },
       {
         "id": "osm_buildings_T_W04_N03_Q2",
@@ -9207,7 +9207,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N03_Q2.glb",
-        "size_bytes": 3204976
+        "size_bytes": 794428
       },
       {
         "id": "osm_buildings_T_W04_N03_Q3",
@@ -9215,7 +9215,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N03_Q3.glb",
-        "size_bytes": 3026108
+        "size_bytes": 723728
       },
       {
         "id": "osm_buildings_T_W04_N03_Q4",
@@ -9223,7 +9223,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N03_Q4.glb",
-        "size_bytes": 3274084
+        "size_bytes": 784328
       },
       {
         "id": "buildings_T_E00_S05",
@@ -9271,7 +9271,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N05_Q1.glb",
-        "size_bytes": 3287684
+        "size_bytes": 773260
       },
       {
         "id": "osm_buildings_T_W01_N05_Q2",
@@ -9279,7 +9279,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N05_Q2.glb",
-        "size_bytes": 3254360
+        "size_bytes": 789920
       },
       {
         "id": "osm_buildings_T_W01_N05_Q3",
@@ -9287,7 +9287,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N05_Q3.glb",
-        "size_bytes": 3286452
+        "size_bytes": 774000
       },
       {
         "id": "osm_buildings_T_W01_N05_Q4",
@@ -9295,7 +9295,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N05_Q4.glb",
-        "size_bytes": 3163436
+        "size_bytes": 775888
       },
       {
         "id": "osm_buildings_T_W05_S01_Q1",
@@ -9303,7 +9303,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S01_Q1.glb",
-        "size_bytes": 2781164
+        "size_bytes": 788196
       },
       {
         "id": "osm_buildings_T_W05_S01_Q2",
@@ -9311,7 +9311,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S01_Q2.glb",
-        "size_bytes": 2752684
+        "size_bytes": 792372
       },
       {
         "id": "osm_buildings_T_W05_S01_Q3",
@@ -9319,7 +9319,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S01_Q3.glb",
-        "size_bytes": 2791064
+        "size_bytes": 781300
       },
       {
         "id": "osm_buildings_T_W05_S01_Q4",
@@ -9327,7 +9327,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S01_Q4.glb",
-        "size_bytes": 2750708
+        "size_bytes": 778568
       },
       {
         "id": "buildings_T_E01_N05",
@@ -9375,7 +9375,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S02_Q1.glb",
-        "size_bytes": 3201660
+        "size_bytes": 782928
       },
       {
         "id": "osm_buildings_T_W05_S02_Q2",
@@ -9383,7 +9383,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S02_Q2.glb",
-        "size_bytes": 3154212
+        "size_bytes": 789456
       },
       {
         "id": "osm_buildings_T_W05_S02_Q3",
@@ -9391,7 +9391,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S02_Q3.glb",
-        "size_bytes": 3199124
+        "size_bytes": 787264
       },
       {
         "id": "osm_buildings_T_W05_S02_Q4",
@@ -9399,7 +9399,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S02_Q4.glb",
-        "size_bytes": 3188200
+        "size_bytes": 784120
       },
       {
         "id": "buildings_T_E02_N05",
@@ -9455,7 +9455,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N04_Q1.glb",
-        "size_bytes": 3211676
+        "size_bytes": 773064
       },
       {
         "id": "osm_buildings_T_W04_N04_Q2",
@@ -9463,7 +9463,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N04_Q2.glb",
-        "size_bytes": 3189660
+        "size_bytes": 792452
       },
       {
         "id": "osm_buildings_T_W04_N04_Q3",
@@ -9471,7 +9471,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N04_Q3.glb",
-        "size_bytes": 3256628
+        "size_bytes": 775928
       },
       {
         "id": "osm_buildings_T_W04_N04_Q4",
@@ -9479,7 +9479,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N04_Q4.glb",
-        "size_bytes": 3199948
+        "size_bytes": 774660
       },
       {
         "id": "buildings_T_E04_N04",
@@ -9495,7 +9495,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S03_Q1.glb",
-        "size_bytes": 2696624
+        "size_bytes": 767800
       },
       {
         "id": "osm_buildings_T_E05_S03_Q2",
@@ -9503,7 +9503,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S03_Q2.glb",
-        "size_bytes": 2256308
+        "size_bytes": 622296
       },
       {
         "id": "osm_buildings_T_E05_S03_Q3",
@@ -9511,7 +9511,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S03_Q3.glb",
-        "size_bytes": 2223880
+        "size_bytes": 582700
       },
       {
         "id": "osm_buildings_T_E05_S03_Q4",
@@ -9519,7 +9519,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S03_Q4.glb",
-        "size_bytes": 2753448
+        "size_bytes": 770936
       },
       {
         "id": "buildings_T_E03_N05",
@@ -9671,7 +9671,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S04_Q1.glb",
-        "size_bytes": 3131856
+        "size_bytes": 738300
       },
       {
         "id": "osm_buildings_T_E05_S04_Q2",
@@ -9679,7 +9679,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S04_Q2.glb",
-        "size_bytes": 3205168
+        "size_bytes": 784844
       },
       {
         "id": "osm_buildings_T_E05_S04_Q3",
@@ -9687,7 +9687,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S04_Q3.glb",
-        "size_bytes": 3193328
+        "size_bytes": 784400
       },
       {
         "id": "osm_buildings_T_E05_S04_Q4",
@@ -9695,7 +9695,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S04_Q4.glb",
-        "size_bytes": 3179096
+        "size_bytes": 781072
       },
       {
         "id": "osm_buildings_T_W04_N05_Q1",
@@ -9703,7 +9703,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N05_Q1.glb",
-        "size_bytes": 3265392
+        "size_bytes": 787844
       },
       {
         "id": "osm_buildings_T_W04_N05_Q2",
@@ -9711,7 +9711,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N05_Q2.glb",
-        "size_bytes": 3193084
+        "size_bytes": 778540
       },
       {
         "id": "osm_buildings_T_W04_N05_Q3",
@@ -9719,7 +9719,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N05_Q3.glb",
-        "size_bytes": 3279796
+        "size_bytes": 788636
       },
       {
         "id": "osm_buildings_T_W04_N05_Q4",
@@ -9727,7 +9727,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N05_Q4.glb",
-        "size_bytes": 3216820
+        "size_bytes": 780792
       },
       {
         "id": "osm_buildings_T_W05_N04_Q1",
@@ -9735,7 +9735,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_N04_Q1.glb",
-        "size_bytes": 2100640
+        "size_bytes": 554480
       },
       {
         "id": "osm_buildings_T_W05_N04_Q2",
@@ -9743,7 +9743,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_N04_Q2.glb",
-        "size_bytes": 2738432
+        "size_bytes": 770688
       },
       {
         "id": "osm_buildings_T_W05_N04_Q3",
@@ -9751,7 +9751,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_N04_Q3.glb",
-        "size_bytes": 2805052
+        "size_bytes": 776268
       },
       {
         "id": "osm_buildings_T_W05_N04_Q4",
@@ -9759,7 +9759,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_N04_Q4.glb",
-        "size_bytes": 2801716
+        "size_bytes": 789044
       },
       {
         "id": "buildings_T_E04_N05",
@@ -9783,7 +9783,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S03_Q1.glb",
-        "size_bytes": 2724804
+        "size_bytes": 792264
       },
       {
         "id": "osm_buildings_T_E06_S03_Q2",
@@ -9791,7 +9791,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S03_Q2.glb",
-        "size_bytes": 2663188
+        "size_bytes": 773088
       },
       {
         "id": "osm_buildings_T_E06_S03_Q3",
@@ -9799,7 +9799,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S03_Q3.glb",
-        "size_bytes": 2664976
+        "size_bytes": 750332
       },
       {
         "id": "osm_buildings_T_E06_S03_Q4",
@@ -9807,7 +9807,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S03_Q4.glb",
-        "size_bytes": 2881952
+        "size_bytes": 786868
       },
       {
         "id": "buildings_T_E03_N06",
@@ -9935,7 +9935,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S04_Q1.glb",
-        "size_bytes": 2655460
+        "size_bytes": 786216
       },
       {
         "id": "osm_buildings_T_E06_S04_Q2",
@@ -9943,7 +9943,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S04_Q2.glb",
-        "size_bytes": 2724984
+        "size_bytes": 793176
       },
       {
         "id": "osm_buildings_T_E06_S04_Q3",
@@ -9951,7 +9951,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S04_Q3.glb",
-        "size_bytes": 2810928
+        "size_bytes": 767608
       },
       {
         "id": "osm_buildings_T_E06_S04_Q4",
@@ -9959,7 +9959,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S04_Q4.glb",
-        "size_bytes": 2867160
+        "size_bytes": 783124
       },
       {
         "id": "buildings_T_E06_N04",
@@ -10031,7 +10031,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S03_Q1.glb",
-        "size_bytes": 3156992
+        "size_bytes": 777064
       },
       {
         "id": "osm_buildings_T_E07_S03_Q2",
@@ -10039,7 +10039,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S03_Q2.glb",
-        "size_bytes": 3186956
+        "size_bytes": 788144
       },
       {
         "id": "osm_buildings_T_E07_S03_Q3",
@@ -10047,7 +10047,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S03_Q3.glb",
-        "size_bytes": 3255660
+        "size_bytes": 784024
       },
       {
         "id": "osm_buildings_T_E07_S03_Q4",
@@ -10055,7 +10055,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S03_Q4.glb",
-        "size_bytes": 3276568
+        "size_bytes": 798728
       },
       {
         "id": "buildings_T_E03_S07",
@@ -10135,7 +10135,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S04_Q1.glb",
-        "size_bytes": 3169408
+        "size_bytes": 792420
       },
       {
         "id": "osm_buildings_T_E07_S04_Q2",
@@ -10143,7 +10143,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S04_Q2.glb",
-        "size_bytes": 3301732
+        "size_bytes": 772964
       },
       {
         "id": "osm_buildings_T_E07_S04_Q3",
@@ -10151,7 +10151,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S04_Q3.glb",
-        "size_bytes": 3199720
+        "size_bytes": 725888
       },
       {
         "id": "osm_buildings_T_E07_S04_Q4",
@@ -10159,7 +10159,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S04_Q4.glb",
-        "size_bytes": 3314668
+        "size_bytes": 792716
       },
       {
         "id": "buildings_T_E04_S07",
@@ -10271,7 +10271,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S05_Q1.glb",
-        "size_bytes": 3196016
+        "size_bytes": 784320
       },
       {
         "id": "osm_buildings_T_E07_S05_Q2",
@@ -10279,7 +10279,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S05_Q2.glb",
-        "size_bytes": 3272152
+        "size_bytes": 779740
       },
       {
         "id": "osm_buildings_T_E07_S05_Q3",
@@ -10287,7 +10287,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S05_Q3.glb",
-        "size_bytes": 3203952
+        "size_bytes": 732500
       },
       {
         "id": "osm_buildings_T_E07_S05_Q4",
@@ -10295,7 +10295,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S05_Q4.glb",
-        "size_bytes": 3244624
+        "size_bytes": 774792
       },
       {
         "id": "buildings_T_E05_S07",

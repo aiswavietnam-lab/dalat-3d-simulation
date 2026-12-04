@@ -249,6 +249,85 @@
       minLum: 0.35,
       colorBoost: 1.08,
     },
+    facade_cream_shutters: {
+      albedo: 'dalat_facade_cream_shutters_albedo.jpg',
+      normal: 'dalat_facade_cream_shutters_normal.jpg',
+      rough: 'dalat_facade_cream_shutters_rough.jpg',
+      emissive: 'dalat_facade_cream_shutters_emissive.jpg',
+      emissiveHex: '#FFB454',
+      emissiveIntensity: 0.95,
+      tileScaleM: 9.9,
+      roughness: 0.85,
+      metalness: 0.04,
+      normalScale: 0.92,
+      envIntensity: 0.85,
+      minLum: 0.08,
+      colorBoost: 1.02,
+      preserveAlbedoColor: true,
+    },
+    facade_french_ochre: {
+      albedo: 'dalat_facade_french_ochre_albedo.jpg',
+      normal: 'dalat_facade_french_ochre_normal.jpg',
+      rough: 'dalat_facade_french_ochre_rough.jpg',
+      emissive: 'dalat_facade_french_ochre_emissive.jpg',
+      emissiveHex: '#FFB454',
+      emissiveIntensity: 0.95,
+      tileScaleM: 9.9,
+      roughness: 0.86,
+      metalness: 0.04,
+      normalScale: 0.94,
+      envIntensity: 0.82,
+      minLum: 0.08,
+      colorBoost: 1.02,
+      preserveAlbedoColor: true,
+    },
+    facade_shophouse_modern: {
+      albedo: 'dalat_facade_shophouse_modern_albedo.jpg',
+      normal: 'dalat_facade_shophouse_modern_normal.jpg',
+      rough: 'dalat_facade_shophouse_modern_rough.jpg',
+      emissive: 'dalat_facade_shophouse_modern_emissive.jpg',
+      emissiveHex: '#FFB960',
+      emissiveIntensity: 0.95,
+      tileScaleM: 9.9,
+      roughness: 0.82,
+      metalness: 0.06,
+      normalScale: 0.88,
+      envIntensity: 0.92,
+      minLum: 0.08,
+      colorBoost: 1.02,
+      preserveAlbedoColor: true,
+    },
+    facade_shopfront_ground: {
+      albedo: 'dalat_shopfront_ground_albedo.jpg',
+      normal: 'dalat_shopfront_ground_normal.jpg',
+      rough: 'dalat_shopfront_ground_rough.jpg',
+      emissive: 'dalat_shopfront_ground_emissive.jpg',
+      emissiveHex: '#FFAC46',
+      emissiveIntensity: 1.05,
+      tileScaleM: 3.8,
+      roughness: 0.82,
+      metalness: 0.06,
+      normalScale: 0.95,
+      envIntensity: 0.95,
+      minLum: 0.08,
+      colorBoost: 1.02,
+      preserveAlbedoColor: true,
+    },
+    balcony_railing: {
+      albedo: 'dalat_balcony_railing_albedo.png',
+      normal: 'dalat_balcony_railing_normal.jpg',
+      rough: 'dalat_balcony_railing_rough.jpg',
+      tileScaleM: 2.4,
+      roughness: 0.48,
+      metalness: 0.35,
+      normalScale: 0.95,
+      envIntensity: 0.88,
+      minLum: 0.05,
+      colorBoost: 1.0,
+      preserveAlbedoColor: true,
+      alphaTest: 0.45,
+      doubleSide: true,
+    },
   };
 
   class DalatPbrMaterialLibrary {
@@ -491,6 +570,42 @@
       }
       if (/water|ho_xuan_huong|settlingbasin|retention_water/.test(n)) {
         return 'water_ripple';
+      }
+      if (/dalat_arch_facade_cream|dalat_wall_wall_dalat_cream_stucco/.test(n)) {
+        return 'facade_cream_shutters';
+      }
+      if (/dalat_arch_facade_ochre|dalat_wall_wall_french_ochre_villa/.test(n)) {
+        return 'facade_french_ochre';
+      }
+      if (/dalat_arch_facade_modern|dalat_wall_wall_modern_warm_white|dalat_wall_wall_pastel_sand_gray/.test(n)) {
+        return 'facade_shophouse_modern';
+      }
+      if (/dalat_arch_shopfront/.test(n)) {
+        return 'facade_shopfront_ground';
+      }
+      if (/dalat_arch_balcony_railing/.test(n)) {
+        return 'balcony_railing';
+      }
+      if (/dalat_arch_wall_solid/.test(n)) {
+        return 'heritage_stucco';
+      }
+      if (/dalat_arch_concrete|roof_commercial_flat_parapet/.test(n)) {
+        return 'arch_concrete';
+      }
+      if (/dalat_arch_trim_cornice/.test(n)) {
+        return 'granite_paver';
+      }
+      if (/dalat_arch_foundation_splitstone|dalat_foundation_splitstone/.test(n)) {
+        return 'stone_masonry';
+      }
+      if (/dalat_roof_clayterracotta|roof_terracotta/.test(n)) {
+        return 'clay_roof';
+      }
+      if (/dalat_roof_frenchslate/.test(n)) {
+        return 'slate_roof';
+      }
+      if (/dalat_roof_pinegreen|dalat_roof_highlandblue|dalat_roof_zincsilver/.test(n)) {
+        return 'corrugated_metal';
       }
       if (/bark|flutedbark|stem_base/.test(n)) {
         return 'tree_bark';
@@ -797,13 +912,15 @@
       }
 
       const spec = SURFACE_ARCHETYPES[archetypeKey];
+      const hasExplicitArchUv = /^Dalat_Arch_/i.test(String(mat.name || ''));
       const calColor = this._calibrateColor(mat.color, spec);
+      const matColor = spec.preserveAlbedoColor ? new THREE.Color(0xffffff) : calColor;
       const hasEmissive =
         Boolean(mat.emissive) &&
         (mat.emissive.r > 0.005 || mat.emissive.g > 0.005 || mat.emissive.b > 0.005);
 
       const roughVal =
-        archetypeKey === 'water_ripple' || archetypeKey === 'glazed_roof'
+        archetypeKey === 'water_ripple' || archetypeKey === 'glazed_roof' || spec.preserveAlbedoColor
           ? spec.roughness
           : mat.roughness != null
             ? THREE.MathUtils.lerp(mat.roughness, spec.roughness, 0.65)
@@ -814,10 +931,10 @@
           ? THREE.MathUtils.lerp(mat.metalness, spec.metalness, 0.35)
           : spec.metalness;
 
-      const sideVal = mat.side != null ? mat.side : THREE.FrontSide;
+      const sideVal = spec.doubleSide ? THREE.DoubleSide : mat.side != null ? mat.side : THREE.FrontSide;
       const poolKey = [
         archetypeKey,
-        calColor.getHexString(),
+        matColor.getHexString(),
         Math.round(roughVal * 25),
         Math.round(metalVal * 25),
         sideVal,
@@ -826,7 +943,11 @@
       ].join('|');
 
       if (this.materialPool.has(poolKey)) {
-        return { material: this.materialPool.get(poolKey), tileScaleM: spec.tileScaleM };
+        return {
+          material: this.materialPool.get(poolKey),
+          tileScaleM: hasExplicitArchUv ? null : spec.tileScaleM,
+          preserveExplicitUv: hasExplicitArchUv,
+        };
       }
 
       const albedoMap = spec.albedo ? this._getTexture(spec.albedo, true) : null;
@@ -838,16 +959,19 @@
             ? this._getTexture(spec.normal, false)
             : null;
       const roughMap = spec.rough ? this._getTexture(spec.rough, false) : null;
+      const emissiveMap = spec.emissive ? this._getTexture(spec.emissive, true) : null;
 
       const pbrMat = new THREE.MeshStandardMaterial({
         name: `${mat.name || archetypeKey}_PBR`,
-        color: isFoam ? new THREE.Color('#D8F3FA') : calColor,
+        color: isFoam ? new THREE.Color('#D8F3FA') : matColor,
         map: albedoMap,
         normalMap: normalMap,
         normalScale: new THREE.Vector2(spec.normalScale, spec.normalScale),
         roughnessMap: roughMap,
         roughness: roughVal,
         metalness: metalVal,
+        emissiveMap: emissiveMap,
+        alphaTest: spec.alphaTest || 0.0,
         side: isFoam ? THREE.DoubleSide : sideVal,
         transparent: archetypeKey === 'water_ripple' || isFoam,
         opacity: isFoam ? 0.92 : archetypeKey === 'water_ripple' ? 0.9 : 1.0,
@@ -861,9 +985,9 @@
       if (hasEmissive) {
         pbrMat.emissive = mat.emissive.clone();
         pbrMat.emissiveIntensity = mat.emissiveIntensity != null ? mat.emissiveIntensity : 1.0;
-      } else if (spec.emissiveHex) {
-        pbrMat.emissive = new THREE.Color(spec.emissiveHex);
-        pbrMat.emissiveIntensity = spec.emissiveIntensity != null ? spec.emissiveIntensity : 0.4;
+      } else if (spec.emissiveHex || emissiveMap) {
+        pbrMat.emissive = new THREE.Color(spec.emissiveHex || '#FFB454');
+        pbrMat.emissiveIntensity = spec.emissiveIntensity != null ? spec.emissiveIntensity : 0.9;
       }
 
       if (archetypeKey === 'foliage_canopy') {
@@ -883,7 +1007,11 @@
       }
 
       this.materialPool.set(poolKey, pbrMat);
-      return { material: pbrMat, tileScaleM: spec.tileScaleM };
+      return {
+        material: pbrMat,
+        tileScaleM: hasExplicitArchUv ? null : spec.tileScaleM,
+        preserveExplicitUv: hasExplicitArchUv,
+      };
     }
 
     /**
@@ -911,16 +1039,22 @@
 
         if (Array.isArray(obj.material)) {
           let chosenScale = null;
+          let preserveUv = false;
           obj.material = obj.material.map((m) => {
             const res = this.upgradeMaterial(m, isWaterLayer);
             if (!chosenScale && res.tileScaleM) chosenScale = res.tileScaleM;
+            if (res.preserveExplicitUv) preserveUv = true;
             return res.material;
           });
-          if (chosenScale) this.ensureMetricUVs(obj.geometry, chosenScale);
+          if (chosenScale && !(preserveUv && obj.geometry.attributes && obj.geometry.attributes.uv)) {
+            this.ensureMetricUVs(obj.geometry, chosenScale);
+          }
         } else {
           const res = this.upgradeMaterial(obj.material, isWaterLayer);
           obj.material = res.material;
-          if (res.tileScaleM) this.ensureMetricUVs(obj.geometry, res.tileScaleM);
+          if (res.tileScaleM && !(res.preserveExplicitUv && obj.geometry.attributes && obj.geometry.attributes.uv)) {
+            this.ensureMetricUVs(obj.geometry, res.tileScaleM);
+          }
         }
       });
 
