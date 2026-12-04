@@ -693,6 +693,20 @@
         pbrMat.emissiveIntensity = mat.emissiveIntensity != null ? mat.emissiveIntensity : 1.0;
       }
 
+      if (archetypeKey !== 'water_ripple') {
+        pbrMat.customProgramCacheKey = function () {
+          return 'dalat_pbr_fog_v1';
+        };
+        pbrMat.onBeforeCompile = function (shader) {
+          const fu = global.__DALAT_FOG_UNIFORMS__;
+          if (fu) {
+            shader.uniforms.uDalatFogSunDir = fu.uDalatFogSunDir;
+            shader.uniforms.uDalatFogSunColor = fu.uDalatFogSunColor;
+            shader.uniforms.uDalatMistStrength = fu.uDalatMistStrength;
+          }
+        };
+      }
+
       this.materialPool.set(poolKey, pbrMat);
       return { material: pbrMat, tileScaleM: spec.tileScaleM };
     }

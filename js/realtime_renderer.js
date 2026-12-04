@@ -15,6 +15,87 @@
 (function (global) {
   'use strict';
 
+  function ensureDalatValleyFogChunks() {
+    if (!global.__DALAT_FOG_UNIFORMS__) {
+      global.__DALAT_FOG_UNIFORMS__ = {
+        uDalatFogSunDir: { value: new THREE.Vector3(0.5, 0.35, -0.4).normalize() },
+        uDalatFogSunColor: { value: new THREE.Color('#FFE6BE') },
+        uDalatMistStrength: { value: 0.55 },
+      };
+    }
+    const fu = global.__DALAT_FOG_UNIFORMS__;
+    if (THREE.UniformsLib && THREE.UniformsLib.fog) {
+      THREE.UniformsLib.fog.uDalatFogSunDir = fu.uDalatFogSunDir;
+      THREE.UniformsLib.fog.uDalatFogSunColor = fu.uDalatFogSunColor;
+      THREE.UniformsLib.fog.uDalatMistStrength = fu.uDalatMistStrength;
+    }
+    if (THREE.ShaderLib) {
+      ['basic', 'lambert', 'phong', 'standard', 'physical', 'toon', 'matcap', 'points', 'dashed', 'sprite'].forEach((k) => {
+        if (THREE.ShaderLib[k] && THREE.ShaderLib[k].uniforms) {
+          THREE.ShaderLib[k].uniforms.uDalatFogSunDir = fu.uDalatFogSunDir;
+          THREE.ShaderLib[k].uniforms.uDalatFogSunColor = fu.uDalatFogSunColor;
+          THREE.ShaderLib[k].uniforms.uDalatMistStrength = fu.uDalatMistStrength;
+        }
+      });
+    }
+    if (THREE.ShaderChunk && !THREE.ShaderChunk._dalatValleyFogInstalled) {
+      THREE.ShaderChunk._dalatValleyFogInstalled = true;
+      THREE.ShaderChunk.fog_pars_vertex = [
+        '#ifdef USE_FOG',
+        '  varying float fogDepth;',
+        '  varying vec3 vDalatFogWorldPos;',
+        '#endif',
+      ].join('\n');
+
+      THREE.ShaderChunk.fog_vertex = [
+        '#ifdef USE_FOG',
+        '  fogDepth = - mvPosition.z;',
+        '  vDalatFogWorldPos = cameraPosition + vec3(',
+        '    dot(viewMatrix[0].xyz, mvPosition.xyz),',
+        '    dot(viewMatrix[1].xyz, mvPosition.xyz),',
+        '    dot(viewMatrix[2].xyz, mvPosition.xyz)',
+        '  );',
+        '#endif',
+      ].join('\n');
+
+      THREE.ShaderChunk.fog_pars_fragment = [
+        '#ifdef USE_FOG',
+        '  uniform vec3 fogColor;',
+        '  uniform vec3 uDalatFogSunDir;',
+        '  uniform vec3 uDalatFogSunColor;',
+        '  uniform float uDalatMistStrength;',
+        '  varying float fogDepth;',
+        '  varying vec3 vDalatFogWorldPos;',
+        '  #ifdef FOG_EXP2',
+        '    uniform float fogDensity;',
+        '  #else',
+        '    uniform float fogNear;',
+        '    uniform float fogFar;',
+        '  #endif',
+        '#endif',
+      ].join('\n');
+
+      THREE.ShaderChunk.fog_fragment = [
+        '#ifdef USE_FOG',
+        '  #ifdef FOG_EXP2',
+        '    float baseFog = 1.0 - exp( - fogDensity * fogDensity * fogDepth * fogDepth );',
+        '    float mistLayer = smoothstep(48.0, -4.0, vDalatFogWorldPos.y);',
+        '    float distRamp = smoothstep(140.0, 1450.0, fogDepth);',
+        '    float valleyExtra = mistLayer * distRamp * uDalatMistStrength * min(1.0, fogDensity * 5200.0);',
+        '    float fogFactor = clamp(max(baseFog, baseFog + valleyExtra * (1.0 - baseFog)), 0.0, 0.985);',
+        '  #else',
+        '    float fogFactor = smoothstep( fogNear, fogFar, fogDepth );',
+        '  #endif',
+        '  vec3 fogViewDir = normalize(vDalatFogWorldPos - cameraPosition);',
+        '  float sunAlign = max(dot(fogViewDir, normalize(uDalatFogSunDir)), 0.0);',
+        '  float mieMix = pow(sunAlign, 5.0) * 0.28 * smoothstep(220.0, 3200.0, fogDepth);',
+        '  vec3 effectiveFogCol = mix(fogColor, uDalatFogSunColor, clamp(mieMix, 0.0, 0.42));',
+        '  gl_FragColor.rgb = mix( gl_FragColor.rgb, effectiveFogCol, fogFactor );',
+        '#endif',
+      ].join('\n');
+    }
+  }
+
   const QUALITY_PRESETS = {
     fast: {
       id: 'fast',
@@ -481,6 +562,7 @@
 
   class DalatRealtimeRenderer {
     constructor(engine) {
+      ensureDalatValleyFogChunks();
       this.engine = engine;
       this.renderer = engine.renderer;
       this.scene = engine.scene;
@@ -529,6 +611,7 @@
       this._currentSkyId = 'morning';
       this._prevSkyId = 'morning';
       this._skyBlend = 1.0;
+      this._skyBlendLocked = false;
       this._lastFrameTime = 0;
       this._currentSunShaftStrength = 0.2;
 
@@ -681,6 +764,7 @@
       this._skyOverride = mode;
       const pal = CLIMATE_SKY_PALETTES[this._activeClimateId] || CLIMATE_SKY_PALETTES.early_mist;
       const targetSkyId = mode === 'auto' ? pal.skyId || 'morning' : mode;
+      this._skyBlendLocked = false;
       this._activateSkyId(targetSkyId, false);
 
       const tune = mode === 'auto' ? pal : SKY_OVERRIDE_TUNING[mode] || pal;
@@ -851,6 +935,12 @@
       };
 
       mat.onBeforeCompile = function (shader) {
+        const fu = global.__DALAT_FOG_UNIFORMS__;
+        if (fu) {
+          shader.uniforms.uDalatFogSunDir = fu.uDalatFogSunDir;
+          shader.uniforms.uDalatFogSunColor = fu.uDalatFogSunColor;
+          shader.uniforms.uDalatMistStrength = fu.uDalatMistStrength;
+        }
         shader.uniforms.uWaterTime = shared.uWaterTime;
         shader.uniforms.uWaterSunDir = shared.uWaterSunDir;
         shader.uniforms.uWaterSunColor = shared.uWaterSunColor;
@@ -1026,6 +1116,7 @@
       const tune =
         this._skyOverride === 'auto' ? pal : SKY_OVERRIDE_TUNING[this._skyOverride] || pal;
 
+      this._skyBlendLocked = false;
       this._activateSkyId(targetSkyId, isInitial);
 
       this.skyUniforms.uSunAzimuth.value = sunAz;
@@ -1059,7 +1150,103 @@
       this._compositeMat.uniforms.uGradeSaturation.value = pal.gradeSaturation != null ? pal.gradeSaturation : 1.05;
       this._currentSunShaftStrength = pal.sunShaftStrength;
 
+      const fu = global.__DALAT_FOG_UNIFORMS__;
+      if (fu) {
+        fu.uDalatFogSunDir.value.copy(sunDir);
+        fu.uDalatFogSunColor.value.set(pal.sunGlow);
+        const mistDefaults = { early_mist: 0.58, highland_noon: 0.14, sunset_lake: 0.48, mountain_night: 0.52 };
+        fu.uDalatMistStrength.value = mistDefaults[this._activeClimateId] != null ? mistDefaults[this._activeClimateId] : 0.4;
+      }
+
       this._refreshEnvironmentBinding(pal, sunDir, preset.sun_hex || pal.sunGlow);
+      this.markShadowDirty();
+    }
+
+    syncSolarTime(preset, sunLightPos, hourFloat) {
+      const h = Math.max(5.0, Math.min(23.0, Number(hourFloat) || 6.25));
+      const sunDir = sunLightPos.clone().normalize();
+      const sunAz = Math.atan2(sunDir.x, -sunDir.z);
+
+      const stops = [
+        { h: 5.0, pal: CLIMATE_SKY_PALETTES.mountain_night, sky: 'night' },
+        { h: 6.25, pal: CLIMATE_SKY_PALETTES.early_mist, sky: 'morning' },
+        { h: 11.5, pal: CLIMATE_SKY_PALETTES.highland_noon, sky: 'day' },
+        { h: 17.5, pal: CLIMATE_SKY_PALETTES.sunset_lake, sky: 'sunset' },
+        { h: 18.25, pal: CLIMATE_SKY_PALETTES.sunset_lake, sky: 'dusk' },
+        { h: 20.0, pal: CLIMATE_SKY_PALETTES.mountain_night, sky: 'night' },
+        { h: 23.0, pal: CLIMATE_SKY_PALETTES.mountain_night, sky: 'night' },
+      ];
+      let s0 = stops[0];
+      let s1 = stops[stops.length - 1];
+      for (let i = 0; i < stops.length - 1; i++) {
+        if (h >= stops[i].h && h <= stops[i + 1].h) {
+          s0 = stops[i];
+          s1 = stops[i + 1];
+          break;
+        }
+      }
+      const t = THREE.MathUtils.clamp((h - s0.h) / Math.max(1e-4, s1.h - s0.h), 0.0, 1.0);
+      const p0 = s0.pal;
+      const p1 = s1.pal;
+
+      const lerpCol = (c0, c1) => new THREE.Color(c0).lerp(new THREE.Color(c1), t);
+      const cZenith = lerpCol(p0.zenith, p1.zenith);
+      const cHorizon = lerpCol(p0.horizon, p1.horizon);
+      const cGround = lerpCol(p0.ground, p1.ground);
+      const cSunGlow = lerpCol(p0.sunGlow, p1.sunGlow);
+      const cSkyTint = lerpCol(p0.skyTint, p1.skyTint);
+      const cCloud = lerpCol(p0.cloudColor, p1.cloudColor);
+      const cWaterRef = lerpCol(p0.waterReflectColor, p1.waterReflectColor);
+      const cGradeTint = lerpCol(p0.gradeTint || '#FFFFFF', p1.gradeTint || '#FFFFFF');
+
+      if (this._skyOverride === 'auto') {
+        this._ensureSkyTexture(s0.sky);
+        this._ensureSkyTexture(s1.sky);
+        this._prevSkyId = s0.sky;
+        this._currentSkyId = s1.sky;
+        this._skyBlend = t;
+        this._skyBlendLocked = true;
+        this.skyUniforms.uSkyBlend.value = t;
+        this._syncSkyTextureBindings();
+      }
+
+      this.skyUniforms.uSunAzimuth.value = sunAz;
+      this.skyUniforms.uZenithColor.value.copy(cZenith);
+      this.skyUniforms.uHorizonColor.value.copy(cHorizon);
+      this.skyUniforms.uGroundColor.value.copy(cGround);
+      this.skyUniforms.uFogColor.value.set((preset && preset.fog_hex) || `#${cHorizon.getHexString()}`);
+      this.skyUniforms.uSunDir.value.copy(sunDir);
+      this.skyUniforms.uSunGlowColor.value.copy(cSunGlow);
+      this.skyUniforms.uSkyTint.value.copy(cSkyTint);
+      this.skyUniforms.uSkyExposure.value = THREE.MathUtils.lerp(p0.skyExposure, p1.skyExposure, t);
+      this.skyUniforms.uCloudColor.value.copy(cCloud);
+      this.skyUniforms.uCloudOpacity.value = THREE.MathUtils.lerp(p0.cloudOpacity, p1.cloudOpacity, t);
+      this.skyUniforms.uHorizonHazeFactor.value = THREE.MathUtils.lerp(p0.horizonHazeFactor, p1.horizonHazeFactor, t);
+      this.skyUniforms.uStarIntensity.value = THREE.MathUtils.lerp(p0.starIntensity, p1.starIntensity, t);
+
+      this.waterSharedUniforms.uWaterSunDir.value.copy(sunDir);
+      this.waterSharedUniforms.uWaterSunColor.value.set((preset && preset.sun_hex) || `#${cSunGlow.getHexString()}`);
+      this.waterSharedUniforms.uWaterSkyColor.value.copy(cHorizon);
+      this.waterSharedUniforms.uWaterNightGlow.value = THREE.MathUtils.lerp(p0.waterNightGlow, p1.waterNightGlow, t);
+      this.waterSharedUniforms.uWaterReflectColor.value.copy(cWaterRef);
+
+      this.renderer.toneMappingExposure = THREE.MathUtils.lerp(p0.exposure, p1.exposure, t);
+      this._prefilterMat.uniforms.uThreshold.value = THREE.MathUtils.lerp(p0.bloomThreshold, p1.bloomThreshold, t);
+      this._compositeMat.uniforms.uSunGlowColor.value.copy(cSunGlow);
+      this._compositeMat.uniforms.uGradeTint.value.copy(cGradeTint);
+      this._compositeMat.uniforms.uGradeContrast.value = THREE.MathUtils.lerp(p0.gradeContrast || 1.04, p1.gradeContrast || 1.04, t);
+      this._compositeMat.uniforms.uGradeSaturation.value = THREE.MathUtils.lerp(p0.gradeSaturation || 1.05, p1.gradeSaturation || 1.05, t);
+      this._currentSunShaftStrength = THREE.MathUtils.lerp(p0.sunShaftStrength, p1.sunShaftStrength, t);
+
+      const fu = global.__DALAT_FOG_UNIFORMS__;
+      if (fu) {
+        fu.uDalatFogSunDir.value.copy(sunDir);
+        fu.uDalatFogSunColor.value.copy(cSunGlow);
+        fu.uDalatMistStrength.value = preset && preset.mist_strength != null ? preset.mist_strength : 0.45;
+      }
+
+      this._activeClimateId = (preset && preset.id) || (t < 0.5 ? s0.sky : s1.sky);
+      this._refreshEnvironmentBinding(t < 0.5 ? p0 : p1, sunDir, (preset && preset.sun_hex) || `#${cSunGlow.getHexString()}`);
       this.markShadowDirty();
     }
 
@@ -1322,7 +1509,7 @@
       const dt = Math.min(0.1, Math.max(0.0, elapsed - (this._lastFrameTime || 0)));
       this._lastFrameTime = elapsed;
 
-      if (this._skyBlend < 1.0) {
+      if (!this._skyBlendLocked && this._skyBlend < 1.0) {
         this._skyBlend = Math.min(1.0, this._skyBlend + dt * 1.85);
         this.skyUniforms.uSkyBlend.value = this._skyBlend;
       }

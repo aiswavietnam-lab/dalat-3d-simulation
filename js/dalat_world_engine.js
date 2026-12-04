@@ -76,6 +76,25 @@
     },
   ];
 
+  const CLIMATE_DEFAULT_HOURS = {
+    early_mist: 6.25,
+    highland_noon: 11.5,
+    sunset_lake: 17.5,
+    mountain_night: 20.0,
+  };
+
+  const SOLAR_KEYFRAMES = [
+    { h: 5.0, sky: '#182442', fog: '#2B3B5E', dens: 0.00024, sun: '#FFAA6E', si: 0.55, amb: '#3A4F7A', ai: 0.36, em: 1.05, mist: 0.65 },
+    { h: 6.25, sky: '#92BCE3', fog: '#C4D9EC', dens: 0.00014, sun: '#FFE4B5', si: 1.85, amb: '#8EB3D6', ai: 0.56, em: 0.25, mist: 0.58 },
+    { h: 9.0, sky: '#6EA8E4', fog: '#BCD7EE', dens: 0.00011, sun: '#FFF2D6', si: 2.1, amb: '#9AC0E4', ai: 0.6, em: 0.0, mist: 0.32 },
+    { h: 11.5, sky: '#5D9EE2', fog: '#B0D0EC', dens: 0.00009, sun: '#FFF9EB', si: 2.25, amb: '#A6C8E8', ai: 0.62, em: 0.0, mist: 0.14 },
+    { h: 15.2, sky: '#70A8DF', fog: '#C4D7E8', dens: 0.00011, sun: '#FFEBC8', si: 2.1, amb: '#9ABBE0', ai: 0.58, em: 0.05, mist: 0.22 },
+    { h: 17.5, sky: '#D97F62', fog: '#DB9075', dens: 0.00018, sun: '#FF9248', si: 2.0, amb: '#8C6378', ai: 0.5, em: 0.65, mist: 0.48 },
+    { h: 18.25, sky: '#494774', fog: '#5A517B', dens: 0.00024, sun: '#E07B68', si: 0.78, amb: '#4D4B7A', ai: 0.42, em: 1.15, mist: 0.56 },
+    { h: 20.0, sky: '#0B162C', fog: '#101E38', dens: 0.00028, sun: '#7BA0D4', si: 0.45, amb: '#1E3357', ai: 0.38, em: 1.35, mist: 0.52 },
+    { h: 23.0, sky: '#071022', fog: '#0D1930', dens: 0.00028, sun: '#6F93C7', si: 0.42, amb: '#192B4B', ai: 0.35, em: 1.4, mist: 0.5 },
+  ];
+
   const DEFAULT_CAMERA_PRESETS = [
     {
       id: 'overview_xuan_huong',
@@ -151,6 +170,7 @@
       this._baseClimateFogHex = '#C4D9EC';
       this._currentFogDensity = 0.00014;
       this._targetFogDensity = 0.00014;
+      this.solarHour = 6.25;
 
       this.pbrLibrary =
         typeof window.DalatPbrMaterialLibrary === 'function'
@@ -402,12 +422,120 @@
         this.pbrLibrary.applyClimateEnvironment(preset);
       }
 
+      this.solarHour = CLIMATE_DEFAULT_HOURS[preset.id] != null ? CLIMATE_DEFAULT_HOURS[preset.id] : 6.25;
+      this._syncSolarUi(this.solarHour);
+
       document.querySelectorAll('#climate-grid .preset-btn').forEach((btn) => {
         btn.classList.toggle('active', btn.dataset.climate === preset.id);
       });
 
       if (this.sketchup && this.sketchup.faceStyle === 'hidden_line') {
         this.sketchup._savedSceneBackground = skyColor.clone();
+        this.sketchup.setFaceStyle('hidden_line');
+      }
+    }
+
+    _syncSolarUi(hourFloat) {
+      const h = Math.max(5.0, Math.min(23.0, Number(hourFloat) || 6.25));
+      const hh = Math.floor(h);
+      const mm = Math.min(59, Math.round((h - hh) * 60));
+      const str = `${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}`;
+      const valEl = document.getElementById('solar-time-val');
+      if (valEl) valEl.textContent = str;
+      const slider = document.getElementById('solar-time-slider');
+      if (slider && Math.abs(Number(slider.value) - h) > 0.01) {
+        slider.value = h.toFixed(2);
+      }
+    }
+
+    setSolarHour(hourFloat) {
+      const h = Math.max(5.0, Math.min(23.0, Number(hourFloat) || 6.25));
+      this.solarHour = h;
+      this._syncSolarUi(h);
+
+      let k0 = SOLAR_KEYFRAMES[0];
+      let k1 = SOLAR_KEYFRAMES[SOLAR_KEYFRAMES.length - 1];
+      for (let i = 0; i < SOLAR_KEYFRAMES.length - 1; i++) {
+        if (h >= SOLAR_KEYFRAMES[i].h && h <= SOLAR_KEYFRAMES[i + 1].h) {
+          k0 = SOLAR_KEYFRAMES[i];
+          k1 = SOLAR_KEYFRAMES[i + 1];
+          break;
+        }
+      }
+      const span = Math.max(1e-4, k1.h - k0.h);
+      const t = THREE.MathUtils.clamp((h - k0.h) / span, 0.0, 1.0);
+
+      const skyCol = new THREE.Color(k0.sky).lerp(new THREE.Color(k1.sky), t);
+      const fogCol = new THREE.Color(k0.fog).lerp(new THREE.Color(k1.fog), t);
+      const sunCol = new THREE.Color(k0.sun).lerp(new THREE.Color(k1.sun), t);
+      const ambCol = new THREE.Color(k0.amb).lerp(new THREE.Color(k1.amb), t);
+
+      const dens = THREE.MathUtils.lerp(k0.dens, k1.dens, t);
+      const sunInt = THREE.MathUtils.lerp(k0.si, k1.si, t);
+      const ambInt = THREE.MathUtils.lerp(k0.ai, k1.ai, t);
+      const emVal = THREE.MathUtils.lerp(k0.em, k1.em, t);
+      const mistStr = THREE.MathUtils.lerp(k0.mist, k1.mist, t);
+
+      // Tính góc Mặt trời thực tế tại vĩ độ Đà Lạt 11.94°N
+      let elevDeg;
+      let azimDeg;
+      if (h <= 18.1) {
+        const dayFrac = THREE.MathUtils.clamp((h - 5.5) / 12.6, 0.02, 0.98);
+        elevDeg = Math.max(4.0, 74.0 * Math.sin(dayFrac * Math.PI));
+        azimDeg = THREE.MathUtils.lerp(82.0, 274.0, THREE.MathUtils.clamp((h - 5.3) / 12.8, 0.0, 1.0));
+      } else {
+        const nightFrac = THREE.MathUtils.clamp((h - 18.1) / 4.9, 0.0, 1.0);
+        elevDeg = THREE.MathUtils.lerp(24.0, 46.0, nightFrac);
+        azimDeg = THREE.MathUtils.lerp(255.0, 210.0, nightFrac);
+      }
+
+      const elevRad = THREE.MathUtils.degToRad(elevDeg);
+      const azimRad = THREE.MathUtils.degToRad(azimDeg);
+      const dist = 2200;
+      this.sunOffsetVec.set(
+        Math.sin(azimRad) * Math.cos(elevRad) * dist,
+        Math.sin(elevRad) * dist,
+        -Math.cos(azimRad) * Math.cos(elevRad) * dist
+      );
+      this.sunLight.position.copy(this.target).add(this.sunOffsetVec);
+      this.sunLight.color.copy(sunCol);
+      this.sunLight.intensity = sunInt;
+      this.hemiLight.color.copy(ambCol);
+      this.hemiLight.intensity = ambInt;
+
+      this.scene.background = skyCol;
+      this._baseClimateFogHex = `#${fogCol.getHexString()}`;
+      this._baseClimateFogDensity = dens;
+      if (this.scene.fog) this.scene.fog.color.copy(fogCol);
+      this._recomputeTargetFogDensity(true);
+
+      this.streamer.applyEmissiveScale(emVal);
+      if (this.trafficStreamer && typeof this.trafficStreamer.applyEmissiveScale === 'function') {
+        this.trafficStreamer.applyEmissiveScale(emVal);
+      }
+
+      const dynPreset = {
+        id: h < 9.2 ? 'early_mist' : h < 16.0 ? 'highland_noon' : h < 18.4 ? 'sunset_lake' : 'mountain_night',
+        fog_hex: this._baseClimateFogHex,
+        sun_hex: `#${sunCol.getHexString()}`,
+        mist_strength: mistStr,
+      };
+
+      if (this.realtime && typeof this.realtime.syncSolarTime === 'function') {
+        this.realtime.syncSolarTime(dynPreset, this.sunOffsetVec, h);
+        this.realtime.syncFogVisuals(
+          this._targetFogDensity,
+          this._baseClimateFogDensity,
+          this._baseClimateFogHex
+        );
+      }
+
+      document.querySelectorAll('#climate-grid .preset-btn').forEach((btn) => {
+        btn.classList.remove('active');
+      });
+
+      if (this.sketchup && this.sketchup.faceStyle === 'hidden_line') {
+        this.sketchup._savedSceneBackground = skyCol.clone();
         this.sketchup.setFaceStyle('hidden_line');
       }
     }
@@ -1174,6 +1302,13 @@
           this.applyClimate(btn.dataset.climate);
         });
       });
+
+      const solarSlider = document.getElementById('solar-time-slider');
+      if (solarSlider) {
+        solarSlider.addEventListener('input', () => {
+          this.setSolarHour(Number(solarSlider.value));
+        });
+      }
 
       const SKY_MODE_LABELS = {
         auto: 'Tự động',

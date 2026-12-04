@@ -194,11 +194,17 @@
       mat.userData.dalatUltraHdTerrain = true;
 
       const shared = this.sharedUniforms;
+      const fu = global.__DALAT_FOG_UNIFORMS__;
       mat.customProgramCacheKey = function () {
-        return 'dalat_terrain_ultrahd_pbr_v4';
+        return 'dalat_terrain_ultrahd_pbr_v5';
       };
 
       mat.onBeforeCompile = function (shader) {
+        if (fu) {
+          shader.uniforms.uDalatFogSunDir = fu.uDalatFogSunDir;
+          shader.uniforms.uDalatFogSunColor = fu.uDalatFogSunColor;
+          shader.uniforms.uDalatMistStrength = fu.uDalatMistStrength;
+        }
         shader.uniforms.uDetailSatTex = shared.uDetailSatTex;
         shader.uniforms.uDetailReady = shared.uDetailReady;
         shader.uniforms.uDetailCenterXZ = shared.uDetailCenterXZ;
