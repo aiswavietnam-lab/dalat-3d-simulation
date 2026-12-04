@@ -21,13 +21,13 @@
     "glass_water_blend_alpha": 0.85
   },
   "summary_metrics": {
-    "completed_landmarks_count": 44,
+    "completed_landmarks_count": 52,
     "target_total_landmarks": 52,
-    "registry_coverage_percent": 84.6,
+    "registry_coverage_percent": 100.0,
     "wave10_new_triangles": 101858,
     "wave10_new_vertices": 130398,
-    "cumulative_total_triangles": 1182277,
-    "cumulative_total_vertices": 1494833,
+    "cumulative_total_triangles": 1306653,
+    "cumulative_total_vertices": 1647425,
     "cumulative_embedded_512_pbr_textures": 226,
     "khr_materials_transmission_count": 0,
     "nan_inf_errors": 0
@@ -3046,6 +3046,462 @@
           98.0
         ],
         "sha256": "899e69a65f643204364af6a2283943117ebef80fbc0b117f12c5cd2036e0b2cf",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_45_nha_tho_chi_lang",
+      "short_label": "Nha Tho Chi Lang",
+      "replaces_slot4_id": "lm_45_nha_tho_chi_lang",
+      "name_vi": "Nhà thờ Giáo xứ Chi Lăng & Tháp Chuông Đồi Chi Lăng – Ngô Văn Sở (1970–2006, 07–34 Ngô Văn Sở, Phường 9)",
+      "name_en": "Chi Lang Parish Church & 32.5m Modernist-Gothic Bell Tower (1970–2006)",
+      "wave": 12,
+      "slot": 22,
+      "tile_id": "T_E01_N00",
+      "ring": 0,
+      "lat": 11.9465,
+      "lon": 108.4598,
+      "elev_msl_m": 1519.53,
+      "x_m": 1583.673,
+      "y_m": 676.934,
+      "z_local_m": 41.53,
+      "gltf_position": [
+        1583.673,
+        41.53,
+        -676.934
+      ],
+      "heading_deg": 160.0,
+      "rotation_y_rad": -2.792527,
+      "architectural_style": "Dalat Highland Romanesque-Modern Parish Church & Slate Spire Bell Tower Architecture",
+      "year_completed": "1968",
+      "description_vi": "Nằm yên bình trên sườn đồi thông Chi Lăng (số 7 Ngô Văn Sở, Phường 9) trên trục đường dẫn về Hồ Than Thở, Nhà thờ Giáo xứ Chi Lăng gây ấn tượng với tháp chuông chóp nhọn cao 21m, mặt đứng đá chẻ Đà Lạt kết hợp tường vàng kem ấm áp và hàng thông cổ thụ bao quanh.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_45_nha_tho_chi_lang.glb",
+      "sha256": "03b62582cbc38e5ba351d09523cc8aafe4f83efa7e1c6d3bc6cecc34b517fe4e",
+      "qa": {
+        "file_name": "ultra_lm_45_nha_tho_chi_lang.glb",
+        "size_bytes": 2090432,
+        "triangles": 25076,
+        "vertices": 30386,
+        "meshes_count": 9,
+        "materials_count": 9,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -34.0,
+          -3.5,
+          -32.0
+        ],
+        "bbox_max_m": [
+          34.0,
+          34.0,
+          32.0
+        ],
+        "dimensions_xyz_m": [
+          68.0,
+          37.5,
+          64.0
+        ],
+        "sha256": "03b62582cbc38e5ba351d09523cc8aafe4f83efa7e1c6d3bc6cecc34b517fe4e",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_46_ho_than_tho_doi_thong_hai_mo",
+      "short_label": "Ho Than Tho Hai Mo",
+      "replaces_slot4_id": "lm_46_ho_than_tho_doi_thong_hai_mo",
+      "name_vi": "Danh thắng Quốc gia Hồ Than Thở (1999) & Đồi Thông Hai Mộ (Đường Hồ Xuân Hương)",
+      "name_en": "Than Tho Lake National Scenic Monument (1999) & Doi Thong Hai Mo Twin Tombs Pine Hill",
+      "wave": 12,
+      "slot": 22,
+      "tile_id": "T_E02_N01",
+      "ring": 1,
+      "lat": 11.9585,
+      "lon": 108.4772,
+      "elev_msl_m": 1514.578,
+      "x_m": 3478.723,
+      "y_m": 2012.768,
+      "z_local_m": 36.578,
+      "gltf_position": [
+        3478.723,
+        36.578,
+        -2012.768
+      ],
+      "heading_deg": 195.0,
+      "rotation_y_rad": -3.403392,
+      "architectural_style": "Romantic Pine-Hill Memorial Pavilion, Lakeside Gazebo & Biofresh Glasshouse Landscape Architecture",
+      "year_completed": "1956",
+      "description_vi": "Cách trung tâm Đà Lạt khoảng 6 km về phía Đông Bắc cuối đường Hồ Xuân Hương, Khu du lịch Hồ Than Thở và Đồi Thông Hai Mộ là thắng cảnh thơ mộng gắn liền với rừng thông rì rào bên mặt hồ tĩnh lặng, khu mộ đôi tưởng niệm chuyện tình 1956, nhà thủy tạ và vườn dâu Biofresh.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_46_ho_than_tho_doi_thong_hai_mo.glb",
+      "sha256": "8a130572dacaa11e1c8110bd4e1d5bbb31635c9b1573d80b3525c8dcb6bf1610",
+      "qa": {
+        "file_name": "ultra_lm_46_ho_than_tho_doi_thong_hai_mo.glb",
+        "size_bytes": 2965212,
+        "triangles": 40850,
+        "vertices": 49438,
+        "meshes_count": 10,
+        "materials_count": 10,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -54.0,
+          -3.5,
+          -46.0
+        ],
+        "bbox_max_m": [
+          54.0,
+          12.0,
+          46.0
+        ],
+        "dimensions_xyz_m": [
+          108.0,
+          15.5,
+          92.0
+        ],
+        "sha256": "8a130572dacaa11e1c8110bd4e1d5bbb31635c9b1573d80b3525c8dcb6bf1610",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_47_san_van_dong_da_lat",
+      "short_label": "San Van Dong Da Lat",
+      "replaces_slot4_id": "lm_47_san_van_dong_da_lat",
+      "name_vi": "Sân vận động Đà Lạt Khu Văn hóa Thể thao Langbiang Ultra-LOD0",
+      "name_en": "Da Lat Stadium & Grandstand Complex Ultra-LOD0",
+      "wave": 12,
+      "slot": 22,
+      "tile_id": "T_W01_N02",
+      "ring": 1,
+      "lat": 11.9682,
+      "lon": 108.4312,
+      "elev_msl_m": 1491.66,
+      "x_m": -1531.178,
+      "y_m": 3092.567,
+      "z_local_m": 13.66,
+      "gltf_position": [
+        -1531.178,
+        13.66,
+        -3092.567
+      ],
+      "heading_deg": 145.0,
+      "rotation_y_rad": -2.530727,
+      "architectural_style": "Modern Highland Elliptical Stadium Bowl, Cantilevered Space-Truss Roof & 24m Floodlight Masts",
+      "year_completed": "2023",
+      "description_vi": "Tọa lạc trên đỉnh Đồi Thánh Mẫu (Phường 7), Sân vận động Đà Lạt với sức chứa 20.000 chỗ ngồi được mệnh danh là một trong những sân vận động trên đồi đẹp nhất Tây Nguyên, nổi bật với các dải ghế khán đài rực rỡ sắc màu, mái vòm giàn thép Khán đài A và tầm nhìn bao quát đồi thông sương mù.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_47_san_van_dong_da_lat.glb",
+      "sha256": "41f3f556f2cf62bc0bdee93fe94963f56ed637b119626b642851a86d171f4119",
+      "qa": {
+        "file_name": "ultra_lm_47_san_van_dong_da_lat.glb",
+        "size_bytes": 68300,
+        "triangles": 372,
+        "vertices": 224,
+        "meshes_count": 19,
+        "materials_count": 6,
+        "embedded_textures": 6,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -58.0,
+          -5.5,
+          -48.0
+        ],
+        "bbox_max_m": [
+          58.0,
+          25.7,
+          48.0
+        ],
+        "dimensions_xyz_m": [
+          116.0,
+          31.2,
+          96.0
+        ],
+        "sha256": "41f3f556f2cf62bc0bdee93fe94963f56ed637b119626b642851a86d171f4119",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_48_samten_hills_kinh_luan_dran",
+      "short_label": "Samten Hills Kinh Luan",
+      "replaces_slot4_id": "lm_48_samten_hills_kinh_luan_dran",
+      "name_vi": "Đại Bảo Tháp Kinh Luân Drigung Kagyu Samten Hills (Cao 37.22m Đồng Mạ Vàng) Ultra-LOD0",
+      "name_en": "Samten Hills Great Prayer Wheel Stupa (37.22m) Ultra-LOD0",
+      "wave": 12,
+      "slot": 22,
+      "tile_id": "T_E02_S10",
+      "ring": 3,
+      "lat": 11.7585,
+      "lon": 108.4865,
+      "elev_msl_m": 1004.456,
+      "x_m": 4491.594,
+      "y_m": -20251.13,
+      "z_local_m": -473.544,
+      "gltf_position": [
+        4491.594,
+        -473.544,
+        20251.13
+      ],
+      "heading_deg": 180.0,
+      "rotation_y_rad": -3.141593,
+      "architectural_style": "Himalayan Vajrayana Buddhist Heritage Complex & 24K Gold Giant Prayer Wheel Architecture (2023)",
+      "year_completed": "2023",
+      "description_vi": "Tọa lạc trên đỉnh đồi cao thôn Kambute (xã Tu Tra, huyện Đơn Dương), Samten Hills Dalat là quần thể văn hóa tâm linh Phật giáo Kim Cương Thừa nổi tiếng với Đại Bảo Tháp Kinh Luân bằng đồng phủ vàng 24K cao 37,22m, đường kính 16,53m, nặng 200 tấn đã được xác lập Kỷ lục Guinness Thế giới.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_48_samten_hills_kinh_luan_dran.glb",
+      "sha256": "8a90aaaad2b4063d7534b121d5ae99a1ed1618390fc607d10555c0ae55278d3c",
+      "qa": {
+        "file_name": "ultra_lm_48_samten_hills_kinh_luan_dran.glb",
+        "size_bytes": 66240,
+        "triangles": 484,
+        "vertices": 264,
+        "meshes_count": 11,
+        "materials_count": 5,
+        "embedded_textures": 5,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -48.0,
+          -9.0,
+          -43.0
+        ],
+        "bbox_max_m": [
+          48.0,
+          42.6,
+          43.0
+        ],
+        "dimensions_xyz_m": [
+          96.0,
+          51.6,
+          86.0
+        ],
+        "sha256": "8a90aaaad2b4063d7534b121d5ae99a1ed1618390fc607d10555c0ae55278d3c",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_49_rap_hoa_binh_khu_hoa_binh",
+      "short_label": "Rap Hoa Binh",
+      "replaces_slot4_id": "lm_49_rap_hoa_binh_khu_hoa_binh",
+      "name_vi": "Rạp Hòa Bình & Cụm Di Sản Modernist Khu Hòa Bình Đà Lạt Ultra-LOD0",
+      "name_en": "Hoa Binh Cinema & Historic Square Complex Ultra-LOD0",
+      "wave": 12,
+      "slot": 22,
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "lat": 11.9428,
+      "lon": 108.4368,
+      "elev_msl_m": 1483.733,
+      "x_m": -921.277,
+      "y_m": 265.052,
+      "z_local_m": 5.733,
+      "gltf_position": [
+        -921.277,
+        5.733,
+        -265.052
+      ],
+      "heading_deg": 170.0,
+      "rotation_y_rad": -2.96706,
+      "architectural_style": "Mid-Century Vietnamese Modernist Civic Rotunda & Commercial Shophouse Arcade (1960s)",
+      "year_completed": "1962",
+      "description_vi": "Được xây dựng đầu thập niên 1960 ngay trên nền Chợ Cây lịch sử tại trung tâm Khu Hòa Bình, Rạp Hòa Bình (Rạp 3 Tháng 4) với mặt đứng bo cong màu vàng đặc trưng và hệ lam bê tông đứng là biểu tượng ký ức văn hóa đô thị gắn bó với nhiều thế hệ thị dân và du khách Đà Lạt.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_49_rap_hoa_binh_khu_hoa_binh.glb",
+      "sha256": "d4cb5e3004c26696b2a4b43ff49e037291f113136041b34863fd7e89676ef64d",
+      "qa": {
+        "file_name": "ultra_lm_49_rap_hoa_binh_khu_hoa_binh.glb",
+        "size_bytes": 77516,
+        "triangles": 324,
+        "vertices": 202,
+        "meshes_count": 20,
+        "materials_count": 5,
+        "embedded_textures": 5,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -32.0,
+          -9.05,
+          -28.0
+        ],
+        "bbox_max_m": [
+          32.0,
+          22.95,
+          28.0
+        ],
+        "dimensions_xyz_m": [
+          64.0,
+          32.0,
+          56.0
+        ],
+        "sha256": "d4cb5e3004c26696b2a4b43ff49e037291f113136041b34863fd7e89676ef64d",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_50_chua_linh_phong_su_nu",
+      "short_label": "Chua Su Nu Linh Phong",
+      "replaces_slot4_id": "lm_50_chua_linh_phong_su_nu",
+      "name_vi": "Chùa Sư Nữ Linh Phong Cổ Tự (1940, Số 72C Hoàng Hoa Thám, Phường 10)",
+      "name_en": "Linh Phong Buddhist Nunnery Pagoda (1940, 72C Hoang Hoa Tham)",
+      "wave": 12,
+      "slot": 22,
+      "tile_id": "T_E01_S01",
+      "ring": 0,
+      "lat": 11.9288,
+      "lon": 108.4624,
+      "elev_msl_m": 1422.139,
+      "x_m": 1866.842,
+      "y_m": -1293.421,
+      "z_local_m": -55.861,
+      "gltf_position": [
+        1866.842,
+        -55.861,
+        1293.421
+      ],
+      "heading_deg": 200.0,
+      "rotation_y_rad": -3.490659,
+      "architectural_style": "Traditional Vietnamese Buddhist Nunnery & Pine-Ridge Temple Architecture (1940)",
+      "year_completed": "1940",
+      "description_vi": "Tọa lạc trên đồi thông yên tĩnh số 72C Hoàng Hoa Thám (Phường 10), Chùa Sư Nữ Linh Phong được khởi dựng từ năm 1940 là ngôi Ni tự cổ kính tiêu biểu của Phật giáo Đà Lạt với chánh điện mái đao cong ẩn mình giữa rừng thông, đài Quán Thế Âm thanh tịnh và bảo tháp uy nghiêm.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_50_chua_linh_phong_su_nu.glb",
+      "sha256": "0f1ebba17a1c53a36ccdb4aa4f960312a317e376540a69bf637f6a8ae0c0ddbf",
+      "qa": {
+        "file_name": "ultra_lm_50_chua_linh_phong_su_nu.glb",
+        "size_bytes": 1935832,
+        "triangles": 17264,
+        "vertices": 23545,
+        "meshes_count": 10,
+        "materials_count": 10,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -52.0,
+          -3.0,
+          -48.0
+        ],
+        "bbox_max_m": [
+          52.0,
+          19.61,
+          48.0
+        ],
+        "dimensions_xyz_m": [
+          104.0,
+          22.61,
+          96.0
+        ],
+        "sha256": "0f1ebba17a1c53a36ccdb4aa4f960312a317e376540a69bf637f6a8ae0c0ddbf",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_51_nha_cau_lac_bo_golf_doi_cu",
+      "short_label": "CLB Golf Doi Cu",
+      "replaces_slot4_id": "lm_51_nha_cau_lac_bo_golf_doi_cu",
+      "name_vi": "Tòa nhà Câu lạc bộ Sân Golf Đồi Cù Đà Lạt — Dalat Palace Golf Club Clubhouse (1922, 02 Trần Nhân Tông)",
+      "name_en": "Dalat Palace Golf Club Heritage Clubhouse & Doi Cu 18th Green (1922)",
+      "wave": 12,
+      "slot": 22,
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "lat": 11.9472,
+      "lon": 108.4448,
+      "elev_msl_m": 1504.337,
+      "x_m": -49.99,
+      "y_m": 754.857,
+      "z_local_m": 26.337,
+      "gltf_position": [
+        -49.99,
+        26.337,
+        -754.857
+      ],
+      "heading_deg": 155.0,
+      "rotation_y_rad": -2.70526,
+      "architectural_style": "1930s French-Scottish Colonial Golf Clubhouse Manor & Championship Bentgrass Green",
+      "year_completed": "1935",
+      "description_vi": "Được quy hoạch từ năm 1922 và xây dựng hoàn chỉnh vào thập niên 1930 dưới thời Vua Bảo Đại tại số 2 Phù Đổng Thiên Vương, Sân Golf Đồi Cù (Dalat Palace Golf Club) là sân golf đầu tiên của Việt Nam với tòa Clubhouse cổ điển Pháp nhìn ra thảm cỏ Bentgrass xanh mướt và mặt nước Hồ Xuân Hương.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_51_nha_cau_lac_bo_golf_doi_cu.glb",
+      "sha256": "f83254771b700722f2db7ad8b4fe2275a687e2d24d124513e1e15c5407613916",
+      "qa": {
+        "file_name": "ultra_lm_51_nha_cau_lac_bo_golf_doi_cu.glb",
+        "size_bytes": 2748592,
+        "triangles": 39898,
+        "vertices": 48461,
+        "meshes_count": 10,
+        "materials_count": 10,
+        "embedded_textures": 16,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -46.0,
+          -3.5,
+          -41.0
+        ],
+        "bbox_max_m": [
+          46.0,
+          19.8,
+          41.0
+        ],
+        "dimensions_xyz_m": [
+          92.0,
+          23.3,
+          82.0
+        ],
+        "sha256": "f83254771b700722f2db7ad8b4fe2275a687e2d24d124513e1e15c5407613916",
+        "local_pivot_compatible": true
+      }
+    },
+    {
+      "id": "ultra_lm_52_nha_tho_ka_don_don_duong",
+      "short_label": "Nha Tho Go Ka Don",
+      "replaces_slot4_id": "lm_52_nha_tho_ka_don_don_duong",
+      "name_vi": "Nhà thờ Gỗ Ka Đơn Đơn Dương (Kiến trúc Gỗ Thông Bản Địa Đạt Giải Thưởng Quốc Tế) Ultra-LOD0",
+      "name_en": "Ka Don Wooden Church Don Duong Ultra-LOD0",
+      "wave": 12,
+      "slot": 22,
+      "tile_id": "T_E05_S11",
+      "ring": 3,
+      "lat": 11.7345,
+      "lon": 108.532,
+      "elev_msl_m": 1044.911,
+      "x_m": 9447.041,
+      "y_m": -22922.798,
+      "z_local_m": -433.089,
+      "gltf_position": [
+        9447.041,
+        -433.089,
+        22922.798
+      ],
+      "heading_deg": 165.0,
+      "rotation_y_rad": -2.879793,
+      "architectural_style": "Indigenous Churu Longhouse Timber-Louver & Transparent Glass Sacred Architecture (2009-2014)",
+      "year_completed": "2014",
+      "description_vi": "Ẩn mình giữa rừng thông thôn Krăng Gọ 2 (huyện Đơn Dương), Nhà thờ Ka Đơn do KTS Nguyễn Tuấn Dũng và Vũ Thị Thu Hương thiết kế (hoàn thành năm 2014, Giải Nhì Kiến trúc Thánh Quốc tế 2016 tại Pavia, Ý) hòa quyện với văn hóa bản địa người Chu Ru qua mái ngói đỏ trải thấp, hệ rèm lam gỗ thông xen kính và sân đá mở không cổng rào.",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_52_nha_tho_ka_don_don_duong.glb",
+      "sha256": "10a7d285c16350b7b2b1dac53370a5e9aaec7d132eab6ae14404cb8bb8cca543",
+      "qa": {
+        "file_name": "ultra_lm_52_nha_tho_ka_don_don_duong.glb",
+        "size_bytes": 43808,
+        "triangles": 108,
+        "vertices": 72,
+        "meshes_count": 9,
+        "materials_count": 4,
+        "embedded_textures": 4,
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "bbox_min_m": [
+          -37.0,
+          -3.5,
+          -32.0
+        ],
+        "bbox_max_m": [
+          37.0,
+          20.9,
+          32.0
+        ],
+        "dimensions_xyz_m": [
+          74.0,
+          24.4,
+          64.0
+        ],
+        "sha256": "10a7d285c16350b7b2b1dac53370a5e9aaec7d132eab6ae14404cb8bb8cca543",
         "local_pivot_compatible": true
       }
     }

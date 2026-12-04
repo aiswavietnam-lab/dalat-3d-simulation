@@ -262,26 +262,26 @@ def build_custom_ultra_landmark(slot4_id: str, out_path: pathlib.Path) -> tuple[
         mat_canopy = _make_tex_mat("Stadium_West_Steel_Canopy", _tex_plaster((228, 232, 238), (195, 202, 212)), metallic=0.55, roughness=0.35)
         mat_flood = _make_tex_mat("Stadium_Floodlight_WarmGlow", _tex_plaster((255, 245, 220), (255, 230, 190)), emissive=(0.95, 0.88, 0.72), roughness=0.2)
 
-        # Nền móng âm -3.5m -> 0.4m (bao trọn khuôn viên sân vận động 116 x 96m)
-        scene.add_geometry(_box_mesh(0, -1.55, 0, 116.0, 3.9, 96.0, mat_stone))
+        # Nền móng âm -5.5m -> +2.2m nổi rõ trên sườn đồi sân vận động 116 x 96m
+        scene.add_geometry(_box_mesh(0, -1.65, 0, 116.0, 7.7, 96.0, mat_stone))
         # Đường chạy điền kinh oval bo ngoài & mặt sân cỏ chính
-        scene.add_geometry(_box_mesh(0, 0.55, 0, 102.0, 0.35, 76.0, mat_track))
-        scene.add_geometry(_box_mesh(0, 0.80, 0, 82.0, 0.28, 54.0, mat_pitch))
-        # Khán đài Tây 3 tầng bậc + mái che vươn
+        scene.add_geometry(_box_mesh(0, 2.35, 0, 102.0, 0.4, 76.0, mat_track))
+        scene.add_geometry(_box_mesh(0, 2.65, 0, 82.0, 0.3, 54.0, mat_pitch))
+        # Khán đài Tây 4 tầng bậc + mái che vươn
         for step in range(4):
             w_s = 12.0 - step * 2.2
-            h_s = 2.6 + step * 2.4
-            scene.add_geometry(_box_mesh(-44.0 + step * 1.4, 0.7 + h_s * 0.5, 0, w_s, h_s, 72.0, mat_stand))
-        scene.add_geometry(_box_mesh(-42.0, 14.5, 0, 18.0, 1.1, 74.0, mat_canopy, rot_y=0.0))
+            h_s = 2.8 + step * 2.4
+            scene.add_geometry(_box_mesh(-44.0 + step * 1.4, 2.5 + h_s * 0.5, 0, w_s, h_s, 72.0, mat_stand))
+        scene.add_geometry(_box_mesh(-42.0, 16.5, 0, 18.0, 1.1, 74.0, mat_canopy, rot_y=0.0))
         # Khán đài Đông / Bắc / Nam đối xứng
-        scene.add_geometry(_box_mesh(44.0, 4.8, 0, 10.0, 8.2, 68.0, mat_stand))
-        scene.add_geometry(_box_mesh(0, 3.6, -40.5, 72.0, 5.8, 9.0, mat_stand))
-        scene.add_geometry(_box_mesh(0, 3.6, 40.5, 72.0, 5.8, 9.0, mat_stand))
+        scene.add_geometry(_box_mesh(44.0, 6.6, 0, 10.0, 8.2, 68.0, mat_stand))
+        scene.add_geometry(_box_mesh(0, 5.4, -40.5, 72.0, 5.8, 9.0, mat_stand))
+        scene.add_geometry(_box_mesh(0, 5.4, 40.5, 72.0, 5.8, 9.0, mat_stand))
         # 4 Trụ đèn pha 24m phát sáng đêm
         for sx in (-50.0, 50.0):
             for sz in (-40.0, 40.0):
-                scene.add_geometry(_cyl_mesh(sx, 0.4, sz, 0.9, 0.55, 22.0, 12, mat_canopy))
-                scene.add_geometry(_box_mesh(sx, 22.8, sz, 4.8, 2.2, 2.2, mat_flood))
+                scene.add_geometry(_cyl_mesh(sx, 2.2, sz, 0.9, 0.55, 22.0, 12, mat_canopy))
+                scene.add_geometry(_box_mesh(sx, 24.6, sz, 4.8, 2.2, 2.2, mat_flood))
         meta = {
             "out_id": "ultra_lm_47_san_van_dong_da_lat",
             "short_label": "San Van Dong Da Lat",
@@ -297,20 +297,20 @@ def build_custom_ultra_landmark(slot4_id: str, out_path: pathlib.Path) -> tuple[
         mat_gold = _make_tex_mat("Samten_Drigung_24K_Gold_Copper", _tex_gold_lantsa(), metallic=0.90, roughness=0.22, emissive=(0.24, 0.16, 0.03))
         mat_glow = _make_tex_mat("Samten_Night_Temple_Glow", _tex_plaster((255, 218, 126), (240, 185, 90)), emissive=(0.82, 0.56, 0.18), roughness=0.3)
 
-        # Đồi đá & bậc đài sen 3 cấp âm -4.0m
-        scene.add_geometry(_box_mesh(0, -1.6, 0, 96.0, 4.8, 86.0, mat_stone))
-        scene.add_geometry(_box_mesh(0, 2.2, 0, 56.0, 3.2, 56.0, mat_white))
-        scene.add_geometry(_box_mesh(0, 5.2, 0, 42.0, 2.8, 42.0, mat_crimson))
-        scene.add_geometry(_cyl_mesh(0, 6.6, 0, 14.5, 13.8, 3.8, 24, mat_white))
-        # Trụ Đại Bảo Tháp Kinh Luân cao tới 37.22m (đường kính 16.5m)
-        scene.add_geometry(_cyl_mesh(0, 10.4, 0, 8.2, 8.2, 16.8, 32, mat_gold))
-        scene.add_geometry(_cyl_mesh(0, 27.2, 0, 9.2, 4.2, 4.4, 24, mat_gold))
-        scene.add_geometry(_cyl_mesh(0, 31.6, 0, 2.6, 0.45, 5.6, 20, mat_gold))
+        # Đồi đá & bậc đài sen 3 cấp âm -9.0m -> +6.0m nổi uy nghi trên đồi Đơn Dương
+        scene.add_geometry(_box_mesh(0, -1.5, 0, 96.0, 15.0, 86.0, mat_stone))
+        scene.add_geometry(_box_mesh(0, 7.6, 0, 56.0, 3.4, 56.0, mat_white))
+        scene.add_geometry(_box_mesh(0, 10.6, 0, 42.0, 2.8, 42.0, mat_crimson))
+        scene.add_geometry(_cyl_mesh(0, 12.0, 0, 14.5, 13.8, 3.8, 24, mat_white))
+        # Trụ Đại Bảo Tháp Kinh Luân cao uy nghi (đường kính 16.5m)
+        scene.add_geometry(_cyl_mesh(0, 15.8, 0, 8.2, 8.2, 16.8, 32, mat_gold))
+        scene.add_geometry(_cyl_mesh(0, 32.6, 0, 9.2, 4.2, 4.4, 24, mat_gold))
+        scene.add_geometry(_cyl_mesh(0, 37.0, 0, 2.6, 0.45, 5.6, 20, mat_gold))
         # Nhà Trưng bày Di sản Phật giáo Tây Tạng bên cạnh Kinh Luân
-        scene.add_geometry(_box_mesh(-32.0, 4.5, 16.0, 28.0, 7.2, 24.0, mat_white))
-        scene.add_geometry(_box_mesh(-32.0, 8.6, 16.0, 30.0, 1.4, 26.0, mat_crimson))
-        scene.add_geometry(_box_mesh(-32.0, 10.2, 16.0, 12.0, 2.0, 12.0, mat_gold))
-        scene.add_geometry(_box_mesh(-18.2, 4.4, 16.0, 1.0, 4.2, 14.0, mat_glow))
+        scene.add_geometry(_box_mesh(-32.0, 9.8, 16.0, 28.0, 7.6, 24.0, mat_white))
+        scene.add_geometry(_box_mesh(-32.0, 14.2, 16.0, 30.0, 1.4, 26.0, mat_crimson))
+        scene.add_geometry(_box_mesh(-32.0, 15.8, 16.0, 12.0, 2.0, 12.0, mat_gold))
+        scene.add_geometry(_box_mesh(-18.2, 9.8, 16.0, 1.0, 4.2, 14.0, mat_glow))
         meta = {
             "out_id": "ultra_lm_48_samten_hills_kinh_luan_dran",
             "short_label": "Samten Hills Kinh Luan",
