@@ -72,6 +72,10 @@ OUTER_UPGRADED_QUAD_TIDS = {
     "T_W05_S02", "T_E04_S02", "T_W01_N05", "T_E00_N05",
     "T_W04_N03", "T_W04_N04", "T_W04_N05",
     "T_E05_S04", "T_E07_S03", "T_E07_S04", "T_E07_S05",
+    # 21 ô osm_true_buildings nâng cấp đồng bộ sang _Q1.._Q4 PBR ở Wave 3
+    "T_E00_N03", "T_E00_S03", "T_E01_N03", "T_E02_N03", "T_E03_N00", "T_E03_N01", "T_E03_N02",
+    "T_E03_S01", "T_E04_N00", "T_E04_N01", "T_E05_S03", "T_E06_S03", "T_E06_S04", "T_W01_N03",
+    "T_W01_S03", "T_W03_N00", "T_W03_N04", "T_W04_N00", "T_W04_S01", "T_W05_N04", "T_W05_S01",
 }
 
 DATA_FILES = {
