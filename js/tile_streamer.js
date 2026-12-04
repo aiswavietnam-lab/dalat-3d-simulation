@@ -540,8 +540,11 @@
       root.traverse((obj) => {
         if (!obj.isMesh) return;
         const objName = String(obj.name || '').toLowerCase();
-        const isActualWaterMesh =
-          isWaterLayer && !/embankment|promenade|coping|bank|spillway|bridge|parapet|verge/.test(objName);
+        const isHardWaterStructure =
+          /embankment|promenade|coping|bank|spillway|bridge|parapet|verge|cliff|basalt|gorge|rock|brick|timber|wood|coaster|toboggan|track|station|lantern|boulder|ledge|canyon|pavilion|island_pine|steel|bumper|roof|viewing/.test(
+            objName
+          );
+        const isActualWaterMesh = isWaterLayer && !isHardWaterStructure;
         obj.castShadow = Boolean(allowCastShadow && !isActualWaterMesh);
         obj.receiveShadow = true;
         if (landmarkMeta) {
@@ -554,9 +557,30 @@
         mats.forEach((mat) => {
           if (!mat) return;
           const mName = String(mat.name || '').toLowerCase();
+          const isWaterfallFoam =
+            Boolean(mat.userData && mat.userData.isWaterfallFoam) ||
+            /waterfall|cascade_foam|plunge_foam|curtain_plunge|foam_water/i.test(mName) ||
+            /waterfall_curtain|waterfall_cascades|plunge_water_foam/i.test(objName);
           const isMatWater =
-            isActualWaterMesh && !/embankment|promenade|stone|granite|grass|verge|spillway|concrete/.test(mName);
-          if (isMatWater) {
+            isActualWaterMesh &&
+            !/embankment|promenade|stone|granite|grass|verge|spillway|concrete|basalt|mossy|brick|timber|wood|steel|toboggan|roof|lantern|boulder|canyon/.test(
+              mName
+            );
+          if (isWaterfallFoam) {
+            mat.userData = Object.assign(mat.userData || {}, { isWaterfallFoam: true });
+            mat.transparent = true;
+            mat.opacity = 0.92;
+            mat.roughness = 0.22;
+            mat.metalness = 0.08;
+            mat.depthWrite = false;
+            mat.side = THREE.DoubleSide;
+            if (!this.waterMaterials.includes(mat)) {
+              this.waterMaterials.push(mat);
+            }
+            if (this.waterEnhancer) {
+              this.waterEnhancer(mat);
+            }
+          } else if (isMatWater) {
             mat.transparent = true;
             mat.opacity = 0.9;
             mat.roughness = 0.14;
@@ -715,13 +739,20 @@
       );
     }
 
-    _enqueueStreamTask(url, priority, fn) {
+    _enqueueStreamTask(url, priority, fn, meta) {
       if (!url || this.loadedUrls.has(url) || this.queuedUrls.has(url)) {
         return Promise.resolve();
       }
       this.queuedUrls.add(url);
       return new Promise((resolve) => {
-        this._streamQueue.push({ url, priority, fn, resolve });
+        this._streamQueue.push({
+          url,
+          priority,
+          fn,
+          resolve,
+          tileId: meta && meta.tileId ? meta.tileId : null,
+          basePriority: meta && meta.basePriority != null ? meta.basePriority : priority,
+        });
         this._streamQueue.sort((a, b) => a.priority - b.priority);
         this._drainStreamQueue();
       });
@@ -1018,8 +1049,30 @@
       let anyLodChanged = false;
 
       for (const [tileId, rec] of this.tileRegistry.entries()) {
-        const dist = Math.hypot(camX - rec.center_x, camYNorth - rec.center_y);
-        rec.distance_m = dist;
+        rec.distance_m = Math.hypot(camX - rec.center_x, camYNorth - rec.center_y);
+      }
+
+      // Thu hồi các tác vụ chưa nạp trong _streamQueue của những ô đã ở ngoài vùng hiển thị gần camera
+      if (this._streamQueue.length > 0) {
+        const kept = [];
+        for (const job of this._streamQueue) {
+          if (job.tileId && job.tileId !== 'T_E00_N00' && !String(job.url || '').includes('terrain_real')) {
+            const jRec = this.tileRegistry.get(job.tileId);
+            if (jRec && jRec.distance_m > lod1Max + 450) {
+              this.queuedUrls.delete(job.url);
+              if (!jRec.pendingLoads) jRec.pendingLoads = [];
+              jRec.pendingLoads.push({ url: job.url, basePriority: job.basePriority || 8, fn: job.fn });
+              job.resolve();
+              continue;
+            }
+          }
+          kept.push(job);
+        }
+        this._streamQueue = kept;
+      }
+
+      for (const [tileId, rec] of this.tileRegistry.entries()) {
+        const dist = rec.distance_m;
 
         // Nạp động các Tile trong vùng LOD0..LOD1 khi camera di chuyển/bay tour tới gần
         if (
@@ -1030,7 +1083,10 @@
           const tasks = rec.pendingLoads.splice(0, rec.pendingLoads.length);
           const distBucket = 10 + Math.round(dist / 500);
           for (const t of tasks) {
-            this._enqueueStreamTask(t.url, t.basePriority + distBucket, t.fn);
+            this._enqueueStreamTask(t.url, t.basePriority + distBucket, t.fn, {
+              tileId,
+              basePriority: t.basePriority,
+            });
           }
         }
 

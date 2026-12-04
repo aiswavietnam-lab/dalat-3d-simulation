@@ -6,7 +6,8 @@
   "lane": "ROCK_CLIFFS_WATERFALLS_PBR_MATERIALS",
   "updated_at_utc": "2026-11-23T17:28:58.863776+00:00",
   "completed_waves": [
-    1
+    1,
+    2
   ],
   "khr_materials_transmission_used": false,
   "models": [
@@ -38,17 +39,17 @@
       "bbox_gltf_m": {
         "min": [
           259.624,
-          -196.35,
+          -125.257,
           3920.989
         ],
         "max": [
           734.656,
-          -107.869,
-          4399.632
+          -54.54,
+          4399.631
         ]
       },
-      "size_bytes": 1287864,
-      "sha256": "982d1d64ed8fd55030b953af88b510a70899921fc0cbeb6632ad6ddfd07418eb",
+      "size_bytes": 1287492,
+      "sha256": "832b3a30c1eb4e1feba35923b00b7724f7331850713dc8f573085197afeebe52",
       "nodes": 10,
       "materials": 10,
       "embedded_textures": 7,
@@ -60,8 +61,7 @@
       "name_vi": "Vách Đá Bazan Vòng Cung Hàm Ếch Thác Prenn, Hành Lang Sau Màn Thác & Cầu Gỗ Vòm",
       "path": "02_ASSETS_3D/natural_wonders_pbr/cliff_thac_prenn_curtain_grotto.glb",
       "tile_ids": [
-        "T_E01_S03",
-        "T_E01_S04"
+        "T_E01_S03"
       ],
       "ring": 2,
       "coordinate_space": "world_gltf_y_up",
@@ -83,21 +83,75 @@
       "bbox_gltf_m": {
         "min": [
           1112.825,
-          -260.85,
+          -317.827,
           6639.902
         ],
         "max": [
           1489.608,
-          -198.268,
-          7160.636
+          -200.321,
+          7160.637
         ]
       },
-      "size_bytes": 752460,
-      "sha256": "5f34994d6397fceaf91fd7d17be0ce9d973ad219742ba4e70b4a81488f40f6fd",
+      "size_bytes": 752316,
+      "sha256": "9926ffb5bcb36bd436dcf52ff4a2447bb48dc12080928477674a1ad1ac1a8086",
       "nodes": 9,
       "materials": 9,
       "embedded_textures": 7,
       "triangles": 8214,
+      "has_forbidden_transmission": false
+    },
+    {
+      "id": "cliff_thac_cam_ly_heritage_gorge",
+      "name_vi": "Quần Thể Ghềnh Đá Granite, Cầu Vòm Pháp & Màn Thác Cam Ly Đa Tầng",
+      "path": "02_ASSETS_3D/natural_wonders_pbr/cliff_thac_cam_ly_heritage_gorge.glb",
+      "tile_ids": [
+        "T_W02_N00"
+      ],
+      "ring": 1,
+      "coordinate_space": "world_gltf_y_up",
+      "water_alignment_ref": "02_ASSETS_3D/water_bodies/water_thac_cam_ly_phuong_5.glb",
+      "bbox_gltf_m": {
+        "min": [
+          -3267.93,
+          12.94,
+          -953.445
+        ],
+        "max": [
+          -3192.085,
+          25.88,
+          -878.746
+        ]
+      },
+      "size_bytes": 295392,
+      "sha256": "6af91693b41fbef9eefe2726f92b5c506dd0b58382273c78417ea8ddafd2179b",
+      "triangles": 4488,
+      "has_forbidden_transmission": false
+    },
+    {
+      "id": "cliff_thac_voi_lieng_rowoa_canyon",
+      "name_vi": "Đại Vách Đá Bazan Thác Voi Liêng Rơwoa, Hang Dơi & Tảng Đá Lưng Voi",
+      "path": "02_ASSETS_3D/natural_wonders_pbr/cliff_thac_voi_lieng_rowoa_canyon.glb",
+      "tile_ids": [
+        "T_W06_S06"
+      ],
+      "ring": 2,
+      "coordinate_space": "world_gltf_y_up",
+      "water_alignment_ref": "02_ASSETS_3D/water_bodies/water_thac_voi_lam_ha.glb",
+      "bbox_gltf_m": {
+        "min": [
+          -12196.7,
+          -574.798,
+          12853.688
+        ],
+        "max": [
+          -12112.748,
+          -533.464,
+          12932.078
+        ]
+      },
+      "size_bytes": 294356,
+      "sha256": "0d6ac395ba541245486da4d1f707bd53c500de5e3f89061f667d32a825eefcb6",
+      "triangles": 4484,
       "has_forbidden_transmission": false
     }
   ]

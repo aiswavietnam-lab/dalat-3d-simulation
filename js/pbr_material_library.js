@@ -237,6 +237,18 @@
       minLum: 0.018,
       colorBoost: 0.96,
     },
+    waterfall_foam: {
+      albedo: null,
+      normal: 'water_ripple_normal.jpg',
+      rough: null,
+      tileScaleM: 4.0,
+      roughness: 0.24,
+      metalness: 0.08,
+      normalScale: 0.45,
+      envIntensity: 0.78,
+      minLum: 0.35,
+      colorBoost: 1.08,
+    },
   };
 
   class DalatPbrMaterialLibrary {
@@ -250,6 +262,7 @@
       );
       this.textureCache = new Map();
       this.materialPool = new Map();
+      this.sharedNamedMatPool = new Map();
       this.envCache = new Map();
       this.pendingTextures = 0;
       this.pmremGenerator = null;
@@ -473,7 +486,10 @@
         return null;
       }
 
-      if (/water|ho_xuan_huong|settlingbasin|retention_water|plunge_foam/.test(n)) {
+      if (/waterfall|cascade_foam|plunge_foam|mat_foam_water_thac|curtain_plunge|foam_water/.test(n)) {
+        return 'waterfall_foam';
+      }
+      if (/water|ho_xuan_huong|settlingbasin|retention_water/.test(n)) {
         return 'water_ripple';
       }
       if (/bark|flutedbark|stem_base/.test(n)) {
@@ -693,8 +709,16 @@
     upgradeMaterial(mat, isWaterLayer) {
       if (!mat) return { material: mat, tileScaleM: null };
 
-      // Vật liệu đã có sẵn texture hợp lệ riêng (DEM vệ tinh, Datanla PBR, biển hiệu...) -> giữ nguyên & tăng độ nét nghiêng 16x
+      // Vật liệu đã có sẵn texture hợp lệ riêng (DEM vệ tinh, Datanla PBR, biển hiệu...) -> giữ nguyên & tái sử dụng pool tên chuẩn
       if ((mat.map && mat.map.image) || (mat.normalMap && mat.normalMap.image)) {
+        const matName = String(mat.name || '');
+        const isSharedTileMat =
+          /^(Dalat_P2_|Mat_Asphalt_|Mat_Sidewalk_|Mat_Granite_Curbstone|Mat_Dalat_SplitGranite|Mat_Bridge_Concrete|Mat_Thermoplastic_)/.test(
+            matName
+          );
+        if (isSharedTileMat && this.sharedNamedMatPool.has(matName)) {
+          return { material: this.sharedNamedMatPool.get(matName), tileScaleM: null };
+        }
         if (mat.map) {
           mat.map.anisotropy = this.maxAnisotropy;
           mat.map.minFilter = THREE.LinearMipmapLinearFilter;
@@ -702,7 +726,7 @@
           mat.map.needsUpdate = true;
         }
         if (mat.normalMap) mat.normalMap.anisotropy = this.maxAnisotropy;
-        const isSatTerrain = /terrainreal|esri_satellite|highland_backdrop|satellite/i.test(mat.name || '');
+        const isSatTerrain = /terrainreal|esri_satellite|highland_backdrop|satellite/i.test(matName);
         if (isSatTerrain) {
           mat.roughness = 0.96;
           mat.metalness = 0.0;
@@ -710,11 +734,29 @@
         } else {
           mat.envMapIntensity = mat.envMapIntensity != null ? mat.envMapIntensity : 0.75;
         }
-        const matName = String(mat.name || '');
         if (/foliage|canopy|pine|blossom|flower|petal|hydrangea|fern|willow|cypress|jacaranda|da_quy|tea_bush|leaf|leaves/i.test(matName)) {
           this.applyFoliageWindShader(mat, null);
         }
+        if (isSharedTileMat) {
+          this.sharedNamedMatPool.set(matName, mat);
+        }
         return { material: mat, tileScaleM: null };
+      }
+
+      // Màn thác nước & bọt trắng tung trào: dùng shader dòng chảy dọc động riêng
+      const mnWaterfall = String(mat.name || '');
+      if (/waterfall|cascade_foam|plunge_foam|mat_foam_water_thac|curtain_plunge|foam_water/i.test(mnWaterfall)) {
+        mat.color = new THREE.Color('#D8F3FA');
+        mat.roughness = 0.24;
+        mat.metalness = 0.08;
+        mat.envMapIntensity = 0.78;
+        mat.transparent = true;
+        mat.opacity = 0.92;
+        mat.depthWrite = false;
+        mat.side = THREE.DoubleSide;
+        mat.userData = Object.assign(mat.userData || {}, { isWaterfallFoam: true });
+        mat.needsUpdate = true;
+        return { material: mat, tileScaleM: 4.0 };
       }
 
       // Kính màu (Hoa Dã Quỳ, Nụ Atiso), cửa sổ biệt thự, màng nhà kính -> tăng phản xạ bầu trời & phát sáng đêm nhà kính
@@ -788,8 +830,9 @@
       }
 
       const albedoMap = spec.albedo ? this._getTexture(spec.albedo, true) : null;
+      const isFoam = archetypeKey === 'waterfall_foam';
       const normalMap =
-        archetypeKey === 'water_ripple'
+        archetypeKey === 'water_ripple' || isFoam
           ? this.waterNormalMap
           : spec.normal
             ? this._getTexture(spec.normal, false)
@@ -798,18 +841,22 @@
 
       const pbrMat = new THREE.MeshStandardMaterial({
         name: `${mat.name || archetypeKey}_PBR`,
-        color: calColor,
+        color: isFoam ? new THREE.Color('#D8F3FA') : calColor,
         map: albedoMap,
         normalMap: normalMap,
         normalScale: new THREE.Vector2(spec.normalScale, spec.normalScale),
         roughnessMap: roughMap,
         roughness: roughVal,
         metalness: metalVal,
-        side: sideVal,
-        transparent: archetypeKey === 'water_ripple',
-        opacity: archetypeKey === 'water_ripple' ? 0.9 : 1.0,
+        side: isFoam ? THREE.DoubleSide : sideVal,
+        transparent: archetypeKey === 'water_ripple' || isFoam,
+        opacity: isFoam ? 0.92 : archetypeKey === 'water_ripple' ? 0.9 : 1.0,
+        depthWrite: isFoam ? false : true,
         envMapIntensity: spec.envIntensity,
       });
+      if (isFoam) {
+        pbrMat.userData = Object.assign(pbrMat.userData || {}, { isWaterfallFoam: true });
+      }
 
       if (hasEmissive) {
         pbrMat.emissive = mat.emissive.clone();
@@ -821,7 +868,7 @@
 
       if (archetypeKey === 'foliage_canopy') {
         this.applyFoliageWindShader(pbrMat, null);
-      } else if (archetypeKey !== 'water_ripple') {
+      } else if (archetypeKey !== 'water_ripple' && !isFoam) {
         pbrMat.customProgramCacheKey = function () {
           return 'dalat_pbr_fog_v1';
         };
@@ -844,6 +891,21 @@
      */
     upgradeObjectHierarchy(root, isWaterLayer) {
       if (!root) return;
+      const texProps = ['map', 'normalMap', 'roughnessMap', 'metalnessMap', 'aoMap', 'emissiveMap'];
+      const beforeTexs = new Set();
+      const beforeMats = new Set();
+      root.traverse((obj) => {
+        if (!obj.isMesh || !obj.material) return;
+        const arr = Array.isArray(obj.material) ? obj.material : [obj.material];
+        for (const m of arr) {
+          if (!m) continue;
+          beforeMats.add(m);
+          for (const tp of texProps) {
+            if (m[tp]) beforeTexs.add(m[tp]);
+          }
+        }
+      });
+
       root.traverse((obj) => {
         if (!obj.isMesh || !obj.geometry || !obj.material) return;
 
@@ -861,6 +923,41 @@
           if (res.tileScaleM) this.ensureMetricUVs(obj.geometry, res.tileScaleM);
         }
       });
+
+      if (beforeTexs.size > 0) {
+        const afterTexs = new Set();
+        const afterMats = new Set();
+        root.traverse((obj) => {
+          if (!obj.isMesh || !obj.material) return;
+          const arr = Array.isArray(obj.material) ? obj.material : [obj.material];
+          for (const m of arr) {
+            if (!m) continue;
+            afterMats.add(m);
+            for (const tp of texProps) {
+              if (m[tp]) afterTexs.add(m[tp]);
+            }
+          }
+        });
+        for (const tex of beforeTexs) {
+          if (!afterTexs.has(tex)) {
+            if (tex.image && typeof tex.image.close === 'function') {
+              try {
+                tex.image.close();
+              } catch (_) {}
+            }
+            try {
+              tex.dispose();
+            } catch (_) {}
+          }
+        }
+        for (const m of beforeMats) {
+          if (!afterMats.has(m)) {
+            try {
+              m.dispose();
+            } catch (_) {}
+          }
+        }
+      }
     }
 
     /**

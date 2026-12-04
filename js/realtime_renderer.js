@@ -151,7 +151,7 @@
       envReflection: true,
       waterQuality: 1.35,
       lodScale: 1.2,
-      maxConcurrentStreams: 6,
+      maxConcurrentStreams: 4,
     },
   };
 
@@ -989,7 +989,11 @@
      * Nâng cấp vật liệu mặt nước (cả GLB thực tế lẫn Fallback) sang sóng GPU + Fresnel + lấp lánh nắng
      */
     enhanceWaterMaterial(mat) {
-      if (!mat || (mat.userData && mat.userData.dalatRealtimeWater)) return;
+      if (!mat) return;
+      if (mat.userData && mat.userData.isWaterfallFoam) {
+        return this.enhanceWaterfallMaterial(mat);
+      }
+      if (mat.userData && mat.userData.dalatRealtimeWater) return;
       mat.userData = mat.userData || {};
       mat.userData.dalatRealtimeWater = true;
       mat.roughness = 0.14;
@@ -1082,6 +1086,94 @@
               '  float nightMask = uWaterNightGlow * (0.28 + 0.72 * fresnelBase) * nightFade;',
               '  gl_FragColor.rgb += uWaterReflectColor * (0.045 + 0.19 * orgSparkle * ripPath) * nightMask;',
               '}',
+              '#include <tonemapping_fragment>',
+            ].join('\n')
+          );
+      };
+      mat.needsUpdate = true;
+    }
+
+    /**
+     * Nâng cấp vật liệu màn thác nước & bọt trắng tung trào chuyển động dọc GPU
+     */
+    enhanceWaterfallMaterial(mat) {
+      if (!mat || (mat.userData && mat.userData.dalatRealtimeWaterfall)) return;
+      mat.userData = mat.userData || {};
+      mat.userData.dalatRealtimeWaterfall = true;
+      mat.userData.dalatRealtimeWater = true;
+      mat.userData.isWaterfallFoam = true;
+      mat.transparent = true;
+      mat.opacity = 0.92;
+      mat.roughness = 0.22;
+      mat.metalness = 0.08;
+      mat.depthWrite = false;
+      mat.side = THREE.DoubleSide;
+      mat.envMapIntensity = 0.85;
+
+      const shared = this.waterSharedUniforms;
+      mat.customProgramCacheKey = function () {
+        return 'dalat_realtime_waterfall_v1';
+      };
+
+      mat.onBeforeCompile = function (shader) {
+        const fu = global.__DALAT_FOG_UNIFORMS__;
+        if (fu) {
+          shader.uniforms.uDalatFogSunDir = fu.uDalatFogSunDir;
+          shader.uniforms.uDalatFogSunColor = fu.uDalatFogSunColor;
+          shader.uniforms.uDalatMistStrength = fu.uDalatMistStrength;
+        }
+        shader.uniforms.uWaterTime = shared.uWaterTime;
+        shader.uniforms.uWaterSunDir = shared.uWaterSunDir;
+        shader.uniforms.uWaterSunColor = shared.uWaterSunColor;
+        shader.uniforms.uWaterSkyColor = shared.uWaterSkyColor;
+        shader.uniforms.uWaterNightGlow = shared.uWaterNightGlow;
+        shader.uniforms.uWaterNormalMap = shared.uWaterNormalMap;
+
+        shader.vertexShader =
+          [
+            'uniform float uWaterTime;',
+            'varying vec3 vDalatWaterWorldPos;',
+          ].join('\n') +
+          '\n' +
+          shader.vertexShader.replace(
+            '#include <project_vertex>',
+            [
+              'vec4 wfWp0 = modelMatrix * vec4(transformed, 1.0);',
+              'float wfPulse = sin(wfWp0.x * 0.25 + wfWp0.y * 0.35 + uWaterTime * 4.2) * 0.08;',
+              'transformed.xz += vec2(wfPulse * 0.5, wfPulse * 0.5);',
+              '#include <project_vertex>',
+              'vDalatWaterWorldPos = (modelMatrix * vec4(transformed, 1.0)).xyz;',
+            ].join('\n')
+          );
+
+        shader.fragmentShader =
+          [
+            'uniform float uWaterTime;',
+            'uniform vec3 uWaterSunDir;',
+            'uniform vec3 uWaterSunColor;',
+            'uniform vec3 uWaterSkyColor;',
+            'uniform float uWaterNightGlow;',
+            'uniform sampler2D uWaterNormalMap;',
+            'varying vec3 vDalatWaterWorldPos;',
+          ].join('\n') +
+          '\n' +
+          shader.fragmentShader.replace(
+            '#include <tonemapping_fragment>',
+            [
+              'vec2 flowUv1 = vec2(vDalatWaterWorldPos.x * 0.14, vDalatWaterWorldPos.y * 0.18 + uWaterTime * 1.85);',
+              'vec2 flowUv2 = vec2(vDalatWaterWorldPos.x * 0.23 + 0.37, vDalatWaterWorldPos.y * 0.27 + uWaterTime * 2.65);',
+              'vec3 fn1 = texture2D(uWaterNormalMap, flowUv1).xyz;',
+              'vec3 fn2 = texture2D(uWaterNormalMap, flowUv2).xyz;',
+              'float streakRaw = (fn1.x * 0.55 + fn2.y * 0.45);',
+              'float foamStreak = smoothstep(0.42, 0.86, streakRaw);',
+              'float sprayMist = smoothstep(0.55, 0.95, 0.5 + 0.5 * sin(vDalatWaterWorldPos.x * 0.42 + uWaterTime * 3.1) * cos(vDalatWaterWorldPos.y * 0.31 + uWaterTime * 2.4));',
+              'vec3 aquaCol = mix(vec3(0.42, 0.78, 0.86), uWaterSkyColor * 0.95, 0.32);',
+              'vec3 foamWhite = vec3(0.94, 0.985, 1.0) + uWaterSunColor * 0.18;',
+              'gl_FragColor.rgb = mix(aquaCol, foamWhite, clamp(foamStreak * 0.85 + sprayMist * 0.35, 0.0, 1.0));',
+              'if (uWaterNightGlow > 0.01) {',
+              '  gl_FragColor.rgb += vec3(0.18, 0.28, 0.36) * uWaterNightGlow * (0.4 + 0.6 * foamStreak);',
+              '}',
+              'gl_FragColor.a = clamp(0.68 + foamStreak * 0.30, 0.65, 0.96);',
               '#include <tonemapping_fragment>',
             ].join('\n')
           );
