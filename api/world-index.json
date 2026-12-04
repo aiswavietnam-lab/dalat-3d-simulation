@@ -3628,7 +3628,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_01_quang_truong_lam_vien.glb",
-        "size_bytes": 917144,
+        "size_bytes": 2102428,
         "gltf_position": [
           -46.809,
           5.676,
@@ -3696,7 +3696,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_05_cho_da_lat_hoa_binh.glb",
-        "size_bytes": 1122132,
+        "size_bytes": 1994012,
         "gltf_position": [
           -868.085,
           11.301,
@@ -3713,7 +3713,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_06_nha_hang_thuy_ta.glb",
-        "size_bytes": 1127360,
+        "size_bytes": 2129084,
         "gltf_position": [
           -355.319,
           0.25,
@@ -3815,7 +3815,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_12_dalat_palace_heritage.glb",
-        "size_bytes": 1129240,
+        "size_bytes": 3133080,
         "gltf_position": [
           -531.788,
           30.358,
@@ -3832,7 +3832,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_13_bao_tang_lam_dong.glb",
-        "size_bytes": 949620,
+        "size_bytes": 1507904,
         "gltf_position": [
           1801.495,
           47.766,
@@ -3849,7 +3849,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_14_vuon_hoa_tp.glb",
-        "size_bytes": 851560,
+        "size_bytes": 1681192,
         "gltf_position": [
           478.228,
           1.422,

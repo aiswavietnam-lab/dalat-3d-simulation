@@ -26,8 +26,8 @@
     "registry_coverage_percent": 100.0,
     "wave10_new_triangles": 101858,
     "wave10_new_vertices": 130398,
-    "cumulative_total_triangles": 1306653,
-    "cumulative_total_vertices": 1647425,
+    "cumulative_total_triangles": 1307329,
+    "cumulative_total_vertices": 1648634,
     "cumulative_embedded_512_pbr_textures": 226,
     "khr_materials_transmission_count": 0,
     "nan_inf_errors": 0
@@ -84,10 +84,10 @@
         "artichoke_bud_height_m": 15.4
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_01_quang_truong_lam_vien.glb",
-      "sha256": "3a7d2678e043787e0e5245a98e5c4bf58f824073dd141c8ffcef1e9e2b2f6f27",
+      "sha256": "d00ba92a2242c7e95ae873f12c327dbdf13eecb557b4176e9d76a9d6c27764fe",
       "qa": {
         "file_name": "ultra_lm_01_quang_truong_lam_vien.glb",
-        "size_bytes": 2120064,
+        "size_bytes": 2102428,
         "triangles": 44018,
         "vertices": 44104,
         "meshes_count": 11,
@@ -122,7 +122,9 @@
           133.7,
           23.25,
           79.04
-        ]
+        ],
+        "embedded_textures": 5,
+        "sha256": "d00ba92a2242c7e95ae873f12c327dbdf13eecb557b4176e9d76a9d6c27764fe"
       }
     },
     {
@@ -172,10 +174,10 @@
         "flower_parterre_area_m2": 893.1
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_06_nha_hang_thuy_ta.glb",
-      "sha256": "84f7c8065af334ade5b4eed18590aeb9671b2945523dfdaef5a9a662e833c5bf",
+      "sha256": "62f44c2ae7fd6931b2c88bd586721143f4b114ae5d8a652b6e71b2f8482e6782",
       "qa": {
         "file_name": "ultra_lm_06_nha_hang_thuy_ta.glb",
-        "size_bytes": 2148284,
+        "size_bytes": 2129084,
         "triangles": 39766,
         "vertices": 50379,
         "meshes_count": 12,
@@ -206,7 +208,9 @@
           65.7,
           14.58,
           93.49
-        ]
+        ],
+        "embedded_textures": 5,
+        "sha256": "62f44c2ae7fd6931b2c88bd586721143f4b114ae5d8a652b6e71b2f8482e6782"
       }
     },
     {
@@ -485,14 +489,14 @@
         "iconic_features": "Elevated concrete pedestrian bridge ('Hong Kong corner'), Y-shaped monumental staircase & Hoa Binh Theater hill (+8.8m)"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_05_cho_da_lat_hoa_binh.glb",
-      "sha256": "738460d38e519210f2b2a7b09d7d3258e50eacbec05c2bc7b770d7e57b299649",
+      "sha256": "b78318eb15017becb6335fe39575a3ee49b4ac5cee6a79e66140d8424cafc992",
       "qa": {
         "file_name": "ultra_lm_05_cho_da_lat_hoa_binh.glb",
-        "size_bytes": 1332180,
-        "triangles": 19392,
-        "vertices": 27369,
-        "meshes_count": 11,
-        "materials_count": 11,
+        "size_bytes": 1994012,
+        "triangles": 19872,
+        "vertices": 28284,
+        "meshes_count": 12,
+        "materials_count": 12,
         "embedded_jpeg_textures": 5,
         "blend_materials": [
           "Market_Clerestory_And_Cinema_Glass"
@@ -519,7 +523,9 @@
           88.0,
           26.1,
           92.0
-        ]
+        ],
+        "embedded_textures": 16,
+        "sha256": "b78318eb15017becb6335fe39575a3ee49b4ac5cee6a79e66140d8424cafc992"
       }
     },
     {
@@ -772,12 +778,12 @@
         "style": "French Belle Époque / Neoclassical Grand Hotel (78m facade, Ardoise slate Mansard roof, 34 dormers & burgundy awnings)"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_12_dalat_palace_heritage.glb",
-      "sha256": "35bbe7fef345d0be03ac4d34efe6fa80c543bdcf25ffd41fcb576cc4472a0a64",
+      "sha256": "033fd2aa65cd29c70dc5b61c705e5f6006bba846d4d8a5e557a7fc03c2b13221",
       "qa": {
         "file_name": "ultra_lm_12_dalat_palace_heritage.glb",
-        "size_bytes": 2294656,
-        "triangles": 39542,
-        "vertices": 53921,
+        "size_bytes": 3133080,
+        "triangles": 39738,
+        "vertices": 54215,
         "meshes_count": 11,
         "materials_count": 11,
         "embedded_jpeg_textures": 5,
@@ -806,7 +812,9 @@
           96.0,
           21.51,
           64.0
-        ]
+        ],
+        "embedded_textures": 16,
+        "sha256": "033fd2aa65cd29c70dc5b61c705e5f6006bba846d4d8a5e557a7fc03c2b13221"
       },
       "plan_audit_fixed_by": "slot29"
     },
@@ -1123,10 +1131,10 @@
         "style": "French Neoclassical Hill Palace & Central Highlands Stilt-House Ethnographic Complex"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_13_bao_tang_lam_dong.glb",
-      "sha256": "3eb74da09b763a35adffd4ac3fbceb85a232430d43269b49a147fd12526963f1",
+      "sha256": "2420955c76e9dc1f405f424cc20a2b9cea689aaaa6f577719110d03d349a68f0",
       "qa": {
         "file_name": "ultra_lm_13_bao_tang_lam_dong.glb",
-        "size_bytes": 1534604,
+        "size_bytes": 1507904,
         "triangles": 22662,
         "vertices": 28708,
         "meshes_count": 11,
@@ -1155,7 +1163,9 @@
           88.0,
           18.05,
           82.0
-        ]
+        ],
+        "embedded_textures": 8,
+        "sha256": "2420955c76e9dc1f405f424cc20a2b9cea689aaaa6f577719110d03d349a68f0"
       }
     },
     {
@@ -1191,10 +1201,10 @@
         "style": "Botanical Floral Arch Gate, Fountain Plaza & Glass Orchid Conservatories"
       },
       "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_14_vuon_hoa_tp.glb",
-      "sha256": "74f9ea32d81f369ab949d3bcb272e95ace81adcb854c94b7ff7ec35bcc44b9a3",
+      "sha256": "2380fd92fd758bc75c636c084a023ce792984ba7f0591099aae2de06da94ad1a",
       "qa": {
         "file_name": "ultra_lm_14_vuon_hoa_tp.glb",
-        "size_bytes": 1704048,
+        "size_bytes": 1681192,
         "triangles": 26992,
         "vertices": 30846,
         "meshes_count": 10,
@@ -1224,7 +1234,9 @@
           136.0,
           14.6,
           106.0
-        ]
+        ],
+        "embedded_textures": 6,
+        "sha256": "2380fd92fd758bc75c636c084a023ce792984ba7f0591099aae2de06da94ad1a"
       }
     },
     {
