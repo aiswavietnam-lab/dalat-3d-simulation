@@ -624,6 +624,39 @@ def compute_shadowed_paths(folder_cache: dict, pbr_buildings_scope: str = "core2
                 if fn.startswith("heightmap_") and fn.endswith(".json"):
                     shadowed.add(f"assets/{sub}/{fn}")
 
+    # Khóa chống tải ngược các GLB superseded / quarantine đã thay thế trong gói v2.0
+    _water_ring0_legacy = {
+        "water_ho_chien_thang.glb",
+        "water_ho_da_thien.glb",
+        "water_ho_van_kiep.glb",
+        "water_ho_me_linh.glb",
+        "water_ho_hoang_van_thu.glb",
+        "water_ho_dai_hoc.glb",
+        "water_ho_nha_may_nuoc.glb",
+    }
+    for sub, fid in fid_by_sub.items():
+        if not fid or fid not in folder_cache:
+            continue
+        sub_norm = sub.replace("\\", "/").strip("/")
+        for fn in folder_cache[fid].keys():
+            fn_norm = fn.replace("\\", "/").lstrip("/")
+            rel_sub = f"{sub_norm}/{fn_norm}"
+            if not fn_norm.lower().endswith(".glb"):
+                continue
+            base = fn_norm.rsplit("/", 1)[-1]
+            if (
+                sub_norm == "transport_infra"
+                or sub_norm == "infrastructure_buildings"
+                or sub_norm == "sourced_library/landmarks"
+                or rel_sub.startswith("sourced_library/landmarks/")
+                or (sub_norm == "landmarks" and base.startswith("lm_"))
+                or (sub_norm == "osm_true_roads_hydro" and not base.startswith("osm_real_roads_"))
+                or (sub_norm == "tourism_complexes" and base.startswith(("tc_03", "tc_04", "tc_05")))
+                or (sub_norm == "water_bodies" and base in _water_ring0_legacy)
+                or sub_norm in ("vegetation", "vegetation_expanded")
+            ):
+                shadowed.add(f"assets/{rel_sub}")
+
     return shadowed
 
 
