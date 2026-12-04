@@ -1655,6 +1655,9 @@
                   alphaTest: mat.alphaTest,
                 });
               }
+              if (isCanopy && this.pbrLibrary && typeof this.pbrLibrary.applyFoliageWindShader === 'function') {
+                this.pbrLibrary.applyFoliageWindShader(mat, customDepth);
+              }
               parts.push({ geometry: geo, material: mat, isCanopy, customDepth });
             });
             resolve(parts.length > 0 ? parts : null);

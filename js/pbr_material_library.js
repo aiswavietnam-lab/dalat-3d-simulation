@@ -24,9 +24,9 @@
       normal: 'stone_masonry_normal.jpg',
       rough: 'stone_masonry_rough.jpg',
       tileScaleM: 2.5,
-      roughness: 0.86,
+      roughness: 0.84,
       metalness: 0.03,
-      normalScale: 1.0,
+      normalScale: 1.12,
       envIntensity: 0.55,
       minLum: 0.055,
       colorBoost: 1.16,
@@ -96,12 +96,12 @@
       normal: 'clay_roof_normal.jpg',
       rough: 'clay_roof_rough.jpg',
       tileScaleM: 1.75,
-      roughness: 0.74,
+      roughness: 0.70,
       metalness: 0.03,
-      normalScale: 0.95,
-      envIntensity: 0.68,
+      normalScale: 1.05,
+      envIntensity: 0.72,
       minLum: 0.05,
-      colorBoost: 1.15,
+      colorBoost: 1.16,
     },
     glazed_roof: {
       albedo: 'clay_roof_albedo.jpg',
@@ -168,12 +168,26 @@
       normal: 'road_asphalt_normal.jpg',
       rough: 'road_asphalt_rough.jpg',
       tileScaleM: 3.8,
-      roughness: 0.82,
+      roughness: 0.78,
       metalness: 0.05,
-      normalScale: 0.9,
-      envIntensity: 0.62,
+      normalScale: 0.94,
+      envIntensity: 0.72,
       minLum: 0.048,
       colorBoost: 1.28,
+    },
+    greenhouse_poly: {
+      albedo: null,
+      normal: null,
+      rough: null,
+      tileScaleM: 2.8,
+      roughness: 0.24,
+      metalness: 0.08,
+      normalScale: 0.35,
+      envIntensity: 1.32,
+      minLum: 0.14,
+      colorBoost: 1.08,
+      emissiveHex: '#FFAF45',
+      emissiveIntensity: 0.42,
     },
     lush_grass: {
       albedo: 'lush_grass_albedo.jpg',
@@ -253,6 +267,96 @@
 
       // Khởi tạo sẵn texture mặt nước động dùng chung cho Hồ Xuân Hương, Tuyền Lâm, Đa Nhim
       this.waterNormalMap = this._getTexture('water_ripple_normal.jpg', false);
+      this.windUniforms = {
+        uWindTime: { value: 0.0 },
+      };
+    }
+
+    /**
+     * Tiêm hiệu ứng gió cao nguyên lay ngọn cây & tán xạ xuyên sáng ngược nắng trên GPU
+     */
+    applyFoliageWindShader(mat, customDepthMat) {
+      if (!mat || (mat.userData && mat.userData._dalatWindBound)) return;
+      mat.userData = mat.userData || {};
+      mat.userData._dalatWindBound = true;
+      const windShared = this.windUniforms;
+
+      mat.customProgramCacheKey = function () {
+        return 'dalat_foliage_wind_v1';
+      };
+      mat.onBeforeCompile = function (shader) {
+        const fu = global.__DALAT_FOG_UNIFORMS__;
+        if (fu) {
+          shader.uniforms.uDalatFogSunDir = fu.uDalatFogSunDir;
+          shader.uniforms.uDalatFogSunColor = fu.uDalatFogSunColor;
+          shader.uniforms.uDalatMistStrength = fu.uDalatMistStrength;
+        }
+        shader.uniforms.uWindTime = windShared.uWindTime;
+        shader.vertexShader =
+          'uniform float uWindTime;\n' +
+          shader.vertexShader.replace(
+            '#include <begin_vertex>',
+            [
+              '#include <begin_vertex>',
+              'vec4 dlTreeBase = vec4(0.0, 0.0, 0.0, 1.0);',
+              '#ifdef USE_INSTANCING',
+              '  dlTreeBase = instanceMatrix * dlTreeBase;',
+              '#endif',
+              'dlTreeBase = modelMatrix * dlTreeBase;',
+              'float dlHMask = smoothstep(0.45, 7.5, transformed.y);',
+              'float dlPhase = dlTreeBase.x * 0.043 + dlTreeBase.z * 0.037;',
+              'float dlGust = sin(uWindTime * 1.45 + dlPhase) * 0.14 + sin(uWindTime * 2.85 + dlPhase * 1.7 + transformed.y * 0.28) * 0.06;',
+              'float dlFlutter = cos(uWindTime * 4.3 + transformed.x * 1.9 + transformed.z * 2.1) * 0.025;',
+              'transformed.x += (dlGust + dlFlutter) * dlHMask;',
+              'transformed.z += (dlGust * 0.65 - dlFlutter * 0.8) * dlHMask;',
+            ].join('\n')
+          );
+
+        shader.fragmentShader = shader.fragmentShader.replace(
+          '#include <tonemapping_fragment>',
+          [
+            '#ifdef USE_FOG',
+            '  vec3 dlLeafView = normalize(cameraPosition - vDalatFogWorldPos);',
+            '  vec3 dlLeafSun = normalize(uDalatFogSunDir);',
+            '  float dlTrans = pow(clamp(dot(-dlLeafView, dlLeafSun), 0.0, 1.0), 3.0);',
+            '  float dlUpMask = smoothstep(0.1, 0.8, dlLeafSun.y + 0.25);',
+            '  gl_FragColor.rgb += gl_FragColor.rgb * uDalatFogSunColor * dlTrans * dlUpMask * 0.42;',
+            '#endif',
+            '#include <tonemapping_fragment>',
+          ].join('\n')
+        );
+      };
+      mat.needsUpdate = true;
+
+      if (customDepthMat && !(customDepthMat.userData && customDepthMat.userData._dalatWindDepthBound)) {
+        customDepthMat.userData = customDepthMat.userData || {};
+        customDepthMat.userData._dalatWindDepthBound = true;
+        customDepthMat.customProgramCacheKey = function () {
+          return 'dalat_foliage_wind_depth_v1';
+        };
+        customDepthMat.onBeforeCompile = function (shader) {
+          shader.uniforms.uWindTime = windShared.uWindTime;
+          shader.vertexShader =
+            'uniform float uWindTime;\n' +
+            shader.vertexShader.replace(
+              '#include <begin_vertex>',
+              [
+                '#include <begin_vertex>',
+                'vec4 dlTreeBase = vec4(0.0, 0.0, 0.0, 1.0);',
+                '#ifdef USE_INSTANCING',
+                '  dlTreeBase = instanceMatrix * dlTreeBase;',
+                '#endif',
+                'dlTreeBase = modelMatrix * dlTreeBase;',
+                'float dlHMask = smoothstep(0.45, 7.5, transformed.y);',
+                'float dlPhase = dlTreeBase.x * 0.043 + dlTreeBase.z * 0.037;',
+                'float dlGust = sin(uWindTime * 1.45 + dlPhase) * 0.14 + sin(uWindTime * 2.85 + dlPhase * 1.7 + transformed.y * 0.28) * 0.06;',
+                'transformed.x += dlGust * dlHMask;',
+                'transformed.z += (dlGust * 0.65) * dlHMask;',
+              ].join('\n')
+            );
+        };
+        customDepthMat.needsUpdate = true;
+      }
     }
 
     _getTexture(filename, isSrgb) {
@@ -397,8 +501,11 @@
       if (/slate|mansard|shingle/.test(n)) {
         return 'slate_roof';
       }
+      if (/greenhouse|nha_kinh|poly_film|glasshouse/.test(n)) {
+        return 'greenhouse_poly';
+      }
       if (
-        /pine_green_hip|highland_blue_gable|zinc_silver_gable|greenhouse_arch|corrugated|container_|galvanized|sheds/.test(
+        /pine_green_hip|highland_blue_gable|zinc_silver_gable|corrugated|container_|galvanized|sheds/.test(
           n
         )
       ) {
@@ -691,9 +798,14 @@
       if (hasEmissive) {
         pbrMat.emissive = mat.emissive.clone();
         pbrMat.emissiveIntensity = mat.emissiveIntensity != null ? mat.emissiveIntensity : 1.0;
+      } else if (spec.emissiveHex) {
+        pbrMat.emissive = new THREE.Color(spec.emissiveHex);
+        pbrMat.emissiveIntensity = spec.emissiveIntensity != null ? spec.emissiveIntensity : 0.4;
       }
 
-      if (archetypeKey !== 'water_ripple') {
+      if (archetypeKey === 'foliage_canopy') {
+        this.applyFoliageWindShader(pbrMat, null);
+      } else if (archetypeKey !== 'water_ripple') {
         pbrMat.customProgramCacheKey = function () {
           return 'dalat_pbr_fog_v1';
         };
@@ -739,6 +851,9 @@
      * Cập nhật chuyển động gợn sóng mặt nước nhẹ trên GPU mỗi khung hình (~0.005ms)
      */
     update(dt) {
+      if (this.windUniforms) {
+        this.windUniforms.uWindTime.value += Math.min(0.05, Math.max(0.0, dt || 0.016));
+      }
       if (this.waterNormalMap) {
         this.waterNormalMap.offset.x = (this.waterNormalMap.offset.x + dt * 0.016) % 1.0;
         this.waterNormalMap.offset.y = (this.waterNormalMap.offset.y + dt * 0.011) % 1.0;
