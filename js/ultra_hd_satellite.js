@@ -169,6 +169,8 @@
       this._currentReady = 0.0;
       this._lastCheckMs = 0;
       this._pendingTimer = null;
+      this._isInteracting = false;
+      this._deferredCommit = null;
     }
 
     /**
@@ -468,6 +470,24 @@
       };
     }
 
+    _commitCanvasWindow(win, results) {
+      this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+      for (const r of results) {
+        if (r.img) {
+          this.ctx.drawImage(r.img, r.dx * TILE_PX, r.dy * TILE_PX, TILE_PX, TILE_PX);
+        }
+      }
+
+      const bounds = tileBoundsWorldXZ(win.txMin, win.tyMin, win.zoom);
+      this.sharedUniforms.uDetailCenterXZ.value.set(bounds.centerX, bounds.centerZ);
+      this.sharedUniforms.uDetailInvSpanXZ.value.set(bounds.invSpanX, bounds.invSpanZ);
+      this.detailTex.needsUpdate = true;
+
+      this._activeWindow = win;
+      this._pendingKey = null;
+      this._targetReady = 1.0;
+    }
+
     async _loadAndCommitWindow(win) {
       const winKey = `${win.zoom}_${win.txMin}_${win.tyMin}`;
       if (this._pendingKey === winKey) return;
@@ -496,31 +516,35 @@
         return;
       }
 
-      this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
-      for (const r of results) {
-        if (r.img) {
-          this.ctx.drawImage(r.img, r.dx * TILE_PX, r.dy * TILE_PX, TILE_PX, TILE_PX);
-        }
+      if (this._isInteracting) {
+        this._deferredCommit = { seq, win, results };
+        this._pendingKey = null;
+        return;
       }
 
-      const bounds = tileBoundsWorldXZ(win.txMin, win.tyMin, win.zoom);
-      this.sharedUniforms.uDetailCenterXZ.value.set(bounds.centerX, bounds.centerZ);
-      this.sharedUniforms.uDetailInvSpanXZ.value.set(bounds.invSpanX, bounds.invSpanZ);
-      this.detailTex.needsUpdate = true;
-
-      this._activeWindow = win;
-      this._pendingKey = null;
-      this._targetReady = 1.0;
+      this._commitCanvasWindow(win, results);
     }
 
-    update(camera, target, dt) {
+    update(camera, target, dt, isInteracting = false) {
       if (!this.enabled) return;
+      this._isInteracting = Boolean(isInteracting);
 
       // Làm mượt độ mờ biên kính hiển vi vệ tinh
       if (Math.abs(this._currentReady - this._targetReady) > 0.001) {
         const rate = Math.min(1.0, (dt || 0.016) * 4.5);
         this._currentReady += (this._targetReady - this._currentReady) * rate;
         this.sharedUniforms.uDetailReady.value = this._currentReady;
+      }
+
+      if (this._isInteracting) return;
+
+      if (this._deferredCommit) {
+        const pending = this._deferredCommit;
+        this._deferredCommit = null;
+        if (pending.seq === this._requestSeq) {
+          this._commitCanvasWindow(pending.win, pending.results);
+          return;
+        }
       }
 
       const now = performance.now();

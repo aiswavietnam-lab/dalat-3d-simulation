@@ -281,6 +281,13 @@
       return this.mode === 'sketchup';
     }
 
+    isDragging() {
+      return Boolean(
+        (this.dragKind && this.dragKind !== 'select_pending') ||
+        (this.arrowKeys && this.arrowKeys.size > 0)
+      );
+    }
+
     setMode(nextMode, silent = false) {
       const normalized = nextMode === 'sketchup' ? 'sketchup' : 'default';
       if (normalized === this.mode && !silent) return;
@@ -726,7 +733,7 @@
       if (e.button === 1) {
         this.dragKind = 'orbit';
         this.tempRevertTool = true;
-        const hit = this.engine._raycastPoint(e.clientX, e.clientY);
+        const hit = this.engine._raycastPoint(e.clientX, e.clientY, true);
         if (hit) this.engine.target.copy(hit);
         this.engine.container.classList.add('is-dragging');
         return;
@@ -738,7 +745,7 @@
           case 'orbit': {
             this.dragKind = 'orbit';
             if (e.pointerType !== 'touch') {
-              const hit = this.engine._raycastPoint(e.clientX, e.clientY);
+              const hit = this.engine._raycastPoint(e.clientX, e.clientY, true);
               if (hit) this.engine.target.copy(hit);
             }
             this.engine.container.classList.add('is-dragging');
@@ -750,7 +757,7 @@
             break;
           case 'zoom':
             this.dragKind = 'zoom_drag';
-            this.zoomAnchor = this.engine._raycastPoint(e.clientX, e.clientY) || this.engine.target.clone();
+            this.zoomAnchor = this.engine._raycastPoint(e.clientX, e.clientY, true) || this.engine.target.clone();
             this.engine.container.classList.add('is-dragging');
             break;
           case 'zoom_window':
@@ -816,6 +823,11 @@
         return;
       }
 
+      if (this.dragKind && this.dragKind !== 'select_pending' && this.dragKind !== 'position_camera') {
+        if (this.engine.realtime && typeof this.engine.realtime.notifyInteraction === 'function') {
+          this.engine.realtime.notifyInteraction(true);
+        }
+      }
       if (this.dragKind === 'orbit') {
         this._orbitCamera(dx, dy);
       } else if (this.dragKind === 'pan') {
@@ -893,6 +905,9 @@
         this.engine.minimapHud.stopTour();
       }
       this.engine.flightAnim = null;
+      if (this.engine.realtime && typeof this.engine.realtime.notifyInteraction === 'function') {
+        this.engine.realtime.notifyInteraction(false);
+      }
       const factor = e.deltaY < 0 ? 0.16 : -0.19;
       this._applyZoomDelta(factor, e.clientX, e.clientY);
       this._scheduleHistorySnapshot();
@@ -1394,7 +1409,20 @@
         return;
       }
 
-      const hit = this.zoomAnchor || this.engine._raycastPoint(clientX, clientY) || this.engine.target;
+      let hit = this.zoomAnchor;
+      if (!hit) {
+        const nowZ = performance.now();
+        if (
+          this._lastZoomHit &&
+          nowZ - this._lastZoomHit.time < 120 &&
+          Math.hypot(clientX - this._lastZoomHit.x, clientY - this._lastZoomHit.y) < 8
+        ) {
+          hit = this._lastZoomHit.point;
+        } else {
+          hit = this.engine._raycastPoint(clientX, clientY, true) || this.engine.target;
+          this._lastZoomHit = { x: clientX, y: clientY, time: nowZ, point: hit.clone() };
+        }
+      }
       const vec = new THREE.Vector3().subVectors(hit, cam.position);
       const dist = vec.length();
       if (dist < 10 && factor > 0) return;

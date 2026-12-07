@@ -731,11 +731,23 @@
       }
     }
 
+    isPointerInteracting() {
+      const hasTouch =
+        Math.abs(this.touchFly.x) > 0.04 ||
+        Math.abs(this.touchFly.y) > 0.04 ||
+        this.touchFly.elev !== 0;
+      const suDrag = Boolean(this.sketchup && typeof this.sketchup.isDragging === 'function' && this.sketchup.isDragging());
+      return Boolean(this.dragMode || suDrag || this.flightAnim || this.keys.size > 0 || hasTouch);
+    }
+
     flyToPreset(preset) {
       if (!preset) return;
       const posArr = preset.position_gltf || preset.camera_pos_gltf;
       const tgtArr = preset.target_gltf || preset.look_at_gltf;
       if (!posArr || !tgtArr) return;
+      if (this.realtime && typeof this.realtime.notifyInteraction === 'function') {
+        this.realtime.notifyInteraction(false);
+      }
       this.flightAnim = {
         startTime: performance.now(),
         duration: preset.duration_ms || 1300,
@@ -756,11 +768,30 @@
       this.raycaster.setFromCamera(this.pointerNdc, this.camera);
     }
 
-    _raycastPoint(clientX, clientY) {
+    _raycastPoint(clientX, clientY, fastTerrainOnly = false) {
       this._setRaycasterFromClient(clientX, clientY);
-      if (this.streamer.pickableMeshes.length > 0) {
-        const hits = this.raycaster.intersectObjects(this.streamer.pickableMeshes, false);
-        if (hits.length > 0) return hits[0].point.clone();
+      const list = fastTerrainOnly
+        ? this.streamer.terrainPickMeshes
+        : this.streamer.pickableMeshes;
+      if (list && list.length > 0) {
+        const sphere = this._raySphereTmp || (this._raySphereTmp = new THREE.Sphere());
+        const candidates = [];
+        for (let i = 0; i < list.length; i++) {
+          const obj = list[i];
+          const bs = obj.geometry && obj.geometry.boundingSphere;
+          if (!bs) {
+            candidates.push(obj);
+            continue;
+          }
+          sphere.copy(bs).applyMatrix4(obj.matrixWorld);
+          if (this.raycaster.ray.intersectsSphere(sphere)) {
+            candidates.push(obj);
+          }
+        }
+        if (candidates.length > 0) {
+          const hits = this.raycaster.intersectObjects(candidates, false);
+          if (hits.length > 0) return hits[0].point.clone();
+        }
       }
       const fallbackPt = new THREE.Vector3();
       if (this.raycaster.ray.intersectPlane(this.groundPlane, fallbackPt)) {
@@ -770,17 +801,7 @@
     }
 
     _raycastHoverTerrain(clientX, clientY) {
-      this._setRaycasterFromClient(clientX, clientY);
-      const terrainList = this.streamer.terrainPickMeshes;
-      if (terrainList && terrainList.length > 0) {
-        const hits = this.raycaster.intersectObjects(terrainList, false);
-        if (hits.length > 0) return hits[0].point.clone();
-      }
-      const fallbackPt = new THREE.Vector3();
-      if (this.raycaster.ray.intersectPlane(this.groundPlane, fallbackPt)) {
-        return fallbackPt;
-      }
-      return null;
+      return this._raycastPoint(clientX, clientY, true);
     }
 
     _updateGpsHud(worldPt) {
@@ -850,12 +871,15 @@
         } else if (e.button === 0 || e.button === 1 || e.pointerType === 'touch') {
           this.dragMode = 'orbit';
           if (e.pointerType !== 'touch') {
-            const hit = this._raycastPoint(e.clientX, e.clientY);
+            const hit = this._raycastPoint(e.clientX, e.clientY, true);
             if (hit) this.target.copy(hit);
           }
         }
         if (this.dragMode) {
           this.container.classList.add('is-dragging');
+          if (this.realtime && typeof this.realtime.notifyInteraction === 'function') {
+            this.realtime.notifyInteraction(true);
+          }
         }
       });
 
@@ -869,6 +893,9 @@
         }
 
         if (this.activePointers.size >= 2) {
+          if (this.realtime && typeof this.realtime.notifyInteraction === 'function') {
+            this.realtime.notifyInteraction(true);
+          }
           const nextPinch = getPinchMetrics();
           if (nextPinch && this.pinchState) {
             const mdx = nextPinch.midX - this.pinchState.midX;
@@ -895,9 +922,9 @@
         }
 
         if (!this.dragMode) {
-          if (e.pointerType !== 'touch') {
+          if (e.pointerType !== 'touch' && !this.flightAnim) {
             const nowHover = performance.now();
-            if (nowHover - this._lastHoverRaycastTime >= 75) {
+            if (nowHover - this._lastHoverRaycastTime >= 140) {
               this._lastHoverRaycastTime = nowHover;
               const hoverHit = this._raycastHoverTerrain(e.clientX, e.clientY);
               if (hoverHit) this._updateGpsHud(hoverHit);
@@ -906,6 +933,9 @@
           return;
         }
 
+        if (this.realtime && typeof this.realtime.notifyInteraction === 'function') {
+          this.realtime.notifyInteraction(true);
+        }
         const dx = e.clientX - this.lastPointer.x;
         const dy = e.clientY - this.lastPointer.y;
         this.lastPointer = { x: e.clientX, y: e.clientY };
@@ -975,7 +1005,21 @@
             this.minimapHud.stopTour();
           }
           this.flightAnim = null;
-          const hit = this._raycastPoint(e.clientX, e.clientY) || this.target;
+          if (this.realtime && typeof this.realtime.notifyInteraction === 'function') {
+            this.realtime.notifyInteraction(false);
+          }
+          const nowWheel = performance.now();
+          let hit = null;
+          if (
+            this._lastWheelHit &&
+            nowWheel - this._lastWheelHit.time < 120 &&
+            Math.hypot(e.clientX - this._lastWheelHit.x, e.clientY - this._lastWheelHit.y) < 8
+          ) {
+            hit = this._lastWheelHit.point;
+          } else {
+            hit = this._raycastPoint(e.clientX, e.clientY, true) || this.target;
+            this._lastWheelHit = { x: e.clientX, y: e.clientY, time: nowWheel, point: hit.clone() };
+          }
           const zoomFactor = e.deltaY < 0 ? 0.16 : -0.19;
           const vec = new THREE.Vector3().subVectors(hit, this.camera.position);
           const dist = vec.length();
@@ -1109,6 +1153,9 @@
           this.minimapHud.stopTour();
         }
         this.flightAnim = null;
+        if (this.realtime && typeof this.realtime.notifyInteraction === 'function') {
+          this.realtime.notifyInteraction(false);
+        }
         this.camera.position.add(move);
         this.target.add(move);
         if (this.camera.position.y < 3.0) this.camera.position.y = 3.0;
@@ -1373,14 +1420,22 @@
         this._updateFlycam(dt);
       }
       this._updateFlightAnimation();
+      const isDraggingNow = this.isPointerInteracting();
+      const isRealtimeInteracting = Boolean(
+        isDraggingNow || (this.realtime && this.realtime._isInteracting)
+      );
+      if (this.streamer && typeof this.streamer.setInteractionPaused === 'function') {
+        this.streamer.setInteractionPaused(isDraggingNow);
+      }
       this._updateFogTransition(dt);
       this.streamer.update(dt, elapsed);
-      if (this.trafficStreamer) this.trafficStreamer.update(dt);
+      if (this.trafficStreamer) this.trafficStreamer.update(dt, isRealtimeInteracting);
       if (this.pbrLibrary) this.pbrLibrary.update(dt);
-      if (this.ultraHdSatellite) this.ultraHdSatellite.update(this.camera, this.target, dt);
+      if (this.ultraHdSatellite) this.ultraHdSatellite.update(this.camera, this.target, dt, isRealtimeInteracting);
 
-      // Cập nhật LOD theo khoảng cách Camera & Minimap Radar mỗi 180ms sau khi lõi sẵn sàng
-      if (now - this._lodLastTime >= 180) {
+      // Cập nhật LOD theo khoảng cách Camera & Minimap Radar (giãn nhịp khi đang kéo/bay)
+      const lodInterval = isRealtimeInteracting ? 450 : 180;
+      if (now - this._lodLastTime >= lodInterval && !isDraggingNow) {
         if (this._coreReady) {
           this.streamer.updateCameraLod(this.camera.position);
         }

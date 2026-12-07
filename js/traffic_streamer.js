@@ -551,12 +551,24 @@
       mTail.instanceMatrix.needsUpdate = true;
     }
 
-    update(dt) {
+    update(dt, isInteracting = false) {
       if (!this.loaded || !this.enabled) return;
-      const step = Math.min(Math.max(dt || 0.016, 0.0), 0.08);
-      this._updateGroup(this.busMeshes, step);
-      this._updateGroup(this.carMeshes, step);
-      this._updateGroup(this.bikeMeshes, step);
+      const step = Math.min(Math.max(dt || 0.016, 0.0), 0.12);
+      if (isInteracting) {
+        this._accumInteractDt = (this._accumInteractDt || 0) + step;
+        if (this._accumInteractDt < 0.048) return;
+        const s = this._accumInteractDt;
+        this._accumInteractDt = 0;
+        this._updateGroup(this.busMeshes, s);
+        this._updateGroup(this.carMeshes, s);
+        this._updateGroup(this.bikeMeshes, s);
+        return;
+      }
+      const flush = step + (this._accumInteractDt || 0);
+      this._accumInteractDt = 0;
+      this._updateGroup(this.busMeshes, Math.min(flush, 0.16));
+      this._updateGroup(this.carMeshes, Math.min(flush, 0.16));
+      this._updateGroup(this.bikeMeshes, Math.min(flush, 0.16));
     }
   }
 

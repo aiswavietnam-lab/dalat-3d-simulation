@@ -74,11 +74,22 @@ body {
 
 .glass-panel {
   background: var(--glass-bg);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-soft);
+}
+
+body.is-interacting .glass-panel,
+body.is-interacting .quick-pill-btn,
+body.is-interacting .toggle-panel-btn,
+body.is-interacting .touch-joy-base,
+body.is-interacting .touch-action-btn,
+body.is-interacting .su-shortcuts-backdrop,
+body.is-interacting .atlas-modal-backdrop {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
 }
 
 /* Header thương hiệu góc trên trái */
@@ -89,6 +100,7 @@ body {
   padding: 12px 16px;
   z-index: 20;
   max-width: 440px;
+  contain: layout style paint;
   transition: opacity 0.28s ease, transform 0.28s ease;
 }
 
@@ -252,8 +264,8 @@ body {
   font-weight: 600;
   color: var(--text-primary);
   background: var(--glass-bg);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-md);
   box-shadow: 0 8px 24px rgba(4, 10, 18, 0.35);
@@ -307,6 +319,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 13px;
+  contain: layout style;
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
@@ -633,6 +646,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 7px;
+  contain: layout style paint;
   transition: opacity 0.28s ease, transform 0.28s ease;
 }
 

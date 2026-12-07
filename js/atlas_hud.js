@@ -820,6 +820,7 @@
       const rt = engine.realtime || null;
       const oldAutoFps = rt ? rt.autoFps : false;
       if (rt) {
+        if (typeof rt.setForceSettled === 'function') rt.setForceSettled();
         rt.autoFps = false;
       }
       engine.realtime = null;

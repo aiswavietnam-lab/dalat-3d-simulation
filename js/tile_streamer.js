@@ -383,6 +383,8 @@
       this._maxConcurrentStreams = 4;
       this._completedStreamCount = 0;
       this._lastRebuildCount = 0;
+      this._interactionPaused = false;
+      this._pendingPickableRebuild = false;
       this.emissiveMaterials = [];
       this._currentEmissiveScale = 0.25;
       this.terrainMaterials = [];
@@ -758,7 +760,24 @@
       });
     }
 
+    setInteractionPaused(paused) {
+      const next = Boolean(paused);
+      if (next === this._interactionPaused) return;
+      this._interactionPaused = next;
+      if (!next) {
+        if (this._pendingPickableRebuild) {
+          this._pendingPickableRebuild = false;
+          this.rebuildPickableList();
+          if (typeof this.onStreamBatchSettled === 'function') {
+            this.onStreamBatchSettled();
+          }
+        }
+        this._drainStreamQueue();
+      }
+    }
+
     _drainStreamQueue() {
+      if (this._interactionPaused) return;
       while (this._activeStreams < this._maxConcurrentStreams && this._streamQueue.length > 0) {
         const job = this._streamQueue.shift();
         this._activeStreams++;
@@ -773,12 +792,17 @@
               (this._streamQueue.length === 0 && this._activeStreams === 0)
             ) {
               this._lastRebuildCount = this._completedStreamCount;
-              this.rebuildPickableList();
-              if (typeof this.onStreamBatchSettled === 'function') {
-                this.onStreamBatchSettled();
+              if (this._interactionPaused) {
+                this._pendingPickableRebuild = true;
+              } else {
+                this.rebuildPickableList();
+                if (typeof this.onStreamBatchSettled === 'function') {
+                  this.onStreamBatchSettled();
+                }
               }
             }
             job.resolve();
+            if (this._interactionPaused) return;
             const delayMs = job.priority >= 10 ? 25 : 0;
             if (delayMs > 0) {
               setTimeout(() => this._drainStreamQueue(), delayMs);

@@ -144,7 +144,7 @@
       maxDpr: 2.0,
       shadows: true,
       shadowMapSize: 2048,
-      shadowEveryFrame: true,
+      shadowEveryFrame: false,
       shadowFrustumNearM: 1050,
       bloom: true,
       bloomStrength: 0.28,
@@ -622,6 +622,12 @@
 
       const nativeDpr = Math.min(window.devicePixelRatio || 1, 2.0);
       this.currentDpr = Math.min(nativeDpr, QUALITY_PRESETS.balanced.maxDpr);
+      this._settledDpr = this.currentDpr;
+      this._interactiveScale = 0.72;
+      this._isInteracting = false;
+      this._lastInteractionAt = 0;
+      this._settleDelayMs = 240;
+      this._shadowPendingSettle = false;
       this.currentFps = 60;
       this._highFpsStreakSec = 0;
       this._lowFpsCooldownSec = 0;
@@ -1466,8 +1472,10 @@
       this.shadowsEnabled = cfg.shadows;
 
       const nativeDpr = Math.min(window.devicePixelRatio || 1, 2.0);
-      this.currentDpr = Math.max(cfg.minDpr, Math.min(nativeDpr, cfg.maxDpr));
-      this._applyPixelRatio(this.currentDpr);
+      this._settledDpr = Math.max(cfg.minDpr, Math.min(nativeDpr, cfg.maxDpr));
+      const targetDpr = this._isInteracting ? this._getInteractiveDpr() : this._settledDpr;
+      this.currentDpr = targetDpr;
+      this._applyPixelRatio(targetDpr);
 
       this.waterSharedUniforms.uWaterQuality.value = cfg.waterQuality;
       this._compositeMat.uniforms.uBloomStrength.value = this.bloomEnabled ? cfg.bloomStrength : 0.0;
@@ -1481,12 +1489,70 @@
       this.markShadowDirty();
     }
 
+    _getInteractiveDpr() {
+      if (!this.autoFps) return this._settledDpr;
+      if (this.qualityId === 'fast') return Math.min(this._settledDpr, 0.90);
+      return Math.max(0.75, Math.min(1.05, this._settledDpr * this._interactiveScale));
+    }
+
+    notifyInteraction(activeDragging = false) {
+      this._lastInteractionAt = performance.now();
+      if (!this._isInteracting) {
+        this._isInteracting = true;
+        if (typeof document !== 'undefined' && document.body) {
+          document.body.classList.add('is-interacting');
+        }
+        if (this.autoFps) {
+          const nextDpr = this._getInteractiveDpr();
+          if (Math.abs(nextDpr - this.currentDpr) >= 0.08) {
+            this._applyPixelRatio(nextDpr, true);
+            if (this.engine && typeof this.engine._syncRealtimeUi === 'function') {
+              this.engine._syncRealtimeUi();
+            }
+          }
+        }
+      }
+      return Boolean(activeDragging);
+    }
+
+    _exitInteractionState() {
+      if (!this._isInteracting) return;
+      this._isInteracting = false;
+      if (typeof document !== 'undefined' && document.body) {
+        document.body.classList.remove('is-interacting');
+      }
+      if (Math.abs(this.currentDpr - this._settledDpr) >= 0.04) {
+        this._applyPixelRatio(this._settledDpr, true);
+      }
+      if (this._shadowPendingSettle) {
+        this.markShadowDirty();
+      }
+      if (this.engine && typeof this.engine._syncRealtimeUi === 'function') {
+        this.engine._syncRealtimeUi();
+      }
+    }
+
+    setForceSettled() {
+      this._isInteracting = false;
+      if (typeof document !== 'undefined' && document.body) {
+        document.body.classList.remove('is-interacting');
+      }
+      if (Math.abs(this.currentDpr - this._settledDpr) >= 0.02) {
+        this._applyPixelRatio(this._settledDpr, true);
+      }
+      this.markShadowDirty();
+      if (this.engine && typeof this.engine._syncRealtimeUi === 'function') {
+        this.engine._syncRealtimeUi();
+      }
+    }
+
     setAutoFps(enabled) {
       this.autoFps = Boolean(enabled);
       if (!this.autoFps) {
         const cfg = QUALITY_PRESETS[this.qualityId] || QUALITY_PRESETS.balanced;
         const nativeDpr = Math.min(window.devicePixelRatio || 1, 2.0);
-        this.currentDpr = Math.max(cfg.minDpr, Math.min(nativeDpr, cfg.maxDpr));
+        this._settledDpr = Math.max(cfg.minDpr, Math.min(nativeDpr, cfg.maxDpr));
+        this.currentDpr = this._settledDpr;
         this._applyPixelRatio(this.currentDpr);
       }
     }
@@ -1534,18 +1600,21 @@
 
     markShadowDirty() {
       this._shadowDirty = true;
+      this._shadowPendingSettle = false;
       if (this.renderer.shadowMap.enabled) {
         this.renderer.shadowMap.needsUpdate = true;
       }
     }
 
-    _applyPixelRatio(dpr) {
+    _applyPixelRatio(dpr, skipShadowDirty = false) {
       const clamped = Math.round(dpr * 20) / 20;
       this.currentDpr = clamped;
       this.renderer.setPixelRatio(clamped);
       this.renderer.setSize(window.innerWidth, window.innerHeight);
       this._allocateRenderTargets();
-      this.markShadowDirty();
+      if (!skipShadowDirty) {
+        this.markShadowDirty();
+      }
     }
 
     setActiveCamera(cam) {
@@ -1563,28 +1632,35 @@
 
     reportFpsSample(fps, windowSec) {
       this.currentFps = fps;
-      if (!this.autoFps) return;
+      if (!this.autoFps || this._isInteracting) return;
 
       const cfg = QUALITY_PRESETS[this.qualityId] || QUALITY_PRESETS.balanced;
       const nativeMax = Math.max(cfg.minDpr, Math.min(window.devicePixelRatio || 1, cfg.maxDpr));
+      const initialStreaming = Boolean(
+        this.engine.streamer &&
+        (this.engine.streamer._activeStreams > 0 ||
+          (this.engine.streamer._streamQueue && this.engine.streamer._streamQueue.length > 4))
+      );
 
       if (this._lowFpsCooldownSec > 0) {
         this._lowFpsCooldownSec = Math.max(0, this._lowFpsCooldownSec - windowSec);
       }
 
-      if (fps < 42 && this.currentDpr > cfg.minDpr + 0.04 && this._lowFpsCooldownSec <= 0) {
-        const step = fps < 28 ? 0.2 : 0.12;
-        const nextDpr = Math.max(cfg.minDpr, this.currentDpr - step);
-        if (Math.abs(nextDpr - this.currentDpr) >= 0.05) {
+      if (fps < 35 && !initialStreaming && this._settledDpr > cfg.minDpr + 0.04 && this._lowFpsCooldownSec <= 0) {
+        const step = fps < 24 ? 0.2 : 0.12;
+        const nextDpr = Math.max(cfg.minDpr, this._settledDpr - step);
+        if (Math.abs(nextDpr - this._settledDpr) >= 0.05) {
+          this._settledDpr = nextDpr;
           this._applyPixelRatio(nextDpr);
-          this._lowFpsCooldownSec = 1.2;
+          this._lowFpsCooldownSec = 1.6;
           this._highFpsStreakSec = 0;
         }
-      } else if (fps >= 55 && this.currentDpr < nativeMax - 0.04) {
+      } else if (fps >= 48 && this._settledDpr < nativeMax - 0.04) {
         this._highFpsStreakSec += windowSec;
-        if (this._highFpsStreakSec >= 2.4) {
-          const nextDpr = Math.min(nativeMax, this.currentDpr + 0.1);
-          if (Math.abs(nextDpr - this.currentDpr) >= 0.05) {
+        if (this._highFpsStreakSec >= 1.5) {
+          const nextDpr = Math.min(nativeMax, this._settledDpr + 0.2);
+          if (Math.abs(nextDpr - this._settledDpr) >= 0.05) {
+            this._settledDpr = nextDpr;
             this._applyPixelRatio(nextDpr);
           }
           this._highFpsStreakSec = 0;
@@ -1598,7 +1674,6 @@
       const sun = this.engine.sunLight;
       if (!sun || !this.renderer.shadowMap.enabled) return;
 
-      const cfg = QUALITY_PRESETS[this.qualityId] || QUALITY_PRESETS.balanced;
       const camPos = this.camera.position;
       const camDist = camPos.distanceTo(this.engine.target);
       const minSpan = this.qualityId === 'fast' ? 520 : 85;
@@ -1613,7 +1688,7 @@
       const focusY = this.engine.target.y;
       const mapSize = sun.shadow.mapSize.width || 1024;
       const worldTexel = (halfSpan * 2.0) / mapSize;
-      const snapStep = Math.max(1.0, worldTexel * 2.0);
+      const snapStep = Math.max(4.0, worldTexel * 16.0);
 
       // Snap tâm vùng bóng trong hệ trục trực chuẩn của hướng ánh sáng để triệt tiêu shadow shimmering
       this._shadowLightForward.copy(sunOffsetVec).normalize();
@@ -1643,9 +1718,17 @@
         (snappedZ - this._lastShadowFocus.z) * (snappedZ - this._lastShadowFocus.z) +
         (snappedY - this._lastShadowFocus.y) * (snappedY - this._lastShadowFocus.y);
 
+      const farJump = movedSq > (halfSpan * 0.45) * (halfSpan * 0.45);
       const frustumChanged = Math.abs(sun.shadow.camera.right - halfSpan) > 28.0;
 
-      if (movedSq > 0.25 || frustumChanged || this._shadowDirty) {
+      if (this._isInteracting && !this._shadowDirty && !farJump) {
+        if (movedSq > 0.25 || frustumChanged) {
+          this._shadowPendingSettle = true;
+        }
+        return;
+      }
+
+      if (movedSq > 0.25 || frustumChanged || this._shadowDirty || this._shadowPendingSettle) {
         this._lastShadowFocus.set(snappedX, snappedY, snappedZ);
         sun.target.position.set(snappedX, snappedY, snappedZ);
         sun.target.updateMatrixWorld();
@@ -1668,18 +1751,23 @@
 
         this.renderer.shadowMap.needsUpdate = true;
         this._shadowDirty = false;
-      } else if (!cfg.shadowEveryFrame) {
-        this._shadowFrameCounter++;
-        if (this._shadowFrameCounter >= 45) {
-          this.renderer.shadowMap.needsUpdate = true;
-          this._shadowFrameCounter = 0;
-        }
+        this._shadowPendingSettle = false;
       }
     }
 
     renderFrame(elapsed, sunOffsetVec) {
       const dt = Math.min(0.1, Math.max(0.0, elapsed - (this._lastFrameTime || 0)));
       this._lastFrameTime = elapsed;
+
+      if (this._isInteracting) {
+        const stillActive =
+          this.engine &&
+          typeof this.engine.isPointerInteracting === 'function' &&
+          this.engine.isPointerInteracting();
+        if (!stillActive && performance.now() - this._lastInteractionAt >= this._settleDelayMs) {
+          this._exitInteractionState();
+        }
+      }
 
       if (!this._skyBlendLocked && this._skyBlend < 1.0) {
         this._skyBlend = Math.min(1.0, this._skyBlend + dt * 1.85);
@@ -1711,40 +1799,42 @@
       this._lastSceneCalls = this.renderer.info.render.calls;
       this._lastSceneTriangles = this.renderer.info.render.triangles;
 
-      // 2. Multi-mip Dual Kawase Bloom (1/2 -> 1/4 -> 1/8 -> Up 1/4 -> Up 1/2)
+      // 2. Multi-mip Dual Kawase Bloom (rút gọn 1 pass prefilter lúc đang tương tác, đủ 5 pass khi dừng)
       let bloomOutTex = this._bloomMips[0].texture;
       if (this.bloomEnabled && this._bloomMips.length >= 3) {
         this._prefilterMat.uniforms.tDiffuse.value = this._sceneRT.texture;
         this.renderer.setRenderTarget(this._bloomMips[0]);
         this.renderer.render(this._prefilterScene, this._postCamera);
 
-        for (let i = 1; i < this._bloomMips.length; i++) {
-          const src = this._bloomMips[i - 1];
-          const dst = this._bloomMips[i];
-          this._kawaseDownMat.uniforms.tDiffuse.value = src.texture;
-          this._kawaseDownMat.uniforms.uTexelSize.value.set(1.0 / src.width, 1.0 / src.height);
-          this.renderer.setRenderTarget(dst);
-          this.renderer.render(this._kawaseDownScene, this._postCamera);
+        if (!this._isInteracting) {
+          for (let i = 1; i < this._bloomMips.length; i++) {
+            const src = this._bloomMips[i - 1];
+            const dst = this._bloomMips[i];
+            this._kawaseDownMat.uniforms.tDiffuse.value = src.texture;
+            this._kawaseDownMat.uniforms.uTexelSize.value.set(1.0 / src.width, 1.0 / src.height);
+            this.renderer.setRenderTarget(dst);
+            this.renderer.render(this._kawaseDownScene, this._postCamera);
+          }
+
+          const scatterVal = this.qualityId === 'ultra' ? 1.25 : 0.95;
+          this._kawaseUpMat.uniforms.uScatter.value = scatterVal;
+
+          // Upsample 1/8 -> 1/4
+          this._kawaseUpMat.uniforms.tDiffuse.value = this._bloomMips[2].texture;
+          this._kawaseUpMat.uniforms.tBase.value = this._bloomMips[1].texture;
+          this._kawaseUpMat.uniforms.uTexelSize.value.set(1.0 / this._bloomMips[2].width, 1.0 / this._bloomMips[2].height);
+          this.renderer.setRenderTarget(this._bloomUpMips[1]);
+          this.renderer.render(this._kawaseUpScene, this._postCamera);
+
+          // Upsample 1/4 -> 1/2
+          this._kawaseUpMat.uniforms.tDiffuse.value = this._bloomUpMips[1].texture;
+          this._kawaseUpMat.uniforms.tBase.value = this._bloomMips[0].texture;
+          this._kawaseUpMat.uniforms.uTexelSize.value.set(1.0 / this._bloomUpMips[1].width, 1.0 / this._bloomUpMips[1].height);
+          this.renderer.setRenderTarget(this._bloomUpMips[0]);
+          this.renderer.render(this._kawaseUpScene, this._postCamera);
+
+          bloomOutTex = this._bloomUpMips[0].texture;
         }
-
-        const scatterVal = this.qualityId === 'ultra' ? 1.25 : 0.95;
-        this._kawaseUpMat.uniforms.uScatter.value = scatterVal;
-
-        // Upsample 1/8 -> 1/4
-        this._kawaseUpMat.uniforms.tDiffuse.value = this._bloomMips[2].texture;
-        this._kawaseUpMat.uniforms.tBase.value = this._bloomMips[1].texture;
-        this._kawaseUpMat.uniforms.uTexelSize.value.set(1.0 / this._bloomMips[2].width, 1.0 / this._bloomMips[2].height);
-        this.renderer.setRenderTarget(this._bloomUpMips[1]);
-        this.renderer.render(this._kawaseUpScene, this._postCamera);
-
-        // Upsample 1/4 -> 1/2
-        this._kawaseUpMat.uniforms.tDiffuse.value = this._bloomUpMips[1].texture;
-        this._kawaseUpMat.uniforms.tBase.value = this._bloomMips[0].texture;
-        this._kawaseUpMat.uniforms.uTexelSize.value.set(1.0 / this._bloomUpMips[1].width, 1.0 / this._bloomUpMips[1].height);
-        this.renderer.setRenderTarget(this._bloomUpMips[0]);
-        this.renderer.render(this._kawaseUpScene, this._postCamera);
-
-        bloomOutTex = this._bloomUpMips[0].texture;
       }
 
       // 3. Tính vị trí Mặt trời trên màn hình cho quầng nắng khí quyển nhẹ
@@ -1763,7 +1853,7 @@
       this._compositeMat.uniforms.uFxaaEnabled.value = this.qualityId === 'fast' ? 0.0 : 1.0;
 
       const hasDepth = Boolean(this._useDepthTexture && this._sceneRT && this._sceneRT.depthTexture);
-      const allowSsao = hasDepth && this.qualityId !== 'fast' && this.currentFps >= 40;
+      const allowSsao = !this._isInteracting && hasDepth && this.qualityId !== 'fast' && this.currentFps >= 40;
       this._compositeMat.uniforms.tDepth.value = hasDepth ? this._sceneRT.depthTexture : this._fallbackDepthTex;
       this._compositeMat.uniforms.uCamNearFar.value.set(this.camera.near || 1.0, this.camera.far || 45000.0);
       this._compositeMat.uniforms.uSsaoStrength.value = allowSsao
