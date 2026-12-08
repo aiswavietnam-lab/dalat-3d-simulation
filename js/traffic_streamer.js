@@ -91,8 +91,10 @@
   }
 
   class DalatTrafficStreamer {
-    constructor(scene) {
+    constructor(scene, pbrLibrary = null) {
       this.scene = scene;
+      this.pbrLibrary = pbrLibrary || null;
+      this.loader = typeof THREE.GLTFLoader === 'function' ? new THREE.GLTFLoader() : null;
       this.group = new THREE.Group();
       this.group.name = 'layer_live_traffic';
       this.scene.add(this.group);
@@ -106,10 +108,17 @@
       this.bikeMeshes = null;
       this.lampGroup = null;
       this.lampGlobeMat = null;
+      this.lampHaloMat = null;
+      this.lampHaloMesh = null;
+      this.vehicleHeadMats = [];
+      this.vehicleTailMats = [];
       this.propsGroup = null;
       this._pendingEmissiveScale = 0.25;
       this._signalTimer = 0.0;
       this._signalMeshes = null;
+      this._treeLoadSeq = 0;
+      this._streetTreesReadyCount = 0;
+      this._streetTreesTargetCount = 0;
 
       this._tmpMat = new THREE.Matrix4();
       this._tmpPos = new THREE.Vector3();
@@ -133,7 +142,19 @@
       this._pendingEmissiveScale = s;
       if (this.lampGlobeMat) {
         // Ban ngày sáng dịu tự nhiên; Hoàng hôn & Đêm rực ấm ăn Bloom dịu
-        this.lampGlobeMat.emissiveIntensity = 0.14 + s * 1.55;
+        this.lampGlobeMat.emissiveIntensity = 0.14 + s * 1.65;
+      }
+      if (this.lampHaloMat) {
+        const haloOp = s < 0.35 ? 0.0 : Math.min(0.44, Math.max(0.0, (s - 0.30) * 0.42));
+        this.lampHaloMat.opacity = haloOp;
+        if (this.lampHaloMesh) this.lampHaloMesh.visible = haloOp > 0.01;
+      }
+      const vehBoost = s >= 0.35 ? 1.0 + Math.min(1.0, (s - 0.35) * 0.85) : 0.85;
+      for (const hm of this.vehicleHeadMats) {
+        if (hm && hm.color) hm.color.setRGB(1.0 * vehBoost, 0.95 * vehBoost, 0.77 * vehBoost);
+      }
+      for (const tm of this.vehicleTailMats) {
+        if (tm && tm.color) tm.color.setRGB(1.0 * vehBoost, 0.17 * vehBoost, 0.12 * vehBoost);
       }
     }
 
@@ -200,6 +221,8 @@
           this.propsGroup.remove(this.propsGroup.children[0]);
         }
         this.lampGlobeMat = null;
+        this.lampHaloMat = null;
+        this.lampHaloMesh = null;
         this._signalMeshes = null;
       }
 
@@ -339,6 +362,52 @@
       mBrass.instanceMatrix.needsUpdate = true;
       mGlobes.instanceMatrix.needsUpdate = true;
       this.propsGroup.add(mPost, mBrass, mGlobes);
+
+      // 4. Quầng hào quang đèn đường ban đêm (1 draw call AdditiveBlending, tắt hoàn toàn ban ngày)
+      if (typeof document !== 'undefined') {
+        const hCanvas = document.createElement('canvas');
+        hCanvas.width = 128;
+        hCanvas.height = 128;
+        const hCtx = hCanvas.getContext('2d');
+        const grad = hCtx.createRadialGradient(64, 64, 2, 64, 64, 62);
+        grad.addColorStop(0.0, 'rgba(255, 240, 196, 1.0)');
+        grad.addColorStop(0.32, 'rgba(255, 198, 102, 0.68)');
+        grad.addColorStop(0.68, 'rgba(255, 156, 51, 0.22)');
+        grad.addColorStop(1.0, 'rgba(255, 140, 30, 0.0)');
+        hCtx.fillStyle = grad;
+        hCtx.fillRect(0, 0, 128, 128);
+        const haloTex = new THREE.CanvasTexture(hCanvas);
+        haloTex.encoding = THREE.sRGBEncoding;
+
+        const q1 = new THREE.PlaneGeometry(2.8, 2.8);
+        q1.translate(0, 5.32, 0);
+        const q2 = new THREE.PlaneGeometry(2.8, 2.8);
+        q2.rotateY(Math.PI * 0.5);
+        q2.translate(0, 5.32, 0);
+        const haloGeo = mergePartGeometries([q1, q2], true);
+
+        const sNow = this._pendingEmissiveScale || 0.25;
+        const initOp = sNow < 0.35 ? 0.0 : Math.min(0.44, Math.max(0.0, (sNow - 0.30) * 0.42));
+        this.lampHaloMat = new THREE.MeshBasicMaterial({
+          map: haloTex,
+          transparent: true,
+          opacity: initOp,
+          blending: THREE.AdditiveBlending,
+          depthWrite: false,
+          side: THREE.DoubleSide,
+        });
+        const mHalo = new THREE.InstancedMesh(haloGeo, this.lampHaloMat, n);
+        mHalo.name = 'props_lamps_night_halos';
+        mHalo.frustumCulled = false;
+        mHalo.visible = initOp > 0.01;
+        for (let i = 0; i < n; i++) {
+          const it = lamps[i];
+          mHalo.setMatrixAt(i, this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1));
+        }
+        mHalo.instanceMatrix.needsUpdate = true;
+        this.lampHaloMesh = mHalo;
+        this.propsGroup.add(mHalo);
+      }
     }
 
     _buildTreePitInstances(rawPits) {
@@ -392,58 +461,132 @@
       const total = trees.length;
       if (total === 0) return;
 
-      // 1. Thân gỗ nâu thanh thoát (~2.9m + 3 cành nhánh, chôn nhẹ -0.10m tránh hở gốc trên dốc)
+      const bySpecies = [[], [], []];
+      for (let i = 0; i < total; i++) {
+        const it = trees[i];
+        const yaw = it[3] || 0;
+        const sc = Number.isFinite(it[4]) && it[4] > 0.1 ? it[4] : 1.0;
+        const spRaw = it.length >= 6 && Number.isFinite(it[5]) ? Math.round(it[5]) : 0;
+        const spIdx = spRaw >= 0 && spRaw <= 2 ? spRaw : ((spRaw % 3) + 3) % 3;
+        bySpecies[spIdx].push([it[0], it[1], it[2], yaw, sc]);
+      }
+
+      if (!this.loader) {
+        this._buildStreetTreeFallback(bySpecies);
+        return;
+      }
+
+      const seq = ++this._treeLoadSeq;
+      const SPECIES_SPECS = [
+        { spIdx: 0, url: './assets/foliage_pbr_ultra/phuong_tim_dalat.glb', baseScale: 0.58, tag: 'phuong_tim' },
+        { spIdx: 1, url: './assets/foliage_pbr_ultra/mai_anh_dao.glb', baseScale: 0.66, tag: 'mai_anh_dao' },
+        { spIdx: 2, url: './assets/foliage_pbr_ultra/pine_dalat_young.glb', baseScale: 0.62, tag: 'pine_young' },
+      ];
+      this._streetTreesReadyCount = 0;
+      this._streetTreesTargetCount = SPECIES_SPECS.filter((s) => bySpecies[s.spIdx] && bySpecies[s.spIdx].length > 0).length;
+
+      SPECIES_SPECS.forEach((spec) => {
+        const list = bySpecies[spec.spIdx];
+        if (!list || list.length === 0) return;
+        this.loader.load(
+          spec.url,
+          (gltf) => {
+            if (seq !== this._treeLoadSeq || !this.propsGroup) return;
+            const root = gltf.scene || (gltf.scenes && gltf.scenes[0]);
+            if (!root) {
+              this._streetTreesReadyCount++;
+              return;
+            }
+            if (this.pbrLibrary) {
+              this.pbrLibrary.upgradeObjectHierarchy(root, false);
+            }
+            const leafParts = [];
+            root.updateMatrixWorld(true);
+            root.traverse((obj) => {
+              if (obj.isMesh && obj.geometry) {
+                leafParts.push(obj);
+              }
+            });
+            leafParts.forEach((srcMesh, partIdx) => {
+              const geo = srcMesh.geometry.clone();
+              geo.applyMatrix4(srcMesh.matrixWorld);
+              const mat = Array.isArray(srcMesh.material) ? srcMesh.material[0] : srcMesh.material;
+              if (mat) {
+                const mName = String(mat.name || '').toLowerCase();
+                if (/blossom|needle|alphamask|foliage|canopy/i.test(mName)) {
+                  mat.alphaTest = 0.42;
+                  mat.side = THREE.DoubleSide;
+                  mat.transparent = false;
+                  mat.needsUpdate = true;
+                }
+              }
+              const inst = new THREE.InstancedMesh(geo, mat, list.length);
+              inst.name = `props_street_trees_pbr_sp${spec.spIdx}_m${partIdx}_${spec.tag}`;
+              inst.castShadow = true;
+              inst.receiveShadow = true;
+              inst.frustumCulled = false;
+
+              for (let i = 0; i < list.length; i++) {
+                const it = list[i];
+                const finalScale = spec.baseScale * it[4];
+                inst.setMatrixAt(i, this._composeYawMatrix(it[0], it[1] - 0.12, it[2], it[3], finalScale));
+                const v = 0.88 + ((i * 53 + spec.spIdx * 17) % 21) * 0.01;
+                if (spec.spIdx === 0) {
+                  this._tmpColor.setRGB(v * 0.97, v * 0.96, Math.min(1.08, v * 1.03));
+                } else if (spec.spIdx === 1) {
+                  this._tmpColor.setRGB(Math.min(1.08, v * 1.03), v * 0.97, v * 0.99);
+                } else {
+                  this._tmpColor.setRGB(v * 0.95, Math.min(1.08, v * 1.02), v * 0.94);
+                }
+                inst.setColorAt(i, this._tmpColor);
+              }
+              inst.instanceMatrix.needsUpdate = true;
+              if (inst.instanceColor) inst.instanceColor.needsUpdate = true;
+              this.propsGroup.add(inst);
+            });
+            this._streetTreesReadyCount++;
+          },
+          undefined,
+          () => {
+            if (seq !== this._treeLoadSeq || !this.propsGroup) return;
+            const singleSpecies = [[], [], []];
+            singleSpecies[spec.spIdx] = list;
+            this._buildStreetTreeFallback(singleSpecies);
+            this._streetTreesReadyCount++;
+          }
+        );
+      });
+    }
+
+    _buildStreetTreeFallback(bySpecies) {
+      const flat = [...bySpecies[0], ...bySpecies[1], ...bySpecies[2]];
+      const total = flat.length;
+      if (total === 0) return;
+
+      // Dự phòng nếu chưa có GLTFLoader: thân gỗ mảnh + tán đa cụm
       const trunkParts = [];
       const mainTrunk = new THREE.CylinderGeometry(0.075, 0.135, 2.95, 6);
       mainTrunk.translate(0, 1.38, 0);
       trunkParts.push(mainTrunk);
-      const br1 = new THREE.CylinderGeometry(0.036, 0.062, 1.05, 5);
-      br1.rotateZ(-0.52);
-      br1.translate(0.24, 2.74, 0.12);
-      trunkParts.push(br1);
-      const br2 = new THREE.CylinderGeometry(0.034, 0.06, 0.96, 5);
-      br2.rotateZ(0.50);
-      br2.rotateY(2.1);
-      br2.translate(-0.20, 2.82, -0.15);
-      trunkParts.push(br2);
-      const br3 = new THREE.CylinderGeometry(0.032, 0.055, 0.88, 5);
-      br3.rotateX(0.45);
-      br3.translate(-0.08, 2.95, 0.20);
-      trunkParts.push(br3);
       const trunkGeo = mergePartGeometries(trunkParts);
-
       const trunkMat = new THREE.MeshStandardMaterial({
         color: new THREE.Color('#5A3E2B').convertSRGBToLinear(),
         roughness: 0.92,
         metalness: 0.02,
       });
       const mTrunks = new THREE.InstancedMesh(trunkGeo, trunkMat, total);
-      mTrunks.name = 'props_street_trees_trunks';
+      mTrunks.name = 'props_street_trees_trunks_fb';
       mTrunks.castShadow = true;
       mTrunks.receiveShadow = true;
       mTrunks.frustumCulled = false;
 
-      const bySpecies = [[], [], []];
       for (let i = 0; i < total; i++) {
-        const it = trees[i];
-        const yaw = it[3] || 0;
-        const sc = Number.isFinite(it[4]) && it[4] > 0.1 ? it[4] : 1.0;
-        const mat = this._composeYawMatrix(it[0], it[1], it[2], yaw, sc);
-        mTrunks.setMatrixAt(i, mat);
-
-        const barkShade = 0.88 + ((i * 37) % 19) * 0.012;
-        this._tmpColor.setRGB(barkShade, barkShade * 0.98, barkShade * 0.95);
-        mTrunks.setColorAt(i, this._tmpColor);
-
-        const spRaw = it.length >= 6 && Number.isFinite(it[5]) ? Math.round(it[5]) : 0;
-        const spIdx = spRaw >= 0 && spRaw <= 2 ? spRaw : ((spRaw % 3) + 3) % 3;
-        bySpecies[spIdx].push([it[0], it[1], it[2], yaw, sc]);
+        const it = flat[i];
+        mTrunks.setMatrixAt(i, this._composeYawMatrix(it[0], it[1], it[2], it[3], it[4]));
       }
       mTrunks.instanceMatrix.needsUpdate = true;
-      if (mTrunks.instanceColor) mTrunks.instanceColor.needsUpdate = true;
       this.propsGroup.add(mTrunks);
 
-      // Helper dựng tán cây đa cụm tự nhiên bất đối xứng có vertex colors (0 tăng draw call)
       const buildColoredCanopyGeo = (specs) => {
         const chunks = [];
         let totalVerts = 0;
@@ -485,67 +628,16 @@
         return merged;
       };
 
-      // Loài 0: Phượng tím Jacaranda — cụm hoa tím dịu xen lá xanh tự nhiên không dẹt hình nấm
-      if (bySpecies[0].length > 0) {
-        const jacGeo = buildColoredCanopyGeo([
-          [0.72, 0.42, 0.68, -0.35, 3.05, 0.25, 1, 1, 1, 0.4, '#4B7440'],
-          [0.68, 0.40, 0.64, 0.40, 3.12, -0.22, 1, 1, 1, 1.3, '#527B46'],
-          [0.66, 0.46, 0.62, 0.56, 3.55, 0.36, 1, 1, 1, 0.9, '#7E62C2'],
-          [0.64, 0.44, 0.60, -0.58, 3.62, -0.34, 1, 1, 1, 2.2, '#8A70CE'],
-          [0.60, 0.42, 0.58, -0.30, 3.80, 0.55, 1, 1, 1, 1.7, '#947BD6'],
-          [0.58, 0.42, 0.56, 0.28, 3.74, -0.58, 1, 1, 1, 0.2, '#785DBC'],
-          [0.72, 0.48, 0.68, 0.04, 4.02, 0.02, 1, 1, 1, 2.6, '#8B6FD0'],
-          [0.48, 0.36, 0.46, 0.14, 4.28, 0.18, 1, 1, 1, 1.1, '#9E85DF'],
+      const cols = ['#8B6FD0', '#EE9FC0', '#336642'];
+      const names = ['props_trees_jacaranda_fb', 'props_trees_cherry_blossom_fb', 'props_trees_pine_fb'];
+      for (let sp = 0; sp < 3; sp++) {
+        if (!bySpecies[sp] || bySpecies[sp].length === 0) continue;
+        const g = buildColoredCanopyGeo([
+          [0.72, 0.46, 0.68, 0.0, 3.6, 0.0, 1, 1, 1, 0.4, cols[sp]],
+          [0.54, 0.40, 0.52, 0.35, 3.9, 0.25, 1, 1, 1, 1.5, cols[sp]],
         ]);
-        const jacMat = new THREE.MeshStandardMaterial({
-          color: 0xffffff,
-          vertexColors: true,
-          roughness: 0.80,
-          metalness: 0.02,
-        });
-        this._fillTreeCanopyInstances(jacGeo, jacMat, bySpecies[0], 'props_trees_jacaranda', 0);
-      }
-
-      // Loài 1: Mai anh đào — tán cành mảnh có lá đệm & nhiều cụm hoa hồng phớt tự nhiên
-      if (bySpecies[1].length > 0) {
-        const cherryGeo = buildColoredCanopyGeo([
-          [0.62, 0.44, 0.58, 0.02, 2.98, 0.04, 1, 1, 1, 0.5, '#59724B'],
-          [0.62, 0.52, 0.58, 0.48, 3.48, 0.32, 1, 1, 1, 1.1, '#EFA8C5'],
-          [0.60, 0.50, 0.56, -0.46, 3.42, -0.30, 1, 1, 1, 2.4, '#E592B6'],
-          [0.55, 0.48, 0.54, -0.34, 3.68, 0.44, 1, 1, 1, 0.8, '#F4B6CE'],
-          [0.54, 0.46, 0.52, 0.32, 3.62, -0.44, 1, 1, 1, 1.9, '#DE88AE'],
-          [0.64, 0.56, 0.60, 0.02, 3.96, 0.02, 1, 1, 1, 0.3, '#EE9FC0'],
-          [0.44, 0.42, 0.44, -0.10, 4.30, -0.08, 1, 1, 1, 2.7, '#F5BCD3'],
-        ]);
-        const cherryMat = new THREE.MeshStandardMaterial({
-          color: 0xffffff,
-          vertexColors: true,
-          roughness: 0.78,
-          metalness: 0.02,
-        });
-        this._fillTreeCanopyInstances(cherryGeo, cherryMat, bySpecies[1], 'props_trees_cherry_blossom', 1);
-      }
-
-      // Loài 2: Thông 3 lá Đà Lạt tỉa cao — nhiều cụm nhánh vươn ngang 4 tầng (tuyệt đối không dùng ConeGeometry)
-      if (bySpecies[2].length > 0) {
-        const pineGeo = buildColoredCanopyGeo([
-          [0.82, 0.30, 0.68, 0.46, 3.18, 0.24, 1, 1, 1, 0.4, '#265033'],
-          [0.78, 0.28, 0.66, -0.48, 3.30, -0.22, 1, 1, 1, 1.8, '#2C593A'],
-          [0.74, 0.28, 0.62, -0.18, 3.65, 0.46, 1, 1, 1, 2.5, '#336642'],
-          [0.72, 0.28, 0.60, 0.26, 3.82, -0.42, 1, 1, 1, 0.9, '#2F5F3D'],
-          [0.68, 0.28, 0.58, 0.32, 4.22, 0.16, 1, 1, 1, 1.6, '#396E47'],
-          [0.64, 0.28, 0.56, -0.34, 4.38, -0.14, 1, 1, 1, 2.9, '#316440'],
-          [0.58, 0.26, 0.52, 0.04, 4.78, 0.22, 1, 1, 1, 0.7, '#3E754C'],
-          [0.52, 0.26, 0.46, -0.08, 5.12, -0.12, 1, 1, 1, 2.1, '#447D52'],
-          [0.40, 0.24, 0.38, 0.02, 5.46, 0.02, 1, 1, 1, 1.2, '#4A8458'],
-        ]);
-        const pineMat = new THREE.MeshStandardMaterial({
-          color: 0xffffff,
-          vertexColors: true,
-          roughness: 0.85,
-          metalness: 0.02,
-        });
-        this._fillTreeCanopyInstances(pineGeo, pineMat, bySpecies[2], 'props_trees_pine', 2);
+        const m = new THREE.MeshStandardMaterial({ color: 0xffffff, vertexColors: true, roughness: 0.80, metalness: 0.02 });
+        this._fillTreeCanopyInstances(g, m, bySpecies[sp], names[sp], sp);
       }
     }
 
@@ -1350,11 +1442,14 @@
       });
       const trimMat = new THREE.MeshStandardMaterial({
         color: 0x1a2028,
-        roughness: 0.22,
-        metalness: 0.55,
+        roughness: 0.18,
+        metalness: 0.62,
+        envMapIntensity: 1.25,
       });
       const headMat = new THREE.MeshBasicMaterial({ color: 0xfff3c4 });
       const tailMat = new THREE.MeshBasicMaterial({ color: 0xff2b1f });
+      this.vehicleHeadMats.push(headMat);
+      this.vehicleTailMats.push(tailMat);
 
       const mBody = new THREE.InstancedMesh(bodyGeo, bodyMat, count);
       const mTrim = new THREE.InstancedMesh(trimGeo, trimMat, count);

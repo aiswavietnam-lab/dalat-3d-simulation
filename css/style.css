@@ -2313,6 +2313,7 @@ body.cinema-mode .control-panel,
 body.cinema-mode .minimap-panel,
 body.cinema-mode .hud-bottom,
 body.cinema-mode .top-quick-bar,
+body.cinema-mode .compass-widget,
 body.cinema-mode .tour-banner,
 body.cinema-mode .su-toolbar,
 body.cinema-mode .su-scene-bar,
@@ -2358,5 +2359,88 @@ body.cinema-mode #exit-cinema-btn.hidden {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+/* La bàn Bắc–Nam v2.5 */
+.compass-widget {
+  position: fixed;
+  top: 152px;
+  left: 16px;
+  z-index: 25;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+  border: 1px solid rgba(186, 220, 238, 0.34);
+  transition: transform 0.16s ease, border-color 0.16s ease, opacity 0.28s ease;
+}
+
+.compass-widget:hover {
+  border-color: rgba(56, 189, 248, 0.78);
+  transform: scale(1.06);
+}
+
+.compass-needle {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.06s linear;
+}
+
+.compass-n {
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9px;
+  font-weight: 800;
+  color: #fca5a5;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+  line-height: 1;
+}
+
+.compass-needle-north {
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-bottom: 10px solid #ef4444;
+}
+
+.compass-needle-south {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 10px solid #cbd5e1;
+}
+
+@media (max-width: 900px) {
+  .compass-widget {
+    top: calc(82px + env(safe-area-inset-top));
+    left: 10px;
+    width: 38px;
+    height: 38px;
+  }
+
+  .compass-needle {
+    width: 26px;
+    height: 26px;
   }
 }

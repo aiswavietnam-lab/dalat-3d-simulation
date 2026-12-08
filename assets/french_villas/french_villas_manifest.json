@@ -18,7 +18,7 @@
     "T7_AUTO_W10_LY_THUONG_KIET_BUI_THI_XUAN_NGUYEN_VAN_TROI_VILLAS"
   ],
   "task_id": "T7_AUTO_W10_LY_THUONG_KIET_BUI_THI_XUAN_NGUYEN_VAN_TROI_VILLAS",
-  "updated_at_utc": "2026-11-24T11:30:42.263050+00:00",
+  "updated_at_utc": "2026-12-08T13:20:04.790943+00:00",
   "coordinate_origin": {
     "name": "Tam_Ho_Xuan_Huong_Da_Lat",
     "lat0": 11.940419,
@@ -46,7 +46,7 @@
     "wave1_triangles": 179962,
     "wave2_le_lai_hung_vuong_count": 12,
     "wave2_triangles": 167267,
-    "wave3_crazy_house_bao_tang_count": 8,
+    "wave3_crazy_house_bao_tang_count": 7,
     "wave3_triangles": 118684,
     "wave4_phan_vien_cuc_ban_do_cong_doan_count": 9,
     "wave4_triangles": 130707,
@@ -63,8 +63,8 @@
     "wave10_ly_thuong_kiet_bui_thi_xuan_nguyen_van_troi_villas_count": 10,
     "wave10_triangles": 144636
   },
-  "total_villas_built": 102,
-  "total_triangles": 1477322,
+  "total_villas_built": 101,
+  "total_triangles": 1860520,
   "villas": [
     {
       "id": "fv_thd_01_villa_14_normandy",
@@ -77,13 +77,13 @@
       "status": "built",
       "lat": 11.9357673,
       "lon": 108.4528847,
-      "elev_msl_m": 1469.495,
+      "elev_msl_m": 1471.489,
       "x_m": 830.522,
       "y_m": -517.827,
-      "z_local_m": -8.505,
+      "z_local_m": -6.511,
       "gltf_position": [
         830.522,
-        -8.505,
+        -6.511,
         517.827
       ],
       "heading_deg": 355.87,
@@ -94,10 +94,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -5.39,
       "bbox_y_range_m": [
-        -3.5,
-        16.5
+        -5.39,
+        16.43
       ],
       "footprint_m": {
         "width": 18.5,
@@ -158,20 +158,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_01_villa_14_normandy.glb",
-      "sha256": "3f3c5addb0c5a7ab22fe37a50947f97c74b736786071636f28fadba88b393c9a",
-      "size_bytes": 867244,
-      "triangles": 13890,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "374d6968f45b2dcef5cadcf312af351057c477d1d3d1985e02eb22aded3f562c",
+      "size_bytes": 1476724,
+      "triangles": 19206,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           840.073,
-          71.016,
+          73.01,
           493.915
         ],
         "target_gltf": [
           830.522,
-          59.516,
+          61.51,
           517.827
         ],
         "fov_deg": 45.0
@@ -193,13 +193,13 @@
       "status": "built",
       "lat": 11.9362762,
       "lon": 108.4530773,
-      "elev_msl_m": 1477.909,
+      "elev_msl_m": 1480.079,
       "x_m": 851.496,
       "y_m": -461.169,
-      "z_local_m": -0.091,
+      "z_local_m": 2.079,
       "gltf_position": [
         851.496,
-        -0.091,
+        2.079,
         461.169
       ],
       "heading_deg": 175.87,
@@ -210,10 +210,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -5.53,
       "bbox_y_range_m": [
-        -3.5,
-        16.9
+        -5.53,
+        16.83
       ],
       "footprint_m": {
         "width": 19.0,
@@ -274,20 +274,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_02_villa_15_brittany.glb",
-      "sha256": "3b0fc87649aca1b58813d9026843056db417dcb0f9b541ba3a012f038dc928f1",
-      "size_bytes": 785928,
-      "triangles": 12338,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "cf17e22aeff05a4a9b30a49d2d3eacdcc2c999336a565f1826c175333c7342af",
+      "size_bytes": 1479484,
+      "triangles": 19242,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           865.945,
-          70.653,
+          72.823,
           505.081
         ],
         "target_gltf": [
           851.496,
-          59.153,
+          61.323,
           461.169
         ],
         "fov_deg": 45.0
@@ -309,13 +309,13 @@
       "status": "built",
       "lat": 11.9358235,
       "lon": 108.4536364,
-      "elev_msl_m": 1445.945,
+      "elev_msl_m": 1447.311,
       "x_m": 912.392,
       "y_m": -511.572,
-      "z_local_m": -32.055,
+      "z_local_m": -30.689,
       "gltf_position": [
         912.392,
-        -32.055,
+        -30.689,
         511.572
       ],
       "heading_deg": 351.75,
@@ -326,10 +326,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -3.83,
       "bbox_y_range_m": [
-        -3.5,
-        18.63
+        -3.83,
+        17.63
       ],
       "footprint_m": {
         "width": 22.0,
@@ -390,20 +390,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_03_villa_16_cadasa_grand.glb",
-      "sha256": "cdb4d5ed7ac3d0cf945f446a033d9f98bae5d37991bcde020fb57df22d82396f",
-      "size_bytes": 969808,
-      "triangles": 15712,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "dc965777cb68ff7ed6c0aa332db8b4cb59f967410679d3c414750c5b5d9fb1a8",
+      "size_bytes": 1477388,
+      "triangles": 19218,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           919.513,
-          70.728,
+          72.094,
           487.924
         ],
         "target_gltf": [
           912.392,
-          59.228,
+          60.594,
           511.572
         ],
         "fov_deg": 45.0
@@ -425,13 +425,13 @@
       "status": "built",
       "lat": 11.9359504,
       "lon": 108.4543242,
-      "elev_msl_m": 1446.419,
+      "elev_msl_m": 1447.954,
       "x_m": 987.294,
       "y_m": -497.441,
-      "z_local_m": -31.581,
+      "z_local_m": -30.046,
       "gltf_position": [
         987.294,
-        -31.581,
+        -30.046,
         497.441
       ],
       "heading_deg": 349.44,
@@ -442,10 +442,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.47,
       "bbox_y_range_m": [
-        -3.5,
-        16.1
+        -4.47,
+        16.03
       ],
       "footprint_m": {
         "width": 17.5,
@@ -506,20 +506,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_04_villa_16b_violet.glb",
-      "sha256": "272e48930e77c057adaf79b6976d14a1fd09c6df17627931243ac0a1cb129cdd",
-      "size_bytes": 858076,
-      "triangles": 13754,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "24a4522818f7625aff460fca1648ab6f3d62a607d0c2f13da87d2901af6177ac",
+      "size_bytes": 1436928,
+      "triangles": 18682,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           993.063,
-          69.785,
+          71.32,
           474.017
         ],
         "target_gltf": [
           987.294,
-          58.285,
+          59.82,
           497.441
         ],
         "fov_deg": 45.0
@@ -541,13 +541,13 @@
       "status": "built",
       "lat": 11.936405,
       "lon": 108.4539107,
-      "elev_msl_m": 1455.902,
+      "elev_msl_m": 1457.934,
       "x_m": 942.261,
       "y_m": -446.835,
-      "z_local_m": -22.098,
+      "z_local_m": -20.066,
       "gltf_position": [
         942.261,
-        -22.098,
+        -20.066,
         446.835
       ],
       "heading_deg": 169.44,
@@ -558,10 +558,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.44,
       "bbox_y_range_m": [
-        -3.5,
-        16.1
+        -4.44,
+        16.03
       ],
       "footprint_m": {
         "width": 18.8,
@@ -622,20 +622,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_05_villa_18_basque.glb",
-      "sha256": "23d942ea761c6a9506b4cbafd21f64ef9123c08acd04cee94a12007cd0e3d3e7",
-      "size_bytes": 851016,
-      "triangles": 13598,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "18024bd86106e6279e4f8f94bbe28d458aac279df05151b2977e78e4b632ab67",
+      "size_bytes": 1436932,
+      "triangles": 18682,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           960.492,
-          69.751,
+          71.783,
           490.259
         ],
         "target_gltf": [
           942.261,
-          58.251,
+          60.283,
           446.835
         ],
         "fov_deg": 45.0
@@ -657,13 +657,13 @@
       "status": "built",
       "lat": 11.9365555,
       "lon": 108.4547469,
-      "elev_msl_m": 1471.746,
+      "elev_msl_m": 1473.807,
       "x_m": 1033.337,
       "y_m": -430.086,
-      "z_local_m": -6.254,
+      "z_local_m": -4.193,
       "gltf_position": [
         1033.337,
-        -6.254,
+        -4.193,
         430.086
       ],
       "heading_deg": 168.64,
@@ -674,10 +674,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -5.52,
       "bbox_y_range_m": [
-        -3.5,
-        16.8
+        -5.52,
+        16.73
       ],
       "footprint_m": {
         "width": 18.0,
@@ -738,20 +738,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_06_villa_17_savoy.glb",
-      "sha256": "bb436592aeabec9217881348151c7eb838d1d686437b33cc18a808e922ee70a2",
-      "size_bytes": 868920,
-      "triangles": 13880,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "72ee87a1339289b94815e8524fabbdd30e9173869369f0e6b948c07df495c873",
+      "size_bytes": 1436924,
+      "triangles": 18682,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1052.034,
-          68.047,
+          70.108,
           473.42
         ],
         "target_gltf": [
           1033.337,
-          56.547,
+          58.608,
           430.086
         ],
         "fov_deg": 45.0
@@ -773,13 +773,13 @@
       "status": "built",
       "lat": 11.9360871,
       "lon": 108.4550679,
-      "elev_msl_m": 1452.302,
+      "elev_msl_m": 1454.16,
       "x_m": 1068.295,
       "y_m": -482.22,
-      "z_local_m": -25.698,
+      "z_local_m": -23.84,
       "gltf_position": [
         1068.295,
-        -25.698,
+        -23.84,
         482.22
       ],
       "heading_deg": 348.64,
@@ -790,10 +790,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -5.28,
       "bbox_y_range_m": [
-        -3.5,
-        18.13
+        -5.28,
+        17.13
       ],
       "footprint_m": {
         "width": 19.5,
@@ -854,20 +854,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_07_villa_20_normandy_turret.glb",
-      "sha256": "6dacf270ec6859dc4dd35edb381d577da11b93e90987e66ca92ad94a265e8dc6",
-      "size_bytes": 871532,
-      "triangles": 13896,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "cdcc8658e588e3f134a4d6f793d4306498d248391c1042e5763db4aa25ed8d04",
+      "size_bytes": 1436916,
+      "triangles": 18682,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1073.598,
-          68.33,
+          70.188,
           458.886
         ],
         "target_gltf": [
           1068.295,
-          56.83,
+          58.688,
           482.22
         ],
         "fov_deg": 45.0
@@ -889,13 +889,13 @@
       "status": "built",
       "lat": 11.9367166,
       "lon": 108.4555313,
-      "elev_msl_m": 1468.597,
+      "elev_msl_m": 1470.14,
       "x_m": 1118.767,
       "y_m": -412.153,
-      "z_local_m": -9.403,
+      "z_local_m": -7.86,
       "gltf_position": [
         1118.767,
-        -9.403,
+        -7.86,
         412.153
       ],
       "heading_deg": 169.21,
@@ -906,10 +906,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.63,
       "bbox_y_range_m": [
-        -3.5,
-        17.0
+        -4.63,
+        16.93
       ],
       "footprint_m": {
         "width": 20.0,
@@ -970,20 +970,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_08_villa_19_brittany_manor.glb",
-      "sha256": "6ce1511cf6c31299d261090b03c669d4354b4160363864568205cdaffb5bca59",
-      "size_bytes": 869668,
-      "triangles": 13888,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "0fe54f9ff6ec13f1452d2683a97fc489a9505392fc65e15ea6856f7ce852a090",
+      "size_bytes": 1436856,
+      "triangles": 18682,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1137.132,
-          66.149,
+          67.692,
           455.552
         ],
         "target_gltf": [
           1118.767,
-          54.649,
+          56.192,
           412.153
         ],
         "fov_deg": 45.0
@@ -1005,13 +1005,13 @@
       "status": "built",
       "lat": 11.9362479,
       "lon": 108.4558376,
-      "elev_msl_m": 1448.173,
+      "elev_msl_m": 1449.723,
       "x_m": 1152.126,
       "y_m": -464.33,
-      "z_local_m": -29.827,
+      "z_local_m": -28.277,
       "gltf_position": [
         1152.126,
-        -29.827,
+        -28.277,
         464.33
       ],
       "heading_deg": 349.21,
@@ -1022,10 +1022,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.95,
       "bbox_y_range_m": [
-        -3.5,
-        16.0
+        -4.95,
+        15.93
       ],
       "footprint_m": {
         "width": 19.2,
@@ -1086,20 +1086,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_09_villa_22_provence.glb",
-      "sha256": "9fd0cb77a8465e188f29a6d1f4ab54dcadd539d5472c5f64900b60b1e443ba8e",
-      "size_bytes": 889364,
-      "triangles": 14300,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "c44386a7607a395286059a2a1b6bb98f696cddef05fa98c71d0d120f988c7105",
+      "size_bytes": 1436948,
+      "triangles": 18682,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1157.761,
-          66.693,
+          68.243,
           440.931
         ],
         "target_gltf": [
           1152.126,
-          55.193,
+          56.743,
           464.33
         ],
         "fov_deg": 45.0
@@ -1121,13 +1121,13 @@
       "status": "built",
       "lat": 11.9363703,
       "lon": 108.4565982,
-      "elev_msl_m": 1435.543,
+      "elev_msl_m": 1438.588,
       "x_m": 1234.967,
       "y_m": -450.695,
-      "z_local_m": -42.457,
+      "z_local_m": -39.412,
       "gltf_position": [
         1234.967,
-        -42.457,
+        -39.412,
         450.695
       ],
       "heading_deg": 349.34,
@@ -1138,10 +1138,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -6.92,
       "bbox_y_range_m": [
-        -3.5,
-        16.7
+        -6.92,
+        16.63
       ],
       "footprint_m": {
         "width": 20.5,
@@ -1202,20 +1202,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_10_villa_24_mansard.glb",
-      "sha256": "5e8b577406b69524de7adea094168ba188bbabc2c4cfc145139d22f5b54aed2d",
-      "size_bytes": 826580,
-      "triangles": 13084,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "bbb74d679a58e6c29d7283f07aaf32002a611c3eaf234dfdba6dcb0097c4780d",
+      "size_bytes": 1436916,
+      "triangles": 18682,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1240.678,
-          65.408,
+          68.453,
           427.282
         ],
         "target_gltf": [
           1234.967,
-          53.908,
+          56.953,
           450.695
         ],
         "fov_deg": 45.0
@@ -1237,13 +1237,13 @@
       "status": "built",
       "lat": 11.9368585,
       "lon": 108.4563455,
-      "elev_msl_m": 1463.954,
+      "elev_msl_m": 1466.233,
       "x_m": 1207.441,
       "y_m": -396.349,
-      "z_local_m": -14.046,
+      "z_local_m": -11.767,
       "gltf_position": [
         1207.441,
-        -14.046,
+        -11.767,
         396.349
       ],
       "heading_deg": 169.34,
@@ -1254,10 +1254,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -5.99,
       "bbox_y_range_m": [
-        -3.5,
-        16.3
+        -5.99,
+        16.23
       ],
       "footprint_m": {
         "width": 18.4,
@@ -1318,20 +1318,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_11_villa_26_basque_veranda.glb",
-      "sha256": "c93ba483f0058dd8c44d7ceb85cedfa6b10e76cc08353b4d0011ef0d939bd31f",
-      "size_bytes": 870596,
-      "triangles": 13984,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "7aeb5b0f95134076feff345f1b4739545f4658de81ebafe2841c9dfaceb02ac7",
+      "size_bytes": 1436956,
+      "triangles": 18682,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1225.73,
-          64.423,
+          66.702,
           439.762
         ],
         "target_gltf": [
           1207.441,
-          52.923,
+          55.202,
           396.349
         ],
         "fov_deg": 45.0
@@ -1353,13 +1353,13 @@
       "status": "built",
       "lat": 11.9365362,
       "lon": 108.4573747,
-      "elev_msl_m": 1440.124,
+      "elev_msl_m": 1441.741,
       "x_m": 1319.534,
       "y_m": -432.232,
-      "z_local_m": -37.876,
+      "z_local_m": -36.259,
       "gltf_position": [
         1319.534,
-        -37.876,
+        -36.259,
         432.232
       ],
       "heading_deg": 348.29,
@@ -1370,10 +1370,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.63,
       "bbox_y_range_m": [
-        -3.5,
-        17.63
+        -4.63,
+        16.63
       ],
       "footprint_m": {
         "width": 19.0,
@@ -1434,20 +1434,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_12_villa_28_art_deco_normandy.glb",
-      "sha256": "4a094f7a606f9321fb877348e10a7da4acb1520cff1c898b904b3f8ae46b9f7d",
-      "size_bytes": 869032,
-      "triangles": 13852,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "d84532cc7b403c9458d3a39359424e193a815684c6183503f4c27124c93ab50c",
+      "size_bytes": 1436916,
+      "triangles": 18682,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1324.633,
-          64.537,
+          66.154,
           408.94
         ],
         "target_gltf": [
           1319.534,
-          53.037,
+          54.654,
           432.232
         ],
         "fov_deg": 45.0
@@ -1469,13 +1469,13 @@
       "status": "built",
       "lat": 11.9370362,
       "lon": 108.4571938,
-      "elev_msl_m": 1452.573,
+      "elev_msl_m": 1456.6,
       "x_m": 1299.829,
       "y_m": -376.572,
-      "z_local_m": -25.427,
+      "z_local_m": -21.4,
       "gltf_position": [
         1299.829,
-        -25.427,
+        -21.4,
         376.572
       ],
       "heading_deg": 168.29,
@@ -1486,10 +1486,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -9.09,
       "bbox_y_range_m": [
-        -3.5,
-        18.23
+        -9.09,
+        17.23
       ],
       "footprint_m": {
         "width": 20.4,
@@ -1550,20 +1550,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_thd_13_villa_30_east_gate.glb",
-      "sha256": "c4211baaf1f58dc9791b2a2da8ce1ba12a7eb499819515b231eeee2d1121b5e6",
-      "size_bytes": 868144,
-      "triangles": 13786,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "7b978c55303572e497c6ce723a35d6001f1a33d113d2521697bb055a9cdff1bb",
+      "size_bytes": 1436944,
+      "triangles": 18682,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1318.73,
-          63.087,
+          67.114,
           419.864
         ],
         "target_gltf": [
           1299.829,
-          51.587,
+          55.614,
           376.572
         ],
         "fov_deg": 45.0
@@ -1607,7 +1607,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.43
+        17.43
       ],
       "footprint_m": {
         "width": 21.6,
@@ -1668,11 +1668,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ll_01_ana_mandara_le_petit_manor.glb",
-      "sha256": "46383a687d8152f54783712b8ed4619679894b59065fece4376e9580b6a550b3",
-      "size_bytes": 969972,
-      "triangles": 15712,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "bacaa7a4b6e57d650b319b9440c700a8f721e96f1a3143586d4b696c76a143a3",
+      "size_bytes": 1484200,
+      "triangles": 19304,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1862.647,
@@ -1705,13 +1705,13 @@
       "status": "built",
       "lat": 11.9412095,
       "lon": 108.4275565,
-      "elev_msl_m": 1474.344,
+      "elev_msl_m": 1474.94,
       "x_m": -1928.0,
       "y_m": 88.0,
-      "z_local_m": -3.656,
+      "z_local_m": -3.06,
       "gltf_position": [
         -1928.0,
-        -3.656,
+        -3.06,
         -88.0
       ],
       "heading_deg": 184.0,
@@ -1725,7 +1725,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.6
+        16.53
       ],
       "footprint_m": {
         "width": 18.4,
@@ -1786,20 +1786,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ll_02_ana_mandara_villa_03_normandy.glb",
-      "sha256": "ffe7aa2bd2da91a070d9cde785b211c22776b01b400219fbef62a4a5e5c587a2",
-      "size_bytes": 867332,
-      "triangles": 13890,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "24ebb5ae4263c5b963bf3f6b2501ee83ecb2990f71274ea76613603725c306b3",
+      "size_bytes": 1437992,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1918.441,
-          -28.198,
+          -27.602,
           -43.085
         ],
         "target_gltf": [
           -1928.0,
-          -39.998,
+          -39.402,
           -88.0
         ],
         "fov_deg": 45.0
@@ -1842,7 +1842,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.0
+        16.93
       ],
       "footprint_m": {
         "width": 19.6,
@@ -1903,11 +1903,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ll_03_ana_mandara_villa_07_brittany_pool.glb",
-      "sha256": "bd5a3b307aa9c66df03112309bf8d27ffe75d6fd2f6e6f41522d01a8c9a5acd8",
-      "size_bytes": 861036,
-      "triangles": 13724,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "a3dcb435422e6b6e5e46184f29364a8952e5f3212cd28f73c636c4b3796813da",
+      "size_bytes": 1438004,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1996.432,
@@ -1959,7 +1959,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.3
+        16.23
       ],
       "footprint_m": {
         "width": 18.8,
@@ -2020,11 +2020,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ll_04_ana_mandara_villa_11_provence.glb",
-      "sha256": "e3fdb0197a54d4757690f7f0cbe1565e3a8dcf90fdd58eefaecc98e89618e12b",
-      "size_bytes": 879984,
-      "triangles": 14124,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "54d42b1692e9d6a7fb598dbd55c43c5854c8f58bb4fe1a34bcecb8c2f361356c",
+      "size_bytes": 1438012,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -2039.129,
@@ -2076,7 +2076,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.03
+        17.03
       ],
       "footprint_m": {
         "width": 20.4,
@@ -2137,11 +2137,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ll_05_ana_mandara_villa_14_cochinchine_spa.glb",
-      "sha256": "d0bcecc93aea011666503707cb5bbdad54503fe7fd5c976565aeb4f374f3f41c",
-      "size_bytes": 883980,
-      "triangles": 14126,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "2d5b5add410b2eb9fdbec6d132e53a0988bac8103979f7baf56741e80a8b5afa",
+      "size_bytes": 1438012,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -2115.059,
@@ -2193,7 +2193,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.4
+        16.33
       ],
       "footprint_m": {
         "width": 18.2,
@@ -2254,11 +2254,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ll_06_ana_mandara_villa_17_basque.glb",
-      "sha256": "6c6e05255996cc3c53065624425f7ebaa9928e790006e1292e0b159003c66e75",
-      "size_bytes": 795924,
-      "triangles": 12570,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "998a862eaa5caeed4d8bf4b643d4144cb5da6661e09fc2fb9b858188f0269d80",
+      "size_bytes": 1438012,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -2153.941,
@@ -2290,13 +2290,13 @@
       "status": "built",
       "lat": 11.9397183,
       "lon": 108.426574,
-      "elev_msl_m": 1477.49,
+      "elev_msl_m": 1478.135,
       "x_m": -2035.0,
       "y_m": -78.0,
-      "z_local_m": -0.51,
+      "z_local_m": 0.135,
       "gltf_position": [
         -2035.0,
-        -0.51,
+        0.135,
         78.0
       ],
       "heading_deg": 212.0,
@@ -2310,7 +2310,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.7
+        16.63
       ],
       "footprint_m": {
         "width": 18.0,
@@ -2371,20 +2371,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ll_07_ana_mandara_villa_22_savoy_chalet.glb",
-      "sha256": "3878d2f9077c508c099003c016788601a5733266b729f7363951458f2de1921d",
-      "size_bytes": 797736,
-      "triangles": 12560,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "e62f1776c026e4a2fdd36083830e3fbb6d2eccd660cb78945b7f85e0574b8669",
+      "size_bytes": 1474112,
+      "triangles": 19172,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -2041.547,
-          -28.265,
+          -27.62,
           117.682
         ],
         "target_gltf": [
           -2035.0,
-          -40.065,
+          -39.42,
           78.0
         ],
         "fov_deg": 45.0
@@ -2427,7 +2427,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.4
+        17.33
       ],
       "footprint_m": {
         "width": 23.8,
@@ -2488,11 +2488,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hv_08_vien_pasteur_dalat_main.glb",
-      "sha256": "3cd8d33c2137e719b8e6338a2ceb67141b1e4d0e4bd45a5b03f4924e5c6589c3",
-      "size_bytes": 966380,
-      "triangles": 15711,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "34fd7c5f0702386c4181e50cc45e53287c1db30c53dfea654e7a9937ff13563a",
+      "size_bytes": 1438012,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1262.184,
@@ -2544,7 +2544,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.8
+        16.73
       ],
       "footprint_m": {
         "width": 19.4,
@@ -2605,11 +2605,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hv_09_pasteur_director_residence.glb",
-      "sha256": "deeaefad235697d28cdc4c5477e76ef8b8c4c002828aa78fbf97d59ff9dd199e",
-      "size_bytes": 815600,
-      "triangles": 12878,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "e4a0754316d354f43c367652409b2a0f3e466c920380a068ea9f5a6715e93be6",
+      "size_bytes": 1437996,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1348.723,
@@ -2661,7 +2661,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.33
+        17.33
       ],
       "footprint_m": {
         "width": 20.8,
@@ -2722,11 +2722,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hv_10_hung_vuong_phi_anh_manor.glb",
-      "sha256": "b73b153890f413f666b6e8bc222bf3d6d8d2f3efa8ca564dda70acd9a01ef796",
-      "size_bytes": 885096,
-      "triangles": 14146,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "133338e4130831980dc3cd35dafc11ec361ce758015ec7c6db42a9a44d644a95",
+      "size_bytes": 1438004,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1565.467,
@@ -2758,13 +2758,13 @@
       "status": "built",
       "lat": 11.9374366,
       "lon": 108.4614649,
-      "elev_msl_m": 1447.757,
+      "elev_msl_m": 1448.598,
       "x_m": 1765.0,
       "y_m": -332.0,
-      "z_local_m": -30.243,
+      "z_local_m": -29.402,
       "gltf_position": [
         1765.0,
-        -30.243,
+        -29.402,
         332.0
       ],
       "heading_deg": 348.0,
@@ -2778,7 +2778,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.7
+        16.63
       ],
       "footprint_m": {
         "width": 18.8,
@@ -2839,20 +2839,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hv_11_hung_vuong_governor_chalet.glb",
-      "sha256": "db30ebf7e3b9b9bd7728b801a265cf27ad712c4f06e0a437b4e598ff5c94fc77",
-      "size_bytes": 869908,
-      "triangles": 13938,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "39c29d825d4ae13f5ec38333f146a4cf65e32b1fb243cfc4667173d31cfaea5d",
+      "size_bytes": 1437992,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1769.723,
-          69.916,
+          70.757,
           307.765
         ],
         "target_gltf": [
           1765.0,
-          58.116,
+          58.957,
           332.0
         ],
         "fov_deg": 45.0
@@ -2875,13 +2875,13 @@
       "status": "built",
       "lat": 11.9385146,
       "lon": 108.4635767,
-      "elev_msl_m": 1501.991,
+      "elev_msl_m": 1503.362,
       "x_m": 1995.0,
       "y_m": -212.0,
-      "z_local_m": 23.991,
+      "z_local_m": 25.362,
       "gltf_position": [
         1995.0,
-        23.991,
+        25.362,
         212.0
       ],
       "heading_deg": 165.0,
@@ -2892,10 +2892,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -5.02,
       "bbox_y_range_m": [
-        -3.5,
-        17.1
+        -5.02,
+        17.03
       ],
       "footprint_m": {
         "width": 19.8,
@@ -2956,20 +2956,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hv_12_hung_vuong_pine_ridge_manor.glb",
-      "sha256": "f2135926bca597ab08364e8b5ad5da65002fe862fb0df81f22fb967da9bf919f",
-      "size_bytes": 869744,
-      "triangles": 13888,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "25b6a0ab1d37880b66b3d4b71634a3febc5ae53e392787023f0ad9010508dcf8",
+      "size_bytes": 1438784,
+      "triangles": 18706,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           2016.059,
-          69.189,
+          70.56,
           255.807
         ],
         "target_gltf": [
           1995.0,
-          57.389,
+          58.76,
           212.0
         ],
         "fov_deg": 45.0
@@ -2977,126 +2977,6 @@
       "source_references": [
         "https://www.tapchikientruc.com.vn/chuyen-muc/bao-ton-quy-di-san-biet-thu-phap-tai-da-lat-van-de-bao-ton-hay-xa-hoi.html",
         "https://kienthietviet.com/biet-thu-co-dien-da-lat"
-      ]
-    },
-    {
-      "index": 1,
-      "id": "fv_ch_01_crazy_house_banyan_giraffe_organic_lod0",
-      "name_vi": "Biệt thự Hằng Nga — Crazy House LOD0 (Tổ hợp Gốc Cây Cổ Thụ Hữu Cơ, Nhà Hươu Cao Cổ, Vườn Mạng Nhện & Cầu Dây Leo Xoắn Ốc — TS.KTS Đặng Việt Nga 1990)",
-      "name_en": "Hang Nga Guesthouse — Crazy House LOD0 Master Organic Tree-Stump Complex & Sky-Vine Bridges (Dr. Arch. Dang Viet Nga, 1990)",
-      "house_number": "03 Huỳnh Thúc Kháng (Tổ hợp Gốc Cây Cổ Thụ & Cầu Xoắn Crazy House)",
-      "cluster_zone": "CRAZY_HOUSE_HUYNH_THUC_KHANG",
-      "wave": 3,
-      "slot": 7,
-      "ring": 0,
-      "status": "built",
-      "lat": 11.934722,
-      "lon": 108.430639,
-      "elev_msl_m": 1514.24,
-      "x_m": -1592.277,
-      "y_m": -634.187,
-      "z_local_m": 36.24,
-      "gltf_position": [
-        -1592.277,
-        36.24,
-        634.187
-      ],
-      "heading_deg": 175.0,
-      "rotation_y_rad": -3.054326,
-      "tile_id": "T_W01_N00",
-      "pivot_local_gltf": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "foundation_skirt_m": -3.5,
-      "bbox_y_range_m": [
-        -3.5,
-        24.76
-      ],
-      "footprint_m": {
-        "width": 36.0,
-        "depth": 28.6,
-        "wall_height": 15.8,
-        "roof_pitch": 4.2
-      },
-      "architectural_style": "Expressionist Organic Tree-Stump & French Heritage Fusion (Dang Viet Nga)",
-      "roof_type": "organic_bark_and_fish_scale",
-      "year_completed": "1990",
-      "window_emissive_hex": "#FFB86C",
-      "window_emissive_intensity": 0.45,
-      "glass_alpha_mode": "BLEND",
-      "glass_alpha": 0.85,
-      "no_khr_transmission": true,
-      "exclusion_polygon_wgs84": [
-        [
-          108.4308189,
-          11.9348952
-        ],
-        [
-          108.4304311,
-          11.934862
-        ],
-        [
-          108.4304591,
-          11.9345488
-        ],
-        [
-          108.4308469,
-          11.934582
-        ],
-        [
-          108.4308189,
-          11.9348952
-        ]
-      ],
-      "exclusion_polygon_local_m": [
-        [
-          -1572.683,
-          -614.906
-        ],
-        [
-          -1614.922,
-          -618.601
-        ],
-        [
-          -1611.871,
-          -653.468
-        ],
-        [
-          -1569.632,
-          -649.773
-        ],
-        [
-          -1572.683,
-          -614.906
-        ]
-      ],
-      "glb_path": "02_ASSETS_3D/french_villas/fv_ch_01_crazy_house_banyan_giraffe_organic_lod0.glb",
-      "sha256": "9bf6ae7bc8c3a43b4531b1db69126bf5da8706cc82b8fe600349527f3c8c5631",
-      "size_bytes": 1146000,
-      "triangles": 17732,
-      "nodes": 12,
-      "materials": 12,
-      "camera_preset": {
-        "eye_gltf": [
-          -1574.965,
-          39.252,
-          684.042
-        ],
-        "target_gltf": [
-          -1592.277,
-          26.252,
-          634.187
-        ],
-        "fov_deg": 45.0
-      },
-      "source_references": [
-        "https://crazyhouse.vn/",
-        "https://crazyhouse.vn/gioi-thieu",
-        "https://crazyhouse.vn/biet-thu-hang-nga-va-crazy-house",
-        "https://vi.wikipedia.org/wiki/Bi%E1%BB%87t_th%E1%BB%B1_H%E1%BA%B1ng_Nga",
-        "https://vinpearl.com/vi/biet-thu-hang-nga"
       ]
     },
     {
@@ -3132,7 +3012,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.83
+        16.83
       ],
       "footprint_m": {
         "width": 19.6,
@@ -3193,11 +3073,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ch_02_crazy_house_original_french_villa_1930.glb",
-      "sha256": "14393c60b74ba699eedbfaa6cbf3f52dada7699af7f5cdb0f1c76b983f5bbb9a",
-      "size_bytes": 898896,
-      "triangles": 14356,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "05a1246294a44224c211ab8fdcc8639b756e5027cd4b27ddc190363300356a0b",
+      "size_bytes": 1399696,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1532.711,
@@ -3250,7 +3130,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.5
+        16.43
       ],
       "footprint_m": {
         "width": 18.8,
@@ -3311,11 +3191,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ch_03_crazy_house_spider_web_aquarium_pavilion.glb",
-      "sha256": "9b7f51c759d038ea133426d3187f6d0f1da40f0b68ee44437eea6c55d40b730b",
-      "size_bytes": 898396,
-      "triangles": 14418,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "723a40a714e67a115bbbe6cf3b65f9761785a3160fe1fd8c363475fb5cc30567",
+      "size_bytes": 1476900,
+      "triangles": 19208,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1622.474,
@@ -3367,7 +3247,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.9
+        16.83
       ],
       "footprint_m": {
         "width": 19.2,
@@ -3428,11 +3308,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ch_04_huynh_thuc_khang_rose_street_villa.glb",
-      "sha256": "4aa7100b1ffba7c27bc53a89072cd2c0da213b8d13213d354d97f9a81606bd8f",
-      "size_bytes": 857328,
-      "triangles": 13658,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "b4f513f2278461d2b1b7711b900eec33f02fa374701ece45c3c3ee878b135f9b",
+      "size_bytes": 1399688,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1488.807,
@@ -3464,13 +3344,13 @@
       "status": "built",
       "lat": 11.938802,
       "lon": 108.4586277,
-      "elev_msl_m": 1490.554,
+      "elev_msl_m": 1491.78,
       "x_m": 1456.0,
       "y_m": -180.0,
-      "z_local_m": 12.554,
+      "z_local_m": 13.78,
       "gltf_position": [
         1456.0,
-        12.554,
+        13.78,
         180.0
       ],
       "heading_deg": 164.0,
@@ -3484,7 +3364,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.5
+        17.43
       ],
       "footprint_m": {
         "width": 23.6,
@@ -3545,20 +3425,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_bt_05_dinh_nguyen_huu_hao_nam_phuong_palace.glb",
-      "sha256": "1acdb051969bfdcf053ca82695e45e2e21e675f07a6eb646fe1abcbceb37b0e1",
-      "size_bytes": 919152,
-      "triangles": 14783,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "fc8be6871e6621a0aee52b14fdbbffdbfb939a599fcccc4ea4090da3c67ee993",
+      "size_bytes": 1437972,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1480.474,
-          60.046,
+          61.272,
           228.528
         ],
         "target_gltf": [
           1456.0,
-          47.046,
+          48.272,
           180.0
         ],
         "fov_deg": 45.0
@@ -3584,13 +3464,13 @@
       "status": "built",
       "lat": 11.9382091,
       "lon": 108.458389,
-      "elev_msl_m": 1484.762,
+      "elev_msl_m": 1485.995,
       "x_m": 1430.0,
       "y_m": -246.0,
-      "z_local_m": 6.762,
+      "z_local_m": 7.995,
       "gltf_position": [
         1430.0,
-        6.762,
+        7.995,
         246.0
       ],
       "heading_deg": 164.0,
@@ -3601,10 +3481,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -3.87,
       "bbox_y_range_m": [
-        -3.5,
-        17.3
+        -3.87,
+        17.23
       ],
       "footprint_m": {
         "width": 23.4,
@@ -3665,20 +3545,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_bt_06_bao_tang_lam_dong_main_exhibition_hall.glb",
-      "sha256": "adbe3be293edab5d74f797c32dfaf0e3d34b41c2736f62fef0401b818955b12a",
-      "size_bytes": 969320,
-      "triangles": 15755,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "2ab0a1c82d7e508978bb621533c84075c1f7ba2ad828028ec524d01ed1ef6424",
+      "size_bytes": 1438788,
+      "triangles": 18706,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1454.474,
-          61.764,
+          62.997,
           294.528
         ],
         "target_gltf": [
           1430.0,
-          48.764,
+          49.997,
           246.0
         ],
         "fov_deg": 45.0
@@ -3722,7 +3602,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.93
+        16.93
       ],
       "footprint_m": {
         "width": 19.8,
@@ -3783,11 +3663,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_bt_07_bao_tang_lam_dong_archaeology_wing.glb",
-      "sha256": "5f3b07332d748312c4dd8a037db216869b895987ed75e40bd27212338dc44e5b",
-      "size_bytes": 881572,
-      "triangles": 14082,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "0c1d3245bfa7c06724397be27fb622a005e974ccff72dffa99e2bd626dbf499b",
+      "size_bytes": 1399664,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1425.84,
@@ -3819,13 +3699,13 @@
       "status": "built",
       "lat": 11.9384068,
       "lon": 108.4589766,
-      "elev_msl_m": 1504.216,
+      "elev_msl_m": 1505.907,
       "x_m": 1494.0,
       "y_m": -224.0,
-      "z_local_m": 26.216,
+      "z_local_m": 27.907,
       "gltf_position": [
         1494.0,
-        26.216,
+        27.907,
         224.0
       ],
       "heading_deg": 176.0,
@@ -3836,10 +3716,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.79,
       "bbox_y_range_m": [
-        -3.5,
-        16.8
+        -4.79,
+        16.73
       ],
       "footprint_m": {
         "width": 18.6,
@@ -3900,20 +3780,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_bt_08_bao_tang_lam_dong_ethnology_pavilion.glb",
-      "sha256": "db93340d547cc53c830f2259f1a0e9e85616ce85d15cda585470f18a92add9e2",
-      "size_bytes": 870056,
-      "triangles": 13900,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "ba1228f523c96cebc91a921b0c05960dcc47f0f9e4b215e580b6f78b41b25c02",
+      "size_bytes": 1400476,
+      "triangles": 18202,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1510.651,
-          61.56,
+          63.251,
           273.907
         ],
         "target_gltf": [
           1494.0,
-          48.56,
+          50.251,
           224.0
         ],
         "fov_deg": 45.0
@@ -3956,7 +3836,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        19.9
+        19.83
       ],
       "footprint_m": {
         "width": 24.4,
@@ -4017,11 +3897,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_pv_01_phan_vien_sinh_hoc_stone_monastery_main.glb",
-      "sha256": "1cb19b837fab96d5d94e72ae93ed2c703404840148007dd7580d0f2d9e61f9ff",
-      "size_bytes": 986988,
-      "triangles": 16009,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "73fd8eb3db0c99c42548609ee6577c967848bf4a1a49ca960896c83d2c61b710",
+      "size_bytes": 1494236,
+      "triangles": 19436,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -2285.711,
@@ -4056,13 +3936,13 @@
       "status": "built",
       "lat": 11.96974,
       "lon": 108.4245448,
-      "elev_msl_m": 1486.188,
+      "elev_msl_m": 1487.86,
       "x_m": -2256.0,
       "y_m": 3264.0,
-      "z_local_m": 8.188,
+      "z_local_m": 9.86,
       "gltf_position": [
         -2256.0,
-        8.188,
+        9.86,
         -3264.0
       ],
       "heading_deg": 195.0,
@@ -4073,10 +3953,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.56,
       "bbox_y_range_m": [
-        -3.5,
-        17.1
+        -4.56,
+        17.03
       ],
       "footprint_m": {
         "width": 19.6,
@@ -4137,20 +4017,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_pv_02_phan_vien_sinh_hoc_botanical_chocolate_wing.glb",
-      "sha256": "35b7cc67f0625de80454cc3494a43b19d4d96ac6bf4ab56d2808e3f9fb2d57f5",
-      "size_bytes": 883472,
-      "triangles": 14188,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "adde7a62dc52d5913e1929815e888a8cc57d77102f986ad19ad8a687184df667",
+      "size_bytes": 1400460,
+      "triangles": 18202,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -2251.835,
-          39.881,
+          41.553,
           -3215.295
         ],
         "target_gltf": [
           -2256.0,
-          27.381,
+          29.053,
           -3264.0
         ],
         "fov_deg": 45.0
@@ -4193,7 +4073,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.8
+        16.73
       ],
       "footprint_m": {
         "width": 18.8,
@@ -4254,11 +4134,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_pv_03_phan_vien_sinh_hoc_gene_conservation_villa.glb",
-      "sha256": "6973a68dd307f79110cedb70664a45421cc23a9825febb6d207327b411ea9c5e",
-      "size_bytes": 872724,
-      "triangles": 13948,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "3cac3fcdd0e9c1232e5f97cc67e3057d2d404e90219eef49120f3f9f58ced5fa",
+      "size_bytes": 1399704,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -2323.342,
@@ -4310,7 +4190,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.0
+        17.93
       ],
       "footprint_m": {
         "width": 24.8,
@@ -4371,11 +4251,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cb_04_cuc_ban_do_dalat_mansard_main_hq.glb",
-      "sha256": "4924d1149c623fd014171ebf330c7e732730068cb2e1a6d3c3ce0f7d18fd7979",
-      "size_bytes": 919284,
-      "triangles": 14782,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "9998a8b59c4a0666f0ad7d2653ba97e8f58b918ea6755f1006147198cd9b1115",
+      "size_bytes": 1496052,
+      "triangles": 19460,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           906.774,
@@ -4430,7 +4310,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.0
+        16.93
       ],
       "footprint_m": {
         "width": 21.0,
@@ -4491,11 +4371,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cb_05_cuc_ban_do_cartography_printing_wing.glb",
-      "sha256": "0650784b85670694a4b19ac9d17f5e37b6ce97aeebc04d99d87b20505e4d50d8",
-      "size_bytes": 903264,
-      "triangles": 14486,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "5f1f972b37e719921f47be5a0c2c36fe9e3702ff6673f4416cf7124878a65991",
+      "size_bytes": 1399652,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           953.774,
@@ -4547,7 +4427,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.93
+        16.93
       ],
       "footprint_m": {
         "width": 19.6,
@@ -4608,11 +4488,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cb_06_so_dia_du_french_director_villa.glb",
-      "sha256": "fc1b3fa6ae557172ac596fb82d98698c61b359b6636beda146d99fa204e2e422",
-      "size_bytes": 880488,
-      "triangles": 14062,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "827358906b9d8eebb567449630d32b61bc356a9674618b02405ba30f87f9c873",
+      "size_bytes": 1399660,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           869.13,
@@ -4664,7 +4544,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.23
+        17.23
       ],
       "footprint_m": {
         "width": 21.0,
@@ -4725,11 +4605,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cd_07_nha_khach_cong_doan_son_cuoc_1_manor.glb",
-      "sha256": "f41a1f560084397efa0109fbfe2264d2029fb53902b2bfb868e1362440c61c30",
-      "size_bytes": 957996,
-      "triangles": 15498,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "9a9dcccfea49eae8ef0ef188ca32407cf3820fd039ca461316e26235ff6530cc",
+      "size_bytes": 1437960,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           355.765,
@@ -4781,7 +4661,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.6
+        16.53
       ],
       "footprint_m": {
         "width": 18.6,
@@ -4842,11 +4722,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cd_08_nha_khach_cong_doan_phuong_tim_villa.glb",
-      "sha256": "b53c2445317f918dd23259c54ce1b38dfa06e1b14ac97368511ece6077a22185",
-      "size_bytes": 867272,
-      "triangles": 13890,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "2f067677d2669b329ed778ab53b98d3bb44c4f4005895aebace21d9feedc516d",
+      "size_bytes": 1399684,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           414.257,
@@ -4878,13 +4758,13 @@
       "status": "built",
       "lat": 11.9390895,
       "lon": 108.4495194,
-      "elev_msl_m": 1485.336,
+      "elev_msl_m": 1486.553,
       "x_m": 464.0,
       "y_m": -148.0,
-      "z_local_m": 7.336,
+      "z_local_m": 8.553,
       "gltf_position": [
         464.0,
-        7.336,
+        8.553,
         148.0
       ],
       "heading_deg": 345.0,
@@ -4895,10 +4775,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -3.76,
       "bbox_y_range_m": [
-        -3.5,
-        16.9
+        -3.76,
+        16.83
       ],
       "footprint_m": {
         "width": 19.4,
@@ -4959,20 +4839,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cd_09_nha_khach_cong_doan_tuong_vi_villa.glb",
-      "sha256": "bf2a1ac77fcec6c7966489b2432183f976d7bd22098019af9e36253fedce4c52",
-      "size_bytes": 867364,
-      "triangles": 13844,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "435034d960e627f0550d9c597f0a1ca3f2a5f7183f7de3d2f58e38f9e5e59edd",
+      "size_bytes": 1400472,
+      "triangles": 18202,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           468.165,
-          54.664,
+          55.881,
           123.295
         ],
         "target_gltf": [
           464.0,
-          42.164,
+          43.381,
           148.0
         ],
         "fov_deg": 45.0
@@ -5015,7 +4895,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.96
+        15.43
       ],
       "footprint_m": {
         "width": 23.2,
@@ -5078,11 +4958,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hb_01_khu_hoa_binh_central_arcade_shophouses.glb",
-      "sha256": "e41ab0cb1d2bc92d149e6ab8e888708fa6a8566907c1628fd8d98f7894e389cf",
-      "size_bytes": 1038196,
-      "triangles": 16884,
-      "nodes": 13,
-      "materials": 13,
+      "sha256": "d8a2a8a7e3b23ce62d50378ae36b398d8e7b3c2e8701a78d63f5f2a74c2a9862",
+      "size_bytes": 1495836,
+      "triangles": 19460,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -847.923,
@@ -5134,7 +5014,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.11
+        15.33
       ],
       "footprint_m": {
         "width": 22.4,
@@ -5197,11 +5077,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hb_02_doc_le_dai_hanh_stepped_mansard_row.glb",
-      "sha256": "48cd0ce2b2ef01c8d64239cdee7fe79c0502339369b3419f5a57e8d6d1bdc2c3",
-      "size_bytes": 1046748,
-      "triangles": 17084,
-      "nodes": 13,
-      "materials": 13,
+      "sha256": "43d22130549cf349ac45088810ec8494832bddf7e6be14fe6d878d02194ba701",
+      "size_bytes": 1438016,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -792.643,
@@ -5253,7 +5133,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.31
+        15.53
       ],
       "footprint_m": {
         "width": 18.6,
@@ -5316,11 +5196,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hb_03_nguyet_vong_lau_corner_shophouse.glb",
-      "sha256": "1d8db854d2861bfad1c92651b375410d5f21f401c97f454ec6cff63286a61931",
-      "size_bytes": 879296,
-      "triangles": 14000,
-      "nodes": 13,
-      "materials": 13,
+      "sha256": "e7b7518a784f461f3a231dd25d00e01d72fc2b83bbcd9822601842da436ab87e",
+      "size_bytes": 1437992,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -883.099,
@@ -5352,13 +5232,13 @@
       "status": "built",
       "lat": 11.9424492,
       "lon": 108.4365179,
-      "elev_msl_m": 1486.585,
+      "elev_msl_m": 1487.268,
       "x_m": -952.0,
       "y_m": 226.0,
-      "z_local_m": 8.585,
+      "z_local_m": 9.268,
       "gltf_position": [
         -952.0,
-        8.585,
+        9.268,
         -226.0
       ],
       "heading_deg": 148.0,
@@ -5372,7 +5252,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.2
+        15.13
       ],
       "footprint_m": {
         "width": 22.0,
@@ -5435,20 +5315,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hb_04_truong_cong_dinh_upper_stepped_shophouses.glb",
-      "sha256": "2083045aff5e57891820ae54e8c34c86ef24270628cd5a2a8e9a6d29c76fd778",
-      "size_bytes": 951488,
-      "triangles": 15348,
-      "nodes": 13,
-      "materials": 13,
+      "sha256": "7f1bf7bf14a3a2e0e7708ce12b0286454fceec8f926e5f22a833e27de1fa1fab",
+      "size_bytes": 1437952,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -918.923,
-          12.931,
+          13.614,
           -183.47
         ],
         "target_gltf": [
           -952.0,
-          0.931,
+          1.614,
           -226.0
         ],
         "fov_deg": 45.0
@@ -5491,7 +5371,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.24
+        15.23
       ],
       "footprint_m": {
         "width": 22.4,
@@ -5554,11 +5434,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hb_05_truong_cong_dinh_lower_normandy_row.glb",
-      "sha256": "f8507862f072be5b3daab5eb1b20f8ec1e98c4442bd3bc9ff048811a1269cc24",
-      "size_bytes": 949488,
-      "triangles": 15348,
-      "nodes": 13,
-      "materials": 13,
+      "sha256": "c29825989a7170734ca258b3389218b61f14327be58cf65b8f91c45ad92809eb",
+      "size_bytes": 1438012,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -953.351,
@@ -5588,16 +5468,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9426109,
-      "lon": 108.4368301,
-      "elev_msl_m": 1482.412,
-      "x_m": -918.0,
-      "y_m": 244.0,
-      "z_local_m": 4.412,
+      "lat": 11.9423264,
+      "lon": 108.4374086,
+      "elev_msl_m": 1484.983,
+      "x_m": -855.0,
+      "y_m": 211.0,
+      "z_local_m": 6.983,
       "gltf_position": [
-        -918.0,
-        4.412,
-        -244.0
+        -855.0,
+        6.983,
+        -211.0
       ],
       "heading_deg": 162.0,
       "rotation_y_rad": -2.827433,
@@ -5610,7 +5490,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.77
+        15.23
       ],
       "footprint_m": {
         "width": 22.8,
@@ -5630,64 +5510,64 @@
       "no_khr_transmission": true,
       "exclusion_polygon_wgs84": [
         [
-          108.4369322,
-          11.9427279
+          108.4375107,
+          11.9424442
         ],
         [
-          108.4366772,
-          11.9426468
+          108.4372557,
+          11.9423626
         ],
         [
-          108.436728,
-          11.9424939
+          108.4373065,
+          11.9422087
         ],
         [
-          108.436983,
-          11.942575
+          108.4375615,
+          11.9422903
         ],
         [
-          108.4369322,
-          11.9427279
+          108.4375107,
+          11.9424442
         ]
       ],
       "exclusion_polygon_local_m": [
         [
-          -906.88,
-          257.024
+          -843.88,
+          224.024
         ],
         [
-          -934.651,
-          248.0
+          -871.651,
+          215.0
         ],
         [
-          -929.12,
-          230.976
+          -866.12,
+          197.976
         ],
         [
-          -901.349,
-          240.0
+          -838.349,
+          207.0
         ],
         [
-          -906.88,
-          257.024
+          -843.88,
+          224.024
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hb_06_tang_bat_ho_french_arcade_shophouses.glb",
-      "sha256": "0c2d24b81dc15dc942cf35bfb4528eb4058507a52a73bcdf838b4cbb2aed9eff",
-      "size_bytes": 1007932,
-      "triangles": 16392,
-      "nodes": 12,
-      "materials": 13,
+      "sha256": "b259492598839e9872a8e16f5e01ded087bcf39e028903aa65cb45faf213afd4",
+      "size_bytes": 1438016,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -892.875,
-          14.194,
-          -197.762
+          -829.875,
+          16.765,
+          -164.762
         ],
         "target_gltf": [
-          -918.0,
-          2.194,
-          -244.0
+          -855.0,
+          4.765,
+          -211.0
         ],
         "fov_deg": 45.0
       },
@@ -5709,13 +5589,13 @@
       "status": "built",
       "lat": 11.9434014,
       "lon": 108.4364812,
-      "elev_msl_m": 1491.299,
+      "elev_msl_m": 1491.809,
       "x_m": -956.0,
       "y_m": 332.0,
-      "z_local_m": 13.299,
+      "z_local_m": 13.809,
       "gltf_position": [
         -956.0,
-        13.299,
+        13.809,
         -332.0
       ],
       "heading_deg": 156.0,
@@ -5729,7 +5609,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.4
+        15.23
       ],
       "footprint_m": {
         "width": 22.4,
@@ -5792,20 +5672,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hb_07_tang_bat_ho_doc_song_lo_stepped_villas.glb",
-      "sha256": "9ad39020d060b0b2db9d36bba54252e7f0286f8acf25d37e81e6fe91c44151aa",
-      "size_bytes": 1036800,
-      "triangles": 16896,
-      "nodes": 13,
-      "materials": 13,
+      "sha256": "4aeef70fa25ec01b515bb95c582723e38b90a32e07637423fbb6096a5310a249",
+      "size_bytes": 1438012,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -927.357,
-          15.605,
+          16.115,
           -287.112
         ],
         "target_gltf": [
           -956.0,
-          3.605,
+          4.115,
           -332.0
         ],
         "fov_deg": 45.0
@@ -5828,13 +5708,13 @@
       "status": "built",
       "lat": 11.9338164,
       "lon": 108.4334604,
-      "elev_msl_m": 1481.47,
+      "elev_msl_m": 1482.06,
       "x_m": -1285.0,
       "y_m": -735.0,
-      "z_local_m": 3.47,
+      "z_local_m": 4.06,
       "gltf_position": [
         -1285.0,
-        3.47,
+        4.06,
         735.0
       ],
       "heading_deg": 216.0,
@@ -5848,7 +5728,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.6
+        15.13
       ],
       "footprint_m": {
         "width": 22.0,
@@ -5911,20 +5791,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_nb_08_doc_nha_bo_dao_duy_tu_lower_stair_shophouses.glb",
-      "sha256": "dbc3d97790f8763db7be4291ff9d328f2ec4ce9a350d5bb446b3018ff693e6ad",
-      "size_bytes": 1036564,
-      "triangles": 16896,
-      "nodes": 13,
-      "materials": 13,
+      "sha256": "8e0bc20456ceef5fe6bb314e02a966cab092b1883fa963716d99b78002312475",
+      "size_bytes": 1437964,
+      "triangles": 18696,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1292.16,
-          45.702,
+          46.292,
           776.125
         ],
         "target_gltf": [
           -1285.0,
-          33.702,
+          34.292,
           735.0
         ],
         "fov_deg": 45.0
@@ -5968,7 +5848,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.79
+        13.85
       ],
       "footprint_m": {
         "width": 22.4,
@@ -6031,11 +5911,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_nb_09_doc_nha_bo_mid_slope_retaining_villas.glb",
-      "sha256": "5fe3fb0df7a6834261b864f78fde9c16f029bafea887b62a345d3f14827eec59",
-      "size_bytes": 1038708,
-      "triangles": 16896,
-      "nodes": 13,
-      "materials": 13,
+      "sha256": "727ded859d41e8dd0ade8e94fdc10647f6d312c3367d2b5fb6ad41dbb5979a58",
+      "size_bytes": 1372296,
+      "triangles": 17996,
+      "nodes": 4,
+      "materials": 4,
       "camera_preset": {
         "eye_gltf": [
           -1351.14,
@@ -6067,13 +5947,13 @@
       "status": "built",
       "lat": 11.9324959,
       "lon": 108.4324412,
-      "elev_msl_m": 1481.737,
+      "elev_msl_m": 1483.514,
       "x_m": -1396.0,
       "y_m": -882.0,
-      "z_local_m": 3.737,
+      "z_local_m": 5.514,
       "gltf_position": [
         -1396.0,
-        3.737,
+        5.514,
         882.0
       ],
       "heading_deg": 212.0,
@@ -6084,10 +5964,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.25,
       "bbox_y_range_m": [
-        -3.5,
-        16.65
+        -4.25,
+        13.85
       ],
       "footprint_m": {
         "width": 19.2,
@@ -6150,20 +6030,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_nb_10_doc_nha_bo_upper_crest_french_manor.glb",
-      "sha256": "0d44fa4d3c14a6c1d40b39a2745983b6afcb9977ae1532f5c5f216ceda190592",
-      "size_bytes": 875400,
-      "triangles": 13916,
-      "nodes": 13,
-      "materials": 13,
+      "sha256": "4f421b6815d0a936b93a6b87543f9280f600cd719f4b0dcfeaf3dda9d793e447",
+      "size_bytes": 1373056,
+      "triangles": 18006,
+      "nodes": 4,
+      "materials": 4,
       "camera_preset": {
         "eye_gltf": [
           -1401.077,
-          54.055,
+          55.832,
           924.53
         ],
         "target_gltf": [
           -1396.0,
-          42.055,
+          43.832,
           882.0
         ],
         "fov_deg": 45.0
@@ -6184,16 +6064,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9363047,
-      "lon": 108.4378034,
-      "elev_msl_m": 1492.431,
-      "x_m": -812.0,
-      "y_m": -458.0,
-      "z_local_m": 14.431,
+      "lat": 11.9365409,
+      "lon": 108.4393459,
+      "elev_msl_m": 1494.494,
+      "x_m": -644.0,
+      "y_m": -429.0,
+      "z_local_m": 16.494,
       "gltf_position": [
-        -812.0,
-        14.431,
-        458.0
+        -644.0,
+        16.494,
+        429.0
       ],
       "heading_deg": 342.0,
       "rotation_y_rad": -5.969026,
@@ -6203,10 +6083,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.16,
       "bbox_y_range_m": [
-        -3.5,
-        17.6
+        -4.16,
+        13.85
       ],
       "footprint_m": {
         "width": 23.6,
@@ -6224,64 +6104,64 @@
       "no_khr_transmission": true,
       "exclusion_polygon_wgs84": [
         [
-          108.437703,
-          11.9361708
+          108.4392456,
+          11.9364061
         ],
         [
-          108.437965,
-          11.9362541
+          108.4395076,
+          11.9364899
         ],
         [
-          108.4379037,
-          11.9364386
+          108.4394463,
+          11.9366756
         ],
         [
-          108.4376417,
-          11.9363553
+          108.4391843,
+          11.9365918
         ],
         [
-          108.437703,
-          11.9361708
+          108.4392456,
+          11.9364061
         ]
       ],
       "exclusion_polygon_local_m": [
         [
-          -822.928,
-          -472.907
+          -654.928,
+          -443.907
         ],
         [
-          -794.397,
-          -463.636
+          -626.397,
+          -434.636
         ],
         [
-          -801.072,
-          -443.093
+          -633.072,
+          -414.093
         ],
         [
-          -829.603,
-          -452.364
+          -661.603,
+          -423.364
         ],
         [
-          -822.928,
-          -472.907
+          -654.928,
+          -443.907
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_tp_01_hotel_du_parc_heritage_annex_1932.glb",
-      "sha256": "422a9cabc0e39af818517a299fadb0a5fa32d0f0fb8874d7df4aec33a520bd18",
-      "size_bytes": 910952,
-      "triangles": 14644,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "112dc1831aaf7950a587ce8295347be670be42b0e863d77b4e5ab198e93c0c79",
+      "size_bytes": 1373068,
+      "triangles": 18006,
+      "nodes": 4,
+      "materials": 4,
       "camera_preset": {
         "eye_gltf": [
-          -809.743,
-          48.84,
-          433.86
+          -641.743,
+          50.903,
+          404.86
         ],
         "target_gltf": [
-          -812.0,
-          36.34,
-          458.0
+          -644.0,
+          38.403,
+          429.0
         ],
         "fov_deg": 45.0
       },
@@ -6323,7 +6203,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.13
+        13.85
       ],
       "footprint_m": {
         "width": 21.2,
@@ -6384,11 +6264,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_tp_02_sammy_tran_phu_normandy_grand_manor.glb",
-      "sha256": "97163d2703882d41d4765ab9e8792ad14b90239826e2ee07d7c41eb147fa45d7",
-      "size_bytes": 958056,
-      "triangles": 15498,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "514ee1fcbafda9507ea249deb10b3b8266247209b951642711e726331203aaa6",
+      "size_bytes": 1372296,
+      "triangles": 17996,
+      "nodes": 4,
+      "materials": 4,
       "camera_preset": {
         "eye_gltf": [
           -478.901,
@@ -6420,13 +6300,13 @@
       "status": "built",
       "lat": 11.9356759,
       "lon": 108.4354528,
-      "elev_msl_m": 1486.162,
+      "elev_msl_m": 1486.97,
       "x_m": -1068.0,
       "y_m": -528.0,
-      "z_local_m": 8.162,
+      "z_local_m": 8.97,
       "gltf_position": [
         -1068.0,
-        8.162,
+        8.97,
         528.0
       ],
       "heading_deg": 165.0,
@@ -6440,7 +6320,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.3
+        13.85
       ],
       "footprint_m": {
         "width": 21.8,
@@ -6501,20 +6381,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_tp_03_toa_giam_muc_domaine_bishopric_manor.glb",
-      "sha256": "a4956950af42652383efcc0398f840e86bf8574c05156ce8461e540e1cca08f3",
-      "size_bytes": 946536,
-      "triangles": 15308,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "ea977fe1914abf28c731990b50b444999755bfdbb520438fa0ab17fa68bd0429",
+      "size_bytes": 1372296,
+      "triangles": 17996,
+      "nodes": 4,
+      "materials": 4,
       "camera_preset": {
         "eye_gltf": [
           -1044.165,
-          44.3,
+          45.108,
           576.705
         ],
         "target_gltf": [
           -1068.0,
-          31.8,
+          32.608,
           528.0
         ],
         "fov_deg": 45.0
@@ -6557,7 +6437,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.5
+        13.85
       ],
       "footprint_m": {
         "width": 23.4,
@@ -6618,11 +6498,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_nd_04_mercure_nguyen_du_main_chateau_03.glb",
-      "sha256": "b8fc9f609bb1108c918d7c61541eaad05aab7c6ccae66bc3daf3927d2537c09f",
-      "size_bytes": 910956,
-      "triangles": 14644,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "d177b9a1d8f9965ee19fd1610aef51902504648d59def441297c7c9fe79bef78",
+      "size_bytes": 1372296,
+      "triangles": 17996,
+      "nodes": 4,
+      "materials": 4,
       "camera_preset": {
         "eye_gltf": [
           1367.257,
@@ -6675,7 +6555,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.8
+        16.73
       ],
       "footprint_m": {
         "width": 19.6,
@@ -6736,11 +6616,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_nd_05_mercure_nguyen_du_normandy_pool_villa.glb",
-      "sha256": "e063d89f641a908ce07858ea98f01d1341b9de5165e97c3c78c53e28fddfb8c9",
-      "size_bytes": 875844,
-      "triangles": 14044,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "3ba8faf458bb1cc7138c7bc690d05b58443aa916ac45cea90b0736aa3cdcd29a",
+      "size_bytes": 1399684,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1421.765,
@@ -6792,7 +6672,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.7
+        16.63
       ],
       "footprint_m": {
         "width": 19.2,
@@ -6853,11 +6733,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_nd_06_nguyen_du_villa_09_brittany_slate.glb",
-      "sha256": "7166182371eb9da053b752d2af8e05e31bb461f8a8bce45e3d1a929eaec27f5c",
-      "size_bytes": 884136,
-      "triangles": 14164,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "e8ced8b2093140181111079c841104eb59ed14c7a7e7800006f61c7fa81bb6c7",
+      "size_bytes": 1399688,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1492.165,
@@ -6909,7 +6789,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.9
+        16.83
       ],
       "footprint_m": {
         "width": 19.4,
@@ -6970,11 +6850,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_nd_07_nguyen_du_villa_25_provence_rose_manor.glb",
-      "sha256": "c8a053fb1b17634cd9e33a88cb1b3cd791e014dc69ff9be49f231f2540b468cd",
-      "size_bytes": 872852,
-      "triangles": 13988,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "21152633b6eac1614b004163f27536782fb15fec8981e9796d8b108051eb490c",
+      "size_bytes": 1399684,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1561.941,
@@ -7026,7 +6906,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.9
+        13.85
       ],
       "footprint_m": {
         "width": 19.8,
@@ -7087,11 +6967,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_qt_08_quang_trung_basque_spanish_villa_03.glb",
-      "sha256": "7b3e9894075276c0c2918951e0f59fc2c7dbd5e2466176baf91ea5368f6b56e4",
-      "size_bytes": 884504,
-      "triangles": 14208,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "5d7e8a398379d8f9a260f99eb0b199730958fa789b1fc6655509178aecb17052",
+      "size_bytes": 1372296,
+      "triangles": 17996,
+      "nodes": 4,
+      "materials": 4,
       "camera_preset": {
         "eye_gltf": [
           1296.767,
@@ -7143,7 +7023,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.13
+        13.85
       ],
       "footprint_m": {
         "width": 20.4,
@@ -7204,11 +7084,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_qt_09_quang_trung_railway_quarter_manor_07.glb",
-      "sha256": "66730b4d17cb52bc86d5d01d7c532dcb029fcce224408baea04f52bd31263a56",
-      "size_bytes": 882864,
-      "triangles": 14106,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "478089376dd2ac60824dc709665aa75fda409d35496920e71a5a2f3521e8ab73",
+      "size_bytes": 1372296,
+      "triangles": 17996,
+      "nodes": 4,
+      "materials": 4,
       "camera_preset": {
         "eye_gltf": [
           1373.86,
@@ -7260,7 +7140,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.2
+        13.85
       ],
       "footprint_m": {
         "width": 21.6,
@@ -7321,11 +7201,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_qt_10_quang_trung_yersin_junction_mansard_15.glb",
-      "sha256": "c974877ebc776fcdb1b511ea11748ea931bba4928114ee40fe23a770a7721efc",
-      "size_bytes": 898136,
-      "triangles": 14408,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "1af0a8a2ea118b5b336755216619e3e3feab72153cefa244d44006beada00da4",
+      "size_bytes": 1372292,
+      "triangles": 17996,
+      "nodes": 4,
+      "materials": 4,
       "camera_preset": {
         "eye_gltf": [
           1453.56,
@@ -7377,7 +7257,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.23
+        13.85
       ],
       "footprint_m": {
         "width": 21.4,
@@ -7438,11 +7318,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cg_01_co_giang_villa_01_03_grand_estate.glb",
-      "sha256": "4bbc2174fa71753678426c545dcbc922f3bf2afc43c0cae283658fbe5fde1ef8",
-      "size_bytes": 959104,
-      "triangles": 15518,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "01ad71892cd3e89fd3167e951e598554bcb2e21e29b135b9e18e3fe66a90b612",
+      "size_bytes": 1372292,
+      "triangles": 17996,
+      "nodes": 4,
+      "materials": 4,
       "camera_preset": {
         "eye_gltf": [
           1256.349,
@@ -7494,7 +7374,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.8
+        16.73
       ],
       "footprint_m": {
         "width": 19.2,
@@ -7555,11 +7435,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cg_02_co_giang_hem_05_yellow_normandy_villa.glb",
-      "sha256": "0be378b4cc758a976f73b7b9a616fa998d531b57189bb911d387f5256ff24330",
-      "size_bytes": 872064,
-      "triangles": 13978,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "507bcfa635ad097c6a2e0df66b6d5c241611d462dc55a1da1ff5e05aaa9e9f1f",
+      "size_bytes": 1399684,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1316.711,
@@ -7611,7 +7491,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.0
+        16.93
       ],
       "footprint_m": {
         "width": 19.8,
@@ -7672,11 +7552,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cg_03_co_giang_villa_07_09_hoa_hong_manor.glb",
-      "sha256": "b1dea340f470e89b75a2c7cc8849a032e801acfc95674c00eaf440aa6c08d61c",
-      "size_bytes": 869748,
-      "triangles": 13888,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "f6bccde3002a9abf9fccba981acd0d390210164734f355720f63bf37a586a7b7",
+      "size_bytes": 1399664,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1378.099,
@@ -7708,13 +7588,13 @@
       "status": "built",
       "lat": 11.9349213,
       "lon": 108.4338001,
-      "elev_msl_m": 1485.235,
+      "elev_msl_m": 1486.036,
       "x_m": -1248.0,
       "y_m": -612.0,
-      "z_local_m": 7.235,
+      "z_local_m": 8.036,
       "gltf_position": [
         -1248.0,
-        7.235,
+        8.036,
         612.0
       ],
       "heading_deg": 118.0,
@@ -7728,7 +7608,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.8
+        16.73
       ],
       "footprint_m": {
         "width": 19.4,
@@ -7789,20 +7669,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_lhp_04_le_hong_phong_villa_04_normandy_chalet.glb",
-      "sha256": "5cc1b5962b6321d3032093317195e195113575bc51d68aa2d070ec54a9259ccd",
-      "size_bytes": 872148,
-      "triangles": 13978,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "8ea01339a4994d32e915bdba50ee6ca98c09ce5a1eef0c7551a9cd58a3533539",
+      "size_bytes": 1399680,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1200.448,
-          41.411,
+          42.212,
           641.84
         ],
         "target_gltf": [
           -1248.0,
-          28.911,
+          29.712,
           612.0
         ],
         "fov_deg": 45.0
@@ -7845,7 +7725,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.1
+        17.03
       ],
       "footprint_m": {
         "width": 20.2,
@@ -7906,11 +7786,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_lhp_05_le_hong_phong_villa_18_brittany_manor.glb",
-      "sha256": "57917234875e7db2b1ee7a2104a55b2992c590d061f3f4de072c85b51efd095f",
-      "size_bytes": 870988,
-      "triangles": 13912,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "e6353c074073a6ac8c17a67eb8c2f2b2580c3778b28fafa4481215214f68916d",
+      "size_bytes": 1399692,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1269.497,
@@ -7942,13 +7822,13 @@
       "status": "built",
       "lat": 11.9353435,
       "lon": 108.4344428,
-      "elev_msl_m": 1471.917,
+      "elev_msl_m": 1472.986,
       "x_m": -1178.0,
       "y_m": -565.0,
-      "z_local_m": -6.083,
+      "z_local_m": -5.014,
       "gltf_position": [
         -1178.0,
-        -6.083,
+        -5.014,
         565.0
       ],
       "heading_deg": 172.0,
@@ -7962,7 +7842,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.3
+        17.23
       ],
       "footprint_m": {
         "width": 21.8,
@@ -8023,20 +7903,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_lhp_06_pasteur_villa_28_mansard_noble_manor.glb",
-      "sha256": "03d6bf908685bd5ba90469a3b2001febc6e9cf3faabba8aa97ff3f9050fb6d65",
-      "size_bytes": 898176,
-      "triangles": 14408,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "ec5dd6f3918fa0c9c73fe2ed9ef719374134e8bd0fc9be6ac2ac2c3effd54fcd",
+      "size_bytes": 1399708,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1158.711,
-          41.475,
+          42.544,
           614.63
         ],
         "target_gltf": [
           -1178.0,
-          28.975,
+          30.044,
           565.0
         ],
         "fov_deg": 45.0
@@ -8059,13 +7939,13 @@
       "status": "built",
       "lat": 11.9339152,
       "lon": 108.4325697,
-      "elev_msl_m": 1489.313,
+      "elev_msl_m": 1490.429,
       "x_m": -1382.0,
       "y_m": -724.0,
-      "z_local_m": 11.313,
+      "z_local_m": 12.429,
       "gltf_position": [
         -1382.0,
-        11.313,
+        12.429,
         724.0
       ],
       "heading_deg": 135.0,
@@ -8079,7 +7959,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.9
+        16.83
       ],
       "footprint_m": {
         "width": 19.6,
@@ -8140,20 +8020,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_lhp_07_villa_dhiver_02_ngo_thi_sy_savoy_manor.glb",
-      "sha256": "ab9bdfc560c3fe052c65b275220163941fe4429c486115cd477035cb70963964",
-      "size_bytes": 874108,
-      "triangles": 14012,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "bcec133c585dff4f37f6c1a7a4d0eb297a8f7715575144bca2ae33371f9d4ee3",
+      "size_bytes": 1399684,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1341.13,
-          46.197,
+          47.313,
           762.87
         ],
         "target_gltf": [
           -1382.0,
-          33.697,
+          34.813,
           724.0
         ],
         "fov_deg": 45.0
@@ -8176,13 +8056,13 @@
       "status": "built",
       "lat": 11.9365742,
       "lon": 108.4550652,
-      "elev_msl_m": 1469.695,
+      "elev_msl_m": 1471.434,
       "x_m": 1068.0,
       "y_m": -428.0,
-      "z_local_m": -8.305,
+      "z_local_m": -6.566,
       "gltf_position": [
         1068.0,
-        -8.305,
+        -6.566,
         428.0
       ],
       "heading_deg": 176.0,
@@ -8193,10 +8073,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.84,
       "bbox_y_range_m": [
-        -3.5,
-        18.13
+        -4.84,
+        17.13
       ],
       "footprint_m": {
         "width": 20.8,
@@ -8257,20 +8137,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cl_08_tran_hung_dao_49_creative_heritage_villa.glb",
-      "sha256": "9d81560043a85a479a8512803e63c31006cb54ea4e6821efeb7d291010537191",
-      "size_bytes": 884008,
-      "triangles": 14126,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "75a270e915856bb3b12d7f413620069aa2efb743d5f5fa939962300b2f43a121",
+      "size_bytes": 1400452,
+      "triangles": 18202,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1084.651,
-          68.896,
+          70.635,
           477.907
         ],
         "target_gltf": [
           1068.0,
-          56.396,
+          58.135,
           428.0
         ],
         "fov_deg": 45.0
@@ -8291,16 +8171,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.944174,
-      "lon": 108.4592888,
-      "elev_msl_m": 1495.938,
-      "x_m": 1528.0,
-      "y_m": 418.0,
-      "z_local_m": 17.938,
+      "lat": 11.9441344,
+      "lon": 108.4600876,
+      "elev_msl_m": 1492.694,
+      "x_m": 1615.0,
+      "y_m": 411.0,
+      "z_local_m": 14.694,
       "gltf_position": [
-        1528.0,
-        17.938,
-        -418.0
+        1615.0,
+        14.694,
+        -411.0
       ],
       "heading_deg": 215.0,
       "rotation_y_rad": -3.752458,
@@ -8313,7 +8193,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.3
+        17.23
       ],
       "footprint_m": {
         "width": 22.0,
@@ -8331,64 +8211,64 @@
       "no_khr_transmission": true,
       "exclusion_polygon_wgs84": [
         [
-          108.4594514,
-          11.9441788
+          108.4602502,
+          11.9441393
         ],
         [
-          108.4592378,
-          11.9443251
+          108.4600366,
+          11.9442865
         ],
         [
-          108.4591262,
-          11.9441691
+          108.4599249,
+          11.9441296
         ],
         [
-          108.4593398,
-          11.9440228
+          108.4601385,
+          11.9439823
         ],
         [
-          108.4594514,
-          11.9441788
+          108.4602502,
+          11.9441393
         ]
       ],
       "exclusion_polygon_local_m": [
         [
-          1545.712,
-          418.538
+          1632.712,
+          411.538
         ],
         [
-          1522.448,
-          434.828
+          1609.448,
+          427.828
         ],
         [
-          1510.288,
-          417.462
+          1597.288,
+          410.462
         ],
         [
-          1533.552,
-          401.172
+          1620.552,
+          394.172
         ],
         [
-          1545.712,
-          418.538
+          1632.712,
+          411.538
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cl_09_yersin_102_geodesy_heritage_manor.glb",
-      "sha256": "07b4a2634c9b2348e05fde94caa36fcd7675fa4ec0eba4744f9a1bd346b29dd3",
-      "size_bytes": 898124,
-      "triangles": 14408,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "7a7c0179746c89eec214930afe189f34b4404f3e396597636dee0a931cc144af",
+      "size_bytes": 1399672,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1520.204,
-          56.1,
-          -374.872
+          1607.204,
+          52.856,
+          -367.872
         ],
         "target_gltf": [
-          1528.0,
-          43.6,
-          -418.0
+          1615.0,
+          40.356,
+          -411.0
         ],
         "fov_deg": 45.0
       },
@@ -8430,7 +8310,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.9
+        16.83
       ],
       "footprint_m": {
         "width": 19.6,
@@ -8491,11 +8371,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_cl_10_chi_lang_la_cerise_french_villa_12.glb",
-      "sha256": "80c3b7fde9ad819f80c30ee2eb73819e150cbd43b838b6d543eb6f832f738d62",
-      "size_bytes": 883372,
-      "triangles": 14188,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "cac6ab95c8eb0d4050b91f84171a3d010e895a388d6319ff303f6b86d011ede3",
+      "size_bytes": 1399696,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1761.16,
@@ -8547,7 +8427,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.2
+        17.13
       ],
       "footprint_m": {
         "width": 22.4,
@@ -8608,11 +8488,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_yk_01_biet_dien_tran_le_xuan_bach_ngoc_pool.glb",
-      "sha256": "aec976f59218fd1ccd2f012063e4d3cfcabf33c983c510cc6523b22173a57b8d",
-      "size_bytes": 968196,
-      "triangles": 15754,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "55d679ebf87a453ad487ebda55b64ac015943132a0099713be44b0b59f691661",
+      "size_bytes": 1399688,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1542.605,
@@ -8665,7 +8545,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.2
+        17.13
       ],
       "footprint_m": {
         "width": 21.6,
@@ -8726,11 +8606,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_yk_02_biet_dien_tran_le_xuan_lam_ngoc_manor.glb",
-      "sha256": "4e6142e3d533f152932b4857e65c58325a65e8e3d0bb492a6e6247b6c429093e",
-      "size_bytes": 898132,
-      "triangles": 14408,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "1cc76e0bfbc14edbe6ecfb46cabeaa3bd3ecdf14b675a8f13ebc59aa6d5e009a",
+      "size_bytes": 1399676,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1599.751,
@@ -8783,7 +8663,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.93
+        16.93
       ],
       "footprint_m": {
         "width": 19.8,
@@ -8844,11 +8724,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_yk_03_biet_dien_tran_le_xuan_hong_ngoc_villa.glb",
-      "sha256": "8812fa7a03a9c46a9c7c6a323dd293a96b2d446bf939417935b3cb720c74747b",
-      "size_bytes": 881592,
-      "triangles": 14082,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "f055ae36320f2c4ff51a35060ac4443febfd0f234de7bee5ec31ec7a9f7dc3d3",
+      "size_bytes": 1399664,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1486.573,
@@ -8879,16 +8759,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9423234,
-      "lon": 108.454854,
-      "elev_msl_m": 1495.734,
-      "x_m": 1045.0,
-      "y_m": 212.0,
-      "z_local_m": 17.734,
+      "lat": 11.9429321,
+      "lon": 108.4547713,
+      "elev_msl_m": 1504.333,
+      "x_m": 1036.0,
+      "y_m": 278.0,
+      "z_local_m": 26.333,
       "gltf_position": [
-        1045.0,
-        17.734,
-        -212.0
+        1036.0,
+        26.333,
+        -278.0
       ],
       "heading_deg": 232.0,
       "rotation_y_rad": -4.049164,
@@ -8901,7 +8781,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.13
+        17.13
       ],
       "footprint_m": {
         "width": 21.0,
@@ -8919,64 +8799,64 @@
       "no_khr_transmission": true,
       "exclusion_polygon_wgs84": [
         [
-          108.4550081,
-          11.9422851
+          108.4549255,
+          11.9428935
         ],
         [
-          108.4548532,
-          11.942479
+          108.4547706,
+          11.9430887
         ],
         [
-          108.4546999,
-          11.9423618
+          108.4546172,
+          11.9429707
         ],
         [
-          108.4548548,
-          11.9421678
+          108.4547721,
+          11.9427755
         ],
         [
-          108.4550081,
-          11.9422851
+          108.4549255,
+          11.9428935
         ]
       ],
       "exclusion_polygon_local_m": [
         [
-          1061.787,
-          207.73
+          1052.787,
+          273.73
         ],
         [
-          1044.918,
-          229.322
+          1035.918,
+          295.322
         ],
         [
-          1028.213,
-          216.27
+          1019.213,
+          282.27
         ],
         [
-          1045.082,
-          194.678
+          1036.082,
+          260.678
         ],
         [
-          1061.787,
-          207.73
+          1052.787,
+          273.73
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_sna_04_suong_nguyet_anh_villa_01_lakeview_manor.glb",
-      "sha256": "47fe31c0a31329c6407034ce31f80f67d1f5c92bf9d6c15a9a8d9b10629ed180",
-      "size_bytes": 958052,
-      "triangles": 15498,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "4637137f336ccaa681e1031c8bf6df59bc7c0b26d8d5d7f34f3dddb4346d6c1b",
+      "size_bytes": 1399648,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1029.056,
-          60.443,
-          -176.605
+          1020.056,
+          69.042,
+          -242.605
         ],
         "target_gltf": [
-          1045.0,
-          47.943,
-          -212.0
+          1036.0,
+          56.542,
+          -278.0
         ],
         "fov_deg": 45.0
       },
@@ -9018,7 +8898,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.8
+        16.73
       ],
       "footprint_m": {
         "width": 19.4,
@@ -9079,11 +8959,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_sna_05_suong_nguyet_anh_villa_08_normandy_colombage.glb",
-      "sha256": "3da059c3205aa02dbca38e57ec2cda49c6287768cff7e1b489cdfd88107f5ace",
-      "size_bytes": 872156,
-      "triangles": 13978,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "950596063ae59de896e8651cf6e677965b30519adc03ecca3c29379e967cddd2",
+      "size_bytes": 1399680,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1091.76,
@@ -9115,13 +8995,13 @@
       "status": "built",
       "lat": 11.943096,
       "lon": 108.4559834,
-      "elev_msl_m": 1498.619,
+      "elev_msl_m": 1499.199,
       "x_m": 1168.0,
       "y_m": 298.0,
-      "z_local_m": 20.619,
+      "z_local_m": 21.199,
       "gltf_position": [
         1168.0,
-        20.619,
+        21.199,
         -298.0
       ],
       "heading_deg": 225.0,
@@ -9135,7 +9015,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.0
+        16.93
       ],
       "footprint_m": {
         "width": 20.0,
@@ -9196,20 +9076,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_sna_06_suong_nguyet_anh_villa_16_brittany_slate.glb",
-      "sha256": "0e20492c8b83edb851b8c091d52981b290b9ba4c50f3c50b656a518a1056657c",
-      "size_bytes": 869700,
-      "triangles": 13888,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "8bc6e087c03e099ed4f883bda321ccc8bc93da288bb5c4598ae7277fb5a1b59c",
+      "size_bytes": 1399596,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1155.13,
-          61.291,
+          61.871,
           -259.13
         ],
         "target_gltf": [
           1168.0,
-          48.791,
+          49.371,
           -298.0
         ],
         "fov_deg": 45.0
@@ -9232,13 +9112,13 @@
       "status": "built",
       "lat": 11.9434912,
       "lon": 108.4565343,
-      "elev_msl_m": 1500.363,
+      "elev_msl_m": 1501.02,
       "x_m": 1228.0,
       "y_m": 342.0,
-      "z_local_m": 22.363,
+      "z_local_m": 23.02,
       "gltf_position": [
         1228.0,
-        22.363,
+        23.02,
         -342.0
       ],
       "heading_deg": 220.0,
@@ -9252,7 +9132,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.2
+        17.13
       ],
       "footprint_m": {
         "width": 21.6,
@@ -9313,20 +9193,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_sna_07_suong_nguyet_anh_villa_24_mansard_manor.glb",
-      "sha256": "f87688fabca1925f5acb8a45a89c3e0e6529cbb51abab430c86a097913e26f89",
-      "size_bytes": 898136,
-      "triangles": 14408,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "584079e9eb7fed606f60190f937cb8c489351a0624d5ab83d3323224344345cd",
+      "size_bytes": 1399676,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1217.574,
-          61.312,
+          61.969,
           -300.89
         ],
         "target_gltf": [
           1228.0,
-          48.812,
+          49.469,
           -342.0
         ],
         "fov_deg": 45.0
@@ -9369,7 +9249,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.5
+        17.43
       ],
       "footprint_m": {
         "width": 23.2,
@@ -9430,11 +9310,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_pdtv_08_dinh_tien_hoang_09_pio_x_french_pavilion.glb",
-      "sha256": "4fd463fa8fd560305ca1ebe4dcdbd9648c9cc295814f8222ec273c7f6f1ab860",
-      "size_bytes": 910876,
-      "triangles": 14644,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "eaea6f5195732daf0e17914abe53ed4db2283f5dff4e9bd86100171f1385920f",
+      "size_bytes": 1399700,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -394.86,
@@ -9486,7 +9366,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.13
+        17.13
       ],
       "footprint_m": {
         "width": 20.6,
@@ -9547,11 +9427,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_pdtv_09_phu_dong_thien_vuong_02_normandy_manor.glb",
-      "sha256": "50a77029651e77ddc5afb0cb805ecfebc1a235bba595c145686aa11f353512c1",
-      "size_bytes": 883972,
-      "triangles": 14126,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "20e7de58174595e08141954f8f818f2c3d9aba81ca4ee6e39bd74ee88f42142e",
+      "size_bytes": 1399672,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -338.767,
@@ -9603,7 +9483,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.9
+        16.83
       ],
       "footprint_m": {
         "width": 19.6,
@@ -9664,11 +9544,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_pdtv_10_phu_dong_thien_vuong_15_anada_pine_villa.glb",
-      "sha256": "b2f7d6ee74e87cef53113d9bc7a93169cd6aa2e6544a63e3b04409a5b4fe9226",
-      "size_bytes": 876228,
-      "triangles": 14012,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "f735ab156affcb20f176cd20b6e1705906794832921a8133ebeea17a9a82b675",
+      "size_bytes": 1399684,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -293.846,
@@ -9700,13 +9580,13 @@
       "status": "built",
       "lat": 11.9317503,
       "lon": 108.4343785,
-      "elev_msl_m": 1496.26,
+      "elev_msl_m": 1497.42,
       "x_m": -1185.0,
       "y_m": -965.0,
-      "z_local_m": 18.26,
+      "z_local_m": 19.42,
       "gltf_position": [
         -1185.0,
-        18.26,
+        19.42,
         965.0
       ],
       "heading_deg": 208.0,
@@ -9717,10 +9597,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -3.85,
       "bbox_y_range_m": [
-        -3.5,
-        18.33
+        -3.85,
+        17.33
       ],
       "footprint_m": {
         "width": 21.6,
@@ -9781,20 +9661,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_tvv_01_trieu_viet_vuong_02_dinh3_gate_normandy_manor.glb",
-      "sha256": "6207216ad297889c7649b4377ba7246d89bb231b419546e8c9bff87f23b6c35f",
-      "size_bytes": 960480,
-      "triangles": 15542,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "55e697c94fb47d207a8db114ac8400d41ca3ede3cf4049baa000f4a910ad1002",
+      "size_bytes": 1400464,
+      "triangles": 18202,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1188.84,
-          48.811,
+          49.971,
           1010.552
         ],
         "target_gltf": [
           -1185.0,
-          36.311,
+          37.471,
           965.0
         ],
         "fov_deg": 45.0
@@ -9837,7 +9717,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.8
+        16.73
       ],
       "footprint_m": {
         "width": 19.6,
@@ -9898,11 +9778,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_tvv_02_trieu_viet_vuong_16_colombage_pine_villa.glb",
-      "sha256": "5dac461ed4faa8b4b7a22dc4f588737d583aaf798b57d27419b41e8ef2b0e03d",
-      "size_bytes": 873400,
-      "triangles": 14002,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "90b438a4418f4ff33d87a8e38cb642e3fa066e9e047189840f403431c6718cf0",
+      "size_bytes": 1399684,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1262.796,
@@ -9954,7 +9834,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.0
+        16.93
       ],
       "footprint_m": {
         "width": 20.2,
@@ -10015,11 +9895,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_tvv_03_trieu_viet_vuong_24_brittany_slate_manor.glb",
-      "sha256": "80a51f8a1f1398dcfa18e4b5f1a8ed8f40dcce3c7129c413ad27392b356920ed",
-      "size_bytes": 870980,
-      "triangles": 13912,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "64c5cdde7f55fb88fc9922fdcb502c4890d9815c290a987c64b39c41df4a715d",
+      "size_bytes": 1399664,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1336.137,
@@ -10071,7 +9951,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.4
+        17.33
       ],
       "footprint_m": {
         "width": 22.0,
@@ -10132,11 +10012,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_tvv_04_trieu_viet_vuong_36_mansard_forest_manor.glb",
-      "sha256": "f3b95af6bca0534b9c6bcd751304abf398de4705195a1932058ef24d3b8f8eab",
-      "size_bytes": 898112,
-      "triangles": 14408,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "c820a4b600beb93a10b755fcbdf92d6f4066a9563085a889e5ce09bda5392f8c",
+      "size_bytes": 1399668,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -1410.235,
@@ -10168,13 +10048,13 @@
       "status": "built",
       "lat": 11.9333223,
       "lon": 108.4626585,
-      "elev_msl_m": 1433.307,
+      "elev_msl_m": 1435.508,
       "x_m": 1895.0,
       "y_m": -790.0,
-      "z_local_m": -44.693,
+      "z_local_m": -42.492,
       "gltf_position": [
         1895.0,
-        -44.693,
+        -42.492,
         790.0
       ],
       "heading_deg": 162.0,
@@ -10185,10 +10065,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -5.8,
       "bbox_y_range_m": [
-        -3.5,
-        17.1
+        -5.8,
+        17.03
       ],
       "footprint_m": {
         "width": 21.2,
@@ -10249,20 +10129,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_tqd_05_tran_quang_dieu_02_royal_guard_manor.glb",
-      "sha256": "2bb3517704ad04d8c3090bcd0ddda4211a3107e677f8f026169082d06b8a668a",
-      "size_bytes": 960968,
-      "triangles": 15624,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "09f30d891b8f56e7e36557f88aedd0cc8410c01bc7af6b841b2d4737a197e269",
+      "size_bytes": 1400484,
+      "triangles": 18202,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1920.743,
-          97.374,
+          99.575,
           838.14
         ],
         "target_gltf": [
           1895.0,
-          84.874,
+          87.075,
           790.0
         ],
         "fov_deg": 45.0
@@ -10285,13 +10165,13 @@
       "status": "built",
       "lat": 11.9327833,
       "lon": 108.4637145,
-      "elev_msl_m": 1444.318,
+      "elev_msl_m": 1447.3,
       "x_m": 2010.0,
       "y_m": -850.0,
-      "z_local_m": -33.682,
+      "z_local_m": -30.7,
       "gltf_position": [
         2010.0,
-        -33.682,
+        -30.7,
         850.0
       ],
       "heading_deg": 168.0,
@@ -10302,10 +10182,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -7.46,
       "bbox_y_range_m": [
-        -3.5,
-        18.13
+        -7.46,
+        17.13
       ],
       "footprint_m": {
         "width": 20.4,
@@ -10366,20 +10246,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_tqd_06_tran_quang_dieu_08_centennial_normandy_villa.glb",
-      "sha256": "045e970cf709291e5a64177c86f7682f9012c3f2c7cf50542e89e786c7f99e6c",
-      "size_bytes": 882876,
-      "triangles": 14106,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "8cc40d4194dad3c8bedd687b261729d1c1eab1bec26a58c675e8dbabf94a3629",
+      "size_bytes": 1400448,
+      "triangles": 18202,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           2031.901,
-          104.095,
+          107.077,
           899.17
         ],
         "target_gltf": [
           2010.0,
-          91.595,
+          94.577,
           850.0
         ],
         "fov_deg": 45.0
@@ -10422,7 +10302,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.0
+        16.93
       ],
       "footprint_m": {
         "width": 20.6,
@@ -10483,11 +10363,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_tqd_07_tran_quang_dieu_18_brittany_pine_estate.glb",
-      "sha256": "abf61fdd5f6ee46786142bcb078bb780f402069a2ee595af6cf2c7942e8276af",
-      "size_bytes": 872088,
-      "triangles": 13932,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "67f09e30f23abfc81761a387fde9b12b2773bf1adb3a3d6006195bfc914f09d9",
+      "size_bytes": 1399652,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           2152.972,
@@ -10519,13 +10399,13 @@
       "status": "built",
       "lat": 11.9346698,
       "lon": 108.4591235,
-      "elev_msl_m": 1517.115,
+      "elev_msl_m": 1518.253,
       "x_m": 1510.0,
       "y_m": -640.0,
-      "z_local_m": 39.115,
+      "z_local_m": 40.253,
       "gltf_position": [
         1510.0,
-        39.115,
+        40.253,
         640.0
       ],
       "heading_deg": 195.0,
@@ -10536,10 +10416,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -4.8,
       "bbox_y_range_m": [
-        -3.5,
-        16.8
+        -4.8,
+        16.73
       ],
       "footprint_m": {
         "width": 19.4,
@@ -10600,20 +10480,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hht_08_hoang_hoa_tham_04_valley_view_normandy_villa.glb",
-      "sha256": "790dc3ba841f8b83072442388120229af97991edc927e3129954e444ba607743",
-      "size_bytes": 872156,
-      "triangles": 13978,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "f95c4479d0791e3e9ba2cc6b06d4b984afe6ab9ddddaa67725e648c762595eac",
+      "size_bytes": 1400452,
+      "triangles": 18202,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1514.165,
-          73.847,
+          74.985,
           688.705
         ],
         "target_gltf": [
           1510.0,
-          61.347,
+          62.485,
           640.0
         ],
         "fov_deg": 45.0
@@ -10636,13 +10516,13 @@
       "status": "built",
       "lat": 11.9340859,
       "lon": 108.4601795,
-      "elev_msl_m": 1512.025,
+      "elev_msl_m": 1512.99,
       "x_m": 1625.0,
       "y_m": -705.0,
-      "z_local_m": 34.025,
+      "z_local_m": 34.99,
       "gltf_position": [
         1625.0,
-        34.025,
+        34.99,
         705.0
       ],
       "heading_deg": 188.0,
@@ -10656,7 +10536,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.0
+        16.93
       ],
       "footprint_m": {
         "width": 19.8,
@@ -10717,20 +10597,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hht_09_hoang_hoa_tham_14_savoy_stone_timber_chalet.glb",
-      "sha256": "4e92d025c93aa774e78e6d8ed25178b4e173dbad598d54cb6c0fdefbf015e8d9",
-      "size_bytes": 877276,
-      "triangles": 14032,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "4c26d1d9e859ab2d432a4d80bb733ffd58481bc29685540f86070277cab64192",
+      "size_bytes": 1399664,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1633.711,
-          80.216,
+          81.181,
           754.63
         ],
         "target_gltf": [
           1625.0,
-          67.716,
+          68.681,
           705.0
         ],
         "fov_deg": 45.0
@@ -10753,13 +10633,13 @@
       "status": "built",
       "lat": 11.9335469,
       "lon": 108.4612813,
-      "elev_msl_m": 1475.564,
+      "elev_msl_m": 1478.0,
       "x_m": 1745.0,
       "y_m": -765.0,
-      "z_local_m": -2.436,
+      "z_local_m": 0.0,
       "gltf_position": [
         1745.0,
-        -2.436,
+        0.0,
         765.0
       ],
       "heading_deg": 182.0,
@@ -10770,10 +10650,10 @@
         0.0,
         0.0
       ],
-      "foundation_skirt_m": -3.5,
+      "foundation_skirt_m": -6.26,
       "bbox_y_range_m": [
-        -3.5,
-        17.5
+        -6.26,
+        17.43
       ],
       "footprint_m": {
         "width": 23.4,
@@ -10834,20 +10714,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_hht_10_hoang_hoa_tham_28_grand_mansard_pine_estate.glb",
-      "sha256": "5b87c42c6e4684390e04fabaca9925ea5ba8727dea4487d0a6f86c491fb891e4",
-      "size_bytes": 911056,
-      "triangles": 14644,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "57f974de87dc719a5607fa38a47a9b8638622bd805cd52b37ff66f5c3d08c6eb",
+      "size_bytes": 1400460,
+      "triangles": 18202,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1757.674,
-          88.103,
+          90.539,
           814.977
         ],
         "target_gltf": [
           1745.0,
-          75.603,
+          78.039,
           765.0
         ],
         "fov_deg": 45.0
@@ -10870,13 +10750,13 @@
       "status": "built",
       "lat": 11.9441919,
       "lon": 108.4592154,
-      "elev_msl_m": 1496.793,
+      "elev_msl_m": 1497.445,
       "x_m": 1520.0,
       "y_m": 420.0,
-      "z_local_m": 18.793,
+      "z_local_m": 19.445,
       "gltf_position": [
         1520.0,
-        18.793,
+        19.445,
         -420.0
       ],
       "heading_deg": 205.0,
@@ -10890,7 +10770,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.13
+        17.13
       ],
       "footprint_m": {
         "width": 21.4,
@@ -10951,20 +10831,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ltk_01_ly_thuong_kiet_02_normandy_hill_manor.glb",
-      "sha256": "8fcbdafc135aa279452e09ff0d010c3936fa960ef311ad0c8d24bdc2d64b41a9",
-      "size_bytes": 959160,
-      "triangles": 15518,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "d5fe61845d8fff646dffa08e02fae226d3a4157fed4168c558141e0a5c042f92",
+      "size_bytes": 1399692,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1517.941,
-          56.294,
+          56.946,
           -373.56
         ],
         "target_gltf": [
           1520.0,
-          43.794,
+          44.446,
           -420.0
         ],
         "fov_deg": 45.0
@@ -11007,7 +10887,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.8
+        16.73
       ],
       "footprint_m": {
         "width": 19.6,
@@ -11068,11 +10948,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ltk_02_ly_thuong_kiet_10_colombage_garden_villa.glb",
-      "sha256": "5d866bd2c0349366bba2be0d4cb19ebdbc76c21039bd9d0c2073ff7e3142572a",
-      "size_bytes": 873400,
-      "triangles": 14002,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "90b438a4418f4ff33d87a8e38cb642e3fa066e9e047189840f403431c6718cf0",
+      "size_bytes": 1399684,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1590.0,
@@ -11124,7 +11004,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.0
+        16.93
       ],
       "footprint_m": {
         "width": 20.2,
@@ -11185,11 +11065,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ltk_03_ly_thuong_kiet_18_brittany_slate_villa.glb",
-      "sha256": "b969d26cc0806ac32c26103e4c386a1881deb53f23a5531c894ee43f436a2a16",
-      "size_bytes": 870976,
-      "triangles": 13912,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "64c5cdde7f55fb88fc9922fdcb502c4890d9815c290a987c64b39c41df4a715d",
+      "size_bytes": 1399664,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1662.751,
@@ -11241,7 +11121,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.2
+        17.13
       ],
       "footprint_m": {
         "width": 21.8,
@@ -11302,11 +11182,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ltk_04_ly_thuong_kiet_26_mansard_noble_manor.glb",
-      "sha256": "6a73bd1957654df9dd451e4075c1b25abe2f180047852eb640983dd9d4af6926",
-      "size_bytes": 898164,
-      "triangles": 14408,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "6f6849596ce3f1312fd972bd54f624c1f3a27dbe88797d10ea9f8697e19be6e2",
+      "size_bytes": 1399676,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           1735.605,
@@ -11358,7 +11238,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.1
+        17.03
       ],
       "footprint_m": {
         "width": 21.0,
@@ -11419,11 +11299,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_btx_05_bui_thi_xuan_15_lake_corridor_manor.glb",
-      "sha256": "b7cae85b94d20a2d2586fb9922fd379c15decbd75c336c81e7502320dec774b8",
-      "size_bytes": 959808,
-      "triangles": 15604,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "1a8f5506fba1f314cdcdbd9816b78f9ac89b2de3a414cf06ac0f478ac2c9381f",
+      "size_bytes": 1399652,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -71.56,
@@ -11475,7 +11355,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        18.13
+        17.13
       ],
       "footprint_m": {
         "width": 20.4,
@@ -11536,11 +11416,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_btx_06_bui_thi_xuan_58_normandy_turret_villa.glb",
-      "sha256": "dcbc723d387dbe70300727283e1b4f2d407fad48f650263f8ffbb24bbd10ca15",
-      "size_bytes": 882868,
-      "triangles": 14106,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "806a14225c7fb0faaa03e8c09c6a803237ef62755654f49bd3d29e74573baf1d",
+      "size_bytes": 1399672,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -117.448,
@@ -11572,13 +11452,13 @@
       "status": "built",
       "lat": 11.9497615,
       "lon": 108.4432849,
-      "elev_msl_m": 1497.548,
+      "elev_msl_m": 1498.1,
       "x_m": -215.0,
       "y_m": 1040.0,
-      "z_local_m": 19.548,
+      "z_local_m": 20.1,
       "gltf_position": [
         -215.0,
-        19.548,
+        20.1,
         -1040.0
       ],
       "heading_deg": 122.0,
@@ -11592,7 +11472,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.4
+        17.33
       ],
       "footprint_m": {
         "width": 22.4,
@@ -11653,20 +11533,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_btx_07_bui_thi_xuan_117_le_recit_boutique_mansard.glb",
-      "sha256": "c9ba553b6bfbd3aa8de9f10ec002f124e084bc67e1202c435c726944ea57d7c6",
-      "size_bytes": 899316,
-      "triangles": 14428,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "7819e41b0f0e06a51e4d87f59fdb4456f6a0bf533eb90f5e2114bd1affdbdaa6",
+      "size_bytes": 1399704,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -168.774,
-          43.76,
+          44.312,
           -1007.863
         ],
         "target_gltf": [
           -215.0,
-          31.26,
+          31.812,
           -1040.0
         ],
         "fov_deg": 45.0
@@ -11689,13 +11569,13 @@
       "status": "built",
       "lat": 11.9447309,
       "lon": 108.4390154,
-      "elev_msl_m": 1500.76,
+      "elev_msl_m": 1501.882,
       "x_m": -680.0,
       "y_m": 480.0,
-      "z_local_m": 22.76,
+      "z_local_m": 23.882,
       "gltf_position": [
         -680.0,
-        22.76,
+        23.882,
         -480.0
       ],
       "heading_deg": 96.0,
@@ -11709,7 +11589,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.8
+        16.73
       ],
       "footprint_m": {
         "width": 19.6,
@@ -11770,20 +11650,20 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_nvt_08_nguyen_van_troi_12_colonial_avenue_villa.glb",
-      "sha256": "8833828c361c73fed7ffee1c860ccc54f887422cd908219cbb853e813096771b",
-      "size_bytes": 873400,
-      "triangles": 14002,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "3ee3c5dfaffcc1879be27964b1e4a00dc598f80427ad177cd0869a3b3a46f781",
+      "size_bytes": 1399680,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -628.208,
-          28.539,
+          29.661,
           -464.028
         ],
         "target_gltf": [
           -680.0,
-          16.039,
+          17.161,
           -480.0
         ],
         "fov_deg": 45.0
@@ -11826,7 +11706,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.0
+        16.93
       ],
       "footprint_m": {
         "width": 20.0,
@@ -11887,11 +11767,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_nvt_09_nguyen_van_troi_48_savoy_brittany_manor.glb",
-      "sha256": "df027a01eacb7cd2d73dcdb89c7ffc98531053188587705f61b985ce81badbda",
-      "size_bytes": 877220,
-      "triangles": 14032,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "48b6f65c8ecac9e5a3272c56efc6391b0367302efc6c01fa8da2f6db05fc3af7",
+      "size_bytes": 1399596,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -678.83,
@@ -11943,7 +11823,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.4
+        17.33
       ],
       "footprint_m": {
         "width": 22.8,
@@ -12004,11 +11884,11 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_pdp_10_phan_dinh_phung_60_grand_mansard_manor.glb",
-      "sha256": "ee73b37c476992a3953c02a5b59ffc4743606be999067b96cc512709ef8432f5",
-      "size_bytes": 909780,
-      "triangles": 14624,
-      "nodes": 12,
-      "materials": 12,
+      "sha256": "5b3008a296ba092a290ea2d470d40be63b0d6187103136350d31aa980925fa96",
+      "size_bytes": 1399704,
+      "triangles": 18192,
+      "nodes": 11,
+      "materials": 11,
       "camera_preset": {
         "eye_gltf": [
           -799.13,

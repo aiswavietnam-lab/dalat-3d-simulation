@@ -393,18 +393,32 @@ def build_single_road_tile_v24(
             start_is_junc = node_degree[p_start_k] >= 3
             end_is_junc = node_degree[p_end_k] >= 3
 
-            # 2. Vỉa hè & Bó vỉa (lùi khỏi nút giao bán kính junc_clear để KHÔNG đâm xuyên qua ngã tư!)
-            junc_clear = max(6.8, half_w + 1.8)
+            # 2. Vỉa hè & Bó vỉa (lùi khỏi nút giao bán kính junc_clear_sw để KHÔNG đâm xuyên qua ngã tư!)
+            junc_clear_sw = max(8.2, half_w + 2.6)
             if has_sidewalk and not is_bridge:
                 states = []
                 for px_e, _, py_n in pts_xyz:
                     dj = _dist_to_junc(px_e, py_n)
-                    if dj < junc_clear:
+                    if dj < junc_clear_sw:
                         states.append("clear")
-                    elif dj < junc_clear + 11.5:
+                    elif dj < junc_clear_sw + 11.5:
                         states.append("curb_rw")
                     else:
                         states.append("curb")
+
+                def _flush_curb_segment(seg_state: str, seg_pts: list[tuple[float, float, float]], seg_r: list[tuple[float, float]]) -> None:
+                    if seg_state == "clear" or len(seg_pts) < 2:
+                        return
+                    seg_len = sum(
+                        math.hypot(seg_pts[k + 1][0] - seg_pts[k][0], seg_pts[k + 1][2] - seg_pts[k][2])
+                        for k in range(len(seg_pts) - 1)
+                    )
+                    if seg_state == "curb_rw" and seg_len < 3.5:
+                        return
+                    batches["sidewalk"].add_ribbon(seg_pts, seg_r, [(-half_w - sw_w, 0.20, 0.0), (-half_w - 0.16, 0.20, sw_w / 2.2)], uv_u_scale=2.5)
+                    batches["sidewalk"].add_ribbon(seg_pts, seg_r, [(half_w + 0.16, 0.20, 0.0), (half_w + sw_w, 0.20, sw_w / 2.2)], uv_u_scale=2.5)
+                    batches[seg_state].add_ribbon(seg_pts, seg_r, [(-half_w - 0.18, 0.21, 0.0), (-half_w, 0.06, 1.0)], uv_u_scale=1.0 if seg_state == "curb_rw" else 3.0)
+                    batches[seg_state].add_ribbon(seg_pts, seg_r, [(half_w, 0.06, 0.0), (half_w + 0.18, 0.21, 1.0)], uv_u_scale=1.0 if seg_state == "curb_rw" else 3.0)
 
                 # Gom các đoạn liên tiếp không bị "clear" để vẽ vỉa hè & bó vỉa cùng lúc
                 cur_state = states[0]
@@ -416,11 +430,7 @@ def build_single_road_tile_v24(
                         cur_pts.append(pts_xyz[idx_p])
                         cur_r.append(right_xy[idx_p])
                     else:
-                        if cur_state != "clear" and len(cur_pts) >= 2:
-                            batches["sidewalk"].add_ribbon(cur_pts, cur_r, [(-half_w - sw_w, 0.20, 0.0), (-half_w - 0.16, 0.20, sw_w / 2.2)], uv_u_scale=2.5)
-                            batches["sidewalk"].add_ribbon(cur_pts, cur_r, [(half_w + 0.16, 0.20, 0.0), (half_w + sw_w, 0.20, sw_w / 2.2)], uv_u_scale=2.5)
-                            batches[cur_state].add_ribbon(cur_pts, cur_r, [(-half_w - 0.18, 0.21, 0.0), (-half_w, 0.06, 1.0)], uv_u_scale=1.0 if cur_state == "curb_rw" else 3.0)
-                            batches[cur_state].add_ribbon(cur_pts, cur_r, [(half_w, 0.06, 0.0), (half_w + 0.18, 0.21, 1.0)], uv_u_scale=1.0 if cur_state == "curb_rw" else 3.0)
+                        _flush_curb_segment(cur_state, cur_pts, cur_r)
                         if cur_state != "clear" and st_i != "clear":
                             # Điểm nối liền giữa đoạn Đỏ-Trắng và Đá granite
                             cur_pts = [pts_xyz[idx_p - 1], pts_xyz[idx_p]]
@@ -429,11 +439,7 @@ def build_single_road_tile_v24(
                             cur_pts = [pts_xyz[idx_p]]
                             cur_r = [right_xy[idx_p]]
                         cur_state = st_i
-                if cur_state != "clear" and len(cur_pts) >= 2:
-                    batches["sidewalk"].add_ribbon(cur_pts, cur_r, [(-half_w - sw_w, 0.20, 0.0), (-half_w - 0.16, 0.20, sw_w / 2.2)], uv_u_scale=2.5)
-                    batches["sidewalk"].add_ribbon(cur_pts, cur_r, [(half_w + 0.16, 0.20, 0.0), (half_w + sw_w, 0.20, sw_w / 2.2)], uv_u_scale=2.5)
-                    batches[cur_state].add_ribbon(cur_pts, cur_r, [(-half_w - 0.18, 0.21, 0.0), (-half_w, 0.06, 1.0)], uv_u_scale=1.0 if cur_state == "curb_rw" else 3.0)
-                    batches[cur_state].add_ribbon(cur_pts, cur_r, [(half_w, 0.06, 0.0), (half_w + 0.18, 0.21, 1.0)], uv_u_scale=1.0 if cur_state == "curb_rw" else 3.0)
+                _flush_curb_segment(cur_state, cur_pts, cur_r)
 
             # 3. Dải phân cách giữa & Vạch kẻ đường đầy đủ
             if width_m >= 13.5 and not is_bridge:

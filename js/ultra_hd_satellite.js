@@ -216,7 +216,7 @@
       const shared = this.sharedUniforms;
       const fu = global.__DALAT_FOG_UNIFORMS__;
       mat.customProgramCacheKey = function () {
-        return 'dalat_terrain_ultrahd_pbr_v5';
+        return 'dalat_terrain_ultrahd_pbr_v6';
       };
 
       mat.onBeforeCompile = function (shader) {
@@ -322,9 +322,13 @@
                 '  }',
                 '  float dlCamDist = length(cameraPosition - vTerrainWorldPos);',
                 '  float dlNearFade = 1.0 - smoothstep(140.0, 1250.0, dlCamDist);',
+                '  float dlMicroFade = 1.0 - smoothstep(45.0, 260.0, dlCamDist);',
                 '  float dlMidFade = 1.0 - smoothstep(600.0, 4200.0, dlCamDist);',
                 '  vec3 dlN0 = dlNoiseGrad(vSatWorldXZ * 0.045);',
                 '  vec3 dlN1 = dlNoiseGrad(vSatWorldXZ * 0.38);',
+                '  vec2 dlRotMicro = vec2(vSatWorldXZ.x * 0.737 - vSatWorldXZ.y * 0.675, vSatWorldXZ.x * 0.675 + vSatWorldXZ.y * 0.737);',
+                '  vec3 dlN2 = dlNoiseGrad(dlRotMicro * 0.45);',
+                '  vec3 dlN3 = dlNoiseGrad(vSatWorldXZ * 0.18 + vec2(3.7, 9.1));',
                 '  float dlSlope = 1.0 - clamp(abs(vTerrainWorldNrm.y), 0.0, 1.0);',
                 '  float dlLum = dot(texelColor.rgb, vec3(0.299, 0.587, 0.114));',
                 '  texelColor.rgb = mix(vec3(dlLum), texelColor.rgb, 1.18);',
@@ -353,8 +357,9 @@
                 '    texelColor.rgb = mix(texelColor.rgb, dalatRedBasalt, dlBasaltMask * dlNearFade * 0.28);',
                 '    texelColor.rgb = mix(texelColor.rgb, dalatGranite, dlRockMask * dlNearFade * 0.40);',
                 '  }',
-                '  float dlMacro = 1.0 + (dlN0.x - 0.5) * 0.12 * dlMidFade + (dlN1.x - 0.5) * 0.10 * dlNearFade;',
-                '  texelColor.rgb *= clamp(dlMacro, 0.84, 1.15);',
+                '  float dlMicroGrain = ((dlN2.x - 0.5) * 0.12 + (dlN3.x - 0.5) * 0.08) * dlMicroFade;',
+                '  float dlMacro = 1.0 + (dlN0.x - 0.5) * 0.12 * dlMidFade + (dlN1.x - 0.5) * 0.10 * dlNearFade + dlMicroGrain;',
+                '  texelColor.rgb *= clamp(dlMacro, 0.80, 1.18);',
                 '  diffuseColor *= texelColor;',
                 '#endif',
               ].join('\n')
@@ -380,22 +385,27 @@
               '#include <normal_fragment_maps>',
               [
                 '#include <normal_fragment_maps>',
-                'float dlBumpFade = 1.0 - smoothstep(120.0, 1050.0, length(cameraPosition - vTerrainWorldPos));',
+                'float dlTerrDist = length(cameraPosition - vTerrainWorldPos);',
+                'float dlBumpFade = 1.0 - smoothstep(120.0, 1050.0, dlTerrDist);',
+                'float dlMicroNormalFade = 1.0 - smoothstep(40.0, 160.0, dlTerrDist);',
                 'if (dlBumpFade > 0.01) {',
                 '  vec3 b0 = dlNoiseGrad(vSatWorldXZ * 0.055);',
                 '  vec3 b1 = dlNoiseGrad(vSatWorldXZ * 0.36);',
+                '  vec2 bRot = vec2(vSatWorldXZ.x * 0.737 - vSatWorldXZ.y * 0.675, vSatWorldXZ.x * 0.675 + vSatWorldXZ.y * 0.737);',
+                '  vec3 b2 = dlNoiseGrad(bRot * 0.45);',
                 '  float slopeAmt = 1.0 - clamp(abs(vTerrainWorldNrm.y), 0.0, 1.0);',
                 '  float slopeBoost = 1.0 + slopeAmt * 1.55;',
-                '  vec2 dH = (b0.yz * 0.05 + b1.yz * 0.16) * dlBumpFade * slopeBoost;',
+                '  vec2 dH = (b0.yz * 0.05 + b1.yz * 0.16 + b2.yz * 0.11 * dlMicroNormalFade) * dlBumpFade * slopeBoost;',
                 '  if (uPbrTexReady > 0.5) {',
                 '    vec3 texGN = texture2D(uPbrGrassNrm, vSatWorldXZ * 0.21).xyz * 2.0 - 1.0;',
                 '    vec3 texRN = texture2D(uPbrRockNrm, vSatWorldXZ * 0.15).xyz * 2.0 - 1.0;',
-                '    vec2 blendedN = mix(texGN.xy * 0.62, texRN.xy * 0.92, clamp(dlSplRock * 0.9 + dlSplBasalt * 0.35, 0.0, 1.0));',
+                '    vec2 blendedN = mix(texGN.xy * 0.68, texRN.xy * 0.98, clamp(dlSplRock * 0.9 + dlSplBasalt * 0.35, 0.0, 1.0));',
                 '    dH += blendedN * dlBumpFade * slopeBoost;',
                 '  }',
                 '  vec3 worldPerturb = vec3(-dH.x, 0.0, -dH.y);',
                 '  vec3 viewPerturb = (viewMatrix * vec4(worldPerturb, 0.0)).xyz;',
-                '  normal = normalize(normal + viewPerturb * 0.68);',
+                '  float pertStrength = mix(0.68, 0.84, dlMicroNormalFade);',
+                '  normal = normalize(normal + viewPerturb * pertStrength);',
                 '}',
               ].join('\n')
             );

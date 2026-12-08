@@ -6,7 +6,7 @@
   <meta name="description" content="Mô phỏng 3D thời gian thực TP. Đà Lạt với hiệu ứng ánh sáng PBR, mặt nước gợn sóng GPU, hậu kỳ Bloom, tự động giữ FPS mượt và chế độ bật/tắt sương mù linh hoạt." />
   <title>Đà Lạt 3D Simulation — Trình Xem Realtime Web 3D &amp; LOD Tile Streamer</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%2308111e'/%3E%3Cpath d='M14 4L22 18H6L14 4Z' fill='%2310b981'/%3E%3Cpath d='M6 21C9 19 19 23 22 21' stroke='%2338bdf8' stroke-width='2' fill='none'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="./css/style.css?v=20261207b" />
+  <link rel="stylesheet" href="./css/style.css?v=20261208d" />
 </head>
 <body>
   <div id="viewport-container" aria-label="Khung cảnh 3D Đà Lạt"></div>
@@ -58,6 +58,10 @@
       <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3z"/></svg>
       <span id="quick-quality-label">Đồ họa: Cân bằng</span>
     </button>
+    <button id="quick-walk-btn" class="glass-btn quick-pill-btn" type="button" title="Bật / Tắt chế độ Dạo bộ đường phố +1.75m (Phím V)" aria-pressed="false">
+      <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4.5" r="2"/><path d="M10 21l2-6 3 2v4M8 14l3-4 4 1 3 3"/></svg>
+      <span class="atlas-hide-sm">Dạo bộ</span><kbd class="kbd-tag atlas-hide-sm">V</kbd>
+    </button>
     <button id="open-atlas-search-btn" class="glass-btn quick-pill-btn" type="button" title="Tìm nhanh 250+ địa danh Đà Lạt (Ctrl+K)">
       <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
       <span class="atlas-hide-xs">Tìm địa danh</span><kbd class="kbd-tag atlas-hide-sm">Ctrl+K</kbd>
@@ -79,6 +83,15 @@
       <span>Điều khiển</span>
     </button>
   </div>
+
+  <!-- La bàn Bắc–Nam xoay theo góc nhìn Camera (click để quay về hướng Bắc) -->
+  <button id="compass-widget" class="compass-widget glass-panel" type="button" title="La bàn Bắc–Nam (Click để xoay camera về hướng Bắc)">
+    <div id="compass-needle" class="compass-needle" aria-hidden="true">
+      <span class="compass-n">B</span>
+      <span class="compass-needle-north"></span>
+      <span class="compass-needle-south"></span>
+    </div>
+  </button>
 
   <!-- Nút thoát chế độ điện ảnh (Cinema Mode) -->
   <button id="exit-cinema-btn" class="exit-cinema-pill glass-panel hidden" type="button">Thoát Cinema (H / Esc)</button>
@@ -270,6 +283,12 @@
           <span class="layer-label">Lưới mở rộng RING_0..3</span>
           <span class="layer-count" id="count-grid">2km/ô</span>
         </label>
+        <label class="layer-item">
+          <input type="checkbox" data-layer="labels" id="toggle-labels-layer" checked />
+          <span class="layer-swatch swatch-landmarks"></span>
+          <span class="layer-label">Nhãn địa danh 3D (L)</span>
+          <span class="layer-count">Tự ẩn</span>
+        </label>
       </div>
     </section>
 
@@ -379,11 +398,10 @@
     </div>
     <div id="controls-hint-bar" class="controls-hint">
       <span><strong>Click công trình:</strong> Xem kiến trúc</span>
-      <span><strong>Xoay:</strong> Chuột trái / giữa</span>
-      <span><strong>Pan:</strong> Shift + Giữa / Phải</span>
-      <span><strong>Zoom:</strong> Cuộn chuột</span>
+      <span><strong>Double-Click:</strong> Bay tới</span>
+      <span><strong>Xoay / Pan / Zoom:</strong> Trái / Phải / Cuộn</span>
       <span><strong>Flycam:</strong> W A S D + Q E</span>
-      <span><strong>Phím F / G:</strong> Sương mù / Đồ họa</span>
+      <span><strong>V / L / F / G:</strong> Dạo bộ / Nhãn / Sương mù / Đồ họa</span>
     </div>
   </footer>
 
@@ -482,15 +500,15 @@
   <!-- Three.js r128 + GLTFLoader + Shared PBR Material Pool + Realtime Renderer + Ultra-HD Satellite Z19/20 + LOD Tile Streamer + Minimap Radar & Tour -->
   <script src="./js/vendor/three.min.js"></script>
   <script src="./js/vendor/GLTFLoader.js"></script>
-  <script src="./js/pbr_material_library.js?v=20261208a"></script>
-  <script src="./js/realtime_renderer.js?v=20261207c"></script>
-  <script src="./js/ultra_hd_satellite.js?v=20261207c"></script>
-  <script src="./js/tile_streamer.js?v=20261207c"></script>
-  <script src="./js/traffic_streamer.js?v=20261208a"></script>
-  <script src="./js/minimap_hud.js?v=20261207b"></script>
-  <script src="./js/sketchup_controls.js?v=20261207b"></script>
-  <script src="./js/dalat_world_engine.js?v=20261207c"></script>
-  <script src="./js/atlas_hud.js?v=20261207b"></script>
+  <script src="./js/pbr_material_library.js?v=20261208d"></script>
+  <script src="./js/realtime_renderer.js?v=20261208d"></script>
+  <script src="./js/ultra_hd_satellite.js?v=20261208d"></script>
+  <script src="./js/tile_streamer.js?v=20261208d"></script>
+  <script src="./js/traffic_streamer.js?v=20261208d"></script>
+  <script src="./js/minimap_hud.js?v=20261208d"></script>
+  <script src="./js/sketchup_controls.js?v=20261208d"></script>
+  <script src="./js/dalat_world_engine.js?v=20261208d"></script>
+  <script src="./js/atlas_hud.js?v=20261208d"></script>
   <script>
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
       navigator.serviceWorker.register('./sw.js').catch(function () {});

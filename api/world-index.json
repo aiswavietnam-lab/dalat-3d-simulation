@@ -4,7 +4,7 @@
   "dem_source": "ESA Copernicus GLO-30 DEM + Official OSM API v0.6 + Esri World Imagery",
   "static_build": true,
   "has_real_assets": true,
-  "total_glb_count": 809,
+  "total_glb_count": 808,
   "discovered_tile_ids": [
     "T_E00_N00",
     "T_E00_N01",
@@ -324,7 +324,7 @@
     "water_bodies": 56,
     "vegetation_models": 18,
     "vegetation_instances": 220,
-    "landmarks": 193,
+    "landmarks": 192,
     "lakeside_props": 30,
     "urban_props": 30,
     "roads_infrastructure": 33,
@@ -1566,7 +1566,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/water_bodies/water_thac_cam_ly_phuong_5.glb",
-        "size_bytes": 71300
+        "size_bytes": 70076
       },
       {
         "id": "water_thac_cay_cau_phu_hoi",
@@ -1614,7 +1614,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/water_bodies/water_thac_datanla.glb",
-        "size_bytes": 68504
+        "size_bytes": 67732
       },
       {
         "id": "water_thac_gougah_duc_trong",
@@ -1702,7 +1702,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/natural_wonders_pbr/cliff_thac_cam_ly_heritage_gorge.glb",
-        "size_bytes": 295392
+        "size_bytes": 735860
       },
       {
         "id": "cliff_thac_datanla_alpine_coaster",
@@ -1710,7 +1710,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/natural_wonders_pbr/cliff_thac_datanla_alpine_coaster.glb",
-        "size_bytes": 1287492
+        "size_bytes": 1856460
       },
       {
         "id": "cliff_thac_prenn_curtain_grotto",
@@ -4563,7 +4563,7 @@
         "size_bytes": 1437972,
         "gltf_position": [
           1456.0,
-          12.554,
+          13.78,
           180.0
         ],
         "rotation_y_rad": -2.86234,
@@ -4578,10 +4578,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_bt_06_bao_tang_lam_dong_main_exhibition_hall.glb",
-        "size_bytes": 1438016,
+        "size_bytes": 1438788,
         "gltf_position": [
           1430.0,
-          6.762,
+          7.995,
           246.0
         ],
         "rotation_y_rad": -2.86234,
@@ -4614,10 +4614,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_bt_08_bao_tang_lam_dong_ethnology_pavilion.glb",
-        "size_bytes": 1399704,
+        "size_bytes": 1400476,
         "gltf_position": [
           1494.0,
-          26.216,
+          27.907,
           224.0
         ],
         "rotation_y_rad": -3.071779,
@@ -4671,7 +4671,7 @@
         "size_bytes": 1399704,
         "gltf_position": [
           -215.0,
-          19.548,
+          20.1,
           -1040.0
         ],
         "rotation_y_rad": -2.129302,
@@ -4776,10 +4776,10 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_cd_09_nha_khach_cong_doan_tuong_vi_villa.glb",
-        "size_bytes": 1399696,
+        "size_bytes": 1400472,
         "gltf_position": [
           464.0,
-          7.336,
+          8.553,
           148.0
         ],
         "rotation_y_rad": -6.021386,
@@ -4794,7 +4794,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_cg_01_co_giang_villa_01_03_grand_estate.glb",
-        "size_bytes": 1369072,
+        "size_bytes": 1372292,
         "gltf_position": [
           1245.0,
           24.986,
@@ -4841,24 +4841,6 @@
         "name_en": "Villa No. 07-09 Co Giang — Rose Garden & Brittany Split-Slate Heritage Manor (Ward 9, Dalat)",
         "is_french_villa": true,
         "architectural_style": "Brittany Twin-Gable Split-Slate & Rose Pergola Heritage Villa"
-      },
-      {
-        "id": "fv_ch_01_crazy_house_banyan_giraffe_organic_lod0",
-        "filename": "fv_ch_01_crazy_house_banyan_giraffe_organic_lod0.glb",
-        "ext": ".glb",
-        "tile_id": "T_W01_N00",
-        "url": "./assets/french_villas/fv_ch_01_crazy_house_banyan_giraffe_organic_lod0.glb",
-        "size_bytes": 1527960,
-        "gltf_position": [
-          -1592.277,
-          36.24,
-          634.187
-        ],
-        "rotation_y_rad": -3.054326,
-        "name_vi": "Biệt thự Hằng Nga — Crazy House LOD0 (Tổ hợp Gốc Cây Cổ Thụ Hữu Cơ, Nhà Hươu Cao Cổ, Vườn Mạng Nhện & Cầu Dây Leo Xoắn Ốc — TS.KTS Đặng Việt Nga 1990)",
-        "name_en": "Hang Nga Guesthouse — Crazy House LOD0 Master Organic Tree-Stump Complex & Sky-Vine Bridges (Dr. Arch. Dang Viet Nga, 1990)",
-        "is_french_villa": true,
-        "architectural_style": "Expressionist Organic Tree-Stump & French Heritage Fusion (Dang Viet Nga)"
       },
       {
         "id": "fv_ch_02_crazy_house_original_french_villa_1930",
@@ -4920,10 +4902,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_cl_08_tran_hung_dao_49_creative_heritage_villa.glb",
-        "size_bytes": 1399676,
+        "size_bytes": 1400452,
         "gltf_position": [
           1068.0,
-          -8.305,
+          -6.566,
           428.0
         ],
         "rotation_y_rad": -3.071779,
@@ -4940,9 +4922,9 @@
         "url": "./assets/french_villas/fv_cl_09_yersin_102_geodesy_heritage_manor.glb",
         "size_bytes": 1399672,
         "gltf_position": [
-          1528.0,
-          17.938,
-          -418.0
+          1615.0,
+          14.694,
+          -411.0
         ],
         "rotation_y_rad": -3.752458,
         "name_vi": "Dinh Thự Pháp Cổ Số 102 Yersin — Khu Chuyên Gia Địa Dư & Bản Đồ Đà Lạt (Mái Đá Chẻ Mansard 2 Tầng, Phường 9)",
@@ -5031,7 +5013,7 @@
         "size_bytes": 1437952,
         "gltf_position": [
           -952.0,
-          8.585,
+          9.268,
           -226.0
         ],
         "rotation_y_rad": -2.583087,
@@ -5066,9 +5048,9 @@
         "url": "./assets/french_villas/fv_hb_06_tang_bat_ho_french_arcade_shophouses.glb",
         "size_bytes": 1438016,
         "gltf_position": [
-          -918.0,
-          4.412,
-          -244.0
+          -855.0,
+          6.983,
+          -211.0
         ],
         "rotation_y_rad": -2.827433,
         "name_vi": "Dãy Shophouse Pháp Mái Đá Chẻ & Vòm Cuốn Thương Mại Đường Tăng Bạt Hổ (Số 12–22 Tăng Bạt Hổ, Phường 1)",
@@ -5085,7 +5067,7 @@
         "size_bytes": 1438012,
         "gltf_position": [
           -956.0,
-          13.299,
+          13.809,
           -332.0
         ],
         "rotation_y_rad": -2.722714,
@@ -5100,10 +5082,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_hht_08_hoang_hoa_tham_04_valley_view_normandy_villa.glb",
-        "size_bytes": 1399680,
+        "size_bytes": 1400452,
         "gltf_position": [
           1510.0,
-          39.115,
+          40.253,
           640.0
         ],
         "rotation_y_rad": -3.403392,
@@ -5121,7 +5103,7 @@
         "size_bytes": 1399664,
         "gltf_position": [
           1625.0,
-          34.025,
+          34.99,
           705.0
         ],
         "rotation_y_rad": -3.281219,
@@ -5136,10 +5118,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_hht_10_hoang_hoa_tham_28_grand_mansard_pine_estate.glb",
-        "size_bytes": 1399688,
+        "size_bytes": 1400460,
         "gltf_position": [
           1745.0,
-          -2.436,
+          0.0,
           765.0
         ],
         "rotation_y_rad": -3.176499,
@@ -5211,7 +5193,7 @@
         "size_bytes": 1437992,
         "gltf_position": [
           1765.0,
-          -30.243,
+          -29.402,
           332.0
         ],
         "rotation_y_rad": -6.073746,
@@ -5226,10 +5208,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_hv_12_hung_vuong_pine_ridge_manor.glb",
-        "size_bytes": 1438012,
+        "size_bytes": 1438784,
         "gltf_position": [
           1995.0,
-          23.991,
+          25.362,
           212.0
         ],
         "rotation_y_rad": -2.879793,
@@ -5247,7 +5229,7 @@
         "size_bytes": 1399680,
         "gltf_position": [
           -1248.0,
-          7.235,
+          8.036,
           612.0
         ],
         "rotation_y_rad": -2.059489,
@@ -5283,7 +5265,7 @@
         "size_bytes": 1399708,
         "gltf_position": [
           -1178.0,
-          -6.083,
+          -5.014,
           565.0
         ],
         "rotation_y_rad": -3.001966,
@@ -5301,7 +5283,7 @@
         "size_bytes": 1399684,
         "gltf_position": [
           -1382.0,
-          11.313,
+          12.429,
           724.0
         ],
         "rotation_y_rad": -2.356194,
@@ -5337,7 +5319,7 @@
         "size_bytes": 1437992,
         "gltf_position": [
           -1928.0,
-          -3.656,
+          -3.06,
           -88.0
         ],
         "rotation_y_rad": -3.211406,
@@ -5427,7 +5409,7 @@
         "size_bytes": 1474112,
         "gltf_position": [
           -2035.0,
-          -0.51,
+          0.135,
           78.0
         ],
         "rotation_y_rad": -3.700098,
@@ -5445,7 +5427,7 @@
         "size_bytes": 1399692,
         "gltf_position": [
           1520.0,
-          18.793,
+          19.445,
           -420.0
         ],
         "rotation_y_rad": -3.577925,
@@ -5517,7 +5499,7 @@
         "size_bytes": 1437964,
         "gltf_position": [
           -1285.0,
-          3.47,
+          4.06,
           735.0
         ],
         "rotation_y_rad": -3.769911,
@@ -5532,7 +5514,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_nb_09_doc_nha_bo_mid_slope_retaining_villas.glb",
-        "size_bytes": 1369080,
+        "size_bytes": 1372296,
         "gltf_position": [
           -1342.0,
           -3.629,
@@ -5550,10 +5532,10 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_nb_10_doc_nha_bo_upper_crest_french_manor.glb",
-        "size_bytes": 1369076,
+        "size_bytes": 1373056,
         "gltf_position": [
           -1396.0,
-          3.737,
+          5.514,
           882.0
         ],
         "rotation_y_rad": -3.700098,
@@ -5568,7 +5550,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_nd_04_mercure_nguyen_du_main_chateau_03.glb",
-        "size_bytes": 1369072,
+        "size_bytes": 1372296,
         "gltf_position": [
           1365.0,
           9.278,
@@ -5643,7 +5625,7 @@
         "size_bytes": 1399680,
         "gltf_position": [
           -680.0,
-          22.76,
+          23.882,
           -480.0
         ],
         "rotation_y_rad": -1.675516,
@@ -5766,10 +5748,10 @@
         "ext": ".glb",
         "tile_id": "T_W01_N02",
         "url": "./assets/french_villas/fv_pv_02_phan_vien_sinh_hoc_botanical_chocolate_wing.glb",
-        "size_bytes": 1399688,
+        "size_bytes": 1400460,
         "gltf_position": [
           -2256.0,
-          8.188,
+          9.86,
           -3264.0
         ],
         "rotation_y_rad": -3.403392,
@@ -5802,7 +5784,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_qt_08_quang_trung_basque_spanish_villa_03.glb",
-        "size_bytes": 1369076,
+        "size_bytes": 1372296,
         "gltf_position": [
           1318.0,
           23.046,
@@ -5820,7 +5802,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_qt_09_quang_trung_railway_quarter_manor_07.glb",
-        "size_bytes": 1369076,
+        "size_bytes": 1372296,
         "gltf_position": [
           1396.0,
           26.042,
@@ -5838,7 +5820,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_qt_10_quang_trung_yersin_junction_mansard_15.glb",
-        "size_bytes": 1369080,
+        "size_bytes": 1372292,
         "gltf_position": [
           1474.0,
           25.502,
@@ -5858,9 +5840,9 @@
         "url": "./assets/french_villas/fv_sna_04_suong_nguyet_anh_villa_01_lakeview_manor.glb",
         "size_bytes": 1399648,
         "gltf_position": [
-          1045.0,
-          17.734,
-          -212.0
+          1036.0,
+          26.333,
+          -278.0
         ],
         "rotation_y_rad": -4.049164,
         "name_vi": "Biệt Thự Pháp Cổ Số 01 Sương Nguyệt Ánh — Dinh Thự Đồi Thông Hướng Hồ Xuân Hương (Phường 9, Đà Lạt)",
@@ -5895,7 +5877,7 @@
         "size_bytes": 1399596,
         "gltf_position": [
           1168.0,
-          20.619,
+          21.199,
           -298.0
         ],
         "rotation_y_rad": -3.926991,
@@ -5913,7 +5895,7 @@
         "size_bytes": 1399676,
         "gltf_position": [
           1228.0,
-          22.363,
+          23.02,
           -342.0
         ],
         "rotation_y_rad": -3.839724,
@@ -5928,10 +5910,10 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_thd_01_villa_14_normandy.glb",
-        "size_bytes": 1475948,
+        "size_bytes": 1476724,
         "gltf_position": [
           830.522,
-          -8.505,
+          -6.511,
           517.827
         ],
         "rotation_y_rad": -6.211103,
@@ -5946,10 +5928,10 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_thd_02_villa_15_brittany.glb",
-        "size_bytes": 1478712,
+        "size_bytes": 1479484,
         "gltf_position": [
           851.496,
-          -0.091,
+          2.079,
           461.169
         ],
         "rotation_y_rad": -3.069511,
@@ -5964,10 +5946,10 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_thd_03_villa_16_cadasa_grand.glb",
-        "size_bytes": 1476612,
+        "size_bytes": 1477388,
         "gltf_position": [
           912.392,
-          -32.055,
+          -30.689,
           511.572
         ],
         "rotation_y_rad": -6.139196,
@@ -5982,10 +5964,10 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_thd_04_villa_16b_violet.glb",
-        "size_bytes": 1436152,
+        "size_bytes": 1436928,
         "gltf_position": [
           987.294,
-          -31.581,
+          -30.046,
           497.441
         ],
         "rotation_y_rad": -6.098879,
@@ -6000,10 +5982,10 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_thd_05_villa_18_basque.glb",
-        "size_bytes": 1436160,
+        "size_bytes": 1436932,
         "gltf_position": [
           942.261,
-          -22.098,
+          -20.066,
           446.835
         ],
         "rotation_y_rad": -2.957286,
@@ -6018,10 +6000,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_06_villa_17_savoy.glb",
-        "size_bytes": 1436148,
+        "size_bytes": 1436924,
         "gltf_position": [
           1033.337,
-          -6.254,
+          -4.193,
           430.086
         ],
         "rotation_y_rad": -2.943323,
@@ -6036,10 +6018,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_07_villa_20_normandy_turret.glb",
-        "size_bytes": 1436144,
+        "size_bytes": 1436916,
         "gltf_position": [
           1068.295,
-          -25.698,
+          -23.84,
           482.22
         ],
         "rotation_y_rad": -6.084916,
@@ -6054,10 +6036,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_08_villa_19_brittany_manor.glb",
-        "size_bytes": 1436084,
+        "size_bytes": 1436856,
         "gltf_position": [
           1118.767,
-          -9.403,
+          -7.86,
           412.153
         ],
         "rotation_y_rad": -2.953272,
@@ -6072,10 +6054,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_09_villa_22_provence.glb",
-        "size_bytes": 1436172,
+        "size_bytes": 1436948,
         "gltf_position": [
           1152.126,
-          -29.827,
+          -28.277,
           464.33
         ],
         "rotation_y_rad": -6.094864,
@@ -6090,10 +6072,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_10_villa_24_mansard.glb",
-        "size_bytes": 1436140,
+        "size_bytes": 1436916,
         "gltf_position": [
           1234.967,
-          -42.457,
+          -39.412,
           450.695
         ],
         "rotation_y_rad": -6.097133,
@@ -6108,10 +6090,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_11_villa_26_basque_veranda.glb",
-        "size_bytes": 1436184,
+        "size_bytes": 1436956,
         "gltf_position": [
           1207.441,
-          -14.046,
+          -11.767,
           396.349
         ],
         "rotation_y_rad": -2.955541,
@@ -6126,10 +6108,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_12_villa_28_art_deco_normandy.glb",
-        "size_bytes": 1436144,
+        "size_bytes": 1436916,
         "gltf_position": [
           1319.534,
-          -37.876,
+          -36.259,
           432.232
         ],
         "rotation_y_rad": -6.078807,
@@ -6144,10 +6126,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_thd_13_villa_30_east_gate.glb",
-        "size_bytes": 1436172,
+        "size_bytes": 1436944,
         "gltf_position": [
           1299.829,
-          -25.427,
+          -21.4,
           376.572
         ],
         "rotation_y_rad": -2.937215,
@@ -6162,11 +6144,11 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_tp_01_hotel_du_parc_heritage_annex_1932.glb",
-        "size_bytes": 1369072,
+        "size_bytes": 1373068,
         "gltf_position": [
-          -812.0,
-          14.431,
-          458.0
+          -644.0,
+          16.494,
+          429.0
         ],
         "rotation_y_rad": -5.969026,
         "name_vi": "Khối Dinh Thự Pháp Cổ Dalat Hotel Du Parc Annex (Số 07–15 Trần Phú — Kiến Trúc Tân Cổ Điển & Mái Mansard 1922–1932)",
@@ -6180,7 +6162,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/french_villas/fv_tp_02_sammy_tran_phu_normandy_grand_manor.glb",
-        "size_bytes": 1369076,
+        "size_bytes": 1372296,
         "gltf_position": [
           -485.0,
           21.002,
@@ -6198,10 +6180,10 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_tp_03_toa_giam_muc_domaine_bishopric_manor.glb",
-        "size_bytes": 1369076,
+        "size_bytes": 1372296,
         "gltf_position": [
           -1068.0,
-          8.162,
+          8.97,
           528.0
         ],
         "rotation_y_rad": -2.879793,
@@ -6216,10 +6198,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_tqd_05_tran_quang_dieu_02_royal_guard_manor.glb",
-        "size_bytes": 1399712,
+        "size_bytes": 1400484,
         "gltf_position": [
           1895.0,
-          -44.693,
+          -42.492,
           790.0
         ],
         "rotation_y_rad": -2.827433,
@@ -6234,10 +6216,10 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_tqd_06_tran_quang_dieu_08_centennial_normandy_villa.glb",
-        "size_bytes": 1399672,
+        "size_bytes": 1400448,
         "gltf_position": [
           2010.0,
-          -33.682,
+          -30.7,
           850.0
         ],
         "rotation_y_rad": -2.932153,
@@ -6270,10 +6252,10 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/french_villas/fv_tvv_01_trieu_viet_vuong_02_dinh3_gate_normandy_manor.glb",
-        "size_bytes": 1399688,
+        "size_bytes": 1400464,
         "gltf_position": [
           -1185.0,
-          18.26,
+          19.42,
           965.0
         ],
         "rotation_y_rad": -3.630285,
@@ -7230,7 +7212,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/urban_life_props/ul_w5_02_ho_xuan_huong_floating_floral_islands_and_musical_sculptures.glb",
-        "size_bytes": 4731628,
+        "size_bytes": 5757260,
         "layer_target": "landmarks"
       },
       {
@@ -7257,7 +7239,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/urban_life_props/ul_w4_02_horizon_coffee_pine_valley_ba_thang_tu.glb",
-        "size_bytes": 2009448,
+        "size_bytes": 2380948,
         "layer_target": "landmarks"
       },
       {
@@ -7338,7 +7320,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_S02",
         "url": "./assets/urban_life_props/ul_w4_03_me_linh_coffee_garden_ta_nung_terrace.glb",
-        "size_bytes": 2462272,
+        "size_bytes": 2880236,
         "layer_target": "landmarks"
       },
       {
@@ -7421,7 +7403,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/osm_true_roads_hydro/osm_real_roads_T_E00_N00.glb",
-        "size_bytes": 9481892
+        "size_bytes": 9426148
       },
       {
         "id": "osm_real_roads_T_E00_N01",

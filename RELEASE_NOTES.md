@@ -1,3 +1,32 @@
+# DALAT 3D SIMULATION v2.5 — Nâng Cấp Đồ Họa Realtime, Sửa Lỗi Mô Hình 3D & Tối Ưu Thao Tác (2026-12-08)
+
+## Nâng cấp nổi bật trong v2.5
+
+### 1. Sửa lỗi dựng mô hình 3D & Bổ sung chi tiết thực địa
+- **Xử lý trùng lặp & va chạm kiến trúc (`scripts/fix_villas_landmarks_v25.py`)**: Xóa biệt thự trùng tọa độ 0.0m (`fv_ch_01`, tổng biệt thự Pháp còn `101` công trình); dời 4 biệt thự va chạm gồm `fv_tp_01` (Hotel Du Parc 15 Trần Phú) sang vị trí sạch tách hẳn khỏi Nhà thờ Chính tòa (Con Gà) để không còn khối nhà trắng xám lấn sát mặt tiền.
+- **Đa vật liệu PBR & Chân đế sườn dốc**: Tách đa vật liệu PBR kèm UV mét thực cho 10 biệt thự Pháp từng bị đơn sắc; nâng cao độ/chân đế và kéo dài móng đá chẻ tự nhiên cho các biệt thự nằm trên sườn dốc gắt đường Trần Hưng Đạo.
+- **Tinh chỉnh Thác Cam Ly, Thác Datanla & Giao thông đô thị (`scripts/refine_waterfalls_and_props_v25.py`, `scripts/fix_waterfalls_color_and_boxes_v25.py`, `scripts/upgrade_roads_v24_worker.py`)**:
+  - Thu gọn các cụm hào quang hoa đăng (`water_lantern_glow_blend`) trên Hồ Xuân Hương, Horizon Coffee và Mê Linh xuống kích thước tinh tế (`<= 0.42m`), tắt hoàn toàn vào ban ngày và chỉ tỏa dịu vào ban đêm.
+  - Làm giàu hình học hẻm đá granite rêu Thác Cam Ly (`8.571` tris) và trụ đá bazan Thác Datanla (`33.713` tris), hiệu chỉnh sắc độ rêu ẩm cao nguyên và gỡ bỏ toàn bộ các khối hộp 12-tam-giác thô trùng đè trên 2 thác.
+  - Nới hành lang giải phóng vỉa hè tại nút giao (`junc_clear_sw`) cho ô trung tâm `T_E00_N00` và lọc trùng 2 cột đèn giao lộ (`lamps: 8.551`, `tree_pits: 5.059`, `street_trees: 5.059`).
+
+### 2. Nâng cấp Đồ họa Realtime WebGL & Cây PBR (`Zero-Realloc`)
+- **Chuyển 100% 5.059 cây xanh vỉa hè sang GLB PBR thật (`js/traffic_streamer.js`, `js/pbr_material_library.js`)**: Tải 3 loài đặc trưng Đà Lạt (`phuong_tim_dalat.glb`, `mai_anh_dao.glb`, `pine_dalat_young.glb`) kết hợp `alphaTest`, shader gió cao nguyên GPU (`pinus|needle|alphamask`) và quầng sáng đèn đường ban đêm (`AdditiveBlending`) tự động bật tắt theo chu kỳ ngày–đêm.
+- **Tối ưu hiệu năng Zero-Realloc RenderTarget & Post-Process (`js/realtime_renderer.js`, `js/ultra_hd_satellite.js`)**: Loại bỏ tái cấp phát RenderTarget khi xoay/kéo chuột (`orbit_rt_realloc_delta = 0`), nâng SSAO lên 12-tap sắc nét dưới gầm ban công/bờ kè, bổ sung vi hạt địa hình `< 260m` trên nền vệ tinh UHD và hiệu ứng mặt nước `dalat_realtime_water_v6`.
+- **Nhãn địa danh 3D thông minh (`js/tile_streamer.js`)**: Tự đo chiều rộng chữ (`ctx.measureText`) chống cắt ký tự, tự ẩn khi nhìn quá gần (`< 45m`) hoặc quá xa (`> 2600m`), hỗ trợ bật/tắt nhanh bằng phím `L`.
+
+### 3. Tối ưu Thao tác & Điều hướng UX (`js/dalat_world_engine.js`, `js/sketchup_controls.js`, `css/style.css`, `index.html`, `sw.js`)
+- Thêm **Smooth Damping** cho Orbit/Pan/Zoom-to-Cursor, **Double-Click** bay thẳng tới bề mặt công trình, tốc độ bay WASD/phím mũi tên **thích nghi theo độ cao AGL**, và **chống chui đất 2 miền đồi/thung lũng** (`clampCameraAboveGround` giữ tối thiểu `>= 1.5m–1.65m` trên đồi và vẫn cho phép hạ âm thung lũng Tuyền Lâm/Datanla `y < 0`).
+- Bổ sung **Chế độ Dạo bộ đường phố (`V`, `+1.75m` ngang tầm mắt)**, **La bàn Bắc–Nam xoay trực tiếp (click để quay về hướng Bắc)** và **bật/tắt nhãn địa danh (`L`)**.
+- Khắc phục triệt để 2 lỗi đồng bộ chế độ SketchUp: tự khôi phục `camera.up = (0, 1, 0)` (kèm chống gimbal lock) khi thoát khỏi Top/Bottom View về Mặc định, và tách biến thể vật liệu `InstancedMesh` theo `instanceColor` trong Monochrome/Wireframe/HiddenLine để đạt 0 lỗi WebGL.
+
+### 4. Kết quả Kiểm định & Chỉ số Phát hành
+- **Thống kê kho mô hình**: `808` tệp GLB hợp lệ trên `305` ô Tile 3D, `0` lỗi `validate_glb_file`, `0` đường dẫn hỏng, tổng dung lượng `assets/` `1.5055 GB` (`<= 1.54 GB`).
+- **Kiểm định tổng hợp UX & 10 góc cận cảnh (`scripts/qa_v25_gfx_modelfix_ux_audit.py`)**: `passed = true` (**11/11** bài test UX đạt), **60–60 FPS** trên Desktop `1440x900` và Mobile `390x844`, `0` lỗi page/console/HTTP/WebGL.
+- **Kiểm định không thoái lui**: `qa_streetscape_balcony_v24_audit.py` (`12/12` góc 60 FPS, `0` lỗi) và `golden_suite_12views_audit.py` (`16/16` góc 59–61 FPS, `0` lỗi) đều PASS 100%.
+
+---
+
 # DALAT 3D SIMULATION v2.4 — Ghi Chú Phát Hành Chính Thức (Ban Công 4 Hệ PBR & Hạ Tầng 33 Ô Đường Phố, Vỉa Hè, Cây Xanh, Thiết Bị Giao Thông)
 
 - **Ngày đóng gói**: 08/12/2026

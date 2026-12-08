@@ -394,6 +394,9 @@
       this.pickableMeshes = [];
       this.landmarkMeshes = [];
       this.vegShadowMeshes = [];
+      this.labelSprites = [];
+      this.labelsVisible = true;
+      this._labelWorldPosTmp = new THREE.Vector3();
       this.lodScale = 1.0;
       this.terrainEnhancer = null;
       this.waterEnhancer = null;
@@ -601,7 +604,16 @@
               this.terrainEnhancer(mat);
             }
           }
-          if (mat.emissive && (mat.emissive.r > 0 || mat.emissive.g > 0 || mat.emissive.b > 0)) {
+          const isNightHalo =
+            Boolean(mat.userData && mat.userData.isNightHalo) ||
+            /halo_blend|glow_blend|lantern_glow|bulb_halo/i.test(mName);
+          if (isNightHalo) {
+            mat.userData = Object.assign(mat.userData || {}, { isNightHalo: true });
+            mat.blending = THREE.AdditiveBlending;
+            mat.depthWrite = false;
+            mat.transparent = true;
+            this.registerEmissiveMaterial(mat, mat.emissiveIntensity || 0.8);
+          } else if (mat.emissive && (mat.emissive.r > 0 || mat.emissive.g > 0 || mat.emissive.b > 0)) {
             let baseEi = mat.emissiveIntensity || 1.0;
             if (/growlight|night_growlight/i.test(mName)) {
               mat.emissive.set('#FF5500');
@@ -631,6 +643,11 @@
       }
       const sc = this._currentEmissiveScale != null ? this._currentEmissiveScale : 1.0;
       mat.emissiveIntensity = mat.userData.baseEmissiveIntensity * sc;
+      if (mat.userData.isNightHalo) {
+        const haloOp = sc < 0.35 ? 0.0 : Math.min(0.28, Math.max(0.0, (sc - 0.30) * 0.26));
+        mat.opacity = haloOp;
+        mat.visible = haloOp > 0.01;
+      }
       if (mat.userData.isGreenhousePoly && mat.color) {
         const nightBlend = Math.min(1.0, Math.max(0.0, (sc - 0.15) / 0.85));
         const dayCol = new THREE.Color(mat.userData.dayColorHex || 0xdce6ee);
@@ -644,6 +661,11 @@
       for (const mat of this.emissiveMaterials) {
         const base = (mat.userData && mat.userData.baseEmissiveIntensity) || 1.0;
         mat.emissiveIntensity = base * scale;
+        if (mat.userData && mat.userData.isNightHalo) {
+          const haloOp = scale < 0.35 ? 0.0 : Math.min(0.28, Math.max(0.0, (scale - 0.30) * 0.26));
+          mat.opacity = haloOp;
+          mat.visible = haloOp > 0.01;
+        }
         if (mat.userData && mat.userData.isGreenhousePoly && mat.color) {
           const nightBlend = Math.min(1.0, Math.max(0.0, (scale - 0.15) / 0.85));
           const dayCol = new THREE.Color(mat.userData.dayColorHex || 0xdce6ee);
@@ -1285,13 +1307,19 @@
               this.sanitizeLoadedObject(root, false, root.userData.landmarkMeta);
 
               // Gắn nhãn tên 3D chỉ cho công trình biểu tượng đơn lẻ (không gắn lên 102 biệt thự hoặc cụm đa điểm rộng > 400m)
-              const cleanTitle = String(meta.name_vi || '')
+              let cleanTitle = String(meta.name_vi || '')
                 .split('(')[0]
                 .replace(/\s*Ultra-LOD\d+\s*/gi, ' ')
                 .replace(/\s*LOD\d+\s*/gi, ' ')
                 .replace(/\s*\/\s*.*$/, '')
                 .replace(/\s+/g, ' ')
                 .trim();
+              if (cleanTitle.length > 30 && cleanTitle.includes('–')) {
+                cleanTitle = cleanTitle.split('–')[0].trim();
+              }
+              if (cleanTitle.length > 32) {
+                cleanTitle = `${cleanTitle.slice(0, 30).trim()}…`;
+              }
               const isMultiSiteSpan = Math.max(size.x, size.z) > 400;
               if (!meta.is_french_villa && !isMultiSiteSpan && cleanTitle && !cleanTitle.includes('_')) {
                 const topY = (box.max.y || 24) + 10;
@@ -2330,38 +2358,117 @@
       });
     }
 
+    setLabelsVisible(visible) {
+      this.labelsVisible = Boolean(visible);
+      for (const sp of this.labelSprites) {
+        if (sp) sp.visible = this.labelsVisible;
+      }
+    }
+
     _createLabelSprite(text, x, y, z) {
+      let label = String(text || '').replace(/\s+/g, ' ').trim();
+      if (label.length > 32) {
+        if (label.includes('–')) {
+          label = label.split('–')[0].trim();
+        }
+        if (label.length > 32) {
+          label = `${label.slice(0, 30).trim()}…`;
+        }
+      }
+
       const canvas = document.createElement('canvas');
-      canvas.width = 512;
-      canvas.height = 96;
       const ctx = canvas.getContext('2d');
-      ctx.fillStyle = 'rgba(11, 22, 44, 0.78)';
-      ctx.strokeStyle = 'rgba(52, 211, 153, 0.85)';
-      ctx.lineWidth = 3;
+      let fontSize = 26;
+      ctx.font = `bold ${fontSize}px "Segoe UI", sans-serif`;
+      let textW = ctx.measureText(label).width;
+      const maxAllowW = 768 - 64;
+      if (textW > maxAllowW) {
+        fontSize = Math.max(18, Math.floor((fontSize * maxAllowW) / Math.max(1, textW)));
+        ctx.font = `bold ${fontSize}px "Segoe UI", sans-serif`;
+        textW = ctx.measureText(label).width;
+      }
+
+      const cw = Math.min(768, Math.max(256, Math.ceil(textW + 64)));
+      const ch = 88;
+      canvas.width = cw;
+      canvas.height = ch;
+
+      ctx.fillStyle = 'rgba(11, 22, 44, 0.80)';
+      ctx.strokeStyle = 'rgba(52, 211, 153, 0.88)';
+      ctx.lineWidth = 2.5;
       ctx.beginPath();
       if (typeof ctx.roundRect === 'function') {
-        ctx.roundRect(8, 12, 496, 72, 16);
+        ctx.roundRect(6, 10, cw - 12, ch - 20, 14);
       } else {
-        ctx.rect(8, 12, 496, 72);
+        ctx.rect(6, 10, cw - 12, ch - 20);
       }
       ctx.fill();
       ctx.stroke();
 
-      ctx.font = 'bold 28px "Segoe UI", sans-serif';
+      ctx.font = `bold ${fontSize}px "Segoe UI", sans-serif`;
       ctx.fillStyle = '#f8fafc';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText(text, 256, 48);
+      ctx.fillText(label, cw * 0.5, ch * 0.5 + 1);
 
       const tex = new THREE.CanvasTexture(canvas);
-      const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthTest: false });
+      tex.encoding = THREE.sRGBEncoding;
+      const mat = new THREE.SpriteMaterial({
+        map: tex,
+        transparent: true,
+        depthTest: false,
+        opacity: 1.0,
+      });
       const sprite = new THREE.Sprite(mat);
       sprite.position.set(x, y, z);
-      sprite.scale.set(72, 13.5, 1);
+      const baseH = 10.5;
+      const baseW = (cw / ch) * baseH;
+      sprite.scale.set(baseW, baseH, 1);
+      sprite.userData = Object.assign(sprite.userData || {}, {
+        isDalatLabel: true,
+        baseScaleX: baseW,
+        baseScaleY: baseH,
+      });
+      sprite.visible = this.labelsVisible;
+      this.labelSprites.push(sprite);
       return sprite;
     }
 
-    update(dt, elapsed) {
+    update(dt, elapsed, cameraPos) {
+      if (this.labelSprites.length > 0 && cameraPos) {
+        const compactScale = typeof window !== 'undefined' && window.innerWidth <= 640 ? 0.75 : 1.0;
+        for (let i = 0; i < this.labelSprites.length; i++) {
+          const sp = this.labelSprites[i];
+          if (!sp) continue;
+          if (!this.labelsVisible) {
+            sp.visible = false;
+            continue;
+          }
+          sp.getWorldPosition(this._labelWorldPosTmp);
+          const d = this._labelWorldPosTmp.distanceTo(cameraPos);
+          if (d < 45.0 || d > 2600.0) {
+            sp.visible = false;
+            continue;
+          }
+          let op = 1.0;
+          if (d < 95.0) {
+            op = (d - 45.0) / 50.0;
+          } else if (d > 1900.0) {
+            op = 1.0 - (d - 1900.0) / 700.0;
+          }
+          op = Math.max(0.0, Math.min(1.0, op));
+          if (op <= 0.03) {
+            sp.visible = false;
+            continue;
+          }
+          sp.visible = true;
+          if (sp.material) sp.material.opacity = op;
+          const distScale = Math.max(0.85, Math.min(1.55, 0.72 + d / 1100.0)) * compactScale;
+          const bx = (sp.userData && sp.userData.baseScaleX) || 56;
+          const by = (sp.userData && sp.userData.baseScaleY) || 10.5;
+          sp.scale.set(bx * distScale, by * distScale, 1);
+        }
+      }
       for (const mesh of this.waterMeshes) {
         if (!mesh.visible || !mesh.geometry || !mesh.geometry.userData.baseY) continue;
         if (mesh.material && mesh.material.userData && mesh.material.userData.dalatRealtimeWater) {

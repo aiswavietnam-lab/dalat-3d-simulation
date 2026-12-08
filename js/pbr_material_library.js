@@ -24,12 +24,12 @@
       normal: 'stone_masonry_normal.jpg',
       rough: 'stone_masonry_rough.jpg',
       tileScaleM: 2.5,
-      roughness: 0.84,
+      roughness: 0.86,
       metalness: 0.03,
-      normalScale: 1.12,
-      envIntensity: 0.55,
+      normalScale: 1.32,
+      envIntensity: 0.48,
       minLum: 0.055,
-      colorBoost: 1.16,
+      colorBoost: 1.08,
     },
     granite_paver: {
       albedo: 'granite_paver_albedo.jpg',
@@ -96,12 +96,12 @@
       normal: 'clay_roof_normal.jpg',
       rough: 'clay_roof_rough.jpg',
       tileScaleM: 1.75,
-      roughness: 0.70,
+      roughness: 0.72,
       metalness: 0.03,
-      normalScale: 1.05,
-      envIntensity: 0.72,
+      normalScale: 1.32,
+      envIntensity: 0.65,
       minLum: 0.05,
-      colorBoost: 1.16,
+      colorBoost: 1.05,
     },
     glazed_roof: {
       albedo: 'clay_roof_albedo.jpg',
@@ -110,34 +110,34 @@
       tileScaleM: 1.65,
       roughness: 0.24,
       metalness: 0.08,
-      normalScale: 0.92,
-      envIntensity: 1.25,
+      normalScale: 1.08,
+      envIntensity: 1.18,
       minLum: 0.05,
-      colorBoost: 1.18,
+      colorBoost: 1.12,
     },
     slate_roof: {
       albedo: 'slate_roof_albedo.jpg',
       normal: 'slate_roof_normal.jpg',
       rough: 'slate_roof_rough.jpg',
       tileScaleM: 2.0,
-      roughness: 0.66,
+      roughness: 0.68,
       metalness: 0.06,
-      normalScale: 0.88,
-      envIntensity: 0.75,
+      normalScale: 1.18,
+      envIntensity: 0.70,
       minLum: 0.05,
-      colorBoost: 1.16,
+      colorBoost: 1.04,
     },
     corrugated_metal: {
       albedo: 'corrugated_metal_albedo.jpg',
       normal: 'corrugated_metal_normal.jpg',
       rough: 'corrugated_metal_rough.jpg',
       tileScaleM: 1.85,
-      roughness: 0.44,
-      metalness: 0.48,
-      normalScale: 0.82,
-      envIntensity: 1.05,
+      roughness: 0.46,
+      metalness: 0.44,
+      normalScale: 1.18,
+      envIntensity: 0.96,
       minLum: 0.05,
-      colorBoost: 1.15,
+      colorBoost: 1.04,
     },
     fine_wood: {
       albedo: 'fine_wood_albedo.jpg',
@@ -693,9 +693,9 @@
         return 'water_ripple';
       }
 
-      // 1. Không gắn texture đè lên đèn phát sáng thuần túy, vạch kẻ đường phát sáng hoặc kính
+      // 1. Không gắn texture đè lên đèn phát sáng thuần túy, hào quang đêm, vạch kẻ đường phát sáng hoặc kính
       if (
-        /bulb|neon|streetlamp_emissive|lantern_glow|headlight|taillight|ember|stringlights|string_bulb|growlight|retrosign|road_marking|centerline|pitch_lines|icao_white|taxi_yellow|thermoplastic|dalat_arch_planter_bloom|mat_curb_redwhite_warning/.test(
+        /bulb|neon|streetlamp_emissive|lantern_glow|water_lantern|halo_blend|glow_blend|headlight|taillight|ember|stringlights|string_bulb|growlight|retrosign|road_marking|centerline|pitch_lines|icao_white|taxi_yellow|thermoplastic|dalat_arch_planter_bloom|mat_curb_redwhite_warning/.test(
           n
         )
       ) {
@@ -1016,7 +1016,7 @@
         } else {
           mat.envMapIntensity = mat.envMapIntensity != null ? mat.envMapIntensity : 0.75;
         }
-        if (/foliage|canopy|pine|blossom|flower|petal|hydrangea|fern|willow|cypress|jacaranda|da_quy|tea_bush|leaf|leaves/i.test(matName)) {
+        if (/foliage|canopy|pine|pinus|needle|alphamask|blossom|flower|petal|hydrangea|fern|willow|cypress|jacaranda|da_quy|tea_bush|leaf|leaves/i.test(matName)) {
           this.applyFoliageWindShader(mat, null);
         }
         if (isSharedTileMat) {
@@ -1041,10 +1041,18 @@
         return { material: mat, tileScaleM: 4.0 };
       }
 
-      // Kính màu (Hoa Dã Quỳ, Nụ Atiso), cửa sổ biệt thự, màng nhà kính -> tăng phản xạ bầu trời & phát sáng đêm nhà kính
+      // Kính màu (Hoa Dã Quỳ, Nụ Atiso), cửa sổ biệt thự, màng nhà kính, hào quang đèn đêm -> tinh chỉnh vật liệu
       if (!isWaterLayer && (mat.transparent || (typeof mat.opacity === 'number' && mat.opacity < 0.96))) {
         const mn = String(mat.name || '');
-        if (/greenhouse|nha_kinh|poly_film|glasshouse/i.test(mn)) {
+        if (/halo_blend|glow_blend|lantern_glow|bulb_halo/i.test(mn)) {
+          mat.blending = THREE.AdditiveBlending;
+          mat.depthWrite = false;
+          mat.transparent = true;
+          mat.roughness = 0.4;
+          mat.metalness = 0.0;
+          mat.envMapIntensity = 0.0;
+          mat.userData = Object.assign(mat.userData || {}, { isNightHalo: true });
+        } else if (/greenhouse|nha_kinh|poly_film|glasshouse/i.test(mn)) {
           mat.roughness = 0.36;
           mat.metalness = 0.04;
           mat.envMapIntensity = 0.35;

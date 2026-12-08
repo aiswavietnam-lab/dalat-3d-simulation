@@ -300,6 +300,13 @@
         this._cleanupSketchupTransientStates();
         if (this.isParallel) this.setParallelProjection(false, true);
         if (this.isTwoPoint) this.setTwoPointPerspective(false, true);
+        this.perspCamera.up.set(0, 1, 0);
+        if (this.orthoCamera) this.orthoCamera.up.set(0, 1, 0);
+        const off = new THREE.Vector3().subVectors(this.perspCamera.position, this.engine.target);
+        if (Math.hypot(off.x, off.z) < 0.5) {
+          this.perspCamera.position.z += Math.max(8.0, off.length() * 0.25);
+        }
+        this.perspCamera.lookAt(this.engine.target);
         if (this.xrayEnabled) this.xrayEnabled = false;
         if (this.edgesEnabled) this.edgesEnabled = false;
         if (this.backEdgesEnabled) this.backEdgesEnabled = false;
@@ -311,6 +318,9 @@
           this._rebuildEdgeOverlay(false);
         }
       } else {
+        if (this.engine && typeof this.engine.setWalkMode === 'function' && this.engine.walkMode) {
+          this.engine.setWalkMode(false, true);
+        }
         this.setActiveTool('select', true);
       }
 
@@ -733,8 +743,16 @@
       if (e.button === 1) {
         this.dragKind = 'orbit';
         this.tempRevertTool = true;
-        const hit = this.engine._raycastPoint(e.clientX, e.clientY, true);
-        if (hit) this.engine.target.copy(hit);
+        const hit =
+          typeof this.engine._pickSmartPivot === 'function'
+            ? this.engine._pickSmartPivot(e.clientX, e.clientY)
+            : this.engine._raycastPoint(e.clientX, e.clientY, true);
+        if (hit) {
+          this.engine.target.copy(hit);
+          if (typeof this.engine._showPivotIndicator === 'function') {
+            this.engine._showPivotIndicator(hit);
+          }
+        }
         this.engine.container.classList.add('is-dragging');
         return;
       }
@@ -745,8 +763,16 @@
           case 'orbit': {
             this.dragKind = 'orbit';
             if (e.pointerType !== 'touch') {
-              const hit = this.engine._raycastPoint(e.clientX, e.clientY, true);
-              if (hit) this.engine.target.copy(hit);
+              const hit =
+                typeof this.engine._pickSmartPivot === 'function'
+                  ? this.engine._pickSmartPivot(e.clientX, e.clientY)
+                  : this.engine._raycastPoint(e.clientX, e.clientY, true);
+              if (hit) {
+                this.engine.target.copy(hit);
+                if (typeof this.engine._showPivotIndicator === 'function') {
+                  this.engine._showPivotIndicator(hit);
+                }
+              }
             }
             this.engine.container.classList.add('is-dragging');
             break;
@@ -1332,7 +1358,13 @@
       spherical.phi = Math.max(0.03, Math.min(Math.PI - 0.03, spherical.phi));
       offset.setFromSpherical(spherical);
       cam.position.copy(this.engine.target).add(offset);
-      if (!this.isParallel && cam.position.y < 2.2) cam.position.y = 2.2;
+      if (!this.isParallel) {
+        if (typeof this.engine.clampCameraAboveGround === 'function') {
+          this.engine.clampCameraAboveGround(1.5);
+        } else if (cam.position.y < 2.2) {
+          cam.position.y = 2.2;
+        }
+      }
       cam.lookAt(this.engine.target);
     }
 
@@ -1433,7 +1465,11 @@
       if (factor > 0) {
         this.engine.target.lerp(hit, 0.22);
       }
-      if (cam.position.y < 2.2) cam.position.y = 2.2;
+      if (typeof this.engine.clampCameraAboveGround === 'function') {
+        this.engine.clampCameraAboveGround(1.5);
+      } else if (cam.position.y < 2.2) {
+        cam.position.y = 2.2;
+      }
       cam.lookAt(this.engine.target);
       this.engine._updateGpsHud(hit);
       this._syncVcb();
@@ -2141,9 +2177,23 @@
       }
       if (this.engine.trafficStreamer && this.engine.trafficStreamer.group) {
         this.engine.trafficStreamer.group.traverse((obj) => {
-          if (obj.isMesh && obj.material) this._applyStyleToMesh(obj, 'buildings');
+          if (!obj.isMesh || !obj.material) return;
+          const k = /^props_(street_trees|planters)/i.test(obj.name || '') ? 'vegetation' : 'buildings';
+          this._applyStyleToMesh(obj, k);
         });
       }
+    }
+
+    _resolveStyleMaterialForMesh(baseMat, mesh) {
+      if (!baseMat || !mesh || !mesh.isInstancedMesh) return baseMat;
+      // Three.js r128: tách material giữa InstancedMesh có và không có instanceColor để tránh lỗi WebGLAttributes.get(null)
+      const variantKey = mesh.instanceColor ? '_suInstColorMat' : '_suInstPlainMat';
+      if (!baseMat[variantKey]) {
+        const cloned = baseMat.clone();
+        cloned.name = `${baseMat.name || 'su_style'}${variantKey}`;
+        baseMat[variantKey] = cloned;
+      }
+      return baseMat[variantKey];
     }
 
     _applyStyleToMesh(mesh, layerKey) {
@@ -2225,6 +2275,7 @@
           mesh.material = origMat;
           return;
         }
+        let targetMat = this._sharedMonoMat;
         if (this.xrayEnabled && (layerKey === 'landmarks' || layerKey === 'buildings')) {
           if (!this._sharedMonoXrayMat) {
             this._sharedMonoXrayMat = this._sharedMonoMat.clone();
@@ -2232,29 +2283,28 @@
             this._sharedMonoXrayMat.opacity = 0.38;
             this._sharedMonoXrayMat.depthWrite = false;
           }
-          mesh.material = this._sharedMonoXrayMat;
+          targetMat = this._sharedMonoXrayMat;
         } else if (layerKey === 'terrain') {
-          mesh.material = this._sharedMonoTerrainMat;
+          targetMat = this._sharedMonoTerrainMat;
         } else if (layerKey === 'water') {
-          mesh.material = this._sharedMonoWaterMat;
+          targetMat = this._sharedMonoWaterMat;
         } else if (layerKey === 'roads') {
-          mesh.material = this._sharedMonoRoadMat;
-        } else {
-          mesh.material = this._sharedMonoMat;
+          targetMat = this._sharedMonoRoadMat;
         }
+        mesh.material = this._resolveStyleMaterialForMesh(targetMat, mesh);
         return;
       }
 
       if (this.faceStyle === 'wireframe') {
-        mesh.material = this._sharedWireMat;
+        mesh.material = this._resolveStyleMaterialForMesh(this._sharedWireMat, mesh);
         return;
       }
 
       if (this.faceStyle === 'hidden_line') {
-        if (layerKey === 'terrain') mesh.material = this._sharedHiddenTerrainMat;
-        else if (layerKey === 'water') mesh.material = this._sharedHiddenWaterMat;
-        else if (layerKey === 'roads') mesh.material = this._sharedHiddenTerrainMat;
-        else mesh.material = this._sharedHiddenMat;
+        let targetHidden = this._sharedHiddenMat;
+        if (layerKey === 'terrain' || layerKey === 'roads') targetHidden = this._sharedHiddenTerrainMat;
+        else if (layerKey === 'water') targetHidden = this._sharedHiddenWaterMat;
+        mesh.material = this._resolveStyleMaterialForMesh(targetHidden, mesh);
       }
     }
 
