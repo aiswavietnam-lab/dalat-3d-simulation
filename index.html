@@ -482,14 +482,19 @@
   <!-- Three.js r128 + GLTFLoader + Shared PBR Material Pool + Realtime Renderer + Ultra-HD Satellite Z19/20 + LOD Tile Streamer + Minimap Radar & Tour -->
   <script src="./js/vendor/three.min.js"></script>
   <script src="./js/vendor/GLTFLoader.js"></script>
-  <script src="./js/pbr_material_library.js?v=20261207b"></script>
-  <script src="./js/realtime_renderer.js?v=20261207b"></script>
-  <script src="./js/ultra_hd_satellite.js?v=20261207b"></script>
-  <script src="./js/tile_streamer.js?v=20261207b"></script>
-  <script src="./js/traffic_streamer.js?v=20261207b"></script>
+  <script src="./js/pbr_material_library.js?v=20261208a"></script>
+  <script src="./js/realtime_renderer.js?v=20261207c"></script>
+  <script src="./js/ultra_hd_satellite.js?v=20261207c"></script>
+  <script src="./js/tile_streamer.js?v=20261207c"></script>
+  <script src="./js/traffic_streamer.js?v=20261208a"></script>
   <script src="./js/minimap_hud.js?v=20261207b"></script>
   <script src="./js/sketchup_controls.js?v=20261207b"></script>
-  <script src="./js/dalat_world_engine.js?v=20261207b"></script>
+  <script src="./js/dalat_world_engine.js?v=20261207c"></script>
   <script src="./js/atlas_hud.js?v=20261207b"></script>
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      navigator.serviceWorker.register('./sw.js').catch(function () {});
+    }
+  </script>
 </body>
 </html>

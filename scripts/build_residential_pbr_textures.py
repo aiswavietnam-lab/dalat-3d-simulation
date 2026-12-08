@@ -607,6 +607,183 @@ def build_balcony_railing() -> None:
         old_jpg.unlink()
 
 
+def _save_railing_set(prefix: str, rgba: np.ndarray, height: np.ndarray, rough: np.ndarray, normal_strength: float = 4.6) -> None:
+    """Xuất đồng bộ 1 bộ texture lan can (albedo RGBA 512x512, rough JPG, normal JPG)."""
+    im_rgba = Image.fromarray(np.clip(rgba, 0, 255).astype(np.uint8), mode="RGBA").resize((512, 512), Image.Resampling.LANCZOS)
+    im_rgba.save(PBR_DIR / f"{prefix}_albedo.png", format="PNG", optimize=True)
+    im_rough = Image.fromarray(np.clip(rough, 0, 255).astype(np.uint8), mode="L").resize((512, 512), Image.Resampling.LANCZOS)
+    save_jpg_444(im_rough, PBR_DIR / f"{prefix}_rough.jpg", quality=90)
+    norm_img = height_to_normal_rgb(height, strength=normal_strength).resize((512, 512), Image.Resampling.LANCZOS)
+    save_jpg_444(norm_img, PBR_DIR / f"{prefix}_normal.jpg", quality=90)
+
+
+def build_extra_balcony_railings() -> None:
+    """Sinh 3 hệ texture lan can PBR bổ sung (con tiện đá cổ điển, nan gỗ thông Đà Lạt, kính cường lực khung thép)."""
+    sz = WORK_SZ
+    yy, xx = np.mgrid[0:sz, 0:sz]
+    stone_noise = make_tileable_noise((sz, sz), [(8, 0.45), (24, 0.30), (72, 0.16)], seed=2401)
+    wood_noise = make_tileable_noise((sz, sz), [(6, 0.25), (36, 0.45), (120, 0.30)], seed=2402)
+
+    # 1. Lan can con tiện đá / xi măng giả đá cổ điển Đà Lạt (dalat_railing_balustrade_*)
+    rgba = np.zeros((sz, sz, 4), dtype=np.float32)
+    height = np.full((sz, sz), -0.40, dtype=np.float32)
+    rough = np.full((sz, sz), 192.0, dtype=np.float32)
+
+    cream_base = np.array([224.0, 214.0, 194.0], dtype=np.float32)
+    cream_tex = np.clip(cream_base[None, None, :] + stone_noise[..., None] * 14.0, 145.0, 245.0)
+    # Tay vịn mũ đá phía trên (py = 0 .. 220)
+    rgba[0:220, :, :3] = cream_tex[0:220, :] * 1.04
+    rgba[0:48, :, :3] *= 1.07
+    rgba[178:220, :, :3] *= 0.78
+    rgba[0:220, :, 3] = 255.0
+    height[0:220, :] = 0.50 + stone_noise[0:220, :] * 0.05
+    rough[0:220, :] = 175.0
+    # Đế đá bên dưới (py = sz - 235 .. sz)
+    rgba[sz - 235 : sz, :, :3] = cream_tex[sz - 235 : sz, :] * 0.94
+    rgba[sz - 235 : sz - 195, :, :3] *= 1.04
+    rgba[sz - 235 : sz, :, 3] = 255.0
+    height[sz - 235 : sz, :] = 0.46 + stone_noise[sz - 235 : sz, :] * 0.05
+    rough[sz - 235 : sz, :] = 198.0
+
+    # 7 con tiện tiện tròn cổ điển có cổ thắt & bầu bụng + 2 trụ vuông hai bên
+    centers = [int(round((i + 0.5) * sz / 8.0)) for i in range(8)]
+    y_norm = np.clip((yy.astype(np.float32) - 220.0) / max(1.0, (sz - 455.0)), 0.0, 1.0)
+    # Biên dạng bán kính con tiện: loe ở 2 đầu, thắt cổ ở y=0.22, phình bầu ở y=0.62
+    belly = np.exp(-((y_norm - 0.62) / 0.22) ** 2) * 34.0
+    collar = np.exp(-((y_norm - 0.22) / 0.10) ** 2) * 14.0
+    cap_flare = np.exp(-((y_norm - 0.03) / 0.07) ** 2) * 28.0 + np.exp(-((y_norm - 0.96) / 0.08) ** 2) * 32.0
+    radius_map = 28.0 + belly - collar + cap_flare
+
+    in_body_y = (yy >= 210) & (yy <= sz - 225)
+    for idx, cx in enumerate(centers):
+        dx = np.abs(xx.astype(np.float32) - float(cx))
+        if idx in (0, 4):
+            # Trụ vuông chính nặng chắc chắn hơn
+            hw = 58.0
+            mask = in_body_y & (dx <= hw)
+            shade = 1.04 - 0.16 * (dx / hw) ** 2
+            rgba[mask, :3] = cream_tex[mask] * shade[mask, None]
+            rgba[mask, 3] = 255.0
+            height[mask] = 0.45 - 0.08 * (dx[mask] / hw) ** 2
+            rough[mask] = 182.0
+        else:
+            r = radius_map
+            mask = in_body_y & (dx <= r)
+            rel_m = np.clip(dx[mask] / np.maximum(r[mask], 1.0), 0.0, 1.0)
+            cyl_shade = 0.78 + 0.30 * np.sqrt(np.maximum(0.0, 1.0 - rel_m * rel_m))
+            rgba[mask, :3] = cream_tex[mask] * cyl_shade[:, None]
+            rgba[mask, 3] = 255.0
+            height[mask] = 0.42 * np.sqrt(np.maximum(0.0, 1.0 - rel_m * rel_m))
+            rough[mask] = 178.0
+
+    _save_railing_set("dalat_railing_balustrade", rgba, height, rough, normal_strength=4.8)
+
+    # 2. Lan can nan gỗ thông Đà Lạt ấm áp & khung sắt đen (dalat_railing_wood_slat_*)
+    rgba = np.zeros((sz, sz, 4), dtype=np.float32)
+    height = np.full((sz, sz), -0.35, dtype=np.float32)
+    rough = np.full((sz, sz), 145.0, dtype=np.float32)
+
+    pine_base = np.array([154.0, 96.0, 52.0], dtype=np.float32)
+    # Vân gỗ sọc dọc/ngang nhẹ
+    grain = np.sin(xx.astype(np.float32) * 0.08 + wood_noise * 3.5) * 9.0 + wood_noise * 12.0
+    pine_tex = np.clip(pine_base[None, None, :] + grain[..., None] * np.array([1.1, 0.85, 0.55]), 75.0, 215.0)
+    iron_dark = np.array([38.0, 42.0, 48.0], dtype=np.float32)
+
+    # Tay vịn trên bằng gỗ thông dày & bo cạnh (py = 0 .. 190)
+    rgba[0:190, :, :3] = pine_tex[0:190, :] * 1.05
+    rgba[0:36, :, :3] *= 1.12
+    rgba[155:190, :, :3] *= 0.78
+    rgba[0:190, :, 3] = 255.0
+    height[0:190, :] = 0.45
+    rough[0:190, :] = 122.0
+
+    # Khung sắt hộp dưới đáy (py = sz - 195 .. sz) và thanh giữ trên/dưới
+    for y0, y1 in ((220, 265), (sz - 250, sz - 205), (sz - 195, sz)):
+        rgba[y0:y1, :, :3] = iron_dark if y1 < sz - 10 else np.array([182.0, 176.0, 166.0], dtype=np.float32)
+        rgba[y0:y1, :, 3] = 255.0
+        height[y0:y1, :] = 0.30
+        rough[y0:y1, :] = 110.0 if y1 < sz - 10 else 186.0
+
+    # 14 nan gỗ đứng đều (rộng 84 px, khe hở ~62 px để xuyên sáng đẹp từ xa)
+    for si in range(14):
+        sx = int(round((si + 0.5) * sz / 14.0))
+        if si in (0, 7):
+            # Trụ thép hộp đứng hai đầu & giữa
+            rgba[190 : sz - 195, sx - 36 : sx + 36, :3] = iron_dark * 1.12
+            rgba[190 : sz - 195, sx - 36 : sx + 36, 3] = 255.0
+            height[190 : sz - 195, sx - 36 : sx + 36] = 0.36
+            rough[190 : sz - 195, sx - 36 : sx + 36] = 95.0
+        else:
+            hw = 42
+            rgba[250 : sz - 240, sx - hw : sx + hw, :3] = pine_tex[250 : sz - 240, sx - hw : sx + hw]
+            rgba[250 : sz - 240, sx - hw : sx - hw + 10, :3] *= 0.85
+            rgba[250 : sz - 240, sx + hw - 10 : sx + hw, :3] *= 0.85
+            rgba[250 : sz - 240, sx - hw : sx + hw, 3] = 255.0
+            height[250 : sz - 240, sx - hw : sx + hw] = 0.38
+            rough[250 : sz - 240, sx - hw : sx + hw] = 132.0
+
+    _save_railing_set("dalat_railing_wood_slat", rgba, height, rough, normal_strength=4.4)
+
+    # 3. Lan can kính cường lực khung thép inox hiện đại (dalat_railing_glass_steel_*)
+    rgba = np.zeros((sz, sz, 4), dtype=np.float32)
+    height = np.full((sz, sz), 0.15, dtype=np.float32)
+    rough = np.full((sz, sz), 48.0, dtype=np.float32)
+
+    steel = np.array([178.0, 186.0, 194.0], dtype=np.float32)
+    dark_steel = np.array([58.0, 64.0, 72.0], dtype=np.float32)
+    # Tay vịn inox sáng mảnh (py = 0 .. 145) + khe hở thoáng bên dưới (145 .. 265)
+    rgba[0:145, :, :3] = steel
+    rgba[0:32, :, :3] *= 1.15
+    rgba[110:145, :, :3] *= 0.72
+    rgba[0:145, :, 3] = 255.0
+    height[0:145, :] = 0.48
+    rough[0:145, :] = 58.0
+
+    # Trụ thép đứng & 4 bát kẹp kính (tại 3 vị trí x)
+    post_xs = (110, sz // 2, sz - 110)
+    for px in post_xs:
+        rgba[145 : sz - 140, px - 28 : px + 28, :3] = dark_steel
+        rgba[145 : sz - 140, px - 10 : px + 10, :3] = steel * 0.92
+        rgba[145 : sz - 140, px - 28 : px + 28, 3] = 255.0
+        height[145 : sz - 140, px - 28 : px + 28] = 0.42
+        rough[145 : sz - 140, px - 28 : px + 28] = 68.0
+        # 2 kẹp kính inox mỗi trụ
+        for cy in (420, sz - 410):
+            rgba[cy - 34 : cy + 34, px - 64 : px + 64, :3] = steel
+            rgba[cy - 34 : cy + 34, px - 64 : px + 64, 3] = 255.0
+            height[cy - 34 : cy + 34, px - 64 : px + 64] = 0.46
+            rough[cy - 34 : cy + 34, px - 64 : px + 64] = 52.0
+
+    # Gờ chân sàn bê tông/đá xám dưới cùng (py = sz - 155 .. sz)
+    rgba[sz - 155 : sz, :, :3] = np.array([186.0, 184.0, 178.0], dtype=np.float32)
+    rgba[sz - 155 : sz, :, 3] = 255.0
+    height[sz - 155 : sz, :] = 0.36
+    rough[sz - 155 : sz, :] = 175.0
+
+    # Tấm kính cường lực màu xanh ngọc phản quang (py = 265 .. sz - 210):
+    # Dùng khung viền kính phản sáng + dải phản xạ bầu trời chéo (alpha=255) và lưới điểm thoáng (alpha=0) giúp nhìn xuyên thấu với alphaTest=0.45
+    glass_region = (yy >= 265) & (yy <= sz - 210)
+    border_glass = glass_region & ((yy <= 295) | (yy >= sz - 240))
+    diag = ((xx.astype(np.float32) * 0.72 + yy.astype(np.float32) * 1.15) % 420.0)
+    glint_band = glass_region & ((diag < 78.0) | ((diag > 125.0) & (diag < 155.0)))
+    # Dải gân kính kẻ ngang mảnh + chấm micro-dither cách 4px giữ ánh xanh ngọc nhưng vẫn lộ rõ cửa sau kính
+    dither_dot = glass_region & ((xx % 4 == 0) & (yy % 4 == 0))
+    glass_opaque = border_glass | glint_band | dither_dot
+    # Loại phần bị trụ đè
+    post_mask = np.zeros((sz, sz), dtype=bool)
+    for px in post_xs:
+        post_mask |= (np.abs(xx - px) <= 32)
+    glass_draw = glass_opaque & (~post_mask)
+    glass_col = np.array([154.0, 204.0, 218.0], dtype=np.float32)
+    rgba[glass_draw, :3] = glass_col
+    rgba[glint_band & (~post_mask), :3] = np.array([196.0, 230.0, 240.0], dtype=np.float32)
+    rgba[glass_draw, 3] = 255.0
+    height[glass_draw] = 0.24
+    rough[glass_draw] = 34.0
+
+    _save_railing_set("dalat_railing_glass_steel", rgba, height, rough, normal_strength=3.6)
+
+
 def main() -> int:
     PBR_DIR.mkdir(parents=True, exist_ok=True)
     for var in ("cream", "ochre", "modern", "brick", "rose", "chalet"):
@@ -616,9 +793,11 @@ def main() -> int:
     print("[PBR] Sinh xong dalat_shopfront_ground_*", flush=True)
     build_balcony_railing()
     print("[PBR] Sinh xong dalat_balcony_railing_*", flush=True)
+    build_extra_balcony_railings()
+    print("[PBR] Sinh xong 3 hệ lan can PBR bổ sung (balustrade, wood_slat, glass_steel)", flush=True)
     created = sorted(PBR_DIR.glob("dalat_*"))
     tot_kb = sum(f.stat().st_size for f in created) / 1024.0
-    print(f"[DONE] Đã xuất {len(created)} tệp PBR mặt đứng Đà Lạt ({tot_kb:.1f} KB).", flush=True)
+    print(f"[DONE] Đã xuất {len(created)} tệp PBR mặt đứng & lan can Đà Lạt ({tot_kb:.1f} KB).", flush=True)
     return 0
 
 

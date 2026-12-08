@@ -299,6 +299,9 @@
       if (badge) badge.textContent = 'Đang nạp thế giới 3D Đà Lạt...';
 
       const index = await this.streamer.refreshWorldIndex();
+      if (this.ultraHdSatellite && typeof this.ultraHdSatellite.releaseBootHold === 'function') {
+        this.ultraHdSatellite.releaseBootHold();
+      }
       const counts = (index && index.counts) || {};
       const hasReal = Boolean(index && index.has_real_assets);
 

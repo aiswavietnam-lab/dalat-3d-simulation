@@ -1,3 +1,22 @@
+# DALAT 3D SIMULATION v2.4 — Ghi Chú Phát Hành Chính Thức (Ban Công 4 Hệ PBR & Hạ Tầng 33 Ô Đường Phố, Vỉa Hè, Cây Xanh, Thiết Bị Giao Thông)
+
+- **Ngày đóng gói**: 08/12/2026
+- **Quy mô xử lý song song**: Điều phối **20 nhóm tác vụ song song** (`Shards 01–18` dựng hình & đường phố, `Shard 19` renderer `InstancedMesh`, `Shard 20` kiểm định QA) nâng cấp chiều sâu kiến trúc từng công trình lên chi tiết ban công/lan can và hoàn thiện hạ tầng giao thông đô thị trên **33 ô** trung tâm & cửa ngõ.
+- **Hạng mục nâng cấp chính**:
+  - **Ban công & 4 hệ lan can PBR trên 190/190 ô nhà dân & 102 Biệt Thự Pháp**:
+    + Sinh bổ sung 9 tệp texture lan can PBR xuyên thấu (`assets/pbr/dalat_railing_{balustrade,wood_slat,glass_steel}_{albedo.png,normal.jpg,rough.jpg}`, `alphaTest: 0.42`, nâng tổng lên **40 tệp PBR kiến trúc**), phối hợp cùng lan can sắt mỹ thuật (`dalat_balcony_railing`).
+    + Nâng cấp toàn diện `190` ô nhà dân (`57` ô lõi + `133` ô vùng ven) với sàn ban công dày `0.18m`, công-xôn vát chéo 3D, trụ góc & tay vịn trên 3D, khung cửa đôi ra ban công, biến thể ban công góc L & ban công Pháp (`Juliet`), sân thượng lan can thoáng kèm giàn lam gỗ `Pergola`, và bồn hoa 2 lớp (chậu đất nung + tán lá + hoa hồng/cẩm tú cầu); dọn bỏ các khối nhựa mờ lớn trùm lên ngã tư nội đô (Ngã 5 Đại Học, Phan Đình Phùng).
+    + Nâng cấp `102/102` Biệt Thự Pháp (`assets/french_villas/fv_*.glb`): bổ sung `TEXCOORD_0` chuẩn mét `2.8m` cho `1.022` lưới primitive, tay vịn 3D và `1.288` chậu hoa trên cụm `wrought_iron_balconies_3d`.
+  - **Mở rộng 33 ô đường bộ PBR, Vỉa hè, Bồn cây, Vạch kẻ đường & Thiết bị giao thông**:
+    + Mở rộng từ `25` lên **`33` ô đường bộ PBR** (`9` `RING_0` + `16` `RING_1` + `8` ô cửa ngõ mới Lạc Dương, Tà Nung, Trại Mát – Cầu Đất), bổ sung **bó vỉa sơn Đỏ–Trắng `Mat_Curb_RedWhite_Warning`**, vỉa hè nội đô thụt gọn khỏi lòng nút giao `7.5m` (0% vệt vỉa hè/bó vỉa đâm ngang ngã tư), dốc hạ vỉa, dải phân cách giữa (`>= 13.5m`), vạch ngựa vằn 2 đầu, vạch dừng `0.42m`, mũi tên chỉ hướng và gờ giảm tốc vàng.
+    + Hợp nhất `api/road-sidewalk-props.json` (`0.676 MB`) & `js/traffic_streamer.js` (`31` GPU `InstancedMesh`): **`8.553`** đèn đường, **`5.060`** bồn cây granite & cây xanh vỉa hè 3 loài đa cụm tán tự nhiên có `vertexColors` (Phượng tím, Mai anh đào, Thông 3 lá tỉa cao), **`313`** chậu hoa vỉa hè, **`272`** ghế gỗ công viên, **`85`** cụm đèn tín hiệu giao thông cần vươn tự chuyển pha Đỏ–Vàng–Xanh chu kỳ `16s`, **`301`** biển báo QCVN 41 bằng `CanvasTexture`, **`2.587`** thanh hộ lan đèo dốc, **`329`** trụ bollard và mở rộng **`135`** tuyến giao thông (`api/road-traffic-routes.json`).
+- **Ngân sách & Hiệu năng WebGL**:
+  - `api/world-index.json`: **`809` GLBs**, `305` tile, `roads_infrastructure=33`, `building_tiles=361`, **`0` URL hỏng** (`1.059/1.059` hợp lệ).
+  - Tổng dung lượng `assets/`: **`1.5043 GB`** (`<= 1.54 GB`), GLB lớn nhất **`9.043 MB`** (`0` tệp vượt `25 MB`).
+  - Kiểm định Playwright 2 vòng thực tế đạt **PASS 100%** trên **12 góc đường phố/ban công** (gồm 3 cửa ngõ mới + Mobile `390×844` ở **`60 FPS`**) và **16 góc chuẩn vàng + Atlas UI** (**`60 FPS`**), **`0` lỗi JS/Console/HTTP/WebGL**.
+
+---
+
 # DALAT 3D SIMULATION v2.3 — Ghi Chú Phát Hành Chính Thức (Phủ Kín 190 Ô Nhà Dân 6 Phong Cách PBR Toàn Đà Lạt)
 
 - **Ngày đóng gói**: 04/12/2026

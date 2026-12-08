@@ -376,6 +376,51 @@
       colorBoost: 1.02,
       preserveAlbedoColor: true,
     },
+    balcony_railing_balustrade: {
+      albedo: 'dalat_railing_balustrade_albedo.png',
+      normal: 'dalat_railing_balustrade_normal.jpg',
+      rough: 'dalat_railing_balustrade_rough.jpg',
+      tileScaleM: 2.4,
+      roughness: 0.72,
+      metalness: 0.04,
+      normalScale: 0.96,
+      envIntensity: 0.80,
+      minLum: 0.08,
+      colorBoost: 1.0,
+      preserveAlbedoColor: true,
+      alphaTest: 0.42,
+      doubleSide: true,
+    },
+    balcony_railing_wood_slat: {
+      albedo: 'dalat_railing_wood_slat_albedo.png',
+      normal: 'dalat_railing_wood_slat_normal.jpg',
+      rough: 'dalat_railing_wood_slat_rough.jpg',
+      tileScaleM: 2.4,
+      roughness: 0.62,
+      metalness: 0.12,
+      normalScale: 0.95,
+      envIntensity: 0.84,
+      minLum: 0.06,
+      colorBoost: 1.02,
+      preserveAlbedoColor: true,
+      alphaTest: 0.42,
+      doubleSide: true,
+    },
+    balcony_railing_glass_steel: {
+      albedo: 'dalat_railing_glass_steel_albedo.png',
+      normal: 'dalat_railing_glass_steel_normal.jpg',
+      rough: 'dalat_railing_glass_steel_rough.jpg',
+      tileScaleM: 2.4,
+      roughness: 0.24,
+      metalness: 0.42,
+      normalScale: 0.85,
+      envIntensity: 1.05,
+      minLum: 0.08,
+      colorBoost: 1.02,
+      preserveAlbedoColor: true,
+      alphaTest: 0.42,
+      doubleSide: true,
+    },
   };
 
   class DalatPbrMaterialLibrary {
@@ -392,6 +437,9 @@
       this.sharedNamedMatPool = new Map();
       this.envCache = new Map();
       this.pendingTextures = 0;
+      this._texQueue = [];
+      this._activeTexLoads = 0;
+      this._maxConcurrentTex = 3;
       this.pmremGenerator = null;
 
       if (renderer && typeof THREE.PMREMGenerator === 'function') {
@@ -499,24 +547,65 @@
       }
     }
 
+    _makeNeutralCanvas(kind) {
+      const c = document.createElement('canvas');
+      c.width = 2;
+      c.height = 2;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle =
+        kind === 'normal' ? '#8080ff' :
+        kind === 'emissive' ? '#000000' :
+        kind === 'rough' ? '#cccccc' : '#dcdcdc';
+      ctx.fillRect(0, 0, 2, 2);
+      return c;
+    }
+
+    _pumpTexQueue() {
+      if (!this._texQueue.length || this._activeTexLoads >= this._maxConcurrentTex) return;
+      this._texQueue.sort((a, b) => a.priority - b.priority);
+      while (this._activeTexLoads < this._maxConcurrentTex && this._texQueue.length > 0) {
+        const job = this._texQueue.shift();
+        this._activeTexLoads += 1;
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        const finalize = () => {
+          this._activeTexLoads = Math.max(0, this._activeTexLoads - 1);
+          this.pendingTextures = Math.max(0, this.pendingTextures - 1);
+          this._pumpTexQueue();
+        };
+        img.onload = () => {
+          job.tex.image = img;
+          job.tex.needsUpdate = true;
+          finalize();
+        };
+        img.onerror = finalize;
+        img.src = job.url;
+      }
+    }
+
     _getTexture(filename, isSrgb) {
       if (!filename) return null;
       const key = `${filename}|${isSrgb ? 'srgb' : 'lin'}`;
       if (this.textureCache.has(key)) return this.textureCache.get(key);
 
       const url = `${PBR_BASE_URL}/${filename}`;
-      this.pendingTextures += 1;
-      const done = () => {
-        this.pendingTextures = Math.max(0, this.pendingTextures - 1);
-      };
-      const tex = this.texLoader.load(url, done, undefined, done);
+      const lower = String(filename).toLowerCase();
+      const kind = lower.includes('emissive')
+        ? 'emissive'
+        : (lower.includes('normal') ? 'normal' : (lower.includes('rough') ? 'rough' : 'albedo'));
+      const tex = new THREE.CanvasTexture(this._makeNeutralCanvas(kind));
       tex.wrapS = THREE.RepeatWrapping;
       tex.wrapT = THREE.RepeatWrapping;
       tex.anisotropy = this.maxAnisotropy;
-      if (isSrgb && THREE.sRGBEncoding !== undefined) {
-        tex.encoding = THREE.sRGBEncoding;
+      if (THREE.sRGBEncoding !== undefined) {
+        tex.encoding = isSrgb ? THREE.sRGBEncoding : THREE.LinearEncoding;
       }
       this.textureCache.set(key, tex);
+
+      this.pendingTextures += 1;
+      const priority = (lower.includes('water_ripple') || isSrgb) && !lower.includes('emissive') ? 0 : 1;
+      this._texQueue.push({ url, tex, priority });
+      this._pumpTexQueue();
       return tex;
     }
 
@@ -606,7 +695,7 @@
 
       // 1. Không gắn texture đè lên đèn phát sáng thuần túy, vạch kẻ đường phát sáng hoặc kính
       if (
-        /bulb|neon|streetlamp_emissive|lantern_glow|headlight|taillight|ember|stringlights|string_bulb|growlight|retrosign|road_marking|centerline|pitch_lines|icao_white|taxi_yellow|thermoplastic/.test(
+        /bulb|neon|streetlamp_emissive|lantern_glow|headlight|taillight|ember|stringlights|string_bulb|growlight|retrosign|road_marking|centerline|pitch_lines|icao_white|taxi_yellow|thermoplastic|dalat_arch_planter_bloom|mat_curb_redwhite_warning/.test(
           n
         )
       ) {
@@ -631,6 +720,9 @@
       if (/dalat_arch_planter_foliage/.test(n)) {
         return 'foliage_canopy';
       }
+      if (/dalat_arch_planter_box/.test(n)) {
+        return 'terracotta_paver';
+      }
       if (/dalat_arch_timber_post/.test(n)) {
         return 'fine_wood';
       }
@@ -646,8 +738,20 @@
       if (/dalat_arch_shopfront/.test(n)) {
         return 'facade_shopfront_ground';
       }
+      if (/dalat_arch_balcony_balustrade/.test(n)) {
+        return 'balcony_railing_balustrade';
+      }
+      if (/dalat_arch_balcony_woodslat/.test(n)) {
+        return 'balcony_railing_wood_slat';
+      }
+      if (/dalat_arch_balcony_glasssteel/.test(n)) {
+        return 'balcony_railing_glass_steel';
+      }
       if (/dalat_arch_balcony_railing/.test(n)) {
         return 'balcony_railing';
+      }
+      if (/dalat_arch_handrail_iron|wrought_iron_balustrade/.test(n)) {
+        return 'brushed_metal';
       }
       if (/dalat_arch_wall_solid/.test(n)) {
         return 'heritage_stucco';

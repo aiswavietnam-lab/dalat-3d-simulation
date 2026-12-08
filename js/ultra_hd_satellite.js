@@ -122,43 +122,18 @@
         uPbrTexReady: { value: 0.0 },
       };
 
-      if (typeof THREE.TextureLoader === 'function') {
-        const tLoader = new THREE.TextureLoader();
-        let loadedCount = 0;
-        const prepRepeat = (tex, isSrgb) => {
-          tex.wrapS = THREE.RepeatWrapping;
-          tex.wrapT = THREE.RepeatWrapping;
-          tex.encoding = isSrgb ? THREE.sRGBEncoding : THREE.LinearEncoding;
-          tex.anisotropy = this.maxAnisotropy;
-          tex.needsUpdate = true;
-          loadedCount++;
-          if (loadedCount >= 2) this.sharedUniforms.uPbrTexReady.value = 1.0;
-        };
-        tLoader.load('./assets/pbr/lush_grass_albedo.jpg', (tex) => {
-          prepRepeat(tex, true);
-          this.sharedUniforms.uPbrGrassTex.value = tex;
-        });
-        tLoader.load('./assets/pbr/lush_grass_normal.jpg', (tex) => {
-          prepRepeat(tex, false);
-          this.sharedUniforms.uPbrGrassNrm.value = tex;
-        });
-        tLoader.load('./assets/pbr/lush_grass_rough.jpg', (tex) => {
-          prepRepeat(tex, false);
-          this.sharedUniforms.uPbrGrassRgh.value = tex;
-        });
-        tLoader.load('./assets/pbr/stone_masonry_albedo.jpg', (tex) => {
-          prepRepeat(tex, true);
-          this.sharedUniforms.uPbrRockTex.value = tex;
-        });
-        tLoader.load('./assets/pbr/stone_masonry_normal.jpg', (tex) => {
-          prepRepeat(tex, false);
-          this.sharedUniforms.uPbrRockNrm.value = tex;
-        });
-        tLoader.load('./assets/pbr/stone_masonry_rough.jpg', (tex) => {
-          prepRepeat(tex, false);
-          this.sharedUniforms.uPbrRockRgh.value = tex;
-        });
-      }
+      this._terrainPbrQueue = [
+        { url: './assets/pbr/lush_grass_albedo.jpg', isSrgb: true, key: 'uPbrGrassTex' },
+        { url: './assets/pbr/stone_masonry_albedo.jpg', isSrgb: true, key: 'uPbrRockTex' },
+        { url: './assets/pbr/lush_grass_normal.jpg', isSrgb: false, key: 'uPbrGrassNrm' },
+        { url: './assets/pbr/lush_grass_rough.jpg', isSrgb: false, key: 'uPbrGrassRgh' },
+        { url: './assets/pbr/stone_masonry_normal.jpg', isSrgb: false, key: 'uPbrRockNrm' },
+        { url: './assets/pbr/stone_masonry_rough.jpg', isSrgb: false, key: 'uPbrRockRgh' },
+      ];
+      this._terrainPbrStarted = false;
+      this._terrainPbrLoaded = 0;
+      this._bootHeld = true;
+      this._bootHoldDeadline = performance.now() + 5000;
 
       this._tileCache = new Map();
       this._maxCacheTiles = 384;
@@ -171,6 +146,49 @@
       this._pendingTimer = null;
       this._isInteracting = false;
       this._deferredCommit = null;
+
+      setTimeout(() => { this.releaseBootHold(); }, 4000);
+    }
+
+    _startTerrainPbrLoads() {
+      if (this._terrainPbrStarted || typeof THREE.TextureLoader !== 'function') return;
+      this._terrainPbrStarted = true;
+      const tLoader = new THREE.TextureLoader();
+      const pending = this._terrainPbrQueue.slice();
+      let active = 0;
+
+      const pump = () => {
+        while (active < 2 && pending.length > 0) {
+          const job = pending.shift();
+          active++;
+          tLoader.load(
+            job.url,
+            (tex) => {
+              tex.wrapS = THREE.RepeatWrapping;
+              tex.wrapT = THREE.RepeatWrapping;
+              tex.encoding = job.isSrgb ? THREE.sRGBEncoding : THREE.LinearEncoding;
+              tex.anisotropy = this.maxAnisotropy;
+              tex.needsUpdate = true;
+              this.sharedUniforms[job.key].value = tex;
+              this._terrainPbrLoaded++;
+              if (this._terrainPbrLoaded >= 2) this.sharedUniforms.uPbrTexReady.value = 1.0;
+              active = Math.max(0, active - 1);
+              pump();
+            },
+            undefined,
+            () => {
+              active = Math.max(0, active - 1);
+              pump();
+            }
+          );
+        }
+      };
+      pump();
+    }
+
+    releaseBootHold() {
+      this._bootHeld = false;
+      this._startTerrainPbrLoads();
     }
 
     /**
@@ -494,18 +512,28 @@
       this._pendingKey = winKey;
       const seq = ++this._requestSeq;
 
-      const jobs = [];
+      const coords = [];
       for (let dy = 0; dy < GRID_TILES; dy++) {
         for (let dx = 0; dx < GRID_TILES; dx++) {
-          const tx = win.txMin + dx;
-          const ty = win.tyMin + dy;
-          jobs.push(
-            this._fetchGoogleTile(win.zoom, tx, ty).then((img) => ({ dx, dy, img }))
-          );
+          const distSq = (dx - 3.5) * (dx - 3.5) + (dy - 3.5) * (dy - 3.5);
+          coords.push({ dx, dy, tx: win.txMin + dx, ty: win.tyMin + dy, distSq });
         }
       }
+      coords.sort((a, b) => a.distSq - b.distSq);
 
-      const results = await Promise.all(jobs);
+      const results = new Array(coords.length);
+      let cursor = 0;
+      const workerCount = 6;
+      const runWorker = async () => {
+        while (cursor < coords.length) {
+          if (seq !== this._requestSeq) return;
+          const idx = cursor++;
+          const c = coords[idx];
+          const img = await this._fetchGoogleTile(win.zoom, c.tx, c.ty);
+          results[idx] = { dx: c.dx, dy: c.dy, img };
+        }
+      };
+      await Promise.all(Array.from({ length: workerCount }, runWorker));
       if (seq !== this._requestSeq) return; // Đã có cửa sổ mới hơn
 
       const validCount = results.reduce((acc, r) => acc + (r.img ? 1 : 0), 0);
@@ -550,6 +578,11 @@
       const now = performance.now();
       if (now - this._lastCheckMs < 240) return;
       this._lastCheckMs = now;
+
+      if (this._bootHeld) {
+        if (now < this._bootHoldDeadline) return;
+        this.releaseBootHold();
+      }
 
       const desired = this._desiredWindow(camera, target);
       if (!desired) {

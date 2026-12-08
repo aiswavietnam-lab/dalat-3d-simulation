@@ -115,7 +115,7 @@
       envReflection: false,
       waterQuality: 0.45,
       lodScale: 0.78,
-      maxConcurrentStreams: 3,
+      maxConcurrentStreams: 4,
     },
     balanced: {
       id: 'balanced',
@@ -133,7 +133,7 @@
       envReflection: true,
       waterQuality: 1.0,
       lodScale: 1.05,
-      maxConcurrentStreams: 4,
+      maxConcurrentStreams: 6,
     },
     ultra: {
       id: 'ultra',
@@ -151,7 +151,7 @@
       envReflection: true,
       waterQuality: 1.35,
       lodScale: 1.2,
-      maxConcurrentStreams: 4,
+      maxConcurrentStreams: 6,
     },
   };
 
@@ -757,8 +757,18 @@
     }
 
     _preloadSkyTextures() {
-      const order = ['morning', 'day', 'sunset', 'dusk', 'night'];
-      order.forEach((skyId) => this._ensureSkyTexture(skyId));
+      const initialId = SKY_TEXTURE_FILES[this._currentSkyId] ? this._currentSkyId : 'morning';
+      this._ensureSkyTexture(initialId);
+      const rest = ['morning', 'day', 'sunset', 'dusk', 'night'].filter((id) => id !== initialId);
+      setTimeout(() => {
+        let idx = 0;
+        const loadNext = () => {
+          if (idx >= rest.length) return;
+          this._ensureSkyTexture(rest[idx++]);
+          if (idx < rest.length) setTimeout(loadNext, 1200);
+        };
+        loadNext();
+      }, 7000);
     }
 
     _ensureSkyTexture(skyId) {

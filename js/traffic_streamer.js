@@ -1,17 +1,25 @@
 /**
- * traffic_streamer.js — Hệ Thống Giao Thông 3D Điêu Khắc & Đèn Đường 5 Bóng Đà Lạt
+ * traffic_streamer.js — Hệ Thống Giao Thông 3D Điêu Khắc & Tiện Ích Đường Phố Đà Lạt v2.4
  * Dự án: DALAT_3D_SIMULATION (Three.js r128)
  * ============================================================================
  * - Vận hành ~340 phương tiện 3D điêu khắc bo cong + bánh trụ tròn (Xe khách Phương Trang/Đà Lạt,
  *   Ô tô/Sedan cổ điển, Xe máy Scooter có người lái) chạy mượt theo làn phải & độ dốc địa hình
- * - Đồng bộ hơn 650 trụ đèn đường 5 bóng kiểu Pháp (`./api/road-sidewalk-props.json`) dọc hai bên
- *   vỉa hè các tuyến phố chính bằng 3 draw calls InstancedMesh (60 FPS).
+ * - Dựng 100% bằng THREE.InstancedMesh từ `./api/road-sidewalk-props.json` (60 FPS):
+ *   1. Đèn đường 5 bóng kiểu Pháp (`lamps`, phát sáng theo `applyEmissiveScale`)
+ *   2. Bồn cây vỉa hè (`tree_pits`: viền granite + đất ẩm)
+ *   3. Cây vỉa hè 3 loài tỉa cao (`street_trees`: Phượng tím, Mai anh đào, Thông 3 lá)
+ *   4. Chậu hoa vỉa hè (`flower_planters`: đất nung + tán lá + cụm hoa 2 sắc)
+ *   5. Ghế gỗ công viên (`benches`: chân gang đen + nan gỗ thông)
+ *   6. Đèn tín hiệu giao thông cần vươn (`traffic_signals`: 2 nhóm pha Đỏ/Vàng/Xanh 16s)
+ *   7. Biển báo QCVN 41 (`traffic_signs`: CanvasTexture 128x128 sắc nét 4 loại)
+ *   8. Hộ lan tôn lượn sóng (`guardrails`: thanh W-beam mạ kẽm + trụ thép)
+ *   9. Trụ bollard phản quang (`bollards`: trụ đứng 0.8m + vòng vàng phản quang)
  */
 
 (function (global) {
   'use strict';
 
-  function mergePartGeometries(geoms) {
+  function mergePartGeometries(geoms, includeUv = false) {
     const clean = geoms.map((g) => (g.index ? g.toNonIndexed() : g));
     let totalVerts = 0;
     for (const g of clean) {
@@ -20,6 +28,7 @@
 
     const pos = new Float32Array(totalVerts * 3);
     const nrm = new Float32Array(totalVerts * 3);
+    const uvs = includeUv ? new Float32Array(totalVerts * 2) : null;
     let offset = 0;
 
     for (const g of clean) {
@@ -28,6 +37,9 @@
       const n = g.attributes.normal.array;
       pos.set(p, offset * 3);
       nrm.set(n, offset * 3);
+      if (uvs && g.attributes.uv) {
+        uvs.set(g.attributes.uv.array, offset * 2);
+      }
       offset += g.attributes.position.count;
       g.dispose();
     }
@@ -35,6 +47,9 @@
     const out = new THREE.BufferGeometry();
     out.setAttribute('position', new THREE.BufferAttribute(pos, 3));
     out.setAttribute('normal', new THREE.BufferAttribute(nrm, 3));
+    if (uvs) {
+      out.setAttribute('uv', new THREE.BufferAttribute(uvs, 2));
+    }
     out.computeBoundingSphere();
     return out;
   }
@@ -91,9 +106,16 @@
       this.bikeMeshes = null;
       this.lampGroup = null;
       this.lampGlobeMat = null;
+      this.propsGroup = null;
       this._pendingEmissiveScale = 0.25;
+      this._signalTimer = 0.0;
+      this._signalMeshes = null;
 
       this._tmpMat = new THREE.Matrix4();
+      this._tmpPos = new THREE.Vector3();
+      this._tmpQuat = new THREE.Quaternion();
+      this._tmpScale = new THREE.Vector3(1, 1, 1);
+      this._tmpColor = new THREE.Color();
       this._pos = new THREE.Vector3();
       this._fwd = new THREE.Vector3();
       this._right = new THREE.Vector3();
@@ -161,94 +183,960 @@
         const resp = await fetch(url, { cache: 'no-cache' });
         if (!resp.ok) return;
         const data = await resp.json();
-        const lamps = Array.isArray(data && data.lamps) ? data.lamps : [];
-        if (lamps.length === 0) return;
-
-        // 1. Cast-iron heritage dark-green post & curved 5-arm top candelabra
-        const postParts = [];
-        const basePed = new THREE.CylinderGeometry(0.14, 0.24, 0.85, 8);
-        basePed.translate(0, 0.42, 0);
-        postParts.push(basePed);
-        const shaft = new THREE.CylinderGeometry(0.065, 0.115, 4.15, 8);
-        shaft.translate(0, 2.88, 0);
-        postParts.push(shaft);
-        postParts.push(makeBox(0.95, 0.08, 0.08, 0, 4.92, 0));
-        postParts.push(makeBox(0.08, 0.08, 0.95, 0, 4.92, 0));
-        const postGeo = mergePartGeometries(postParts);
-
-        // 2. Warm brass collar & 5 lantern cups
-        const brassParts = [];
-        const midCollar = new THREE.CylinderGeometry(0.16, 0.16, 0.12, 8);
-        midCollar.translate(0, 0.88, 0);
-        brassParts.push(midCollar);
-        for (const [gx, gy, gz] of [
-          [0, 5.25, 0],
-          [-0.44, 4.98, 0],
-          [0.44, 4.98, 0],
-          [0, 4.98, -0.44],
-          [0, 4.98, 0.44],
-        ]) {
-          const cup = new THREE.CylinderGeometry(0.09, 0.05, 0.12, 7);
-          cup.translate(gx, gy, gz);
-          brassParts.push(cup);
-        }
-        const brassGeo = mergePartGeometries(brassParts);
-
-        // 3. 5 glowing frosted cream globes
-        const globeParts = [];
-        for (const [gx, gy, gz, rad] of [
-          [0, 5.45, 0, 0.2],
-          [-0.44, 5.16, 0, 0.155],
-          [0.44, 5.16, 0, 0.155],
-          [0, 5.16, -0.44, 0.155],
-          [0, 5.16, 0.44, 0.155],
-        ]) {
-          const sp = new THREE.SphereGeometry(rad, 8, 6);
-          sp.translate(gx, gy, gz);
-          globeParts.push(sp);
-        }
-        const globeGeo = mergePartGeometries(globeParts);
-
-        const n = lamps.length;
-        const mPost = new THREE.InstancedMesh(
-          postGeo,
-          new THREE.MeshStandardMaterial({ color: 0x1e352a, roughness: 0.55, metalness: 0.65 }),
-          n
-        );
-        const mBrass = new THREE.InstancedMesh(
-          brassGeo,
-          new THREE.MeshStandardMaterial({ color: 0xc59a45, roughness: 0.35, metalness: 0.8 }),
-          n
-        );
-        this.lampGlobeMat = new THREE.MeshStandardMaterial({
-          color: 0xf9efd6,
-          emissive: new THREE.Color(0xffc96b),
-          emissiveIntensity: 0.14 + this._pendingEmissiveScale * 1.55,
-          roughness: 0.34,
-          metalness: 0.05,
-        });
-        const mGlobes = new THREE.InstancedMesh(globeGeo, this.lampGlobeMat, n);
-        mPost.castShadow = true;
-        mPost.receiveShadow = true;
-        mPost.frustumCulled = false;
-        mBrass.frustumCulled = false;
-        mGlobes.frustumCulled = false;
-
-        const mat = new THREE.Matrix4();
-        const rot = new THREE.Matrix4();
-        for (let i = 0; i < n; i++) {
-          const [lx, ly, lz, yaw] = lamps[i];
-          rot.makeRotationY(yaw || 0);
-          mat.makeTranslation(lx, ly, lz).multiply(rot);
-          mPost.setMatrixAt(i, mat);
-          mBrass.setMatrixAt(i, mat);
-          mGlobes.setMatrixAt(i, mat);
-        }
-        mPost.instanceMatrix.needsUpdate = true;
-        mBrass.instanceMatrix.needsUpdate = true;
-        mGlobes.instanceMatrix.needsUpdate = true;
-        this.group.add(mPost, mBrass, mGlobes);
+        if (!data || typeof data !== 'object') return;
+        this._buildStreetFurnitureFromProps(data);
       } catch (_) {}
+    }
+
+    _buildStreetFurnitureFromProps(data) {
+      if (!data || typeof data !== 'object') return;
+
+      if (!this.propsGroup) {
+        this.propsGroup = new THREE.Group();
+        this.propsGroup.name = 'layer_street_furniture_props';
+        this.group.add(this.propsGroup);
+      } else {
+        while (this.propsGroup.children.length > 0) {
+          this.propsGroup.remove(this.propsGroup.children[0]);
+        }
+        this.lampGlobeMat = null;
+        this._signalMeshes = null;
+      }
+
+      if (Array.isArray(data.lamps) && data.lamps.length > 0) {
+        this._buildLampInstances(data.lamps);
+      }
+      if (Array.isArray(data.tree_pits) && data.tree_pits.length > 0) {
+        this._buildTreePitInstances(data.tree_pits);
+      }
+      if (Array.isArray(data.street_trees) && data.street_trees.length > 0) {
+        this._buildStreetTreeInstances(data.street_trees);
+      }
+      if (Array.isArray(data.flower_planters) && data.flower_planters.length > 0) {
+        this._buildFlowerPlanterInstances(data.flower_planters);
+      }
+      if (Array.isArray(data.benches) && data.benches.length > 0) {
+        this._buildBenchInstances(data.benches);
+      }
+      if (Array.isArray(data.traffic_signals) && data.traffic_signals.length > 0) {
+        this._buildTrafficSignalInstances(data.traffic_signals);
+      }
+      if (Array.isArray(data.traffic_signs) && data.traffic_signs.length > 0) {
+        this._buildTrafficSignInstances(data.traffic_signs);
+      }
+      if (Array.isArray(data.guardrails) && data.guardrails.length > 0) {
+        this._buildGuardrailInstances(data.guardrails);
+      }
+      if (Array.isArray(data.bollards) && data.bollards.length > 0) {
+        this._buildBollardInstances(data.bollards);
+      }
+    }
+
+    _composeYawMatrix(x, y, z, yaw = 0, scale = 1) {
+      this._tmpPos.set(x, y, z);
+      this._tmpQuat.setFromAxisAngle(this._worldUp, yaw || 0);
+      this._tmpScale.set(scale, scale, scale);
+      this._tmpMat.compose(this._tmpPos, this._tmpQuat, this._tmpScale);
+      return this._tmpMat;
+    }
+
+    _filterValidCoords(items) {
+      const out = [];
+      for (let i = 0; i < items.length; i++) {
+        const it = items[i];
+        if (!Array.isArray(it) || it.length < 3) continue;
+        if (!Number.isFinite(it[0]) || !Number.isFinite(it[1]) || !Number.isFinite(it[2])) continue;
+        out.push(it);
+      }
+      return out;
+    }
+
+    _buildLampInstances(rawLamps) {
+      const lamps = this._filterValidCoords(rawLamps);
+      const n = lamps.length;
+      if (n === 0) return;
+
+      // 1. Cast-iron heritage dark-green post & curved 5-arm top candelabra
+      const postParts = [];
+      const basePed = new THREE.CylinderGeometry(0.14, 0.24, 0.85, 8);
+      basePed.translate(0, 0.42, 0);
+      postParts.push(basePed);
+      const shaft = new THREE.CylinderGeometry(0.065, 0.115, 4.15, 8);
+      shaft.translate(0, 2.88, 0);
+      postParts.push(shaft);
+      postParts.push(makeBox(0.95, 0.08, 0.08, 0, 4.92, 0));
+      postParts.push(makeBox(0.08, 0.08, 0.95, 0, 4.92, 0));
+      const postGeo = mergePartGeometries(postParts);
+
+      // 2. Warm brass collar & 5 lantern cups
+      const brassParts = [];
+      const midCollar = new THREE.CylinderGeometry(0.16, 0.16, 0.12, 8);
+      midCollar.translate(0, 0.88, 0);
+      brassParts.push(midCollar);
+      for (const [gx, gy, gz] of [
+        [0, 5.25, 0],
+        [-0.44, 4.98, 0],
+        [0.44, 4.98, 0],
+        [0, 4.98, -0.44],
+        [0, 4.98, 0.44],
+      ]) {
+        const cup = new THREE.CylinderGeometry(0.09, 0.05, 0.12, 7);
+        cup.translate(gx, gy, gz);
+        brassParts.push(cup);
+      }
+      const brassGeo = mergePartGeometries(brassParts);
+
+      // 3. 5 glowing frosted cream globes
+      const globeParts = [];
+      for (const [gx, gy, gz, rad] of [
+        [0, 5.45, 0, 0.2],
+        [-0.44, 5.16, 0, 0.155],
+        [0.44, 5.16, 0, 0.155],
+        [0, 5.16, -0.44, 0.155],
+        [0, 5.16, 0.44, 0.155],
+      ]) {
+        const sp = new THREE.SphereGeometry(rad, 8, 6);
+        sp.translate(gx, gy, gz);
+        globeParts.push(sp);
+      }
+      const globeGeo = mergePartGeometries(globeParts);
+
+      const mPost = new THREE.InstancedMesh(
+        postGeo,
+        new THREE.MeshStandardMaterial({ color: 0x1e352a, roughness: 0.55, metalness: 0.65 }),
+        n
+      );
+      const mBrass = new THREE.InstancedMesh(
+        brassGeo,
+        new THREE.MeshStandardMaterial({ color: 0xc59a45, roughness: 0.35, metalness: 0.8 }),
+        n
+      );
+      this.lampGlobeMat = new THREE.MeshStandardMaterial({
+        color: 0xf9efd6,
+        emissive: new THREE.Color(0xffc96b),
+        emissiveIntensity: 0.14 + this._pendingEmissiveScale * 1.55,
+        roughness: 0.34,
+        metalness: 0.05,
+      });
+      const mGlobes = new THREE.InstancedMesh(globeGeo, this.lampGlobeMat, n);
+      mPost.name = 'props_lamps_post';
+      mBrass.name = 'props_lamps_brass';
+      mGlobes.name = 'props_lamps_globes';
+      mPost.castShadow = true;
+      mPost.receiveShadow = true;
+      mPost.frustumCulled = false;
+      mBrass.frustumCulled = false;
+      mGlobes.frustumCulled = false;
+
+      for (let i = 0; i < n; i++) {
+        const it = lamps[i];
+        const mat = this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1);
+        mPost.setMatrixAt(i, mat);
+        mBrass.setMatrixAt(i, mat);
+        mGlobes.setMatrixAt(i, mat);
+      }
+      mPost.instanceMatrix.needsUpdate = true;
+      mBrass.instanceMatrix.needsUpdate = true;
+      mGlobes.instanceMatrix.needsUpdate = true;
+      this.propsGroup.add(mPost, mBrass, mGlobes);
+    }
+
+    _buildTreePitInstances(rawPits) {
+      const pits = this._filterValidCoords(rawPits);
+      const n = pits.length;
+      if (n === 0) return;
+
+      // Viền đá granite vuông 1.28 x 0.22 x 1.28m (4 thanh viền rỗng giữa tránh z-fighting với đất)
+      const borderGeo = mergePartGeometries([
+        makeBox(1.28, 0.22, 0.12, 0, 0.09, -0.58),
+        makeBox(1.28, 0.22, 0.12, 0, 0.09, 0.58),
+        makeBox(0.12, 0.22, 1.04, -0.58, 0.09, 0),
+        makeBox(0.12, 0.22, 1.04, 0.58, 0.09, 0),
+      ]);
+      // Phần đất nâu ẩm 1.04 x 0.16 x 1.04m ở giữa
+      const soilGeo = makeBox(1.04, 0.16, 1.04, 0, 0.06, 0);
+
+      const borderMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#8E9297').convertSRGBToLinear(),
+        roughness: 0.78,
+        metalness: 0.06,
+      });
+      const soilMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#4B3524').convertSRGBToLinear(),
+        roughness: 0.94,
+        metalness: 0.02,
+      });
+
+      const mBorder = new THREE.InstancedMesh(borderGeo, borderMat, n);
+      const mSoil = new THREE.InstancedMesh(soilGeo, soilMat, n);
+      mBorder.name = 'props_tree_pits_granite';
+      mSoil.name = 'props_tree_pits_soil';
+      mBorder.receiveShadow = true;
+      mSoil.receiveShadow = true;
+      mBorder.frustumCulled = false;
+      mSoil.frustumCulled = false;
+
+      for (let i = 0; i < n; i++) {
+        const it = pits[i];
+        const mat = this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1);
+        mBorder.setMatrixAt(i, mat);
+        mSoil.setMatrixAt(i, mat);
+      }
+      mBorder.instanceMatrix.needsUpdate = true;
+      mSoil.instanceMatrix.needsUpdate = true;
+      this.propsGroup.add(mBorder, mSoil);
+    }
+
+    _buildStreetTreeInstances(rawTrees) {
+      const trees = this._filterValidCoords(rawTrees);
+      const total = trees.length;
+      if (total === 0) return;
+
+      // 1. Thân gỗ nâu thanh thoát (~2.9m + 3 cành nhánh, chôn nhẹ -0.10m tránh hở gốc trên dốc)
+      const trunkParts = [];
+      const mainTrunk = new THREE.CylinderGeometry(0.075, 0.135, 2.95, 6);
+      mainTrunk.translate(0, 1.38, 0);
+      trunkParts.push(mainTrunk);
+      const br1 = new THREE.CylinderGeometry(0.036, 0.062, 1.05, 5);
+      br1.rotateZ(-0.52);
+      br1.translate(0.24, 2.74, 0.12);
+      trunkParts.push(br1);
+      const br2 = new THREE.CylinderGeometry(0.034, 0.06, 0.96, 5);
+      br2.rotateZ(0.50);
+      br2.rotateY(2.1);
+      br2.translate(-0.20, 2.82, -0.15);
+      trunkParts.push(br2);
+      const br3 = new THREE.CylinderGeometry(0.032, 0.055, 0.88, 5);
+      br3.rotateX(0.45);
+      br3.translate(-0.08, 2.95, 0.20);
+      trunkParts.push(br3);
+      const trunkGeo = mergePartGeometries(trunkParts);
+
+      const trunkMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#5A3E2B').convertSRGBToLinear(),
+        roughness: 0.92,
+        metalness: 0.02,
+      });
+      const mTrunks = new THREE.InstancedMesh(trunkGeo, trunkMat, total);
+      mTrunks.name = 'props_street_trees_trunks';
+      mTrunks.castShadow = true;
+      mTrunks.receiveShadow = true;
+      mTrunks.frustumCulled = false;
+
+      const bySpecies = [[], [], []];
+      for (let i = 0; i < total; i++) {
+        const it = trees[i];
+        const yaw = it[3] || 0;
+        const sc = Number.isFinite(it[4]) && it[4] > 0.1 ? it[4] : 1.0;
+        const mat = this._composeYawMatrix(it[0], it[1], it[2], yaw, sc);
+        mTrunks.setMatrixAt(i, mat);
+
+        const barkShade = 0.88 + ((i * 37) % 19) * 0.012;
+        this._tmpColor.setRGB(barkShade, barkShade * 0.98, barkShade * 0.95);
+        mTrunks.setColorAt(i, this._tmpColor);
+
+        const spRaw = it.length >= 6 && Number.isFinite(it[5]) ? Math.round(it[5]) : 0;
+        const spIdx = spRaw >= 0 && spRaw <= 2 ? spRaw : ((spRaw % 3) + 3) % 3;
+        bySpecies[spIdx].push([it[0], it[1], it[2], yaw, sc]);
+      }
+      mTrunks.instanceMatrix.needsUpdate = true;
+      if (mTrunks.instanceColor) mTrunks.instanceColor.needsUpdate = true;
+      this.propsGroup.add(mTrunks);
+
+      // Helper dựng tán cây đa cụm tự nhiên bất đối xứng có vertex colors (0 tăng draw call)
+      const buildColoredCanopyGeo = (specs) => {
+        const chunks = [];
+        let totalVerts = 0;
+        const cTmp = new THREE.Color();
+        for (const [rx, ry, rz, px, py, pz, sx, sy, sz, rotY, hexCol] of specs) {
+          const baseG = new THREE.IcosahedronGeometry(1.0, 1);
+          baseG.scale(rx * sx, ry * sy, rz * sz);
+          if (rotY) baseG.rotateY(rotY);
+          baseG.translate(px, py, pz);
+          const nonIdx = baseG.toNonIndexed();
+          nonIdx.computeVertexNormals();
+          baseG.dispose();
+          const posArr = nonIdx.attributes.position.array;
+          const nrmArr = nonIdx.attributes.normal.array;
+          const vCount = posArr.length / 3;
+          cTmp.set(hexCol).convertSRGBToLinear();
+          chunks.push({ posArr, nrmArr, vCount, r: cTmp.r, g: cTmp.g, b: cTmp.b });
+          totalVerts += vCount;
+        }
+        const outPos = new Float32Array(totalVerts * 3);
+        const outNrm = new Float32Array(totalVerts * 3);
+        const outCol = new Float32Array(totalVerts * 3);
+        let ptr = 0;
+        for (const ch of chunks) {
+          outPos.set(ch.posArr, ptr * 3);
+          outNrm.set(ch.nrmArr, ptr * 3);
+          for (let vi = 0; vi < ch.vCount; vi++) {
+            const o = (ptr + vi) * 3;
+            outCol[o] = ch.r;
+            outCol[o + 1] = ch.g;
+            outCol[o + 2] = ch.b;
+          }
+          ptr += ch.vCount;
+        }
+        const merged = new THREE.BufferGeometry();
+        merged.setAttribute('position', new THREE.BufferAttribute(outPos, 3));
+        merged.setAttribute('normal', new THREE.BufferAttribute(outNrm, 3));
+        merged.setAttribute('color', new THREE.BufferAttribute(outCol, 3));
+        return merged;
+      };
+
+      // Loài 0: Phượng tím Jacaranda — cụm hoa tím dịu xen lá xanh tự nhiên không dẹt hình nấm
+      if (bySpecies[0].length > 0) {
+        const jacGeo = buildColoredCanopyGeo([
+          [0.72, 0.42, 0.68, -0.35, 3.05, 0.25, 1, 1, 1, 0.4, '#4B7440'],
+          [0.68, 0.40, 0.64, 0.40, 3.12, -0.22, 1, 1, 1, 1.3, '#527B46'],
+          [0.66, 0.46, 0.62, 0.56, 3.55, 0.36, 1, 1, 1, 0.9, '#7E62C2'],
+          [0.64, 0.44, 0.60, -0.58, 3.62, -0.34, 1, 1, 1, 2.2, '#8A70CE'],
+          [0.60, 0.42, 0.58, -0.30, 3.80, 0.55, 1, 1, 1, 1.7, '#947BD6'],
+          [0.58, 0.42, 0.56, 0.28, 3.74, -0.58, 1, 1, 1, 0.2, '#785DBC'],
+          [0.72, 0.48, 0.68, 0.04, 4.02, 0.02, 1, 1, 1, 2.6, '#8B6FD0'],
+          [0.48, 0.36, 0.46, 0.14, 4.28, 0.18, 1, 1, 1, 1.1, '#9E85DF'],
+        ]);
+        const jacMat = new THREE.MeshStandardMaterial({
+          color: 0xffffff,
+          vertexColors: true,
+          roughness: 0.80,
+          metalness: 0.02,
+        });
+        this._fillTreeCanopyInstances(jacGeo, jacMat, bySpecies[0], 'props_trees_jacaranda', 0);
+      }
+
+      // Loài 1: Mai anh đào — tán cành mảnh có lá đệm & nhiều cụm hoa hồng phớt tự nhiên
+      if (bySpecies[1].length > 0) {
+        const cherryGeo = buildColoredCanopyGeo([
+          [0.62, 0.44, 0.58, 0.02, 2.98, 0.04, 1, 1, 1, 0.5, '#59724B'],
+          [0.62, 0.52, 0.58, 0.48, 3.48, 0.32, 1, 1, 1, 1.1, '#EFA8C5'],
+          [0.60, 0.50, 0.56, -0.46, 3.42, -0.30, 1, 1, 1, 2.4, '#E592B6'],
+          [0.55, 0.48, 0.54, -0.34, 3.68, 0.44, 1, 1, 1, 0.8, '#F4B6CE'],
+          [0.54, 0.46, 0.52, 0.32, 3.62, -0.44, 1, 1, 1, 1.9, '#DE88AE'],
+          [0.64, 0.56, 0.60, 0.02, 3.96, 0.02, 1, 1, 1, 0.3, '#EE9FC0'],
+          [0.44, 0.42, 0.44, -0.10, 4.30, -0.08, 1, 1, 1, 2.7, '#F5BCD3'],
+        ]);
+        const cherryMat = new THREE.MeshStandardMaterial({
+          color: 0xffffff,
+          vertexColors: true,
+          roughness: 0.78,
+          metalness: 0.02,
+        });
+        this._fillTreeCanopyInstances(cherryGeo, cherryMat, bySpecies[1], 'props_trees_cherry_blossom', 1);
+      }
+
+      // Loài 2: Thông 3 lá Đà Lạt tỉa cao — nhiều cụm nhánh vươn ngang 4 tầng (tuyệt đối không dùng ConeGeometry)
+      if (bySpecies[2].length > 0) {
+        const pineGeo = buildColoredCanopyGeo([
+          [0.82, 0.30, 0.68, 0.46, 3.18, 0.24, 1, 1, 1, 0.4, '#265033'],
+          [0.78, 0.28, 0.66, -0.48, 3.30, -0.22, 1, 1, 1, 1.8, '#2C593A'],
+          [0.74, 0.28, 0.62, -0.18, 3.65, 0.46, 1, 1, 1, 2.5, '#336642'],
+          [0.72, 0.28, 0.60, 0.26, 3.82, -0.42, 1, 1, 1, 0.9, '#2F5F3D'],
+          [0.68, 0.28, 0.58, 0.32, 4.22, 0.16, 1, 1, 1, 1.6, '#396E47'],
+          [0.64, 0.28, 0.56, -0.34, 4.38, -0.14, 1, 1, 1, 2.9, '#316440'],
+          [0.58, 0.26, 0.52, 0.04, 4.78, 0.22, 1, 1, 1, 0.7, '#3E754C'],
+          [0.52, 0.26, 0.46, -0.08, 5.12, -0.12, 1, 1, 1, 2.1, '#447D52'],
+          [0.40, 0.24, 0.38, 0.02, 5.46, 0.02, 1, 1, 1, 1.2, '#4A8458'],
+        ]);
+        const pineMat = new THREE.MeshStandardMaterial({
+          color: 0xffffff,
+          vertexColors: true,
+          roughness: 0.85,
+          metalness: 0.02,
+        });
+        this._fillTreeCanopyInstances(pineGeo, pineMat, bySpecies[2], 'props_trees_pine', 2);
+      }
+    }
+
+    _fillTreeCanopyInstances(geo, mat, list, name, speciesId) {
+      const count = list.length;
+      const mesh = new THREE.InstancedMesh(geo, mat, count);
+      mesh.name = name;
+      mesh.castShadow = true;
+      mesh.receiveShadow = true;
+      mesh.frustumCulled = false;
+
+      for (let i = 0; i < count; i++) {
+        const it = list[i];
+        mesh.setMatrixAt(i, this._composeYawMatrix(it[0], it[1], it[2], it[3], it[4]));
+        const v = 0.88 + ((i * 53 + speciesId * 17) % 23) * 0.010;
+        if (speciesId === 0) {
+          this._tmpColor.setRGB(v * 0.96, v * 0.94, Math.min(1.12, v * 1.04));
+        } else if (speciesId === 1) {
+          this._tmpColor.setRGB(Math.min(1.10, v * 1.04), v * 0.96, v * 0.99);
+        } else {
+          this._tmpColor.setRGB(v * 0.93, Math.min(1.10, v * 1.02), v * 0.92);
+        }
+        mesh.setColorAt(i, this._tmpColor);
+      }
+      mesh.instanceMatrix.needsUpdate = true;
+      if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+      this.propsGroup.add(mesh);
+    }
+
+    _buildFlowerPlanterInstances(rawPlanters) {
+      const planters = this._filterValidCoords(rawPlanters);
+      const n = planters.length;
+      if (n === 0) return;
+
+      // 1. Chậu đất nung
+      const potBody = new THREE.CylinderGeometry(0.42, 0.28, 0.44, 8);
+      potBody.translate(0, 0.20, 0);
+      const potRim = new THREE.CylinderGeometry(0.45, 0.43, 0.07, 8);
+      potRim.translate(0, 0.40, 0);
+      const potGeo = mergePartGeometries([potBody, potRim]);
+      const potMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#B55A38').convertSRGBToLinear(),
+        roughness: 0.84,
+        metalness: 0.03,
+      });
+
+      // 2. Tán lá xanh
+      const leafParts = [];
+      for (const [lx, ly, lz, rad] of [
+        [0, 0.48, 0, 0.34],
+        [0.18, 0.46, 0.14, 0.24],
+        [-0.17, 0.46, -0.15, 0.24],
+        [-0.14, 0.46, 0.16, 0.22],
+      ]) {
+        const lf = new THREE.DodecahedronGeometry(rad, 0);
+        lf.scale(1.1, 0.72, 1.1);
+        lf.translate(lx, ly, lz);
+        leafParts.push(lf);
+      }
+      const leafGeo = mergePartGeometries(leafParts);
+      const leafMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#3A6F3B').convertSRGBToLinear(),
+        roughness: 0.80,
+        metalness: 0.02,
+      });
+
+      // 3. Cụm hoa (color_idx: 0 = hồng đỏ, 1 = xanh tím)
+      const flowerParts = [];
+      for (const [fx, fy, fz, fr] of [
+        [0, 0.64, 0, 0.15],
+        [0.18, 0.58, 0.12, 0.12],
+        [-0.18, 0.57, -0.12, 0.12],
+        [0.12, 0.56, -0.18, 0.11],
+        [-0.13, 0.58, 0.17, 0.11],
+      ]) {
+        const fl = new THREE.DodecahedronGeometry(fr, 0);
+        fl.translate(fx, fy, fz);
+        flowerParts.push(fl);
+      }
+      const flowerGeo = mergePartGeometries(flowerParts);
+      const flowerMat = new THREE.MeshStandardMaterial({
+        color: 0xffffff,
+        roughness: 0.68,
+        metalness: 0.02,
+      });
+
+      const mPot = new THREE.InstancedMesh(potGeo, potMat, n);
+      const mLeaf = new THREE.InstancedMesh(leafGeo, leafMat, n);
+      const mFlower = new THREE.InstancedMesh(flowerGeo, flowerMat, n);
+      mPot.name = 'props_planters_pot';
+      mLeaf.name = 'props_planters_leaf';
+      mFlower.name = 'props_planters_flower';
+      mPot.receiveShadow = true;
+      mPot.frustumCulled = false;
+      mLeaf.frustumCulled = false;
+      mFlower.frustumCulled = false;
+
+      const cPinkRed = new THREE.Color('#E63968').convertSRGBToLinear();
+      const cBlueViolet = new THREE.Color('#6D4EE8').convertSRGBToLinear();
+
+      for (let i = 0; i < n; i++) {
+        const it = planters[i];
+        const mat = this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1);
+        mPot.setMatrixAt(i, mat);
+        mLeaf.setMatrixAt(i, mat);
+        mFlower.setMatrixAt(i, mat);
+
+        const cIdx = it.length >= 5 && Number.isFinite(it[4]) ? Math.abs(Math.round(it[4])) % 2 : i % 2;
+        const baseC = cIdx === 0 ? cPinkRed : cBlueViolet;
+        const shade = 0.90 + ((i * 31) % 17) * 0.012;
+        this._tmpColor.copy(baseC).multiplyScalar(shade);
+        mFlower.setColorAt(i, this._tmpColor);
+      }
+      mPot.instanceMatrix.needsUpdate = true;
+      mLeaf.instanceMatrix.needsUpdate = true;
+      mFlower.instanceMatrix.needsUpdate = true;
+      if (mFlower.instanceColor) mFlower.instanceColor.needsUpdate = true;
+      this.propsGroup.add(mPot, mLeaf, mFlower);
+    }
+
+    _buildBenchInstances(rawBenches) {
+      const benches = this._filterValidCoords(rawBenches);
+      const n = benches.length;
+      if (n === 0) return;
+
+      // 1. 2 chân gang đen + khung tựa lưng + tay vịn (mặt ghế quay về +Z)
+      const ironParts = [];
+      for (const sx of [-0.66, 0.66]) {
+        ironParts.push(makeBox(0.06, 0.45, 0.06, sx, 0.20, 0.18));  // chân trước
+        ironParts.push(makeBox(0.06, 0.45, 0.06, sx, 0.20, -0.18)); // chân sau
+        ironParts.push(makeBox(0.06, 0.06, 0.46, sx, 0.40, 0.0));   // thanh đỡ ngồi
+        ironParts.push(makeBox(0.05, 0.50, 0.05, sx, 0.65, -0.22, -0.18)); // khung tựa lưng
+        ironParts.push(makeBox(0.06, 0.04, 0.44, sx, 0.58, -0.01)); // tay vịn
+        ironParts.push(makeBox(0.05, 0.18, 0.05, sx, 0.49, 0.17));  // trụ đỡ tay vịn trước
+      }
+      const ironGeo = mergePartGeometries(ironParts);
+      const ironMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#1F2328').convertSRGBToLinear(),
+        roughness: 0.48,
+        metalness: 0.72,
+      });
+
+      // 2. Mặt nan gỗ thông & tựa lưng
+      const woodParts = [];
+      for (const sz of [-0.14, 0.01, 0.16]) {
+        woodParts.push(makeBox(1.64, 0.04, 0.12, 0, 0.44, sz));
+      }
+      for (const [wy, wz] of [
+        [0.57, -0.21],
+        [0.70, -0.235],
+        [0.83, -0.26],
+      ]) {
+        woodParts.push(makeBox(1.64, 0.095, 0.035, 0, wy, wz, -0.18));
+      }
+      const woodGeo = mergePartGeometries(woodParts);
+      const woodMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#A86E3E').convertSRGBToLinear(),
+        roughness: 0.72,
+        metalness: 0.05,
+      });
+
+      const mIron = new THREE.InstancedMesh(ironGeo, ironMat, n);
+      const mWood = new THREE.InstancedMesh(woodGeo, woodMat, n);
+      mIron.name = 'props_benches_iron';
+      mWood.name = 'props_benches_wood';
+      mIron.castShadow = true;
+      mWood.castShadow = true;
+      mWood.receiveShadow = true;
+      mIron.frustumCulled = false;
+      mWood.frustumCulled = false;
+
+      for (let i = 0; i < n; i++) {
+        const it = benches[i];
+        const mat = this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1);
+        mIron.setMatrixAt(i, mat);
+        mWood.setMatrixAt(i, mat);
+      }
+      mIron.instanceMatrix.needsUpdate = true;
+      mWood.instanceMatrix.needsUpdate = true;
+      this.propsGroup.add(mIron, mWood);
+    }
+
+    _buildTrafficSignalInstances(rawSignals) {
+      const signals = this._filterValidCoords(rawSignals);
+      const n = signals.length;
+      if (n === 0) return;
+
+      // 1. Trụ thép xám cao 5.4m + tay vươn ngang hướng +Z (+2.6m)
+      const poleParts = [];
+      const baseFoot = new THREE.CylinderGeometry(0.24, 0.28, 0.24, 10);
+      baseFoot.translate(0, 0.10, 0);
+      poleParts.push(baseFoot);
+      const mast = new THREE.CylinderGeometry(0.11, 0.16, 5.44, 10);
+      mast.translate(0, 2.68, 0);
+      poleParts.push(mast);
+      const cap = new THREE.SphereGeometry(0.11, 8, 6);
+      cap.translate(0, 5.40, 0);
+      poleParts.push(cap);
+      const arm = new THREE.CylinderGeometry(0.075, 0.095, 2.62, 8);
+      arm.rotateX(Math.PI * 0.5);
+      arm.translate(0, 5.20, 1.30);
+      poleParts.push(arm);
+      const brace = new THREE.CylinderGeometry(0.045, 0.045, 1.36, 6);
+      brace.rotateX(0.88);
+      brace.translate(0, 4.78, 0.54);
+      poleParts.push(brace);
+      const poleGeo = mergePartGeometries(poleParts);
+
+      // 2. Hộp đèn ngang (housing đen + 3 kính nền tối khi đèn tắt)
+      const boxParts = [
+        makeBox(1.22, 0.36, 0.24, 0, 4.92, 2.58),
+        makeBox(0.10, 0.18, 0.12, 0, 5.10, 2.58),
+      ];
+      for (const lx of [-0.36, 0.0, 0.36]) {
+        const darkLens = new THREE.CylinderGeometry(0.105, 0.105, 0.255, 12);
+        darkLens.rotateX(Math.PI * 0.5);
+        darkLens.translate(lx, 4.92, 2.58);
+        boxParts.push(darkLens);
+      }
+      const housingGeo = mergePartGeometries(boxParts);
+
+      const poleMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#707982').convertSRGBToLinear(),
+        roughness: 0.42,
+        metalness: 0.78,
+      });
+      const housingMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#191D22').convertSRGBToLinear(),
+        roughness: 0.38,
+        metalness: 0.45,
+      });
+
+      const mPole = new THREE.InstancedMesh(poleGeo, poleMat, n);
+      const mHousing = new THREE.InstancedMesh(housingGeo, housingMat, n);
+      mPole.name = 'props_signals_pole';
+      mHousing.name = 'props_signals_housing';
+      mPole.castShadow = true;
+      mPole.frustumCulled = false;
+      mHousing.frustumCulled = false;
+
+      const g0 = [];
+      const g1 = [];
+      for (let i = 0; i < n; i++) {
+        const it = signals[i];
+        const mat = this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1);
+        mPole.setMatrixAt(i, mat);
+        mHousing.setMatrixAt(i, mat);
+        const grp = it.length >= 5 && Number.isFinite(it[4]) ? Math.abs(Math.round(it[4])) % 2 : 0;
+        if (grp === 0) g0.push(it);
+        else g1.push(it);
+      }
+      mPole.instanceMatrix.needsUpdate = true;
+      mHousing.instanceMatrix.needsUpdate = true;
+      this.propsGroup.add(mPole, mHousing);
+
+      const makeLensGeo = (offsetX) => {
+        const lg = new THREE.CylinderGeometry(0.095, 0.095, 0.275, 12);
+        lg.rotateX(Math.PI * 0.5);
+        lg.translate(offsetX, 4.92, 2.58);
+        return lg;
+      };
+      const redGeo = makeLensGeo(-0.36);
+      const amberGeo = makeLensGeo(0.0);
+      const greenGeo = makeLensGeo(0.36);
+
+      const redMat = new THREE.MeshBasicMaterial({ color: 0xff2b1f });
+      const amberMat = new THREE.MeshBasicMaterial({ color: 0xffb800 });
+      const greenMat = new THREE.MeshBasicMaterial({ color: 0x16ea6d });
+
+      const buildGroupBulbs = (list, tag) => {
+        if (list.length === 0) return null;
+        const mR = new THREE.InstancedMesh(redGeo, redMat, list.length);
+        const mA = new THREE.InstancedMesh(amberGeo, amberMat, list.length);
+        const mG = new THREE.InstancedMesh(greenGeo, greenMat, list.length);
+        mR.name = `props_signals_${tag}_red`;
+        mA.name = `props_signals_${tag}_amber`;
+        mG.name = `props_signals_${tag}_green`;
+        mR.frustumCulled = false;
+        mA.frustumCulled = false;
+        mG.frustumCulled = false;
+        for (let i = 0; i < list.length; i++) {
+          const it = list[i];
+          const mat = this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1);
+          mR.setMatrixAt(i, mat);
+          mA.setMatrixAt(i, mat);
+          mG.setMatrixAt(i, mat);
+        }
+        mR.instanceMatrix.needsUpdate = true;
+        mA.instanceMatrix.needsUpdate = true;
+        mG.instanceMatrix.needsUpdate = true;
+        this.propsGroup.add(mR, mA, mG);
+        return { mR, mA, mG };
+      };
+
+      this._signalMeshes = {
+        g0: buildGroupBulbs(g0, 'g0'),
+        g1: buildGroupBulbs(g1, 'g1'),
+      };
+      this._applySignalPhase();
+    }
+
+    _applySignalPhase() {
+      const sm = this._signalMeshes;
+      if (!sm) return;
+      const t = this._signalTimer;
+      if (sm.g0) {
+        sm.g0.mG.visible = t < 6.5;
+        sm.g0.mA.visible = t >= 6.5 && t < 8.0;
+        sm.g0.mR.visible = t >= 8.0;
+      }
+      if (sm.g1) {
+        sm.g1.mR.visible = t < 8.0;
+        sm.g1.mG.visible = t >= 8.0 && t < 14.5;
+        sm.g1.mA.visible = t >= 14.5;
+      }
+    }
+
+    _makeTrafficSignTexture(kind) {
+      if (typeof document === 'undefined') return null;
+      const canvas = document.createElement('canvas');
+      canvas.width = 128;
+      canvas.height = 128;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return null;
+
+      ctx.clearRect(0, 0, 128, 128);
+      const cx = 64;
+      const cy = 64;
+
+      if (kind === 0) {
+        // 0 = STOP bát giác đỏ chữ STOP
+        const r = 56;
+        ctx.beginPath();
+        for (let i = 0; i < 8; i++) {
+          const ang = (i * Math.PI) / 4 + Math.PI / 8;
+          const px = cx + r * Math.cos(ang);
+          const py = cy + r * Math.sin(ang);
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+        ctx.fillStyle = '#D9211B';
+        ctx.fill();
+
+        const rIn = 50;
+        ctx.beginPath();
+        for (let i = 0; i < 8; i++) {
+          const ang = (i * Math.PI) / 4 + Math.PI / 8;
+          const px = cx + rIn * Math.cos(ang);
+          const py = cy + rIn * Math.sin(ang);
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = '#FFFFFF';
+        ctx.stroke();
+
+        ctx.fillStyle = '#FFFFFF';
+        ctx.font = 'bold 31px Arial, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('STOP', cx, cy + 2);
+      } else if (kind === 1) {
+        // 1 = Cấm đỗ xanh viền đỏ gạch chéo
+        ctx.beginPath();
+        ctx.arc(cx, cy, 56, 0, Math.PI * 2);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, 53, 0, Math.PI * 2);
+        ctx.fillStyle = '#0F4EA8';
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, 46, 0, Math.PI * 2);
+        ctx.lineWidth = 14;
+        ctx.strokeStyle = '#D9211B';
+        ctx.stroke();
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(cx, cy, 48, 0, Math.PI * 2);
+        ctx.clip();
+        ctx.beginPath();
+        ctx.moveTo(22, 22);
+        ctx.lineTo(106, 106);
+        ctx.lineWidth = 12;
+        ctx.strokeStyle = '#D9211B';
+        ctx.stroke();
+        ctx.restore();
+      } else if (kind === 2) {
+        // 2 = Nhường đường tam giác vàng viền đỏ
+        const p1x = 64, p1y = 14;
+        const p2x = 116, p2y = 108;
+        const p3x = 12, p3y = 108;
+        ctx.beginPath();
+        ctx.moveTo(p1x, p1y);
+        ctx.lineTo(p2x, p2y);
+        ctx.lineTo(p3x, p3y);
+        ctx.closePath();
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = 16;
+        ctx.strokeStyle = '#D9211B';
+        ctx.stroke();
+        ctx.fillStyle = '#F7C600';
+        ctx.fill();
+      } else {
+        // 3 = Tốc độ tối đa 40 tròn trắng viền đỏ số 40
+        ctx.beginPath();
+        ctx.arc(cx, cy, 56, 0, Math.PI * 2);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, 48, 0, Math.PI * 2);
+        ctx.lineWidth = 13;
+        ctx.strokeStyle = '#D9211B';
+        ctx.stroke();
+
+        ctx.fillStyle = '#141414';
+        ctx.font = 'bold 48px Arial, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('40', cx, cy + 3);
+      }
+
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.encoding = THREE.sRGBEncoding;
+      tex.anisotropy = 4;
+      tex.needsUpdate = true;
+      return tex;
+    }
+
+    _buildTrafficSignInstances(rawSigns) {
+      const signs = this._filterValidCoords(rawSigns);
+      const n = signs.length;
+      if (n === 0) return;
+
+      // Trụ thép mảnh
+      const postGeo = new THREE.CylinderGeometry(0.036, 0.042, 2.66, 8);
+      postGeo.translate(0, 1.28, 0);
+      const postMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#9AA3AC').convertSRGBToLinear(),
+        roughness: 0.44,
+        metalness: 0.74,
+      });
+
+      const mPost = new THREE.InstancedMesh(postGeo, postMat, n);
+      mPost.name = 'props_signs_post';
+      mPost.castShadow = true;
+      mPost.frustumCulled = false;
+
+      const byKind = [[], [], [], []];
+      for (let i = 0; i < n; i++) {
+        const it = signs[i];
+        mPost.setMatrixAt(i, this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1));
+        const kRaw = it.length >= 5 && Number.isFinite(it[4]) ? Math.round(it[4]) : 0;
+        const kIdx = ((kRaw % 4) + 4) % 4;
+        byKind[kIdx].push(it);
+      }
+      mPost.instanceMatrix.needsUpdate = true;
+      this.propsGroup.add(mPost);
+
+      // Hai mặt Plane quay lưng nhau (UV giữ chuẩn 2 phía để chữ STOP/40 không lật ngược)
+      const fPlane = new THREE.PlaneGeometry(0.70, 0.70);
+      fPlane.translate(0, 2.34, 0.044);
+      const bPlane = new THREE.PlaneGeometry(0.70, 0.70);
+      bPlane.rotateY(Math.PI);
+      bPlane.translate(0, 2.34, -0.044);
+      const plateGeo = mergePartGeometries([fPlane, bPlane], true);
+
+      for (let k = 0; k < 4; k++) {
+        const list = byKind[k];
+        if (list.length === 0) continue;
+        const tex = this._makeTrafficSignTexture(k);
+        const plateMat = new THREE.MeshStandardMaterial({
+          map: tex,
+          alphaTest: 0.5,
+          roughness: 0.45,
+          metalness: 0.08,
+        });
+        const mPlate = new THREE.InstancedMesh(plateGeo, plateMat, list.length);
+        mPlate.name = `props_signs_plate_k${k}`;
+        mPlate.frustumCulled = false;
+        for (let i = 0; i < list.length; i++) {
+          const it = list[i];
+          mPlate.setMatrixAt(i, this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1));
+        }
+        mPlate.instanceMatrix.needsUpdate = true;
+        this.propsGroup.add(mPlate);
+      }
+    }
+
+    _buildGuardrailInstances(rawRails) {
+      const rails = this._filterValidCoords(rawRails);
+      const n = rails.length;
+      if (n === 0) return;
+
+      // Thanh hộ lan tôn lượn sóng mạ kẽm dài 4.0m (dọc trục +Z khớp yaw_seg)
+      const beamGeo = mergePartGeometries([
+        makeBox(0.07, 0.075, 4.02, 0.02, 0.74, 0),
+        makeBox(0.05, 0.11, 4.02, -0.015, 0.64, 0),
+        makeBox(0.07, 0.075, 4.02, 0.02, 0.54, 0),
+      ]);
+      // 2 trụ thép dọc đèo
+      const postGeo = mergePartGeometries([
+        makeBox(0.095, 0.88, 0.095, 0, 0.37, -1.0),
+        makeBox(0.095, 0.88, 0.095, 0, 0.37, 1.0),
+      ]);
+
+      const beamMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#C7CED6').convertSRGBToLinear(),
+        roughness: 0.34,
+        metalness: 0.80,
+      });
+      const postMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#535C66').convertSRGBToLinear(),
+        roughness: 0.52,
+        metalness: 0.68,
+      });
+
+      const mBeam = new THREE.InstancedMesh(beamGeo, beamMat, n);
+      const mPost = new THREE.InstancedMesh(postGeo, postMat, n);
+      mBeam.name = 'props_guardrails_beam';
+      mPost.name = 'props_guardrails_posts';
+      mBeam.receiveShadow = true;
+      mBeam.frustumCulled = false;
+      mPost.frustumCulled = false;
+
+      for (let i = 0; i < n; i++) {
+        const it = rails[i];
+        const mat = this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1);
+        mBeam.setMatrixAt(i, mat);
+        mPost.setMatrixAt(i, mat);
+      }
+      mBeam.instanceMatrix.needsUpdate = true;
+      mPost.instanceMatrix.needsUpdate = true;
+      this.propsGroup.add(mBeam, mPost);
+    }
+
+    _buildBollardInstances(rawBollards) {
+      const bollards = this._filterValidCoords(rawBollards);
+      const n = bollards.length;
+      if (n === 0) return;
+
+      // Trụ đứng 0.8m
+      const bodyCyl = new THREE.CylinderGeometry(0.07, 0.075, 0.78, 10);
+      bodyCyl.translate(0, 0.37, 0);
+      const bodyCap = new THREE.SphereGeometry(0.07, 8, 6);
+      bodyCap.scale(1, 0.65, 1);
+      bodyCap.translate(0, 0.76, 0);
+      const bodyGeo = mergePartGeometries([bodyCyl, bodyCap]);
+
+      // 2 vòng vàng phản quang
+      const r1 = new THREE.CylinderGeometry(0.074, 0.074, 0.065, 10);
+      r1.translate(0, 0.54, 0);
+      const r2 = new THREE.CylinderGeometry(0.074, 0.074, 0.065, 10);
+      r2.translate(0, 0.67, 0);
+      const reflGeo = mergePartGeometries([r1, r2]);
+
+      const bodyMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#232830').convertSRGBToLinear(),
+        roughness: 0.44,
+        metalness: 0.68,
+      });
+      const reflMat = new THREE.MeshStandardMaterial({
+        color: new THREE.Color('#FFD21F').convertSRGBToLinear(),
+        emissive: new THREE.Color(0xffb800),
+        emissiveIntensity: 0.35,
+        roughness: 0.28,
+        metalness: 0.15,
+      });
+
+      const mBody = new THREE.InstancedMesh(bodyGeo, bodyMat, n);
+      const mRefl = new THREE.InstancedMesh(reflGeo, reflMat, n);
+      mBody.name = 'props_bollards_body';
+      mRefl.name = 'props_bollards_reflective';
+      mBody.frustumCulled = false;
+      mRefl.frustumCulled = false;
+
+      for (let i = 0; i < n; i++) {
+        const it = bollards[i];
+        const mat = this._composeYawMatrix(it[0], it[1], it[2], it[3] || 0, 1);
+        mBody.setMatrixAt(i, mat);
+        mRefl.setMatrixAt(i, mat);
+      }
+      mBody.instanceMatrix.needsUpdate = true;
+      mRefl.instanceMatrix.needsUpdate = true;
+      this.propsGroup.add(mBody, mRefl);
     }
 
     _spawnVehiclesAndMeshes() {
@@ -552,8 +1440,13 @@
     }
 
     update(dt, isInteracting = false) {
-      if (!this.loaded || !this.enabled) return;
+      if (!this.enabled) return;
       const step = Math.min(Math.max(dt || 0.016, 0.0), 0.12);
+      if (this._signalMeshes) {
+        this._signalTimer = (this._signalTimer + step) % 16.0;
+        this._applySignalPhase();
+      }
+      if (!this.loaded) return;
       if (isInteracting) {
         this._accumInteractDt = (this._accumInteractDt || 0) + step;
         if (this._accumInteractDt < 0.048) return;

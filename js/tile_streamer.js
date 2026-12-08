@@ -713,7 +713,7 @@
       await Promise.allSettled(
         manifestSpecs.map(async (spec) => {
           try {
-            const resp = await fetch(spec.url, { cache: 'no-cache' });
+            const resp = await fetch(spec.url, { cache: 'default' });
             if (!resp.ok) return;
             const data = await resp.json();
             const list = data && Array.isArray(data[spec.key]) ? data[spec.key] : [];
@@ -803,7 +803,7 @@
             }
             job.resolve();
             if (this._interactionPaused) return;
-            const delayMs = job.priority >= 10 ? 25 : 0;
+            const delayMs = job.priority >= 12 ? 25 : 0;
             if (delayMs > 0) {
               setTimeout(() => this._drainStreamQueue(), delayMs);
             } else {
