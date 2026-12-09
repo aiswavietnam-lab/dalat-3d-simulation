@@ -17,8 +17,8 @@
     "T7_AUTO_W9_TRIEU_VIET_VUONG_TRAN_QUANG_DIEU_HOANG_HOA_THAM_VILLAS",
     "T7_AUTO_W10_LY_THUONG_KIET_BUI_THI_XUAN_NGUYEN_VAN_TROI_VILLAS"
   ],
-  "task_id": "T7_AUTO_W10_LY_THUONG_KIET_BUI_THI_XUAN_NGUYEN_VAN_TROI_VILLAS",
-  "updated_at_utc": "2026-12-08T13:20:04.790943+00:00",
+  "task_id": "W11_SATELLITE_ALIGNMENT_V26",
+  "updated_at_utc": "2026-12-09T03:35:46.341441+00:00",
   "coordinate_origin": {
     "name": "Tam_Ho_Xuan_Huong_Da_Lat",
     "lat0": 11.940419,
@@ -75,15 +75,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9357673,
-      "lon": 108.4528847,
-      "elev_msl_m": 1471.489,
+      "lat": 11.9357453,
+      "lon": 108.4528853,
+      "elev_msl_m": 1469.495,
       "x_m": 830.522,
       "y_m": -517.827,
-      "z_local_m": -6.511,
+      "z_local_m": -8.505,
       "gltf_position": [
         830.522,
-        -6.511,
+        -8.505,
         517.827
       ],
       "heading_deg": 355.87,
@@ -180,7 +180,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          830.59,
+          -520.28
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_02_villa_15_brittany",
@@ -191,19 +202,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9362762,
-      "lon": 108.4530773,
-      "elev_msl_m": 1480.079,
-      "x_m": 851.496,
-      "y_m": -461.169,
-      "z_local_m": 2.079,
+      "lat": 11.9362278,
+      "lon": 108.4531178,
+      "elev_msl_m": 1474.296,
+      "x_m": 856.371,
+      "y_m": -468.157,
+      "z_local_m": -3.704,
       "gltf_position": [
-        851.496,
-        2.079,
-        461.169
+        856.371,
+        -3.704,
+        468.157
       ],
-      "heading_deg": 175.87,
-      "rotation_y_rad": -3.069511,
+      "heading_deg": 160.87,
+      "rotation_y_rad": -2.807712,
       "tile_id": "T_E00_N00",
       "pivot_local_gltf": [
         0.0,
@@ -281,14 +292,14 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          865.945,
-          72.823,
-          505.081
+          870.82,
+          16.3,
+          512.07
         ],
         "target_gltf": [
-          851.496,
-          61.323,
-          461.169
+          856.37,
+          1.8,
+          468.16
         ],
         "fov_deg": 45.0
       },
@@ -296,7 +307,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          855.91,
+          -466.56
+        ],
+        "moved_from_v25_m": 9.0,
+        "old_road_pct": 20.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_03_villa_16_cadasa_grand",
@@ -307,15 +329,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9358235,
-      "lon": 108.4536364,
-      "elev_msl_m": 1447.311,
+      "lat": 11.9358023,
+      "lon": 108.4536396,
+      "elev_msl_m": 1445.994,
       "x_m": 912.392,
       "y_m": -511.572,
-      "z_local_m": -30.689,
+      "z_local_m": -32.006,
       "gltf_position": [
         912.392,
-        -30.689,
+        -32.006,
         511.572
       ],
       "heading_deg": 351.75,
@@ -412,7 +434,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          912.74,
+          -513.93
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_04_villa_16b_violet",
@@ -423,15 +456,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9359504,
-      "lon": 108.4543242,
-      "elev_msl_m": 1447.954,
+      "lat": 11.9359361,
+      "lon": 108.4543261,
+      "elev_msl_m": 1446.419,
       "x_m": 987.294,
       "y_m": -497.441,
-      "z_local_m": -30.046,
+      "z_local_m": -31.581,
       "gltf_position": [
         987.294,
-        -30.046,
+        -31.581,
         497.441
       ],
       "heading_deg": 349.44,
@@ -528,7 +561,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          987.5,
+          -499.03
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_05_villa_18_basque",
@@ -539,15 +583,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.936405,
-      "lon": 108.4539107,
-      "elev_msl_m": 1457.934,
+      "lat": 11.936419,
+      "lon": 108.4539082,
+      "elev_msl_m": 1456.277,
       "x_m": 942.261,
       "y_m": -446.835,
-      "z_local_m": -20.066,
+      "z_local_m": -21.723,
       "gltf_position": [
         942.261,
-        -20.066,
+        -21.723,
         446.835
       ],
       "heading_deg": 169.44,
@@ -644,7 +688,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          942.0,
+          -445.28
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_06_villa_17_savoy",
@@ -655,15 +710,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9365555,
-      "lon": 108.4547469,
-      "elev_msl_m": 1473.807,
+      "lat": 11.9365693,
+      "lon": 108.4547445,
+      "elev_msl_m": 1471.746,
       "x_m": 1033.337,
       "y_m": -430.086,
-      "z_local_m": -4.193,
+      "z_local_m": -6.254,
       "gltf_position": [
         1033.337,
-        -4.193,
+        -6.254,
         430.086
       ],
       "heading_deg": 168.64,
@@ -760,7 +815,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1033.08,
+          -428.55
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_07_villa_20_normandy_turret",
@@ -771,15 +837,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9360871,
-      "lon": 108.4550679,
-      "elev_msl_m": 1454.16,
+      "lat": 11.9360737,
+      "lon": 108.4550709,
+      "elev_msl_m": 1452.278,
       "x_m": 1068.295,
       "y_m": -482.22,
-      "z_local_m": -23.84,
+      "z_local_m": -25.722,
       "gltf_position": [
         1068.295,
-        -23.84,
+        -25.722,
         482.22
       ],
       "heading_deg": 348.64,
@@ -876,7 +942,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1068.62,
+          -483.71
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_08_villa_19_brittany_manor",
@@ -887,19 +964,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9367166,
-      "lon": 108.4555313,
-      "elev_msl_m": 1470.14,
-      "x_m": 1118.767,
-      "y_m": -412.153,
-      "z_local_m": -7.86,
+      "lat": 11.9367436,
+      "lon": 108.4555523,
+      "elev_msl_m": 1469.325,
+      "x_m": 1119.535,
+      "y_m": -409.454,
+      "z_local_m": -8.675,
       "gltf_position": [
-        1118.767,
-        -7.86,
-        412.153
+        1119.535,
+        -8.675,
+        409.454
       ],
-      "heading_deg": 169.21,
-      "rotation_y_rad": -2.953272,
+      "heading_deg": 259.21,
+      "rotation_y_rad": -4.524068,
       "tile_id": "T_E01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -977,14 +1054,14 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1137.132,
-          67.692,
-          455.552
+          1137.9,
+          11.32,
+          452.85
         ],
         "target_gltf": [
-          1118.767,
-          56.192,
-          412.153
+          1119.54,
+          -3.18,
+          409.45
         ],
         "fov_deg": 45.0
       },
@@ -992,7 +1069,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1121.05,
+          -409.14
+        ],
+        "moved_from_v25_m": 3.0,
+        "old_road_pct": 12.4,
+        "new_road_pct": 0.2,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_09_villa_22_provence",
@@ -1003,15 +1091,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9362479,
-      "lon": 108.4558376,
-      "elev_msl_m": 1449.723,
+      "lat": 11.9362341,
+      "lon": 108.4558403,
+      "elev_msl_m": 1447.947,
       "x_m": 1152.126,
       "y_m": -464.33,
-      "z_local_m": -28.277,
+      "z_local_m": -30.053,
       "gltf_position": [
         1152.126,
-        -28.277,
+        -30.053,
         464.33
       ],
       "heading_deg": 349.21,
@@ -1108,7 +1196,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1152.42,
+          -465.87
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_10_villa_24_mansard",
@@ -1119,15 +1218,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9363703,
-      "lon": 108.4565982,
-      "elev_msl_m": 1438.588,
+      "lat": 11.9363568,
+      "lon": 108.4566014,
+      "elev_msl_m": 1435.642,
       "x_m": 1234.967,
       "y_m": -450.695,
-      "z_local_m": -39.412,
+      "z_local_m": -42.358,
       "gltf_position": [
         1234.967,
-        -39.412,
+        -42.358,
         450.695
       ],
       "heading_deg": 349.34,
@@ -1224,7 +1323,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1235.31,
+          -452.2
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_11_villa_26_basque_veranda",
@@ -1235,16 +1345,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9368585,
-      "lon": 108.4563455,
-      "elev_msl_m": 1466.233,
-      "x_m": 1207.441,
-      "y_m": -396.349,
-      "z_local_m": -11.767,
+      "lat": 11.9367295,
+      "lon": 108.4563568,
+      "elev_msl_m": 1457.51,
+      "x_m": 1208.917,
+      "y_m": -412.281,
+      "z_local_m": -20.49,
       "gltf_position": [
-        1207.441,
-        -11.767,
-        396.349
+        1208.917,
+        -20.49,
+        412.281
       ],
       "heading_deg": 169.34,
       "rotation_y_rad": -2.955541,
@@ -1325,14 +1435,14 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1225.73,
-          66.702,
-          439.762
+          1227.21,
+          -0.49,
+          455.69
         ],
         "target_gltf": [
-          1207.441,
-          55.202,
-          396.349
+          1208.92,
+          -14.99,
+          412.28
         ],
         "fov_deg": 45.0
       },
@@ -1340,7 +1450,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1208.67,
+          -410.72
+        ],
+        "moved_from_v25_m": 16.0,
+        "old_road_pct": 48.74,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_12_villa_28_art_deco_normandy",
@@ -1351,15 +1472,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9365362,
-      "lon": 108.4573747,
-      "elev_msl_m": 1441.741,
+      "lat": 11.9365228,
+      "lon": 108.4573776,
+      "elev_msl_m": 1440.124,
       "x_m": 1319.534,
       "y_m": -432.232,
-      "z_local_m": -36.259,
+      "z_local_m": -37.876,
       "gltf_position": [
         1319.534,
-        -36.259,
+        -37.876,
         432.232
       ],
       "heading_deg": 348.29,
@@ -1456,7 +1577,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1319.85,
+          -433.72
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "id": "fv_thd_13_villa_30_east_gate",
@@ -1467,15 +1599,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9370362,
-      "lon": 108.4571938,
-      "elev_msl_m": 1456.6,
+      "lat": 11.9370492,
+      "lon": 108.4571904,
+      "elev_msl_m": 1452.666,
       "x_m": 1299.829,
       "y_m": -376.572,
-      "z_local_m": -21.4,
+      "z_local_m": -25.334,
       "gltf_position": [
         1299.829,
-        -21.4,
+        -25.334,
         376.572
       ],
       "heading_deg": 168.29,
@@ -1572,7 +1704,18 @@
         "https://vn.trip.com/hotels/dalat-hotel-detail-713955/dalat-cadasa-resort/",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://mia.vn/cam-nang-du-lich/me-man-ve-dep-co-kinh-cua-dalat-cadasa-resort-5543"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1299.46,
+          -375.13
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 1,
@@ -1585,16 +1728,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.940976,
-      "lon": 108.4281349,
-      "elev_msl_m": 1473.599,
-      "x_m": -1865.0,
-      "y_m": 62.0,
-      "z_local_m": -4.401,
+      "lat": 11.9454045,
+      "lon": 108.4233979,
+      "elev_msl_m": 1488.437,
+      "x_m": -2381.46,
+      "y_m": 554.065,
+      "z_local_m": 10.437,
       "gltf_position": [
-        -1865.0,
-        -4.401,
-        -62.0
+        -2381.46,
+        10.437,
+        -554.065
       ],
       "heading_deg": 196.0,
       "rotation_y_rad": -3.420845,
@@ -1675,14 +1818,14 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1862.647,
-          -27.052,
-          -18.356
+          -2379.11,
+          39.97,
+          -510.42
         ],
         "target_gltf": [
-          -1865.0,
-          -38.852,
-          -62.0
+          -2381.46,
+          15.94,
+          -554.07
         ],
         "fov_deg": 45.0
       },
@@ -1690,7 +1833,18 @@
         "https://anamandara-resort.com/vi/",
         "https://thanhnien.vn/ana-mandara-da-lat-bao-ton-nguyen-ven-kien-truc-phap-co-giua-long-da-lat-185260122095852687.htm",
         "https://vnexpress.net/khu-nghi-duong-gan-100-tuoi-o-da-lat-4439640.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -2380.92,
+          554.98
+        ],
+        "moved_from_v25_m": 713.34,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 2,
@@ -1703,16 +1857,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9412095,
-      "lon": 108.4275565,
-      "elev_msl_m": 1474.94,
-      "x_m": -1928.0,
-      "y_m": 88.0,
-      "z_local_m": -3.06,
+      "lat": 11.9458049,
+      "lon": 108.423193,
+      "elev_msl_m": 1484.935,
+      "x_m": -2403.282,
+      "y_m": 597.848,
+      "z_local_m": 6.935,
       "gltf_position": [
-        -1928.0,
-        -3.06,
-        -88.0
+        -2403.282,
+        6.935,
+        -597.848
       ],
       "heading_deg": 184.0,
       "rotation_y_rad": -3.211406,
@@ -1793,21 +1947,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1918.441,
-          -27.602,
-          -43.085
+          -2393.72,
+          34.05,
+          -552.93
         ],
         "target_gltf": [
-          -1928.0,
-          -39.402,
-          -88.0
+          -2403.28,
+          12.43,
+          -597.85
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://anamandara-resort.com/vi/rooms-suites/villas/",
         "https://thanhnien.vn/ana-mandara-da-lat-bao-ton-nguyen-ven-kien-truc-phap-co-giua-long-da-lat-185260122095852687.htm"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -2403.23,
+          599.55
+        ],
+        "moved_from_v25_m": 697.02,
+        "old_road_pct": 67.52,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 3,
@@ -1820,16 +1985,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9408322,
-      "lon": 108.4269688,
-      "elev_msl_m": 1476.921,
-      "x_m": -1992.0,
-      "y_m": 46.0,
-      "z_local_m": -1.079,
+      "lat": 11.9454921,
+      "lon": 108.4228834,
+      "elev_msl_m": 1489.458,
+      "x_m": -2437.441,
+      "y_m": 564.445,
+      "z_local_m": 11.458,
       "gltf_position": [
-        -1992.0,
-        -1.079,
-        -46.0
+        -2437.441,
+        11.458,
+        -564.445
       ],
       "heading_deg": 208.0,
       "rotation_y_rad": -3.630285,
@@ -1910,21 +2075,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1996.432,
-          -30.185,
-          -5.097
+          -2441.87,
+          42.69,
+          -523.54
         ],
         "target_gltf": [
-          -1992.0,
-          -41.985,
-          -46.0
+          -2437.44,
+          16.96,
+          -564.45
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://anamandara-resort.com/vi/rooms-suites/villas/",
         "https://lamdongtours.com/khach-san-da-lat/ana-mandara-villas-dalat-resort-spa/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -2436.95,
+          564.73
+        ],
+        "moved_from_v25_m": 683.52,
+        "old_road_pct": 38.6,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 4,
@@ -1937,16 +2113,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9405448,
-      "lon": 108.4263812,
-      "elev_msl_m": 1474.659,
-      "x_m": -2056.0,
-      "y_m": 14.0,
-      "z_local_m": -3.341,
+      "lat": 11.9448655,
+      "lon": 108.4231818,
+      "elev_msl_m": 1501.529,
+      "x_m": -2404.263,
+      "y_m": 493.274,
+      "z_local_m": 23.529,
       "gltf_position": [
-        -2056.0,
-        -3.341,
-        -14.0
+        -2404.263,
+        23.529,
+        -493.274
       ],
       "heading_deg": 172.0,
       "rotation_y_rad": -3.001966,
@@ -2027,21 +2203,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -2039.129,
-          -30.93,
-          30.659
+          -2387.39,
+          53.93,
+          -448.62
         ],
         "target_gltf": [
-          -2056.0,
-          -42.73,
-          -14.0
+          -2404.26,
+          29.03,
+          -493.27
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://anamandara-resort.com/vi/rooms-suites/villas/",
         "https://vnexpress.net/khu-nghi-duong-gan-100-tuoi-o-da-lat-4439640.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -2404.45,
+          494.98
+        ],
+        "moved_from_v25_m": 592.44,
+        "old_road_pct": 27.67,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 5,
@@ -2054,16 +2241,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9402214,
-      "lon": 108.4258119,
-      "elev_msl_m": 1476.217,
-      "x_m": -2118.0,
-      "y_m": -22.0,
-      "z_local_m": -1.783,
+      "lat": 11.9451373,
+      "lon": 108.4239798,
+      "elev_msl_m": 1480.114,
+      "x_m": -2318.009,
+      "y_m": 524.949,
+      "z_local_m": 2.114,
       "gltf_position": [
-        -2118.0,
-        -1.783,
-        22.0
+        -2318.009,
+        2.114,
+        -524.949
       ],
       "heading_deg": 195.0,
       "rotation_y_rad": -3.403392,
@@ -2144,21 +2331,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -2115.059,
-          -30.59,
-          65.807
+          -2315.07,
+          31.96,
+          -481.14
         ],
         "target_gltf": [
-          -2118.0,
-          -42.39,
-          22.0
+          -2318.01,
+          7.61,
+          -524.95
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://anamandara-resort.com/vi/",
         "https://ninhvanbay.vn/du-an/ana-mandara-villas-dalat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -2317.54,
+          525.24
+        ],
+        "moved_from_v25_m": 582.37,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 6,
@@ -2171,16 +2369,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9407604,
-      "lon": 108.4252885,
-      "elev_msl_m": 1469.498,
-      "x_m": -2175.0,
-      "y_m": 38.0,
-      "z_local_m": -8.502,
+      "lat": 11.9452816,
+      "lon": 108.424271,
+      "elev_msl_m": 1471.506,
+      "x_m": -2285.47,
+      "y_m": 539.99,
+      "z_local_m": -6.494,
       "gltf_position": [
-        -2175.0,
-        -8.502,
-        -38.0
+        -2285.47,
+        -6.494,
+        -539.99
       ],
       "heading_deg": 165.0,
       "rotation_y_rad": -2.879793,
@@ -2261,21 +2459,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -2153.941,
-          -30.863,
-          5.807
+          -2264.41,
+          16.2,
+          -496.18
         ],
         "target_gltf": [
-          -2175.0,
-          -42.663,
-          -38.0
+          -2285.47,
+          -0.99,
+          -539.99
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://anamandara-resort.com/vi/rooms-suites/villas/",
         "https://thanhnien.vn/ana-mandara-da-lat-bao-ton-nguyen-ven-kien-truc-phap-co-giua-long-da-lat-185260122095852687.htm"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -2285.83,
+          541.31
+        ],
+        "moved_from_v25_m": 514.0,
+        "old_road_pct": 51.72,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 7,
@@ -2288,16 +2497,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9397183,
-      "lon": 108.426574,
-      "elev_msl_m": 1478.135,
-      "x_m": -2035.0,
-      "y_m": -78.0,
-      "z_local_m": 0.135,
+      "lat": 11.9463761,
+      "lon": 108.4234701,
+      "elev_msl_m": 1477.365,
+      "x_m": -2373.679,
+      "y_m": 662.339,
+      "z_local_m": -0.635,
       "gltf_position": [
-        -2035.0,
-        0.135,
-        78.0
+        -2373.679,
+        -0.635,
+        -662.339
       ],
       "heading_deg": 212.0,
       "rotation_y_rad": -3.700098,
@@ -2378,21 +2587,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -2041.547,
-          -27.62,
-          117.682
+          -2380.23,
+          26.36,
+          -622.66
         ],
         "target_gltf": [
-          -2035.0,
-          -39.42,
-          78.0
+          -2373.68,
+          4.87,
+          -662.34
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://anamandara-resort.com/vi/rooms-suites/villas/",
         "https://vnexpress.net/khu-nghi-duong-gan-100-tuoi-o-da-lat-4439640.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -2373.05,
+          663.14
+        ],
+        "moved_from_v25_m": 814.13,
+        "old_road_pct": 89.56,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 8,
@@ -2405,19 +2625,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9373198,
-      "lon": 108.4334604,
-      "elev_msl_m": 1485.935,
-      "x_m": -1285.0,
-      "y_m": -345.0,
-      "z_local_m": 7.935,
+      "lat": 11.9374097,
+      "lon": 108.4331909,
+      "elev_msl_m": 1485.977,
+      "x_m": -1313.629,
+      "y_m": -335.466,
+      "z_local_m": 7.977,
       "gltf_position": [
-        -1285.0,
-        7.935,
-        345.0
+        -1313.629,
+        7.977,
+        335.466
       ],
-      "heading_deg": 162.0,
-      "rotation_y_rad": -2.827433,
+      "heading_deg": 100.09,
+      "rotation_y_rad": -1.746816,
       "tile_id": "T_W01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -2495,21 +2715,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1262.184,
-          22.682,
-          388.287
+          -1290.81,
+          33.63,
+          378.75
         ],
         "target_gltf": [
-          -1285.0,
-          10.882,
-          345.0
+          -1313.63,
+          13.48,
+          335.47
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://ykhoapasteurdalat.vn/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1314.34,
+          -335.0
+        ],
+        "moved_from_v25_m": 30.15,
+        "old_road_pct": 24.59,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 9,
@@ -2522,16 +2753,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9369874,
-      "lon": 108.4326983,
-      "elev_msl_m": 1490.591,
-      "x_m": -1368.0,
-      "y_m": -382.0,
-      "z_local_m": 12.591,
+      "lat": 11.9370472,
+      "lon": 108.4327228,
+      "elev_msl_m": 1490.942,
+      "x_m": -1365.0,
+      "y_m": -376.804,
+      "z_local_m": 12.942,
       "gltf_position": [
-        -1368.0,
-        12.591,
-        382.0
+        -1365.0,
+        12.942,
+        376.804
       ],
       "heading_deg": 168.0,
       "rotation_y_rad": -2.932153,
@@ -2612,21 +2843,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1348.723,
-          20.912,
-          426.235
+          -1345.72,
+          33.52,
+          421.04
         ],
         "target_gltf": [
-          -1368.0,
-          9.112,
-          382.0
+          -1365.0,
+          18.44,
+          376.8
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://www.tapchikientruc.com.vn/chuyen-muc/bao-ton-quy-di-san-biet-thu-phap-tai-da-lat-van-de-bao-ton-hay-xa-hoi.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1365.33,
+          -375.35
+        ],
+        "moved_from_v25_m": 6.0,
+        "old_road_pct": 9.86,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 10,
@@ -2639,16 +2881,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9375624,
-      "lon": 108.4594449,
-      "elev_msl_m": 1507.952,
-      "x_m": 1545.0,
-      "y_m": -318.0,
-      "z_local_m": 29.952,
+      "lat": 11.9379057,
+      "lon": 108.4595048,
+      "elev_msl_m": 1510.388,
+      "x_m": 1551.981,
+      "y_m": -281.069,
+      "z_local_m": 32.388,
       "gltf_position": [
-        1545.0,
-        29.952,
-        318.0
+        1551.981,
+        32.388,
+        281.069
       ],
       "heading_deg": 166.0,
       "rotation_y_rad": -2.897247,
@@ -2729,21 +2971,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1565.467,
-          63.5,
-          361.96
+          1572.45,
+          52.39,
+          325.03
         ],
         "target_gltf": [
-          1545.0,
-          51.7,
-          318.0
+          1551.98,
+          37.89,
+          281.07
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://kienthietviet.com/biet-thu-co-dien-da-lat",
         "https://www.tapchikientruc.com.vn/chuyen-muc/bao-ton-quy-di-san-biet-thu-phap-tai-da-lat-van-de-bao-ton-hay-xa-hoi.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1551.53,
+          -279.78
+        ],
+        "moved_from_v25_m": 37.58,
+        "old_road_pct": 9.74,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 11,
@@ -2756,15 +3009,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9374366,
-      "lon": 108.4614649,
-      "elev_msl_m": 1448.598,
+      "lat": 11.9374233,
+      "lon": 108.4614677,
+      "elev_msl_m": 1447.757,
       "x_m": 1765.0,
       "y_m": -332.0,
-      "z_local_m": -29.402,
+      "z_local_m": -30.243,
       "gltf_position": [
         1765.0,
-        -29.402,
+        -30.243,
         332.0
       ],
       "heading_deg": 348.0,
@@ -2860,7 +3113,18 @@
       "source_references": [
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat",
         "https://www.tapchikientruc.com.vn/chuyen-muc/bao-ton-quy-di-san-biet-thu-phap-tai-da-lat-van-de-bao-ton-hay-xa-hoi.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1765.3,
+          -333.47
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 12,
@@ -2873,19 +3137,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9385146,
-      "lon": 108.4635767,
-      "elev_msl_m": 1503.362,
-      "x_m": 1995.0,
-      "y_m": -212.0,
-      "z_local_m": 25.362,
+      "lat": 11.9387041,
+      "lon": 108.4635257,
+      "elev_msl_m": 1500.051,
+      "x_m": 1989.927,
+      "y_m": -191.225,
+      "z_local_m": 22.051,
       "gltf_position": [
-        1995.0,
-        25.362,
-        212.0
+        1989.927,
+        22.051,
+        191.225
       ],
-      "heading_deg": 165.0,
-      "rotation_y_rad": -2.879793,
+      "heading_deg": 147.77,
+      "rotation_y_rad": -2.579068,
       "tile_id": "T_E01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -2963,21 +3227,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          2016.059,
-          70.56,
-          255.807
+          2010.99,
+          42.51,
+          235.03
         ],
         "target_gltf": [
-          1995.0,
-          58.76,
-          212.0
+          1989.93,
+          27.55,
+          191.22
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://www.tapchikientruc.com.vn/chuyen-muc/bao-ton-quy-di-san-biet-thu-phap-tai-da-lat-van-de-bao-ton-hay-xa-hoi.html",
         "https://kienthietviet.com/biet-thu-co-dien-da-lat"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1989.45,
+          -190.91
+        ],
+        "moved_from_v25_m": 20.48,
+        "old_road_pct": 12.55,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 2,
@@ -2990,19 +3265,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9348135,
-      "lon": 108.4310088,
-      "elev_msl_m": 1510.664,
-      "x_m": -1552.0,
-      "y_m": -624.0,
-      "z_local_m": 32.664,
+      "lat": 11.934885,
+      "lon": 108.4312772,
+      "elev_msl_m": 1508.954,
+      "x_m": -1522.962,
+      "y_m": -617.942,
+      "z_local_m": 30.954,
       "gltf_position": [
-        -1552.0,
-        32.664,
-        624.0
+        -1522.962,
+        30.954,
+        617.942
       ],
-      "heading_deg": 172.0,
-      "rotation_y_rad": -3.001966,
+      "heading_deg": 187.0,
+      "rotation_y_rad": -3.263765,
       "tile_id": "T_W01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -3080,14 +3355,14 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1532.711,
-          38.788,
-          673.63
+          -1503.67,
+          50.95,
+          667.57
         ],
         "target_gltf": [
-          -1552.0,
-          25.788,
-          624.0
+          -1522.96,
+          36.45,
+          617.94
         ],
         "fov_deg": 45.0
       },
@@ -3095,7 +3370,18 @@
         "https://crazyhouse.vn/biet-thu-hang-nga-va-crazy-house",
         "https://vi.wikipedia.org/wiki/Bi%E1%BB%87t_th%E1%BB%B1_H%E1%BA%B1ng_Nga",
         "https://www.dalattrip.com/dulich/biet-thu-hang-nga-crazy-house-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1522.77,
+          -616.04
+        ],
+        "moved_from_v25_m": 30.0,
+        "old_road_pct": 57.96,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 3,
@@ -3108,16 +3394,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9344362,
-      "lon": 108.4303294,
-      "elev_msl_m": 1517.842,
-      "x_m": -1626.0,
-      "y_m": -666.0,
-      "z_local_m": 39.842,
+      "lat": 11.9341146,
+      "lon": 108.4303084,
+      "elev_msl_m": 1520.236,
+      "x_m": -1628.686,
+      "y_m": -702.717,
+      "z_local_m": 42.236,
       "gltf_position": [
-        -1626.0,
-        39.842,
-        666.0
+        -1628.686,
+        42.236,
+        702.717
       ],
       "heading_deg": 196.0,
       "rotation_y_rad": -3.420845,
@@ -3198,21 +3484,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1622.474,
-          41.904,
-          714.528
+          -1625.16,
+          62.24,
+          751.25
         ],
         "target_gltf": [
-          -1626.0,
-          28.904,
-          666.0
+          -1628.69,
+          47.74,
+          702.72
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://crazyhouse.vn/tham-quan",
         "https://mia.vn/cam-nang-du-lich/lanh-xuong-song-voi-ve-dep-quai-di-cua-crazy-house-biet-thu-hang-nga-khi-dem-den-1521"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1628.28,
+          -701.8
+        ],
+        "moved_from_v25_m": 36.82,
+        "old_road_pct": 27.96,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 4,
@@ -3225,16 +3522,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9349572,
-      "lon": 108.4313761,
-      "elev_msl_m": 1508.194,
-      "x_m": -1512.0,
-      "y_m": -608.0,
-      "z_local_m": 30.194,
+      "lat": 11.9351721,
+      "lon": 108.4315557,
+      "elev_msl_m": 1504.092,
+      "x_m": -1492.058,
+      "y_m": -586.052,
+      "z_local_m": 26.092,
       "gltf_position": [
-        -1512.0,
-        30.194,
-        608.0
+        -1492.058,
+        26.092,
+        586.052
       ],
       "heading_deg": 166.0,
       "rotation_y_rad": -2.897247,
@@ -3315,21 +3612,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1488.807,
-          37.85,
-          656.871
+          -1468.87,
+          46.76,
+          634.92
         ],
         "target_gltf": [
-          -1512.0,
-          24.85,
-          608.0
+          -1492.06,
+          31.59,
+          586.05
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://crazyhouse.vn/biet-thu-hang-nga-va-crazy-house",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1492.44,
+          -584.08
+        ],
+        "moved_from_v25_m": 29.65,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 5,
@@ -3342,15 +3650,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.938802,
-      "lon": 108.4586277,
-      "elev_msl_m": 1491.78,
+      "lat": 11.9388115,
+      "lon": 108.4586222,
+      "elev_msl_m": 1490.799,
       "x_m": 1456.0,
       "y_m": -180.0,
-      "z_local_m": 13.78,
+      "z_local_m": 12.799,
       "gltf_position": [
         1456.0,
-        13.78,
+        12.799,
         180.0
       ],
       "heading_deg": 164.0,
@@ -3449,7 +3757,18 @@
         "https://www.dalattrip.com/dulich/dinh-nguyen-huu-hao/",
         "https://lamdongtours.com/dia-diem-du-lich-da-lat/cong-trinh-kien-truc/cung-nam-phuong-hoang-hau-da-lat/",
         "https://hoadalattravel.vn/dia-diem-du-lich/dinh-nguyen-huu-hao-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1455.4,
+          -178.95
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 6,
@@ -3462,15 +3781,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9382091,
-      "lon": 108.458389,
-      "elev_msl_m": 1485.995,
+      "lat": 11.9382186,
+      "lon": 108.4583835,
+      "elev_msl_m": 1484.762,
       "x_m": 1430.0,
       "y_m": -246.0,
-      "z_local_m": 7.995,
+      "z_local_m": 6.762,
       "gltf_position": [
         1430.0,
-        7.995,
+        6.762,
         246.0
       ],
       "heading_deg": 164.0,
@@ -3567,7 +3886,18 @@
         "http://www.baotanglamdong.com.vn/",
         "https://dalat.vn/vi/cungnamphuonghoa",
         "https://lamdongtours.com/dia-diem-du-lich-da-lat/cong-trinh-kien-truc/cung-nam-phuong-hoang-hau-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1429.4,
+          -244.94
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 7,
@@ -3580,15 +3910,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9384607,
-      "lon": 108.4580585,
-      "elev_msl_m": 1497.129,
+      "lat": 11.9384699,
+      "lon": 108.4580523,
+      "elev_msl_m": 1496.973,
       "x_m": 1394.0,
       "y_m": -218.0,
-      "z_local_m": 19.129,
+      "z_local_m": 18.973,
       "gltf_position": [
         1394.0,
-        19.129,
+        18.973,
         218.0
       ],
       "heading_deg": 152.0,
@@ -3684,7 +4014,18 @@
       "source_references": [
         "http://www.baotanglamdong.com.vn/",
         "https://www.dalattrip.com/dulich/dinh-nguyen-huu-hao/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1393.34,
+          -216.97
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 8,
@@ -3697,19 +4038,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9384068,
-      "lon": 108.4589766,
-      "elev_msl_m": 1505.907,
-      "x_m": 1494.0,
-      "y_m": -224.0,
-      "z_local_m": 27.907,
+      "lat": 11.9384545,
+      "lon": 108.4588691,
+      "elev_msl_m": 1499.631,
+      "x_m": 1482.022,
+      "y_m": -220.157,
+      "z_local_m": 21.631,
       "gltf_position": [
-        1494.0,
-        27.907,
-        224.0
+        1482.022,
+        21.631,
+        220.157
       ],
-      "heading_deg": 176.0,
-      "rotation_y_rad": -3.071779,
+      "heading_deg": 191.0,
+      "rotation_y_rad": -3.333578,
       "tile_id": "T_E01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -3787,21 +4128,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1510.651,
-          63.251,
-          273.907
+          1498.67,
+          49.08,
+          270.06
         ],
         "target_gltf": [
-          1494.0,
-          50.251,
-          224.0
+          1482.02,
+          27.13,
+          220.16
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "http://www.baotanglamdong.com.vn/",
         "https://hoadalattravel.vn/dia-diem-du-lich/dinh-nguyen-huu-hao-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1482.29,
+          -218.69
+        ],
+        "moved_from_v25_m": 12.0,
+        "old_road_pct": 37.25,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 1,
@@ -3814,15 +4166,15 @@
       "slot": 7,
       "ring": 1,
       "status": "built",
-      "lat": 11.9700185,
-      "lon": 108.4240949,
-      "elev_msl_m": 1481.737,
+      "lat": 11.9700391,
+      "lon": 108.424091,
+      "elev_msl_m": 1481.765,
       "x_m": -2305.0,
       "y_m": 3295.0,
-      "z_local_m": 3.737,
+      "z_local_m": 3.765,
       "gltf_position": [
         -2305.0,
-        3.737,
+        3.765,
         -3295.0
       ],
       "heading_deg": 172.0,
@@ -3921,7 +4273,18 @@
         "https://mia.vn/cam-nang-du-lich/kham-pha-ve-dep-ma-mi-ben-trong-phan-vien-sinh-hoc-da-lat-1473",
         "https://triphunter.vn/places/da-lat/items/phan-vien-sinh-hoc-da-lat",
         "https://lamdongtours.com/dia-diem-du-lich-da-lat/du-lich-van-hoa/vien-nghien-cuu-khoa-hoc-tay-nguyen/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -2305.43,
+          3297.3
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 2,
@@ -3934,15 +4297,15 @@
       "slot": 7,
       "ring": 1,
       "status": "built",
-      "lat": 11.96974,
-      "lon": 108.4245448,
-      "elev_msl_m": 1487.86,
+      "lat": 11.9697489,
+      "lon": 108.4245487,
+      "elev_msl_m": 1486.291,
       "x_m": -2256.0,
       "y_m": 3264.0,
-      "z_local_m": 9.86,
+      "z_local_m": 8.291,
       "gltf_position": [
         -2256.0,
-        9.86,
+        8.291,
         -3264.0
       ],
       "heading_deg": 195.0,
@@ -4038,7 +4401,18 @@
       "source_references": [
         "https://www.traveloka.com/vi-vn/explore/destination/gns-phan-vien-sinh-hoc-da-lat/189877",
         "https://www.tgroup.vn/service/phan-vien-sinh-hoc-bao-tang-so-co-la-da-lat"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -2255.58,
+          3264.99
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 3,
@@ -4051,15 +4425,15 @@
       "slot": 7,
       "ring": 1,
       "status": "built",
-      "lat": 11.9696592,
-      "lon": 108.423645,
-      "elev_msl_m": 1481.746,
+      "lat": 11.9696697,
+      "lon": 108.4236398,
+      "elev_msl_m": 1481.87,
       "x_m": -2354.0,
       "y_m": 3255.0,
-      "z_local_m": 3.746,
+      "z_local_m": 3.87,
       "gltf_position": [
         -2354.0,
-        3.746,
+        3.87,
         -3255.0
       ],
       "heading_deg": 154.0,
@@ -4155,7 +4529,18 @@
       "source_references": [
         "https://hdvlocal.com/blogs/du-lich/phan-vien-sinh-hoc-da-lat",
         "https://dalattodaytravel.com/vien-nghien-cuu-khoa-hoc-tay-nguyen/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -2354.57,
+          3256.17
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 4,
@@ -4168,16 +4553,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9436709,
-      "lon": 108.4537522,
-      "elev_msl_m": 1486.916,
-      "x_m": 925.0,
-      "y_m": 362.0,
-      "z_local_m": 8.916,
+      "lat": 11.9442368,
+      "lon": 108.4522188,
+      "elev_msl_m": 1493.731,
+      "x_m": 756.901,
+      "y_m": 424.049,
+      "z_local_m": 15.731,
       "gltf_position": [
-        925.0,
-        8.916,
-        -362.0
+        756.901,
+        15.731,
+        -424.049
       ],
       "heading_deg": 238.0,
       "rotation_y_rad": -4.153884,
@@ -4258,14 +4643,14 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          906.774,
-          64.07,
-          -329.863
+          738.67,
+          43.07,
+          -391.91
         ],
         "target_gltf": [
-          925.0,
-          51.57,
-          -362.0
+          756.9,
+          21.23,
+          -424.05
         ],
         "fov_deg": 45.0
       },
@@ -4275,7 +4660,18 @@
         "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_c%C3%B4ng_tr%C3%ACnh_ki%E1%BA%BFn_tr%C3%BAc_%C4%90%C3%A0_L%E1%BA%A1t",
         "https://tuoitre.vn/cuc-ban-do-da-lat.html",
         "http://dalatarchi-tranconghoakts.blogspot.com/2013/12/dalatarchi-xi-nghiep-ban-o-lat.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          758.0,
+          425.0
+        ],
+        "moved_from_v25_m": 179.19,
+        "old_road_pct": 1.83,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 5,
@@ -4288,16 +4684,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9439404,
-      "lon": 108.4541837,
-      "elev_msl_m": 1489.497,
-      "x_m": 972.0,
-      "y_m": 392.0,
-      "z_local_m": 11.497,
+      "lat": 11.9433899,
+      "lon": 108.4526452,
+      "elev_msl_m": 1494.086,
+      "x_m": 803.497,
+      "y_m": 329.951,
+      "z_local_m": 16.086,
       "gltf_position": [
-        972.0,
-        11.497,
-        -392.0
+        803.497,
+        16.086,
+        -329.951
       ],
       "heading_deg": 238.0,
       "rotation_y_rad": -4.153884,
@@ -4378,21 +4774,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          953.774,
-          64.56,
-          -359.863
+          785.27,
+          36.6,
+          -297.81
         ],
         "target_gltf": [
-          972.0,
-          52.06,
-          -392.0
+          803.5,
+          21.59,
+          -329.95
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://vi.wikipedia.org/wiki/X%C3%AD_nghi%E1%BB%87p_B%E1%BA%A3n_%C4%91%E1%BB%93_%C4%90%C3%A0_L%E1%BA%A1t",
         "http://dalatarchi-tranconghoakts.blogspot.com/2013/12/dalatarchi-xi-nghiep-ban-o-lat.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          804.43,
+          330.72
+        ],
+        "moved_from_v25_m": 179.56,
+        "old_road_pct": 44.88,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 6,
@@ -4405,15 +4812,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9433295,
-      "lon": 108.4533574,
-      "elev_msl_m": 1484.572,
+      "lat": 11.9433376,
+      "lon": 108.4533656,
+      "elev_msl_m": 1484.733,
       "x_m": 882.0,
       "y_m": 324.0,
-      "z_local_m": 6.572,
+      "z_local_m": 6.733,
       "gltf_position": [
         882.0,
-        6.572,
+        6.733,
         -324.0
       ],
       "heading_deg": 225.0,
@@ -4509,7 +4916,18 @@
       "source_references": [
         "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_c%C3%B4ng_tr%C3%ACnh_ki%E1%BA%BFn_tr%C3%BAc_%C4%90%C3%A0_L%E1%BA%A1t",
         "https://tuoitre.vn/mot-ton-that-cua-ky-uc-612028.htm"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          882.89,
+          324.89
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 7,
@@ -4522,15 +4940,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9386583,
-      "lon": 108.4485277,
-      "elev_msl_m": 1485.61,
+      "lat": 11.9386516,
+      "lon": 108.4485327,
+      "elev_msl_m": 1485.618,
       "x_m": 356.0,
       "y_m": -196.0,
-      "z_local_m": 7.61,
+      "z_local_m": 7.618,
       "gltf_position": [
         356.0,
-        7.61,
+        7.618,
         196.0
       ],
       "heading_deg": 338.0,
@@ -4626,7 +5044,18 @@
       "source_references": [
         "https://nhakhachcongdoan.com.vn/nha-khach-tong-lien-doan-chi-nhanh-da-lat",
         "https://www.elledecoration.vn/cultural-special/heritage/dau-an-kien-truc-phap-da-lat"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          356.54,
+          -196.75
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 8,
@@ -4639,19 +5068,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9388739,
-      "lon": 108.4490419,
-      "elev_msl_m": 1486.006,
-      "x_m": 412.0,
-      "y_m": -172.0,
-      "z_local_m": 8.006,
+      "lat": 11.9388853,
+      "lon": 108.4490936,
+      "elev_msl_m": 1486.225,
+      "x_m": 416.951,
+      "y_m": -169.879,
+      "z_local_m": 8.225,
       "gltf_position": [
-        412.0,
-        8.006,
-        172.0
+        416.951,
+        8.225,
+        169.879
       ],
-      "heading_deg": 342.0,
-      "rotation_y_rad": -5.969026,
+      "heading_deg": 327.0,
+      "rotation_y_rad": -5.707227,
       "tile_id": "T_E00_N00",
       "pivot_local_gltf": [
         0.0,
@@ -4729,21 +5158,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          414.257,
-          53.287,
-          147.86
+          419.21,
+          28.23,
+          145.74
         ],
         "target_gltf": [
-          412.0,
-          40.787,
-          172.0
+          416.95,
+          13.72,
+          169.88
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://nhakhachcongdoan.com.vn/nha-khach-tong-lien-doan-chi-nhanh-da-lat",
         "https://www.tapchikientruc.com.vn/chuyen-muc/bao-ton-quy-di-san-biet-thu-phap-tai-da-lat-van-de-bao-ton-hay-xa-hoi.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          417.63,
+          -170.73
+        ],
+        "moved_from_v25_m": 6.0,
+        "old_road_pct": 9.85,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 9,
@@ -4756,15 +5196,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9390895,
-      "lon": 108.4495194,
-      "elev_msl_m": 1486.553,
+      "lat": 11.9390722,
+      "lon": 108.4495232,
+      "elev_msl_m": 1485.336,
       "x_m": 464.0,
       "y_m": -148.0,
-      "z_local_m": 8.553,
+      "z_local_m": 7.336,
       "gltf_position": [
         464.0,
-        8.553,
+        7.336,
         148.0
       ],
       "heading_deg": 345.0,
@@ -4860,7 +5300,18 @@
       "source_references": [
         "https://nhakhachcongdoan.com.vn/nha-khach-tong-lien-doan-chi-nhanh-da-lat",
         "https://kienthietviet.com/biet-thu-co-dien-da-lat"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          464.42,
+          -149.92
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 1,
@@ -4873,19 +5324,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9409939,
-      "lon": 108.4374361,
-      "elev_msl_m": 1479.126,
-      "x_m": -852.0,
-      "y_m": 64.0,
-      "z_local_m": 1.126,
+      "lat": 11.9409999,
+      "lon": 108.4375878,
+      "elev_msl_m": 1480.069,
+      "x_m": -836.319,
+      "y_m": 63.828,
+      "z_local_m": 2.069,
       "gltf_position": [
-        -852.0,
-        1.126,
-        -64.0
+        -836.319,
+        2.069,
+        -63.828
       ],
-      "heading_deg": 196.0,
-      "rotation_y_rad": -3.420845,
+      "heading_deg": 226.0,
+      "rotation_y_rad": -3.944444,
       "tile_id": "T_E00_N00",
       "pivot_local_gltf": [
         0.0,
@@ -4965,21 +5416,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -847.923,
-          17.815,
-          -17.395
+          -832.24,
+          23.33,
+          -17.22
         ],
         "target_gltf": [
-          -852.0,
-          5.815,
-          -64.0
+          -836.32,
+          7.57,
+          -63.83
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://tuoitre.vn/quy-hoach-khu-trung-tam-hoa-binh-da-lat-don-nen-do-thi-vao-vung-dia-chat-yeu-20211101221355644.htm",
         "https://nguoidothi.net.vn/da-lat-dang-tan-ra-17915.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -835.47,
+          64.67
+        ],
+        "moved_from_v25_m": 16.0,
+        "old_road_pct": 42.15,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 2,
@@ -4992,19 +5454,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9398081,
-      "lon": 108.437987,
-      "elev_msl_m": 1476.505,
-      "x_m": -792.0,
-      "y_m": -68.0,
-      "z_local_m": -1.495,
+      "lat": 11.9397183,
+      "lon": 108.4374728,
+      "elev_msl_m": 1474.849,
+      "x_m": -847.446,
+      "y_m": -78.746,
+      "z_local_m": -3.151,
       "gltf_position": [
-        -792.0,
-        -1.495,
-        68.0
+        -847.446,
+        -3.151,
+        78.746
       ],
-      "heading_deg": 204.0,
-      "rotation_y_rad": -3.560472,
+      "heading_deg": 159.0,
+      "rotation_y_rad": -2.775074,
       "tile_id": "T_E00_N00",
       "pivot_local_gltf": [
         0.0,
@@ -5084,21 +5546,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -792.643,
-          25.863,
-          112.888
+          -848.09,
+          16.85,
+          123.63
         ],
         "target_gltf": [
-          -792.0,
-          13.863,
-          68.0
+          -847.45,
+          2.35,
+          78.75
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://tuoitre.vn/quy-hoach-khu-trung-tam-hoa-binh-da-lat-don-nen-do-thi-vao-vung-dia-chat-yeu-20211101221355644.htm",
         "https://mia.vn/cam-nang-du-lich/check-in-moi-tay-voi-list-8-con-doc-da-lat-dep-nhat-1574"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -848.0,
+          -78.0
+        ],
+        "moved_from_v25_m": 57.48,
+        "old_road_pct": 89.46,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 3,
@@ -5111,19 +5584,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9419282,
-      "lon": 108.4368668,
-      "elev_msl_m": 1484.948,
-      "x_m": -914.0,
-      "y_m": 168.0,
-      "z_local_m": 6.948,
+      "lat": 11.9419057,
+      "lon": 108.4368148,
+      "elev_msl_m": 1485.427,
+      "x_m": -919.394,
+      "y_m": 164.075,
+      "z_local_m": 7.427,
       "gltf_position": [
-        -914.0,
-        6.948,
-        -168.0
+        -919.394,
+        7.427,
+        -164.075
       ],
-      "heading_deg": 152.0,
-      "rotation_y_rad": -2.6529,
+      "heading_deg": 167.0,
+      "rotation_y_rad": -2.914699,
       "tile_id": "T_E00_N00",
       "pivot_local_gltf": [
         0.0,
@@ -5203,21 +5676,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -883.099,
-          13.796,
-          -124.214
+          -888.49,
+          27.43,
+          -120.29
         ],
         "target_gltf": [
-          -914.0,
-          1.796,
-          -168.0
+          -919.39,
+          12.93,
+          -164.07
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://cafef.vn/tieu-paris-cua-viet-nam-se-tro-thanh-quan-rong-nhat-ca-nuoc-lon-hon-13-tinh-188240220093305947.chn",
         "https://www.traveloka.com/vi-vn/explore/destination/gns-nhung-con-doc-da-lat-noi-tieng/193142"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -919.67,
+          165.5
+        ],
+        "moved_from_v25_m": 6.0,
+        "old_road_pct": 18.72,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 4,
@@ -5230,19 +5714,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9424492,
-      "lon": 108.4365179,
-      "elev_msl_m": 1487.268,
-      "x_m": -952.0,
-      "y_m": 226.0,
-      "z_local_m": 9.268,
+      "lat": 11.9422809,
+      "lon": 108.4365817,
+      "elev_msl_m": 1487.729,
+      "x_m": -945.423,
+      "y_m": 206.774,
+      "z_local_m": 9.729,
       "gltf_position": [
-        -952.0,
-        9.268,
-        -226.0
+        -945.423,
+        9.729,
+        -206.774
       ],
-      "heading_deg": 148.0,
-      "rotation_y_rad": -2.583087,
+      "heading_deg": 234.27,
+      "rotation_y_rad": -4.088818,
       "tile_id": "T_E00_N00",
       "pivot_local_gltf": [
         0.0,
@@ -5322,21 +5806,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -918.923,
-          13.614,
-          -183.47
+          -912.35,
+          29.73,
+          -164.24
         ],
         "target_gltf": [
-          -952.0,
-          1.614,
-          -226.0
+          -945.42,
+          15.23,
+          -206.77
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://cafef.vn/tieu-paris-cua-viet-nam-se-tro-thanh-quan-rong-nhat-ca-nuoc-lon-hon-13-tinh-188240220093305947.chn",
         "https://nguoidothi.net.vn/da-lat-dang-tan-ra-17915.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -945.05,
+          207.27
+        ],
+        "moved_from_v25_m": 20.48,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 5,
@@ -5349,19 +5844,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9429882,
-      "lon": 108.4361874,
-      "elev_msl_m": 1493.827,
-      "x_m": -988.0,
-      "y_m": 286.0,
-      "z_local_m": 15.827,
+      "lat": 11.9430883,
+      "lon": 108.4362913,
+      "elev_msl_m": 1491.787,
+      "x_m": -976.143,
+      "y_m": 296.333,
+      "z_local_m": 13.787,
       "gltf_position": [
-        -988.0,
-        15.827,
-        -286.0
+        -976.143,
+        13.787,
+        -296.333
       ],
-      "heading_deg": 145.0,
-      "rotation_y_rad": -2.530727,
+      "heading_deg": 160.0,
+      "rotation_y_rad": -2.792526,
       "tile_id": "T_E00_N00",
       "pivot_local_gltf": [
         0.0,
@@ -5441,21 +5936,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -953.351,
-          13.347,
-          -244.511
+          -941.49,
+          33.79,
+          -254.84
         ],
         "target_gltf": [
-          -988.0,
-          1.347,
-          -286.0
+          -976.14,
+          19.29,
+          -296.33
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://cafef.vn/tieu-paris-cua-viet-nam-se-tro-thanh-quan-rong-nhat-ca-nuoc-lon-hon-13-tinh-188240220093305947.chn",
         "https://www.traveloka.com/vi-vn/explore/destination/gns-nhung-con-doc-da-lat-noi-tieng/193142"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -976.68,
+          297.15
+        ],
+        "moved_from_v25_m": 16.0,
+        "old_road_pct": 8.86,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 6,
@@ -5468,8 +5974,8 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9423264,
-      "lon": 108.4374086,
+      "lat": 11.9423229,
+      "lon": 108.4374037,
       "elev_msl_m": 1484.983,
       "x_m": -855.0,
       "y_m": 211.0,
@@ -5574,7 +6080,18 @@
       "source_references": [
         "https://cafef.vn/tieu-paris-cua-viet-nam-se-tro-thanh-quan-rong-nhat-ca-nuoc-lon-hon-13-tinh-188240220093305947.chn",
         "https://mia.vn/cam-nang-du-lich/check-in-moi-tay-voi-list-8-con-doc-da-lat-dep-nhat-1574"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -855.53,
+          211.94
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 7,
@@ -5587,19 +6104,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9434014,
-      "lon": 108.4364812,
-      "elev_msl_m": 1491.809,
-      "x_m": -956.0,
-      "y_m": 332.0,
-      "z_local_m": 13.809,
+      "lat": 11.9434062,
+      "lon": 108.4364761,
+      "elev_msl_m": 1491.48,
+      "x_m": -956.025,
+      "y_m": 333.09,
+      "z_local_m": 13.48,
       "gltf_position": [
-        -956.0,
-        13.809,
-        -332.0
+        -956.025,
+        13.48,
+        -333.09
       ],
-      "heading_deg": 156.0,
-      "rotation_y_rad": -2.722714,
+      "heading_deg": 66.0,
+      "rotation_y_rad": -1.151918,
       "tile_id": "T_E00_N00",
       "pivot_local_gltf": [
         0.0,
@@ -5693,7 +6210,18 @@
       "source_references": [
         "https://www.traveloka.com/vi-vn/explore/destination/gns-nhung-con-doc-da-lat-noi-tieng/193142",
         "https://mia.vn/cam-nang-du-lich/check-in-moi-tay-voi-list-8-con-doc-da-lat-dep-nhat-1574"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -956.56,
+          332.53
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 3.77,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 8,
@@ -5706,16 +6234,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9338164,
-      "lon": 108.4334604,
-      "elev_msl_m": 1482.06,
-      "x_m": -1285.0,
-      "y_m": -735.0,
-      "z_local_m": 4.06,
+      "lat": 11.9339566,
+      "lon": 108.4335974,
+      "elev_msl_m": 1482.675,
+      "x_m": -1270.567,
+      "y_m": -719.765,
+      "z_local_m": 4.675,
       "gltf_position": [
-        -1285.0,
-        4.06,
-        735.0
+        -1270.567,
+        4.675,
+        719.765
       ],
       "heading_deg": 216.0,
       "rotation_y_rad": -3.769911,
@@ -5798,14 +6326,14 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1292.16,
-          46.292,
-          776.125
+          -1277.73,
+          24.68,
+          760.89
         ],
         "target_gltf": [
-          -1285.0,
-          34.292,
-          735.0
+          -1270.57,
+          10.18,
+          719.76
         ],
         "fov_deg": 45.0
       },
@@ -5813,7 +6341,18 @@
         "https://vnexpress.net/7-con-doc-tinh-noi-tieng-o-da-lat-4380902.html",
         "https://bazantravel.com/doc-nha-bo-da-lat/",
         "https://ticotravel.com.vn/doc-nha-bo/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1270.07,
+          -719.39
+        ],
+        "moved_from_v25_m": 20.99,
+        "old_road_pct": 40.17,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 9,
@@ -5826,16 +6365,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9331606,
-      "lon": 108.432937,
-      "elev_msl_m": 1474.371,
-      "x_m": -1342.0,
-      "y_m": -808.0,
-      "z_local_m": -3.629,
+      "lat": 11.9330759,
+      "lon": 108.4331041,
+      "elev_msl_m": 1471.81,
+      "x_m": -1325.175,
+      "y_m": -818.813,
+      "z_local_m": -6.19,
       "gltf_position": [
-        -1342.0,
-        -3.629,
-        808.0
+        -1325.175,
+        -6.19,
+        818.813
       ],
       "heading_deg": 220.0,
       "rotation_y_rad": -3.839724,
@@ -5918,21 +6457,32 @@
       "materials": 4,
       "camera_preset": {
         "eye_gltf": [
-          -1351.14,
-          49.55,
-          847.578
+          -1334.32,
+          18.01,
+          858.39
         ],
         "target_gltf": [
-          -1342.0,
-          37.55,
-          808.0
+          -1325.17,
+          -0.69,
+          818.81
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://vnexpress.net/7-con-doc-tinh-noi-tieng-o-da-lat-4380902.html",
         "https://latour.vn/tin-tuc/doc-nha-bo-da-lat-huong-dan-duong-di-diem-checkin-sieu-hot-1950.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1323.8,
+          -817.43
+        ],
+        "moved_from_v25_m": 20.0,
+        "old_road_pct": 45.2,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 10,
@@ -5945,15 +6495,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9324959,
-      "lon": 108.4324412,
-      "elev_msl_m": 1483.514,
+      "lat": 11.9325079,
+      "lon": 108.4324536,
+      "elev_msl_m": 1481.801,
       "x_m": -1396.0,
       "y_m": -882.0,
-      "z_local_m": 5.514,
+      "z_local_m": 3.801,
       "gltf_position": [
         -1396.0,
-        5.514,
+        3.801,
         882.0
       ],
       "heading_deg": 212.0,
@@ -6051,7 +6601,18 @@
       "source_references": [
         "https://vnexpress.net/7-con-doc-tinh-noi-tieng-o-da-lat-4380902.html",
         "https://donatourist.com/doc-nha-bo-diem-check-in-doc-dao-giua-long-pho-nui"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1394.65,
+          -880.66
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 1,
@@ -6064,15 +6625,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9365409,
-      "lon": 108.4393459,
-      "elev_msl_m": 1494.494,
+      "lat": 11.9365544,
+      "lon": 108.4393576,
+      "elev_msl_m": 1493.175,
       "x_m": -644.0,
       "y_m": -429.0,
-      "z_local_m": 16.494,
+      "z_local_m": 15.175,
       "gltf_position": [
         -644.0,
-        16.494,
+        15.175,
         429.0
       ],
       "heading_deg": 342.0,
@@ -6168,7 +6729,18 @@
       "source_references": [
         "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_c%C3%B4ng_tr%C3%ACnh_ki%E1%BA%BFn_tr%C3%BAc_%C4%90%C3%A0_L%E1%BA%A1t",
         "https://hoadalattravel.vn/da-lat-o-dau/khach-san-da-lat-phong-cach-phap/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -642.73,
+          -430.2
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 2,
@@ -6181,16 +6753,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9368617,
-      "lon": 108.4408058,
-      "elev_msl_m": 1499.002,
-      "x_m": -485.0,
-      "y_m": -396.0,
-      "z_local_m": 21.002,
+      "lat": 11.9365199,
+      "lon": 108.4407604,
+      "elev_msl_m": 1496.309,
+      "x_m": -491.145,
+      "y_m": -432.913,
+      "z_local_m": 18.309,
       "gltf_position": [
-        -485.0,
-        21.002,
-        396.0
+        -491.145,
+        18.309,
+        432.913
       ],
       "heading_deg": 348.0,
       "rotation_y_rad": -6.073746,
@@ -6271,21 +6843,32 @@
       "materials": 4,
       "camera_preset": {
         "eye_gltf": [
-          -478.901,
-          39.632,
-          370.83
+          -485.05,
+          42.48,
+          407.74
         ],
         "target_gltf": [
-          -485.0,
-          27.132,
-          396.0
+          -491.14,
+          23.81,
+          432.91
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://vn.trip.com/moments/detail/dalat-1393-152216290?locale=vi-VN",
         "https://www.tapchikientruc.com.vn/chuyen-muc/bao-ton-quy-di-san-biet-thu-phap-tai-da-lat-van-de-bao-ton-hay-xa-hoi.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -489.94,
+          -434.04
+        ],
+        "moved_from_v25_m": 37.42,
+        "old_road_pct": 63.7,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 3,
@@ -6298,19 +6881,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9356759,
-      "lon": 108.4354528,
-      "elev_msl_m": 1486.97,
-      "x_m": -1068.0,
-      "y_m": -528.0,
-      "z_local_m": 8.97,
+      "lat": 11.9357832,
+      "lon": 108.43555,
+      "elev_msl_m": 1489.262,
+      "x_m": -1057.384,
+      "y_m": -516.55,
+      "z_local_m": 11.262,
       "gltf_position": [
-        -1068.0,
-        8.97,
-        528.0
+        -1057.384,
+        11.262,
+        516.55
       ],
-      "heading_deg": 165.0,
-      "rotation_y_rad": -2.879793,
+      "heading_deg": 180.0,
+      "rotation_y_rad": -3.141592,
       "tile_id": "T_W01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -6388,21 +6971,32 @@
       "materials": 4,
       "camera_preset": {
         "eye_gltf": [
-          -1044.165,
-          45.108,
-          576.705
+          -1033.55,
+          31.26,
+          565.25
         ],
         "target_gltf": [
-          -1068.0,
-          32.608,
-          528.0
+          -1057.38,
+          16.76,
+          516.55
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://vi.wikipedia.org/wiki/Ki%E1%BA%BFn_tr%C3%BAc_%C4%90%C3%A0_L%E1%BA%A1t",
         "https://yersin.edu.vn/tin-tuc-su-kien/kien-truc-doc-dao-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1057.41,
+          -516.05
+        ],
+        "moved_from_v25_m": 16.0,
+        "old_road_pct": 47.91,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 4,
@@ -6415,16 +7009,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9426468,
-      "lon": 108.4577922,
-      "elev_msl_m": 1487.278,
-      "x_m": 1365.0,
-      "y_m": 248.0,
-      "z_local_m": 9.278,
+      "lat": 11.9462775,
+      "lon": 108.459341,
+      "elev_msl_m": 1517.493,
+      "x_m": 1532.447,
+      "y_m": 650.953,
+      "z_local_m": 39.493,
       "gltf_position": [
-        1365.0,
-        9.278,
-        -248.0
+        1532.447,
+        39.493,
+        -650.953
       ],
       "heading_deg": 198.0,
       "rotation_y_rad": -3.455752,
@@ -6505,14 +7099,14 @@
       "materials": 4,
       "camera_preset": {
         "eye_gltf": [
-          1367.257,
-          57.835,
-          -199.86
+          1534.7,
+          59.49,
+          -602.81
         ],
         "target_gltf": [
-          1365.0,
-          45.335,
-          -248.0
+          1532.45,
+          44.99,
+          -650.95
         ],
         "fov_deg": 45.0
       },
@@ -6520,7 +7114,18 @@
         "https://www.grandmercuredalat.com/vi/khach-san-tai-da-lat/",
         "https://www.ivivu.com/khach-san-da-lat/mercure-dalat-resort",
         "https://khachsan.chudu24.com/ks.6559.grand-mercure-da-lat-resort.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1533.69,
+          652.17
+        ],
+        "moved_from_v25_m": 436.36,
+        "old_road_pct": 1.71,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 5,
@@ -6533,16 +7138,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9428265,
-      "lon": 108.4583155,
-      "elev_msl_m": 1487.883,
-      "x_m": 1422.0,
-      "y_m": 268.0,
-      "z_local_m": 9.883,
+      "lat": 11.9458087,
+      "lon": 108.4599251,
+      "elev_msl_m": 1513.842,
+      "x_m": 1596.753,
+      "y_m": 599.128,
+      "z_local_m": 35.842,
       "gltf_position": [
-        1422.0,
-        9.883,
-        -268.0
+        1596.753,
+        35.842,
+        -599.128
       ],
       "heading_deg": 202.0,
       "rotation_y_rad": -3.525565,
@@ -6623,21 +7228,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1421.765,
-          57.156,
-          -220.767
+          1596.52,
+          55.84,
+          -551.89
         ],
         "target_gltf": [
-          1422.0,
-          44.656,
-          -268.0
+          1596.75,
+          41.34,
+          -599.13
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://bevivu.com/mercure-da-lat-hotel/",
         "https://eholiday.vn/mercure-da-lat-resort-dalat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1597.3,
+          599.98
+        ],
+        "moved_from_v25_m": 374.41,
+        "old_road_pct": 21.4,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 6,
@@ -6650,16 +7266,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.94306,
-      "lon": 108.4589215,
-      "elev_msl_m": 1489.595,
-      "x_m": 1488.0,
-      "y_m": 294.0,
-      "z_local_m": 11.595,
+      "lat": 11.9429188,
+      "lon": 108.4586122,
+      "elev_msl_m": 1487.641,
+      "x_m": 1453.903,
+      "y_m": 277.278,
+      "z_local_m": 9.641,
       "gltf_position": [
-        1488.0,
-        11.595,
-        -294.0
+        1453.903,
+        9.641,
+        -277.278
       ],
       "heading_deg": 195.0,
       "rotation_y_rad": -3.403392,
@@ -6740,21 +7356,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1492.165,
-          56.228,
-          -245.295
+          1458.07,
+          39.64,
+          -228.57
         ],
         "target_gltf": [
-          1488.0,
-          43.728,
-          -294.0
+          1453.9,
+          15.14,
+          -277.28
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://citytourdalat.vn/biet-thu-phap-co-da-lat-ve-dep-theo-nam-thang/",
         "https://www.dulichdalat.city/cam-nang-du-lich/lang-biet-thu-co.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1454.31,
+          278.28
+        ],
+        "moved_from_v25_m": 37.98,
+        "old_road_pct": 3.85,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 7,
@@ -6767,19 +7394,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9433475,
-      "lon": 108.4596194,
-      "elev_msl_m": 1491.407,
-      "x_m": 1564.0,
-      "y_m": 326.0,
-      "z_local_m": 13.407,
+      "lat": 11.9433417,
+      "lon": 108.4596009,
+      "elev_msl_m": 1491.655,
+      "x_m": 1560.413,
+      "y_m": 324.852,
+      "z_local_m": 13.655,
       "gltf_position": [
-        1564.0,
-        13.407,
-        -326.0
+        1560.413,
+        13.655,
+        -324.852
       ],
-      "heading_deg": 205.0,
-      "rotation_y_rad": -3.577925,
+      "heading_deg": 250.0,
+      "rotation_y_rad": -4.363323,
       "tile_id": "T_E01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -6857,21 +7484,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1561.941,
-          54.967,
-          -279.56
+          1558.35,
+          38.66,
+          -278.41
         ],
         "target_gltf": [
-          1564.0,
-          42.467,
-          -326.0
+          1560.41,
+          19.16,
+          -324.85
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://anphareal.vn/dat-biet-thu-nguyen-du-phuong-9-khong-gian-song-dang-cap-giua-long-da-lat",
         "https://vietgoing.com/destination/233-lang-biet-thu-co-da-lat.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1561.99,
+          325.36
+        ],
+        "moved_from_v25_m": 3.0,
+        "old_road_pct": 10.76,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 8,
@@ -6884,16 +7522,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9412455,
-      "lon": 108.4573606,
-      "elev_msl_m": 1501.046,
-      "x_m": 1318.0,
-      "y_m": 92.0,
-      "z_local_m": 23.046,
+      "lat": 11.9411084,
+      "lon": 108.4571236,
+      "elev_msl_m": 1500.683,
+      "x_m": 1290.931,
+      "y_m": 78.02,
+      "z_local_m": 22.683,
       "gltf_position": [
-        1318.0,
-        23.046,
-        -92.0
+        1290.931,
+        22.683,
+        -78.02
       ],
       "heading_deg": 292.0,
       "rotation_y_rad": -5.096361,
@@ -6974,21 +7612,32 @@
       "materials": 4,
       "camera_preset": {
         "eye_gltf": [
-          1296.767,
-          56.745,
-          -94.235
+          1269.7,
+          42.68,
+          -80.25
         ],
         "target_gltf": [
-          1318.0,
-          44.245,
-          -92.0
+          1290.93,
+          28.18,
+          -78.02
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://cand.vn/biet-thu-co-tay-ban-nha-giua-long-da-lat-post774795.html",
         "https://vnexpress.net/lam-dong-siet-quan-ly-126-biet-thu-o-da-lat-5147455.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1292.19,
+          76.74
+        ],
+        "moved_from_v25_m": 30.47,
+        "old_road_pct": 10.08,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 9,
@@ -7001,16 +7650,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9416407,
-      "lon": 108.4580768,
-      "elev_msl_m": 1504.042,
-      "x_m": 1396.0,
-      "y_m": 136.0,
-      "z_local_m": 26.042,
+      "lat": 11.9418279,
+      "lon": 108.4579164,
+      "elev_msl_m": 1500.869,
+      "x_m": 1377.316,
+      "y_m": 158.081,
+      "z_local_m": 22.869,
       "gltf_position": [
-        1396.0,
-        26.042,
-        -136.0
+        1377.316,
+        22.869,
+        -158.081
       ],
       "heading_deg": 288.0,
       "rotation_y_rad": -5.026548,
@@ -7091,21 +7740,32 @@
       "materials": 4,
       "camera_preset": {
         "eye_gltf": [
-          1373.86,
-          56.295,
-          -135.743
+          1355.18,
+          42.87,
+          -157.82
         ],
         "target_gltf": [
-          1396.0,
-          43.795,
-          -136.0
+          1377.32,
+          28.37,
+          -158.08
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://www.sggp.org.vn/di-da-lat-kham-pha-biet-thu-co-post104846.html",
         "https://dalattodaytravel.com/biet-thu-co-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1378.53,
+          156.84
+        ],
+        "moved_from_v25_m": 28.93,
+        "old_road_pct": 40.19,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 10,
@@ -7118,16 +7778,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.942018,
-      "lon": 108.458793,
-      "elev_msl_m": 1503.502,
-      "x_m": 1474.0,
-      "y_m": 178.0,
-      "z_local_m": 25.502,
+      "lat": 11.9418789,
+      "lon": 108.4589319,
+      "elev_msl_m": 1505.62,
+      "x_m": 1487.839,
+      "y_m": 163.821,
+      "z_local_m": 27.62,
       "gltf_position": [
-        1474.0,
-        25.502,
-        -178.0
+        1487.839,
+        27.62,
+        -163.821
       ],
       "heading_deg": 295.0,
       "rotation_y_rad": -5.148721,
@@ -7208,21 +7868,32 @@
       "materials": 4,
       "camera_preset": {
         "eye_gltf": [
-          1453.56,
-          55.668,
-          -182.059
+          1467.4,
+          48.45,
+          -167.88
         ],
         "target_gltf": [
-          1474.0,
-          43.168,
-          -178.0
+          1487.84,
+          33.12,
+          -163.82
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://hoadalattravel.vn/dia-diem-du-lich/phuong-9-da-lat/",
         "https://happydaytravel.com/ve-dep-vua-co-kinh-vua-ma-mi-tai-nhung-ngoi-biet-thu-sang-chanh-dam-kien-truc-phap.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1489.13,
+          162.52
+        ],
+        "moved_from_v25_m": 19.81,
+        "old_road_pct": 16.67,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 1,
@@ -7235,19 +7906,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9443896,
-      "lon": 108.4566904,
-      "elev_msl_m": 1502.986,
-      "x_m": 1245.0,
-      "y_m": 442.0,
-      "z_local_m": 24.986,
+      "lat": 11.944274,
+      "lon": 108.4568912,
+      "elev_msl_m": 1501.369,
+      "x_m": 1268.032,
+      "y_m": 427.944,
+      "z_local_m": 23.369,
       "gltf_position": [
-        1245.0,
-        24.986,
-        -442.0
+        1268.032,
+        23.369,
+        -427.944
       ],
-      "heading_deg": 184.0,
-      "rotation_y_rad": -3.211406,
+      "heading_deg": 103.92,
+      "rotation_y_rad": -1.813748,
       "tile_id": "T_E01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -7325,21 +7996,32 @@
       "materials": 4,
       "camera_preset": {
         "eye_gltf": [
-          1256.349,
-          62.317,
-          -392.093
+          1279.38,
+          43.37,
+          -378.04
         ],
         "target_gltf": [
-          1245.0,
-          49.817,
-          -442.0
+          1268.03,
+          28.87,
+          -427.94
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://dantri.com.vn/thoi-su/can-canh-loat-biet-thu-co-da-lat-bi-tac-dong-sua-chua-20260509102739440.htm",
         "https://vnexpress.net/lam-dong-siet-quan-ly-126-biet-thu-o-da-lat-5147455.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1266.87,
+          429.14
+        ],
+        "moved_from_v25_m": 25.26,
+        "old_road_pct": 60.93,
+        "new_road_pct": 1.92,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 2,
@@ -7352,8 +8034,8 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9445692,
-      "lon": 108.4572688,
+      "lat": 11.9445853,
+      "lon": 108.4572707,
       "elev_msl_m": 1498.172,
       "x_m": 1308.0,
       "y_m": 462.0,
@@ -7456,7 +8138,18 @@
       "source_references": [
         "https://www.lemon8-app.com/lehuynhnhu/7341721360357425666?region=vn",
         "https://dantri.com.vn/thoi-su/can-canh-loat-biet-thu-co-da-lat-bi-tac-dong-sua-chua-20260509102739440.htm"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1308.21,
+          463.79
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 3,
@@ -7469,19 +8162,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9447668,
-      "lon": 108.4578565,
-      "elev_msl_m": 1500.964,
-      "x_m": 1372.0,
-      "y_m": 484.0,
-      "z_local_m": 22.964,
+      "lat": 11.9447788,
+      "lon": 108.4580433,
+      "elev_msl_m": 1502.466,
+      "x_m": 1391.486,
+      "y_m": 484.428,
+      "z_local_m": 24.466,
       "gltf_position": [
-        1372.0,
-        22.964,
-        -484.0
+        1391.486,
+        24.466,
+        -484.428
       ],
-      "heading_deg": 192.0,
-      "rotation_y_rad": -3.351032,
+      "heading_deg": 222.0,
+      "rotation_y_rad": -3.874631,
       "tile_id": "T_E01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -7559,21 +8252,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1378.099,
-          60.0,
-          -434.83
+          1397.59,
+          44.47,
+          -435.26
         ],
         "target_gltf": [
-          1372.0,
-          47.5,
-          -484.0
+          1391.49,
+          29.97,
+          -484.43
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://dantri.com.vn/thoi-su/can-canh-loat-biet-thu-co-da-lat-bi-tac-dong-sua-chua-20260509102739440.htm",
         "https://www.lemon8-app.com/lehuynhnhu/7341721360357425666?region=vn"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1392.35,
+          485.33
+        ],
+        "moved_from_v25_m": 20.0,
+        "old_road_pct": 40.2,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 4,
@@ -7586,19 +8290,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9349213,
-      "lon": 108.4338001,
-      "elev_msl_m": 1486.036,
-      "x_m": -1248.0,
-      "y_m": -612.0,
-      "z_local_m": 8.036,
+      "lat": 11.9347913,
+      "lon": 108.4336719,
+      "elev_msl_m": 1487.077,
+      "x_m": -1259.408,
+      "y_m": -626.438,
+      "z_local_m": 9.077,
       "gltf_position": [
-        -1248.0,
-        8.036,
-        612.0
+        -1259.408,
+        9.077,
+        626.438
       ],
-      "heading_deg": 118.0,
-      "rotation_y_rad": -2.059489,
+      "heading_deg": 88.0,
+      "rotation_y_rad": -1.53589,
       "tile_id": "T_W01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -7676,21 +8380,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1200.448,
-          42.212,
-          641.84
+          -1211.86,
+          29.08,
+          656.28
         ],
         "target_gltf": [
-          -1248.0,
-          29.712,
-          612.0
+          -1259.41,
+          14.58,
+          626.44
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/biet-thu-co---hon-cua-da-lat-giu-gin-do-thi-hiem-co-tren-the-gioi_494",
         "https://www.sggp.org.vn/hanh-trinh-tim-lai-di-san-kien-truc-biet-thu-da-lat-post241788.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1261.96,
+          -626.48
+        ],
+        "moved_from_v25_m": 20.0,
+        "old_road_pct": 60.09,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 5,
@@ -7703,19 +8418,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9344183,
-      "lon": 108.4331849,
-      "elev_msl_m": 1493.026,
-      "x_m": -1315.0,
-      "y_m": -668.0,
-      "z_local_m": 15.026,
+      "lat": 11.9343848,
+      "lon": 108.433248,
+      "elev_msl_m": 1491.568,
+      "x_m": -1305.894,
+      "y_m": -671.857,
+      "z_local_m": 13.568,
       "gltf_position": [
-        -1315.0,
-        15.026,
-        668.0
+        -1305.894,
+        13.568,
+        671.857
       ],
-      "heading_deg": 124.0,
-      "rotation_y_rad": -2.164208,
+      "heading_deg": 94.0,
+      "rotation_y_rad": -1.640609,
       "tile_id": "T_W01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -7793,21 +8508,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1269.497,
-          43.147,
-          701.249
+          -1260.39,
+          33.57,
+          705.11
         ],
         "target_gltf": [
-          -1315.0,
-          30.647,
-          668.0
+          -1305.89,
+          19.07,
+          671.86
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://crystalbay.com/lang-biet-thu-co-da-lat-ve-dep-mo-mong-cua-kien-truc-phap-giua-rung-thong-xanh-n51893.html",
         "https://vnexpress.net/lam-dong-siet-quan-ly-126-biet-thu-o-da-lat-5147455.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1308.13,
+          -671.73
+        ],
+        "moved_from_v25_m": 9.0,
+        "old_road_pct": 27.52,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 6,
@@ -7820,16 +8546,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9353435,
-      "lon": 108.4344428,
-      "elev_msl_m": 1472.986,
-      "x_m": -1178.0,
-      "y_m": -565.0,
-      "z_local_m": -5.014,
+      "lat": 11.9355022,
+      "lon": 108.4343997,
+      "elev_msl_m": 1474.849,
+      "x_m": -1182.379,
+      "y_m": -549.611,
+      "z_local_m": -3.151,
       "gltf_position": [
-        -1178.0,
-        -5.014,
-        565.0
+        -1182.379,
+        -3.151,
+        549.611
       ],
       "heading_deg": 172.0,
       "rotation_y_rad": -3.001966,
@@ -7910,21 +8636,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1158.711,
-          42.544,
-          614.63
+          -1163.09,
+          16.85,
+          599.24
         ],
         "target_gltf": [
-          -1178.0,
-          30.044,
-          565.0
+          -1182.38,
+          2.35,
+          549.61
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://vnexpress.net/lam-dong-siet-quan-ly-126-biet-thu-o-da-lat-5147455.html",
         "https://latravel.com.vn/post/lang-biet-thu-co-da-lat-ve-dep-mo-mong-cua-kien-truc-phap-giua-rung-thong-xanh/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1182.69,
+          -547.33
+        ],
+        "moved_from_v25_m": 16.0,
+        "old_road_pct": 35.93,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 7,
@@ -7937,19 +8674,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9339152,
-      "lon": 108.4325697,
-      "elev_msl_m": 1490.429,
-      "x_m": -1382.0,
-      "y_m": -724.0,
-      "z_local_m": 12.429,
+      "lat": 11.934004,
+      "lon": 108.4325616,
+      "elev_msl_m": 1491.572,
+      "x_m": -1381.895,
+      "y_m": -714.541,
+      "z_local_m": 13.572,
       "gltf_position": [
-        -1382.0,
-        12.429,
-        724.0
+        -1381.895,
+        13.572,
+        714.541
       ],
-      "heading_deg": 135.0,
-      "rotation_y_rad": -2.356194,
+      "heading_deg": 105.0,
+      "rotation_y_rad": -1.832595,
       "tile_id": "T_W01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -8027,21 +8764,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1341.13,
-          47.313,
-          762.87
+          -1341.03,
+          33.57,
+          753.41
         ],
         "target_gltf": [
-          -1382.0,
-          34.813,
-          724.0
+          -1381.89,
+          19.07,
+          714.54
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://www.lemon8-app.com/lehuynhnhu/7341721360357425666?region=vn",
         "https://bannhadalat.com/bds/khu-nghi-duong-la-cerise-dalat-villas-biet-thu-kien-truc-phap-sang-trong-giua-long-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1382.88,
+          -714.12
+        ],
+        "moved_from_v25_m": 9.0,
+        "old_road_pct": 17.68,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 8,
@@ -8054,19 +8802,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9365742,
-      "lon": 108.4550652,
-      "elev_msl_m": 1471.434,
-      "x_m": 1068.0,
-      "y_m": -428.0,
-      "z_local_m": -6.566,
+      "lat": 11.93661,
+      "lon": 108.4550876,
+      "elev_msl_m": 1470.051,
+      "x_m": 1070.993,
+      "y_m": -425.637,
+      "z_local_m": -7.949,
       "gltf_position": [
-        1068.0,
-        -6.566,
-        428.0
+        1070.993,
+        -7.949,
+        425.637
       ],
-      "heading_deg": 176.0,
-      "rotation_y_rad": -3.071779,
+      "heading_deg": 161.0,
+      "rotation_y_rad": -2.80998,
       "tile_id": "T_E01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -8144,21 +8892,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1084.651,
-          70.635,
-          477.907
+          1087.64,
+          12.05,
+          475.54
         ],
         "target_gltf": [
-          1068.0,
-          58.135,
-          428.0
+          1070.99,
+          -2.45,
+          425.64
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://thanglong.chinhphu.vn/khong-gian-van-hoa-sang-tao-tai-biet-thu-co-49-tran-hung-dao-103261123214257077.htm",
         "https://citytourdalat.vn/biet-thu-phap-co-da-lat-ve-dep-theo-nam-thang/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1070.44,
+          -424.02
+        ],
+        "moved_from_v25_m": 3.0,
+        "old_road_pct": 6.57,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 9,
@@ -8171,8 +8930,8 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9441344,
-      "lon": 108.4600876,
+      "lat": 11.9441199,
+      "lon": 108.4600955,
       "elev_msl_m": 1492.694,
       "x_m": 1615.0,
       "y_m": 411.0,
@@ -8275,7 +9034,18 @@
       "source_references": [
         "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_c%C3%B4ng_tr%C3%ACnh_ki%E1%BA%BFn_tr%C3%BAc_%C4%90%C3%A0_L%E1%BA%A1t",
         "https://www.sggp.org.vn/hanh-trinh-tim-lai-di-san-kien-truc-biet-thu-da-lat-post241788.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1615.86,
+          411.98
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.74,
+        "new_road_pct": 0.74,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 10,
@@ -8288,16 +9058,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9459167,
-      "lon": 108.4614649,
-      "elev_msl_m": 1510.194,
-      "x_m": 1765.0,
-      "y_m": 612.0,
-      "z_local_m": 32.194,
+      "lat": 11.9458546,
+      "lon": 108.4615122,
+      "elev_msl_m": 1509.809,
+      "x_m": 1769.5,
+      "y_m": 604.206,
+      "z_local_m": 31.809,
       "gltf_position": [
-        1765.0,
-        32.194,
-        -612.0
+        1769.5,
+        31.809,
+        -604.206
       ],
       "heading_deg": 208.0,
       "rotation_y_rad": -3.630285,
@@ -8378,21 +9148,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1761.16,
-          50.127,
-          -566.448
+          1765.66,
+          51.81,
+          -558.65
         ],
         "target_gltf": [
-          1765.0,
-          37.627,
-          -612.0
+          1769.5,
+          37.31,
+          -604.21
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://bannhadalat.com/bds/khu-nghi-duong-la-cerise-dalat-villas-biet-thu-kien-truc-phap-sang-trong-giua-long-da-lat/",
         "https://www.booking.com/villas/city/vn/khu-chi-lang.vi.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1770.15,
+          605.09
+        ],
+        "moved_from_v25_m": 9.0,
+        "old_road_pct": 20.91,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 1,
@@ -8405,8 +9186,8 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9420539,
-      "lon": 108.4307517,
+      "lat": 11.942063,
+      "lon": 108.4307433,
       "elev_msl_m": 1472.904,
       "x_m": -1580.0,
       "y_m": 182.0,
@@ -8510,7 +9291,18 @@
         "https://lamdong.gov.vn/sites/dulich/danh-thang-khac/SitePages/biet-dien-tran-le-xuan.aspx",
         "https://madamededalat.vn/",
         "https://lamdongtours.com/dia-diem-du-lich-da-lat/cong-trinh-kien-truc/biet-dien-tran-le-xuan/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1580.92,
+          183.01
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.74,
+        "new_road_pct": 0.74,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 2,
@@ -8523,8 +9315,8 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9423594,
-      "lon": 108.4302467,
+      "lat": 11.9423681,
+      "lon": 108.4302391,
       "elev_msl_m": 1472.843,
       "x_m": -1635.0,
       "y_m": 216.0,
@@ -8628,7 +9420,18 @@
         "https://lamdong.gov.vn/sites/dulich/danh-thang-khac/SitePages/biet-dien-tran-le-xuan.aspx",
         "https://kyluc.vn/tin-tuc/top-best/biet-dien-tran-le-xuan-lam-dong-top-20-nha-va-dinh-thu-co-tai-viet-nam-thu-hut-du-khach-tham-quan-p-8-vietkings-topplus-hanh-trinh-top-viet-nam",
         "https://tuoitre.vn/biet-dien-tran-le-xuan-o-da-lat-263329.htm"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1635.83,
+          216.97
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 3,
@@ -8641,16 +9444,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9417485,
-      "lon": 108.4312475,
-      "elev_msl_m": 1474.563,
-      "x_m": -1526.0,
-      "y_m": 148.0,
-      "z_local_m": -3.437,
+      "lat": 11.9416679,
+      "lon": 108.4313022,
+      "elev_msl_m": 1474.252,
+      "x_m": -1519.183,
+      "y_m": 138.124,
+      "z_local_m": -3.748,
       "gltf_position": [
-        -1526.0,
-        -3.437,
-        -148.0
+        -1519.183,
+        -3.748,
+        -138.124
       ],
       "heading_deg": 138.0,
       "rotation_y_rad": -2.408554,
@@ -8731,14 +9534,14 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1486.573,
-          -9.313,
-          -107.76
+          -1479.76,
+          24.11,
+          -97.88
         ],
         "target_gltf": [
-          -1526.0,
-          -21.813,
-          -148.0
+          -1519.18,
+          1.75,
+          -138.12
         ],
         "fov_deg": 45.0
       },
@@ -8746,7 +9549,18 @@
         "https://tuoitre.vn/biet-dien-tran-le-xuan-o-da-lat-263329.htm",
         "https://www.dalattrip.com/dulich/biet-dien-tran-le-xuan/",
         "https://hdvlocal.com/blogs/du-lich/biet-dien-tran-le-xuan"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1520.05,
+          139.03
+        ],
+        "moved_from_v25_m": 12.0,
+        "old_road_pct": 39.71,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 4,
@@ -8759,8 +9573,8 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9429321,
-      "lon": 108.4547713,
+      "lat": 11.9429241,
+      "lon": 108.4547802,
       "elev_msl_m": 1504.333,
       "x_m": 1036.0,
       "y_m": 278.0,
@@ -8863,7 +9677,18 @@
       "source_references": [
         "https://dalathomes.com/ban/ban-biet-thu-mat-tien-suong-nguyet-anh-da-lat-3/",
         "https://muabannhadatdalat.net/bds/villa-mat-tien-so-rieng-suong-nguyet-anh-phuong-9-da-lat-1517m2/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1036.96,
+          278.87
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 5,
@@ -8876,8 +9701,8 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9427007,
-      "lon": 108.4554141,
+      "lat": 11.9427083,
+      "lon": 108.4554222,
       "elev_msl_m": 1497.052,
       "x_m": 1106.0,
       "y_m": 254.0,
@@ -8980,7 +9805,18 @@
       "source_references": [
         "https://muabannhadatdalat.net/bds/villa-mat-tien-so-rieng-suong-nguyet-anh-phuong-9-da-lat-1517m2/",
         "https://alomuabannhadat.vn/ban-biet-thu-mat-tien-suong-nguyet-anh-view-om-tron-ho-xuan-huong-1118956.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1106.88,
+          254.84
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 6,
@@ -8993,15 +9829,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.943096,
-      "lon": 108.4559834,
-      "elev_msl_m": 1499.199,
+      "lat": 11.9431041,
+      "lon": 108.4559917,
+      "elev_msl_m": 1498.619,
       "x_m": 1168.0,
       "y_m": 298.0,
-      "z_local_m": 21.199,
+      "z_local_m": 20.619,
       "gltf_position": [
         1168.0,
-        21.199,
+        20.619,
         -298.0
       ],
       "heading_deg": 225.0,
@@ -9097,7 +9933,18 @@
       "source_references": [
         "https://dalathomes.com/ban/ban-biet-thu-mat-tien-suong-nguyet-anh-da-lat-3/",
         "https://bannhadalat.com/bds/khu-nghi-duong-la-cerise-dalat-villas-biet-thu-kien-truc-phap-sang-trong-giua-long-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1168.91,
+          298.91
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 7,
@@ -9110,15 +9957,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9434912,
-      "lon": 108.4565343,
-      "elev_msl_m": 1501.02,
+      "lat": 11.9435,
+      "lon": 108.4565426,
+      "elev_msl_m": 1500.363,
       "x_m": 1228.0,
       "y_m": 342.0,
-      "z_local_m": 23.02,
+      "z_local_m": 22.363,
       "gltf_position": [
         1228.0,
-        23.02,
+        22.363,
         -342.0
       ],
       "heading_deg": 220.0,
@@ -9214,7 +10061,18 @@
       "source_references": [
         "https://resta.vn/mua-ban/nha-dat--duong--suong-nguyet-anh--da-lat--lam-dong",
         "https://guland.vn/mua-ban-nha-mat-pho-mat-tien-duong-suong-nguyet-anh-phuong-9-thanh-pho-da-lat-lam-dong"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1228.91,
+          342.98
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 8,
@@ -9227,15 +10085,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.950013,
-      "lon": 108.4411731,
-      "elev_msl_m": 1513.244,
+      "lat": 11.9500187,
+      "lon": 108.4411645,
+      "elev_msl_m": 1513.053,
       "x_m": -445.0,
       "y_m": 1068.0,
-      "z_local_m": 35.244,
+      "z_local_m": 35.053,
       "gltf_position": [
         -445.0,
-        35.244,
+        35.053,
         -1068.0
       ],
       "heading_deg": 108.0,
@@ -9331,7 +10189,18 @@
       "source_references": [
         "https://thanhnien.vn/doc-nha-lang-da-lat-co-ngoi-dinh-tung-lam-le-quay-mat-185261121203336488.htm",
         "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_c%C3%B4ng_tr%C3%ACnh_ki%E1%BA%BFn_tr%C3%BAc_%C4%90%C3%A0_L%E1%BA%A1t"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -445.93,
+          1068.63
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 9,
@@ -9344,16 +10213,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.953759,
-      "lon": 108.4416965,
-      "elev_msl_m": 1503.95,
-      "x_m": -388.0,
-      "y_m": 1485.0,
-      "z_local_m": 25.95,
+      "lat": 11.9535865,
+      "lon": 108.4417144,
+      "elev_msl_m": 1504.889,
+      "x_m": -385.154,
+      "y_m": 1465.204,
+      "z_local_m": 26.889,
       "gltf_position": [
-        -388.0,
-        25.95,
-        -1485.0
+        -385.154,
+        26.889,
+        -1465.204
       ],
       "heading_deg": 112.0,
       "rotation_y_rad": -1.954769,
@@ -9434,21 +10303,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -338.767,
-          34.586,
-          -1458.765
+          -335.92,
+          47.33,
+          -1438.97
         ],
         "target_gltf": [
-          -388.0,
-          22.086,
-          -1485.0
+          -385.15,
+          32.39,
+          -1465.2
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://lamdongtours.com/khach-san-da-lat/duong/phu-dong-thien-vuong/",
         "https://guland.vn/mua-ban-bat-dong-san-duong-phu-dong-thien-vuong-lam-dong"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -386.05,
+          1465.8
+        ],
+        "moved_from_v25_m": 20.0,
+        "old_road_pct": 53.56,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 10,
@@ -9461,19 +10341,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.95587,
-      "lon": 108.4421188,
-      "elev_msl_m": 1501.485,
-      "x_m": -342.0,
-      "y_m": 1720.0,
-      "z_local_m": 23.485,
+      "lat": 11.9557947,
+      "lon": 108.4421109,
+      "elev_msl_m": 1500.906,
+      "x_m": -342.369,
+      "y_m": 1709.975,
+      "z_local_m": 22.906,
       "gltf_position": [
-        -342.0,
-        23.485,
-        -1720.0
+        -342.369,
+        22.906,
+        -1709.975
       ],
-      "heading_deg": 116.0,
-      "rotation_y_rad": -2.024582,
+      "heading_deg": 161.0,
+      "rotation_y_rad": -2.80998,
       "tile_id": "T_E00_N01",
       "pivot_local_gltf": [
         0.0,
@@ -9551,21 +10431,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -293.846,
-          36.347,
-          -1691.342
+          -294.22,
+          48.14,
+          -1681.32
         ],
         "target_gltf": [
-          -342.0,
-          23.847,
-          -1720.0
+          -342.37,
+          28.41,
+          -1709.97
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://nhadat.cafeland.vn/ban-nha-phu-dong-thien-vuong-da-lat-khu-anada-8-ty-2264050.html",
         "https://dalathomes.com/ban/dat-lien-ke-phu-dong-thien-vuong-da-lat-mat-tien-lon-hem-rong-thuan-tien-kinh-doanh/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -342.86,
+          1711.61
+        ],
+        "moved_from_v25_m": 9.0,
+        "old_road_pct": 33.05,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 1,
@@ -9578,19 +10469,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9317503,
-      "lon": 108.4343785,
-      "elev_msl_m": 1497.42,
-      "x_m": -1185.0,
-      "y_m": -965.0,
-      "z_local_m": 19.42,
+      "lat": 11.9317857,
+      "lon": 108.4343376,
+      "elev_msl_m": 1495.939,
+      "x_m": -1189.33,
+      "y_m": -963.644,
+      "z_local_m": 17.939,
       "gltf_position": [
-        -1185.0,
-        19.42,
-        965.0
+        -1189.33,
+        17.939,
+        963.644
       ],
-      "heading_deg": 208.0,
-      "rotation_y_rad": -3.630285,
+      "heading_deg": 178.0,
+      "rotation_y_rad": -3.106686,
       "tile_id": "T_W01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -9668,21 +10559,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1188.84,
-          49.971,
-          1010.552
+          -1193.17,
+          47.9,
+          1009.2
         ],
         "target_gltf": [
-          -1185.0,
-          37.471,
-          965.0
+          -1189.33,
+          23.44,
+          963.64
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://bazantravel.com/dinh-iii-kien-truc-phap-tuyet-voi-o-cao-nguyen-da-lat/",
         "https://bietthudalat.vip/nha-dat/dat-xay-khach-san-biet-thu/dat-xay-khach-san-biet-thu-vie-60d974af02bada947bff7e72.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1189.46,
+          -961.05
+        ],
+        "moved_from_v25_m": 6.0,
+        "old_road_pct": 13.87,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 2,
@@ -9695,16 +10597,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9308969,
-      "lon": 108.4337358,
-      "elev_msl_m": 1504.908,
-      "x_m": -1255.0,
-      "y_m": -1060.0,
-      "z_local_m": 26.908,
+      "lat": 11.9310849,
+      "lon": 108.4338798,
+      "elev_msl_m": 1504.325,
+      "x_m": -1240.071,
+      "y_m": -1039.947,
+      "z_local_m": 26.325,
       "gltf_position": [
-        -1255.0,
-        26.908,
-        1060.0
+        -1240.071,
+        26.325,
+        1039.947
       ],
       "heading_deg": 215.0,
       "rotation_y_rad": -3.752458,
@@ -9785,21 +10687,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1262.796,
-          42.0,
-          1103.128
+          -1247.87,
+          50.08,
+          1083.07
         ],
         "target_gltf": [
-          -1255.0,
-          29.5,
-          1060.0
+          -1240.07,
+          31.82,
+          1039.95
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://vinpearl.com/vi/dinh-bao-dai-da-lat-kham-pha-ve-dep-kien-truc-phap",
         "https://vietnamnet.vn/dinh-thu-cua-vi-hoang-de-cuoi-cung-tai-da-lat-154469.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1239.32,
+          -1039.06
+        ],
+        "moved_from_v25_m": 25.0,
+        "old_road_pct": 28.6,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 3,
@@ -9812,15 +10725,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9300435,
-      "lon": 108.4330472,
-      "elev_msl_m": 1503.689,
+      "lat": 11.9300516,
+      "lon": 108.433054,
+      "elev_msl_m": 1503.65,
       "x_m": -1330.0,
       "y_m": -1155.0,
-      "z_local_m": 25.689,
+      "z_local_m": 25.65,
       "gltf_position": [
         -1330.0,
-        25.689,
+        25.65,
         1155.0
       ],
       "heading_deg": 212.0,
@@ -9916,7 +10829,18 @@
       "source_references": [
         "https://langthangdalat.com/blog/kham-pha-dinh-3-da-lat-dinh-thu-xa-hoa-sang-trong-bat-nhat-xu-so-ngan-hoa/",
         "https://www.ivivu.com/blog/2024/10/dinh-bao-dai-da-lat-net-kien-truc-phap-giua-rung-thong/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1329.26,
+          -1154.09
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 4,
@@ -9929,19 +10853,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9291901,
-      "lon": 108.4323126,
-      "elev_msl_m": 1511.083,
-      "x_m": -1410.0,
-      "y_m": -1250.0,
-      "z_local_m": 33.083,
+      "lat": 11.9291985,
+      "lon": 108.4325942,
+      "elev_msl_m": 1505.893,
+      "x_m": -1380.283,
+      "y_m": -1248.398,
+      "z_local_m": 27.893,
       "gltf_position": [
-        -1410.0,
-        33.083,
-        1250.0
+        -1380.283,
+        27.893,
+        1248.398
       ],
-      "heading_deg": 202.0,
-      "rotation_y_rad": -3.525565,
+      "heading_deg": 292.0,
+      "rotation_y_rad": -5.096361,
       "tile_id": "T_W01_S01",
       "pivot_local_gltf": [
         0.0,
@@ -10019,21 +10943,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -1410.235,
-          42.0,
-          1297.233
+          -1380.52,
+          49.44,
+          1295.63
         ],
         "target_gltf": [
-          -1410.0,
-          29.5,
-          1250.0
+          -1380.28,
+          33.39,
+          1248.4
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://dulichvietnam.com.vn/dinh-bao-dai-iii-da-lat.html",
         "https://batdongsan.com.vn/ban-nha-biet-thu-lien-ke-duong-trieu-viet-vuong-391"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -1379.34,
+          -1249.06
+        ],
+        "moved_from_v25_m": 30.0,
+        "old_road_pct": 46.68,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 5,
@@ -10046,19 +10981,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9333223,
-      "lon": 108.4626585,
-      "elev_msl_m": 1435.508,
-      "x_m": 1895.0,
-      "y_m": -790.0,
-      "z_local_m": -42.492,
+      "lat": 11.9333881,
+      "lon": 108.4628296,
+      "elev_msl_m": 1426.536,
+      "x_m": 1914.439,
+      "y_m": -783.632,
+      "z_local_m": -51.464,
       "gltf_position": [
-        1895.0,
-        -42.492,
-        790.0
+        1914.439,
+        -51.464,
+        783.632
       ],
-      "heading_deg": 162.0,
-      "rotation_y_rad": -2.827433,
+      "heading_deg": 147.0,
+      "rotation_y_rad": -2.565634,
       "tile_id": "T_E01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -10136,21 +11071,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1920.743,
-          99.575,
-          838.14
+          1940.18,
+          -31.46,
+          831.77
         ],
         "target_gltf": [
-          1895.0,
-          87.075,
-          790.0
+          1914.44,
+          -45.96,
+          783.63
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://www.sggp.org.vn/dinh-1-bao-dai-o-da-lat-diem-den-thu-hut-du-khach-post862522.html",
         "https://agotourist.com/dinh-1-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1913.64,
+          -782.67
+        ],
+        "moved_from_v25_m": 20.0,
+        "old_road_pct": 46.09,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 6,
@@ -10163,15 +11109,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9327833,
-      "lon": 108.4637145,
-      "elev_msl_m": 1447.3,
+      "lat": 11.9328019,
+      "lon": 108.463711,
+      "elev_msl_m": 1444.272,
       "x_m": 2010.0,
       "y_m": -850.0,
-      "z_local_m": -30.7,
+      "z_local_m": -33.728,
       "gltf_position": [
         2010.0,
-        -30.7,
+        -33.728,
         850.0
       ],
       "heading_deg": 168.0,
@@ -10267,7 +11213,18 @@
       "source_references": [
         "https://vtcnews.vn/4-dinh-thu-co-dep-ma-mi-an-minh-duoi-rung-thong-da-lat-hon-1-the-ky-ar662178.html",
         "https://baodautu.vn/cac-biet-thu-co-se-duoc-tinh-lam-dong-bao-ve-nghiem-ngat-d746638.html"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          2009.62,
+          -847.93
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 7,
@@ -10280,16 +11237,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9321994,
-      "lon": 108.4648622,
-      "elev_msl_m": 1467.453,
-      "x_m": 2135.0,
-      "y_m": -915.0,
-      "z_local_m": -10.547,
+      "lat": 11.9323843,
+      "lon": 108.4649365,
+      "elev_msl_m": 1466.946,
+      "x_m": 2143.308,
+      "y_m": -896.807,
+      "z_local_m": -11.054,
       "gltf_position": [
-        2135.0,
-        -10.547,
-        915.0
+        2143.308,
+        -11.054,
+        896.807
       ],
       "heading_deg": 174.0,
       "rotation_y_rad": -3.036873,
@@ -10370,21 +11327,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          2152.972,
-          108.877,
-          964.792
+          2161.28,
+          8.95,
+          946.6
         ],
         "target_gltf": [
-          2135.0,
-          96.377,
-          915.0
+          2143.31,
+          -5.55,
+          896.81
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://bietthudalat.vip/nha-dat/biet-thu/biet-thu-sieu-vip-kien-truc-ph-60e913c285c0496e28260c5f.html",
         "https://saigonstartravel.com/kham-pha-dinh-bao-dai-da-lat"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          2143.1,
+          -894.42
+        ],
+        "moved_from_v25_m": 20.0,
+        "old_road_pct": 39.13,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 8,
@@ -10397,15 +11365,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9346698,
-      "lon": 108.4591235,
-      "elev_msl_m": 1518.253,
+      "lat": 11.9346788,
+      "lon": 108.4591274,
+      "elev_msl_m": 1517.028,
       "x_m": 1510.0,
       "y_m": -640.0,
-      "z_local_m": 40.253,
+      "z_local_m": 39.028,
       "gltf_position": [
         1510.0,
-        40.253,
+        39.028,
         640.0
       ],
       "heading_deg": 195.0,
@@ -10501,7 +11469,18 @@
       "source_references": [
         "https://dalathomes.com/ban/ban-biet-thu-hoang-hoa-tham-phuong-10-da-lat/",
         "https://anphareal.vn/ban-nha-dat-3-mat-tien-duong-hoang-hoa-tham-phuong-10-tp-da-lat-vi-tri-trung-tam-view-thong-dep-phap-ly-ro-rang"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1510.42,
+          -639.0
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 9,
@@ -10514,19 +11493,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9340859,
-      "lon": 108.4601795,
-      "elev_msl_m": 1512.99,
-      "x_m": 1625.0,
-      "y_m": -705.0,
-      "z_local_m": 34.99,
+      "lat": 11.9342087,
+      "lon": 108.4601757,
+      "elev_msl_m": 1513.991,
+      "x_m": 1623.812,
+      "y_m": -692.228,
+      "z_local_m": 35.991,
       "gltf_position": [
-        1625.0,
-        34.99,
-        705.0
+        1623.812,
+        35.991,
+        692.228
       ],
-      "heading_deg": 188.0,
-      "rotation_y_rad": -3.281219,
+      "heading_deg": 215.78,
+      "rotation_y_rad": -3.766125,
       "tile_id": "T_E01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -10604,21 +11583,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1633.711,
-          81.181,
-          754.63
+          1632.52,
+          55.99,
+          741.86
         ],
         "target_gltf": [
-          1625.0,
-          68.681,
-          705.0
+          1623.81,
+          41.49,
+          692.23
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://dalathomes.com/ban/ban-biet-thu-hoang-hoa-tham-p10-da-lat-view-dep/",
         "https://dalathomes.com/ban/ban-biet-thu-san-vuon-hoang-hoa-tham-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1624.59,
+          -691.32
+        ],
+        "moved_from_v25_m": 11.91,
+        "old_road_pct": 50.41,
+        "new_road_pct": 1.89,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 10,
@@ -10631,15 +11621,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9335469,
-      "lon": 108.4612813,
-      "elev_msl_m": 1478.0,
+      "lat": 11.9335691,
+      "lon": 108.4612831,
+      "elev_msl_m": 1475.564,
       "x_m": 1745.0,
       "y_m": -765.0,
-      "z_local_m": 0.0,
+      "z_local_m": -2.436,
       "gltf_position": [
         1745.0,
-        0.0,
+        -2.436,
         765.0
       ],
       "heading_deg": 182.0,
@@ -10735,7 +11725,18 @@
       "source_references": [
         "https://batdongsan.com.vn/ban-nha-biet-thu-lien-ke-duong-hoang-hoa-tham-phuong-10_4-391/hon-1400m2-da-lat-co-san-vuon-rong-view-rung-thong-sieu-dep-pr43441156",
         "https://dalathomes.com/ban/cho-thue-biet-thu-hoang-hoa-tham-p10-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1745.2,
+          -762.53
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 1,
@@ -10748,16 +11749,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9441919,
-      "lon": 108.4592154,
-      "elev_msl_m": 1497.445,
-      "x_m": 1520.0,
-      "y_m": 420.0,
-      "z_local_m": 19.445,
+      "lat": 11.9439876,
+      "lon": 108.4594026,
+      "elev_msl_m": 1491.756,
+      "x_m": 1539.71,
+      "y_m": 396.32,
+      "z_local_m": 13.756,
       "gltf_position": [
-        1520.0,
-        19.445,
-        -420.0
+        1539.71,
+        13.756,
+        -396.32
       ],
       "heading_deg": 205.0,
       "rotation_y_rad": -3.577925,
@@ -10838,21 +11839,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1517.941,
-          56.946,
-          -373.56
+          1537.65,
+          36.62,
+          -349.88
         ],
         "target_gltf": [
-          1520.0,
-          44.446,
-          -420.0
+          1539.71,
+          19.26,
+          -396.32
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://guland.vn/dia-danh-hanh-chinh/duong-ly-thuong-kiet-phuong-9-thanh-pho-da-lat-lam-dong",
         "https://bannhadalat.com/bds/khu-nghi-duong-la-cerise-dalat-villas-biet-thu-kien-truc-phap-sang-trong-giua-long-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1540.39,
+          397.25
+        ],
+        "moved_from_v25_m": 30.81,
+        "old_road_pct": 58.4,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 2,
@@ -10865,8 +11877,8 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.944686,
-      "lon": 108.459904,
+      "lat": 11.9446939,
+      "lon": 108.4599102,
       "elev_msl_m": 1503.658,
       "x_m": 1595.0,
       "y_m": 475.0,
@@ -10969,7 +11981,18 @@
       "source_references": [
         "https://guland.vn/dia-danh-hanh-chinh/duong-ly-thuong-kiet-phuong-9-thanh-pho-da-lat-lam-dong",
         "https://guland.vn/cho-thue-bat-dong-san-phuong-9-thanh-pho-da-lat-lam-dong"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1595.68,
+          475.88
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 3,
@@ -10982,16 +12005,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9451801,
-      "lon": 108.4605926,
-      "elev_msl_m": 1506.527,
-      "x_m": 1670.0,
-      "y_m": 530.0,
-      "z_local_m": 28.527,
+      "lat": 11.9452627,
+      "lon": 108.4608474,
+      "elev_msl_m": 1506.843,
+      "x_m": 1696.979,
+      "y_m": 538.288,
+      "z_local_m": 28.843,
       "gltf_position": [
-        1670.0,
-        28.527,
-        -530.0
+        1696.979,
+        28.843,
+        -538.288
       ],
       "heading_deg": 214.0,
       "rotation_y_rad": -3.735005,
@@ -11072,21 +12095,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1662.751,
-          52.689,
-          -486.497
+          1689.73,
+          48.84,
+          -494.79
         ],
         "target_gltf": [
-          1670.0,
-          40.189,
-          -530.0
+          1696.98,
+          34.34,
+          -538.29
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://bannhadalat.com/bds/khu-nghi-duong-la-cerise-dalat-villas-biet-thu-kien-truc-phap-sang-trong-giua-long-da-lat/",
         "https://guland.vn/dia-danh-hanh-chinh/duong-ly-thuong-kiet-phuong-9-thanh-pho-da-lat-lam-dong"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1697.74,
+          539.2
+        ],
+        "moved_from_v25_m": 28.22,
+        "old_road_pct": 15.81,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 4,
@@ -11099,19 +12133,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9456741,
-      "lon": 108.4612813,
-      "elev_msl_m": 1509.275,
-      "x_m": 1745.0,
-      "y_m": 585.0,
-      "z_local_m": 31.275,
+      "lat": 11.9456596,
+      "lon": 108.4613032,
+      "elev_msl_m": 1508.93,
+      "x_m": 1746.414,
+      "y_m": 582.502,
+      "z_local_m": 30.93,
       "gltf_position": [
-        1745.0,
-        31.275,
-        -585.0
+        1746.414,
+        30.93,
+        -582.502
       ],
-      "heading_deg": 218.0,
-      "rotation_y_rad": -3.804818,
+      "heading_deg": 233.0,
+      "rotation_y_rad": -4.066617,
       "tile_id": "T_E01_N00",
       "pivot_local_gltf": [
         0.0,
@@ -11189,21 +12223,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          1735.605,
-          50.711,
-          -543.056
+          1737.02,
+          50.93,
+          -540.56
         ],
         "target_gltf": [
-          1745.0,
-          38.211,
-          -585.0
+          1746.41,
+          36.43,
+          -582.5
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://guland.vn/dia-danh-hanh-chinh/duong-ly-thuong-kiet-phuong-9-thanh-pho-da-lat-lam-dong",
         "https://guland.vn/cho-thue-bat-dong-san-phuong-9-thanh-pho-da-lat-lam-dong"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          1747.39,
+          583.38
+        ],
+        "moved_from_v25_m": 3.0,
+        "old_road_pct": 3.42,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 5,
@@ -11216,15 +12261,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9459886,
-      "lon": 108.4441572,
-      "elev_msl_m": 1501.066,
+      "lat": 11.9459945,
+      "lon": 108.4441488,
+      "elev_msl_m": 1501.05,
       "x_m": -120.0,
       "y_m": 620.0,
-      "z_local_m": 23.066,
+      "z_local_m": 23.05,
       "gltf_position": [
         -120.0,
-        23.066,
+        23.05,
         -620.0
       ],
       "heading_deg": 115.0,
@@ -11320,7 +12365,18 @@
       "source_references": [
         "https://batdongsan.com.vn/ban-nha-biet-thu-lien-ke-duong-bui-thi-xuan-phuong-2_3-391/sieu-hiem-pho-340m-x-4t-mt15m-kinh-doanh-cach-ho-huong-chi-2-phut-pr44506424",
         "https://www.traveloka.com/vi-vn/explore/destination/gns-dia-diem-luu-tru-da-lat-mua-giang-sinh/187379"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -120.91,
+          620.66
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 6,
@@ -11333,8 +12389,8 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.947875,
-      "lon": 108.443744,
+      "lat": 11.9478812,
+      "lon": 108.4437356,
       "elev_msl_m": 1497.92,
       "x_m": -165.0,
       "y_m": 830.0,
@@ -11437,7 +12493,18 @@
       "source_references": [
         "https://batdongsan.com.vn/ban-nha-biet-thu-lien-ke-duong-bui-thi-xuan-phuong-2_3-391/sieu-hiem-pho-340m-x-4t-mt15m-kinh-doanh-cach-ho-huong-chi-2-phut-pr44506424",
         "https://www.traveloka.com/vi-vn/explore/destination/gns-dia-diem-luu-tru-da-lat-mua-giang-sinh/187379"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -165.91,
+          830.69
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 7,
@@ -11450,15 +12517,15 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9497615,
-      "lon": 108.4432849,
-      "elev_msl_m": 1498.1,
+      "lat": 11.949769,
+      "lon": 108.4432758,
+      "elev_msl_m": 1497.548,
       "x_m": -215.0,
       "y_m": 1040.0,
-      "z_local_m": 20.1,
+      "z_local_m": 19.548,
       "gltf_position": [
         -215.0,
-        20.1,
+        19.548,
         -1040.0
       ],
       "heading_deg": 122.0,
@@ -11554,7 +12621,18 @@
       "source_references": [
         "https://www.traveloka.com/vi-vn/explore/destination/gns-dia-diem-luu-tru-da-lat-mua-giang-sinh/187379",
         "https://batdongsan.com.vn/ban-nha-biet-thu-lien-ke-duong-bui-thi-xuan-phuong-2_3-391/sieu-hiem-pho-340m-x-4t-mt15m-kinh-doanh-cach-ho-huong-chi-2-phut-pr44506424"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -215.99,
+          1040.84
+        ],
+        "moved_from_v25_m": 0.0,
+        "old_road_pct": 0.0,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 8,
@@ -11567,16 +12645,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9447309,
-      "lon": 108.4390154,
-      "elev_msl_m": 1501.882,
-      "x_m": -680.0,
-      "y_m": 480.0,
-      "z_local_m": 23.882,
+      "lat": 11.9448682,
+      "lon": 108.4391173,
+      "elev_msl_m": 1497.908,
+      "x_m": -666.903,
+      "y_m": 495.115,
+      "z_local_m": 19.908,
       "gltf_position": [
-        -680.0,
-        23.882,
-        -480.0
+        -666.903,
+        19.908,
+        -495.115
       ],
       "heading_deg": 96.0,
       "rotation_y_rad": -1.675516,
@@ -11657,21 +12735,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -628.208,
-          29.661,
-          -464.028
+          -615.11,
+          39.91,
+          -479.14
         ],
         "target_gltf": [
-          -680.0,
-          17.161,
-          -480.0
+          -666.9,
+          25.41,
+          -495.12
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://guland.vn/dia-danh-hanh-chinh/duong-nguyen-van-troi-thanh-pho-da-lat-lam-dong",
         "https://guland.vn/mua-ban-nha-mat-pho-mat-tien-duong-nguyen-van-troi-phuong-2-thanh-pho-da-lat-lam-dong"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -668.9,
+          495.28
+        ],
+        "moved_from_v25_m": 20.0,
+        "old_road_pct": 58.32,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 9,
@@ -11684,16 +12773,16 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9466174,
-      "lon": 108.4385563,
-      "elev_msl_m": 1513.425,
-      "x_m": -730.0,
-      "y_m": 690.0,
-      "z_local_m": 35.425,
+      "lat": 11.9467443,
+      "lon": 108.4386896,
+      "elev_msl_m": 1515.148,
+      "x_m": -714.165,
+      "y_m": 703.774,
+      "z_local_m": 37.148,
       "gltf_position": [
-        -730.0,
-        35.425,
-        -690.0
+        -714.165,
+        37.148,
+        -703.774
       ],
       "heading_deg": 102.0,
       "rotation_y_rad": -1.780236,
@@ -11774,21 +12863,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -678.83,
-          32.128,
-          -670.099
+          -663.0,
+          57.15,
+          -683.87
         ],
         "target_gltf": [
-          -730.0,
-          19.628,
-          -690.0
+          -714.16,
+          42.65,
+          -703.77
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://guland.vn/mua-ban-nha-mat-pho-mat-tien-duong-nguyen-van-troi-phuong-2-thanh-pho-da-lat-lam-dong",
         "https://guland.vn/mua-ban-nha-mat-pho-mat-tien-duong-nguyen-van-troi-phuong-1-thanh-pho-da-lat-lam-dong"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -715.48,
+          704.13
+        ],
+        "moved_from_v25_m": 20.99,
+        "old_road_pct": 4.16,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     },
     {
       "index": 10,
@@ -11801,19 +12901,19 @@
       "slot": 7,
       "ring": 0,
       "status": "built",
-      "lat": 11.9458987,
-      "lon": 108.4375463,
-      "elev_msl_m": 1533.325,
-      "x_m": -840.0,
-      "y_m": 610.0,
-      "z_local_m": 55.325,
+      "lat": 11.9459079,
+      "lon": 108.4377665,
+      "elev_msl_m": 1531.553,
+      "x_m": -815.116,
+      "y_m": 610.455,
+      "z_local_m": 53.553,
       "gltf_position": [
-        -840.0,
-        55.325,
-        -610.0
+        -815.116,
+        53.553,
+        -610.455
       ],
-      "heading_deg": 135.0,
-      "rotation_y_rad": -2.356194,
+      "heading_deg": 105.0,
+      "rotation_y_rad": -1.832595,
       "tile_id": "T_E00_N00",
       "pivot_local_gltf": [
         0.0,
@@ -11891,21 +12991,32 @@
       "materials": 11,
       "camera_preset": {
         "eye_gltf": [
-          -799.13,
-          28.562,
-          -571.13
+          -774.25,
+          73.55,
+          -571.59
         ],
         "target_gltf": [
-          -840.0,
-          16.062,
-          -610.0
+          -815.12,
+          59.05,
+          -610.46
         ],
         "fov_deg": 45.0
       },
       "source_references": [
         "https://anphareal.vn/khach-san-khu-quy-hoach-phan-dinh-phung-phuong-2-tp-da-lat-gan-trung-tam",
         "https://muabannhadatdalat.net/nha-dat-phuong-xuan-huong-da-lat/ban-nha-dat-phuong-2-da-lat/phan-dinh-phung-da-lat/"
-      ]
+      ],
+      "v26_alignment": {
+        "mesh_center_xy_m": [
+          -816.02,
+          611.02
+        ],
+        "moved_from_v25_m": 25.0,
+        "old_road_pct": 25.42,
+        "new_road_pct": 0.0,
+        "new_water_pct": 0.0,
+        "new_hero_pct": 0.0
+      }
     }
   ]
 }

@@ -5,8 +5,8 @@
   "display_slot_name": "ĐÀ LẠT - 21",
   "lane": "HERO_LANDMARKS_ULTRA_LOD0_MASTERPIECES",
   "active_wave_completed": 10,
-  "task_id": "T22_AUTO_W10_LIEN_KHUONG_LINH_SON_DINH_TINH_TRUONG_CAU_DAT_1927",
-  "updated_at_utc": "2026-11-24T12:56:11.001681+00:00",
+  "task_id": "W11_SATELLITE_ALIGNMENT_V26",
+  "updated_at_utc": "2026-12-09T03:27:22.983936+00:00",
   "coordinate_lock": {
     "origin_name": "Tam_Ho_Xuan_Huong_Da_Lat",
     "lat0": 11.940419,
@@ -43,8 +43,8 @@
       "slot": 22,
       "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.9388326,
-      "lon": 108.4448292,
+      "lat": 11.9387864,
+      "lon": 108.4448333,
       "elev_msl_m": 1483.676,
       "x_m": -46.809,
       "y_m": -176.596,
@@ -73,7 +73,19 @@
         "fountain_px_940": [
           464.0,
           526.0
-        ]
+        ],
+        "v26_mesh_center_xy_m": [
+          -46.36,
+          -181.73
+        ],
+        "v26_pivot_offset_m": [
+          0.45,
+          -5.14
+        ],
+        "v26_moved_from_v25_m": 0.0,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:15:48.457931+00:00"
       },
       "architectural_metadata": {
         "architect": "KTS Trần Văn Dũng",
@@ -137,15 +149,15 @@
       "slot": 22,
       "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.93975,
+      "lat": 11.9396366,
       "lon": 108.4419965,
-      "elev_msl_m": 1478.25,
+      "elev_msl_m": 1478.442,
       "x_m": -355.319,
       "y_m": -74.468,
-      "z_local_m": 0.25,
+      "z_local_m": 0.442,
       "gltf_position": [
         -355.319,
-        0.25,
+        0.442,
         74.468
       ],
       "heading_deg": 8.0,
@@ -163,7 +175,19 @@
         "shore_bridge_px_940": [
           299.0,
           530.0
-        ]
+        ],
+        "v26_mesh_center_xy_m": [
+          -355.32,
+          -87.1
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          -12.63
+        ],
+        "v26_moved_from_v25_m": 0.0,
+        "v26_road_overlap_pct": 14.6,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:15:51.197214+00:00"
       },
       "architectural_metadata": {
         "style": "French Colonial Streamline Moderne (Nautical White Yacht Pavilion)",
@@ -223,22 +247,34 @@
       "slot": 22,
       "tile_id": "T_E01_N00",
       "ring": 0,
-      "lat": 11.942,
-      "lon": 108.455,
-      "elev_msl_m": 1493.536,
-      "x_m": 1060.901,
-      "y_m": 175.996,
-      "z_local_m": 15.536,
+      "lat": 11.9418114,
+      "lon": 108.4545602,
+      "elev_msl_m": 1494.811,
+      "x_m": 1014.147,
+      "y_m": 153.362,
+      "z_local_m": 16.811,
       "gltf_position": [
-        1060.901,
-        15.536,
-        -175.996
+        1014.147,
+        16.811,
+        -153.362
       ],
-      "heading_deg": 205.0,
-      "rotation_y_rad": -3.577925,
+      "heading_deg": 145.0,
+      "rotation_y_rad": -2.530727,
       "satellite_alignment": {
         "tile_id": "T_E01_N00",
-        "coord_source": "verified_wikidata_Q3096348_and_vietnamtourism"
+        "coord_source": "verified_wikidata_Q3096348_and_vietnamtourism",
+        "v26_mesh_center_xy_m": [
+          1013.0,
+          155.0
+        ],
+        "v26_pivot_offset_m": [
+          -1.15,
+          1.64
+        ],
+        "v26_moved_from_v25_m": 5.83,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:26:33.665911+00:00"
       },
       "architectural_metadata": {
         "architects": "KTS Paul Moncet & Révéron",
@@ -299,19 +335,19 @@
       "slot": 22,
       "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.9456196,
-      "lon": 108.4528186,
-      "elev_msl_m": 1507.98,
-      "x_m": 823.329,
-      "y_m": 578.925,
-      "z_local_m": 29.98,
+      "lat": 11.9455008,
+      "lon": 108.452812,
+      "elev_msl_m": 1508.649,
+      "x_m": 822.6,
+      "y_m": 565.7,
+      "z_local_m": 30.649,
       "gltf_position": [
-        823.329,
-        29.98,
-        -578.925
+        822.6,
+        30.649,
+        -565.7
       ],
-      "heading_deg": 200.0,
-      "rotation_y_rad": -3.490659,
+      "heading_deg": 206.0,
+      "rotation_y_rad": -3.595379,
       "satellite_alignment": {
         "tile_file": "satellite_T_E00_N00.jpg",
         "curved_wing_center_px_940": [
@@ -321,7 +357,19 @@
         "bell_tower_54m_px_940": [
           852.0,
           199.0
-        ]
+        ],
+        "v26_mesh_center_xy_m": [
+          822.6,
+          565.7
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 13.25,
+        "v26_road_overlap_pct": 8.71,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:15:57.997370+00:00"
       },
       "architectural_metadata": {
         "architect": "KTS Paul Moncet",
@@ -382,16 +430,16 @@
       "slot": 22,
       "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.9362906,
-      "lon": 108.43764,
-      "elev_msl_m": 1493.413,
-      "x_m": -829.787,
-      "y_m": -459.574,
-      "z_local_m": 15.413,
+      "lat": 11.9361547,
+      "lon": 108.4376923,
+      "elev_msl_m": 1494.091,
+      "x_m": -824.1,
+      "y_m": -474.7,
+      "z_local_m": 16.091,
       "gltf_position": [
-        -829.787,
-        15.413,
-        459.574
+        -824.1,
+        16.091,
+        474.7
       ],
       "heading_deg": 12.0,
       "rotation_y_rad": -0.20944,
@@ -404,7 +452,19 @@
         "belfry_47m_north_px_940": [
           83.0,
           672.0
-        ]
+        ],
+        "v26_mesh_center_xy_m": [
+          -824.1,
+          -474.7
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 16.16,
+        "v26_road_overlap_pct": 6.28,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:02.018576+00:00"
       },
       "architectural_metadata": {
         "patron_and_builder": "Cha Céleste Nicolas & Giám mục Colomban Dreyer",
@@ -486,7 +546,19 @@
         "hoa_binh_rotunda_px_940": [
           80.0,
           346.0
-        ]
+        ],
+        "v26_mesh_center_xy_m": [
+          -868.08,
+          340.43
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 0.0,
+        "v26_road_overlap_pct": 13.23,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:05.968652+00:00"
       },
       "architectural_metadata": {
         "architects": "KTS Nguyễn Duy Đức (thiết kế chợ mới 1958-1960) & KTS Ngô Viết Thụ (quy hoạch Khu Hòa Bình & cầu nối bê tông 1960-1962)",
@@ -544,22 +616,34 @@
       "slot": 22,
       "tile_id": "T_W01_S01",
       "ring": 0,
-      "lat": 11.9301153,
-      "lon": 108.4297107,
-      "elev_msl_m": 1541.9,
-      "x_m": -1693.379,
-      "y_m": -1147.006,
-      "z_local_m": 63.905,
+      "lat": 11.930101,
+      "lon": 108.4297151,
+      "elev_msl_m": 1541.96,
+      "x_m": -1692.9,
+      "y_m": -1148.6,
+      "z_local_m": 63.96,
       "gltf_position": [
-        -1693.379,
-        63.905,
-        1147.006
+        -1692.9,
+        63.96,
+        1148.6
       ],
       "heading_deg": 65.0,
       "rotation_y_rad": -1.134464,
       "satellite_alignment": {
         "tile_id": "T_W01_S01",
-        "address": "Số 1 Triệu Việt Vương, Phường 4, Đà Lạt"
+        "address": "Số 1 Triệu Việt Vương, Phường 4, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -1692.9,
+          -1148.6
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 1.66,
+        "v26_road_overlap_pct": 6.37,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:08.429834+00:00"
       },
       "architectural_metadata": {
         "architects": "KTS Paul Veysseyre & KTS Huỳnh Tấn Phát",
@@ -617,16 +701,16 @@
       "slot": 22,
       "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.9356203,
-      "lon": 108.4479731,
-      "elev_msl_m": 1539.64,
-      "x_m": 295.599,
-      "y_m": -534.187,
-      "z_local_m": 61.643,
+      "lat": 11.9356292,
+      "lon": 108.4479621,
+      "elev_msl_m": 1539.795,
+      "x_m": 294.4,
+      "y_m": -533.2,
+      "z_local_m": 61.795,
       "gltf_position": [
-        295.599,
-        61.643,
-        534.187
+        294.4,
+        61.795,
+        533.2
       ],
       "heading_deg": 310.0,
       "rotation_y_rad": -5.410521,
@@ -635,7 +719,19 @@
         "hilltop_center_px_940": [
           808.0,
           668.0
-        ]
+        ],
+        "v26_mesh_center_xy_m": [
+          294.4,
+          -533.2
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 1.55,
+        "v26_road_overlap_pct": 9.57,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:12.375246+00:00"
       },
       "architectural_metadata": {
         "architects": "KTS A. Léonard & Paul Veysseyre (dành cho Toàn quyền Jean Decoux)",
@@ -693,22 +789,34 @@
       "slot": 22,
       "tile_id": "T_E01_N00",
       "ring": 0,
-      "lat": 11.9325,
-      "lon": 108.4665,
-      "elev_msl_m": 1409.581,
-      "x_m": 2313.376,
-      "y_m": -881.539,
-      "z_local_m": -68.419,
+      "lat": 11.944455,
+      "lon": 108.469868,
+      "elev_msl_m": 1554.053,
+      "x_m": 2680.191,
+      "y_m": 449.285,
+      "z_local_m": 76.053,
       "gltf_position": [
-        2313.376,
-        -68.419,
-        881.539
+        2680.191,
+        76.053,
+        -449.285
       ],
       "heading_deg": 280.0,
       "rotation_y_rad": -4.886922,
       "satellite_alignment": {
         "tile_id": "T_E01_N00",
-        "address": "Đường Trần Quang Diệu, Phường 10, Đà Lạt"
+        "address": "Đường Trần Quang Diệu, Phường 10, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          2680.19,
+          449.29
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 1380.45,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:15.428548+00:00"
       },
       "architectural_metadata": {
         "builder_and_patron": "Triệu phú Pháp Robert Clément Bourgery (1929-1940), Quốc trưởng Bảo Đại mua lại năm 1949",
@@ -766,13 +874,13 @@
       "ring": 0,
       "lat": 11.9375352,
       "lon": 108.4403762,
-      "elev_msl_m": 1508.36,
+      "elev_msl_m": 1508.29,
       "x_m": -531.788,
       "y_m": -321.027,
-      "z_local_m": 30.358,
+      "z_local_m": 30.29,
       "gltf_position": [
         -531.788,
-        30.358,
+        30.29,
         321.027
       ],
       "heading_deg": 22.0,
@@ -782,7 +890,19 @@
         "hotel_center_px_940": [
           200.0,
           574.0
-        ]
+        ],
+        "v26_mesh_center_xy_m": [
+          -531.79,
+          -321.03
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 0.0,
+        "v26_road_overlap_pct": 3.5,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:18.598269+00:00"
       },
       "architectural_metadata": {
         "architect_and_owner": "Ernest Hébrard planning era / Société des Grands Hôtels Indochinois",
@@ -840,22 +960,34 @@
       "slot": 22,
       "tile_id": "T_E03_N00",
       "ring": 1,
-      "lat": 11.9442748,
-      "lon": 108.499495,
-      "elev_msl_m": 1542.89,
-      "x_m": 5906.896,
-      "y_m": 429.231,
-      "z_local_m": 64.886,
+      "lat": 11.9442341,
+      "lon": 108.4994555,
+      "elev_msl_m": 1542.733,
+      "x_m": 5902.6,
+      "y_m": 426.1,
+      "z_local_m": 64.733,
       "gltf_position": [
-        5906.896,
-        64.886,
-        -429.231
+        5902.6,
+        64.733,
+        -426.1
       ],
       "heading_deg": 180.0,
       "rotation_y_rad": -3.141593,
       "satellite_alignment": {
         "tile_id": "T_E03_N00",
-        "address": "120 Tự Phước, Trại Mát, Phường 11, Đà Lạt"
+        "address": "120 Tự Phước, Trại Mát, Phường 11, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          5902.6,
+          424.7
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          -1.4
+        ],
+        "v26_moved_from_v25_m": 5.32,
+        "v26_road_overlap_pct": 12.59,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:22.217782+00:00"
       },
       "architectural_metadata": {
         "architect_and_master": "Thượng tọa Thích Tâm Vị & nghệ nhân khảm sành sứ cố đô Huế",
@@ -911,24 +1043,36 @@
       "name_en": "Truc Lam Zen Monastery & Robin-Phung Hoang Cable Car Station Ultra-LOD0 Masterpiece",
       "wave": 5,
       "slot": 22,
-      "tile_id": "T_E00_S02",
+      "tile_id": "T_W01_S02",
       "ring": 1,
-      "lat": 11.898056,
-      "lon": 108.440556,
-      "elev_msl_m": 1418.273,
-      "x_m": -512.208,
-      "y_m": -4715.828,
-      "z_local_m": -59.727,
+      "lat": 11.9041576,
+      "lon": 108.4347862,
+      "elev_msl_m": 1433.621,
+      "x_m": -1140.6,
+      "y_m": -4036.6,
+      "z_local_m": -44.379,
       "gltf_position": [
-        -512.208,
-        -59.727,
-        4715.828
+        -1140.6,
+        -44.379,
+        4036.6
       ],
       "heading_deg": 215.0,
       "rotation_y_rad": -3.752458,
       "satellite_alignment": {
         "tile_id": "T_E00_S02",
-        "coord_source": "verified_wikidata_Q7847137"
+        "coord_source": "verified_wikidata_Q7847137",
+        "v26_mesh_center_xy_m": [
+          -1140.6,
+          -4036.6
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 925.33,
+        "v26_road_overlap_pct": 0.87,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:25.486018+00:00"
       },
       "architectural_metadata": {
         "architects": "KTS Vũ Xuân Hùng, KTS Trần Đức Lộc & cố KTS Ngô Viết Thụ (theo phác thảo của Thiền sư Thích Thanh Từ)",
@@ -984,23 +1128,35 @@
       "slot": 22,
       "tile_id": "T_W01_N00",
       "ring": 0,
-      "lat": 11.934722,
-      "lon": 108.430639,
-      "elev_msl_m": 1514.24,
-      "x_m": -1592.277,
-      "y_m": -634.187,
-      "z_local_m": 36.24,
+      "lat": 11.9349411,
+      "lon": 108.4304533,
+      "elev_msl_m": 1512.222,
+      "x_m": -1612.5,
+      "y_m": -609.8,
+      "z_local_m": 34.222,
       "gltf_position": [
-        -1592.277,
-        36.24,
-        634.187
+        -1612.5,
+        34.222,
+        609.8
       ],
       "heading_deg": 90.0,
       "rotation_y_rad": -1.570796,
       "satellite_alignment": {
         "tile_id": "T_W01_N00",
         "address": "03 Huỳnh Thúc Kháng, Phường 4, Đà Lạt",
-        "coord_source": "verified_wikidata_Q1171693"
+        "coord_source": "verified_wikidata_Q1171693",
+        "v26_mesh_center_xy_m": [
+          -1612.5,
+          -609.8
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 31.68,
+        "v26_road_overlap_pct": 10.71,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:28.977837+00:00"
       },
       "architectural_metadata": {
         "architect": "TS. KTS Đặng Việt Nga",
@@ -1056,22 +1212,34 @@
       "slot": 22,
       "tile_id": "T_W01_N01",
       "ring": 0,
-      "lat": 11.9496911,
-      "lon": 108.4301461,
-      "elev_msl_m": 1513.84,
-      "x_m": -1645.961,
-      "y_m": 1032.165,
-      "z_local_m": 35.837,
+      "lat": 11.9497049,
+      "lon": 108.4301219,
+      "elev_msl_m": 1513.82,
+      "x_m": -1648.144,
+      "y_m": 1033.7,
+      "z_local_m": 35.82,
       "gltf_position": [
-        -1645.961,
-        35.837,
-        -1032.165
+        -1648.144,
+        35.82,
+        -1033.7
       ],
-      "heading_deg": 120.0,
-      "rotation_y_rad": -2.094395,
+      "heading_deg": 62.0,
+      "rotation_y_rad": -1.082104,
       "satellite_alignment": {
         "tile_id": "T_W01_N00",
-        "address": "01 Ngô Quyền, Phường 6, Đà Lạt"
+        "address": "01 Ngô Quyền, Phường 6, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -1648.6,
+          1033.7
+        ],
+        "v26_pivot_offset_m": [
+          -0.46,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 3.05,
+        "v26_road_overlap_pct": 2.18,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:32.602042+00:00"
       },
       "architectural_metadata": {
         "architect_and_patron": "KTS Pháp & Phu nhân Toàn quyền Đông Dương Suzanne Humbert Decoux (tượng Đức Mẹ bởi KTS Jonchère 1943)",
@@ -1128,22 +1296,34 @@
       "slot": 22,
       "tile_id": "T_E01_N00",
       "ring": 0,
-      "lat": 11.9412,
-      "lon": 108.4618,
-      "elev_msl_m": 1525.766,
-      "x_m": 1801.495,
-      "y_m": 86.941,
-      "z_local_m": 47.766,
+      "lat": 11.9405753,
+      "lon": 108.459904,
+      "elev_msl_m": 1528.032,
+      "x_m": 1595.0,
+      "y_m": 17.4,
+      "z_local_m": 50.032,
       "gltf_position": [
-        1801.495,
-        47.766,
-        -86.941
+        1595.0,
+        50.032,
+        -17.4
       ],
       "heading_deg": 175.0,
       "rotation_y_rad": -3.054326,
       "satellite_alignment": {
         "tile_id": "T_E01_N00",
-        "address": "04 Hùng Vương, Phường 10, Đà Lạt"
+        "address": "04 Hùng Vương, Phường 10, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          1595.0,
+          17.4
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 217.89,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:35.906500+00:00"
       },
       "architectural_metadata": {
         "patron_and_architect": "Long Mỹ Quận công Nguyễn Hữu Hào (1932) & Bảo tàng Lâm Đồng (1978)",
@@ -1198,22 +1378,34 @@
       "slot": 22,
       "tile_id": "T_E00_N01",
       "ring": 0,
-      "lat": 11.95085,
-      "lon": 108.44965,
-      "elev_msl_m": 1479.422,
-      "x_m": 478.228,
-      "y_m": 1161.174,
-      "z_local_m": 1.422,
+      "lat": 11.9509293,
+      "lon": 108.449804,
+      "elev_msl_m": 1479.856,
+      "x_m": 495.0,
+      "y_m": 1170.0,
+      "z_local_m": 1.856,
       "gltf_position": [
-        478.228,
-        1.422,
-        -1161.174
+        495.0,
+        1.856,
+        -1170.0
       ],
       "heading_deg": 200.0,
       "rotation_y_rad": -3.490659,
       "satellite_alignment": {
         "tile_id": "T_E00_N00",
-        "address": "02 Trần Nhân Tông, Phường 8, Đà Lạt"
+        "address": "02 Trần Nhân Tông, Phường 8, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          495.0,
+          1170.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 18.95,
+        "v26_road_overlap_pct": 2.88,
+        "v26_water_overlap_pct": 0.98,
+        "v26_verified_utc": "2026-12-09T03:16:40.523284+00:00"
       },
       "architectural_metadata": {
         "planner": "Quy hoạch Cảnh quan Đô thị Đà Lạt (khởi lập 1966, mở rộng đại trùng tu 1985)",
@@ -1269,22 +1461,34 @@
       "slot": 22,
       "tile_id": "T_E00_N02",
       "ring": 1,
-      "lat": 11.9765,
-      "lon": 108.4495,
-      "elev_msl_m": 1507.098,
-      "x_m": 461.891,
-      "y_m": 4016.519,
-      "z_local_m": 29.098,
+      "lat": 11.9819769,
+      "lon": 108.4483854,
+      "elev_msl_m": 1510.479,
+      "x_m": 340.5,
+      "y_m": 4626.2,
+      "z_local_m": 32.479,
       "gltf_position": [
-        461.891,
-        29.098,
-        -4016.519
+        340.5,
+        32.479,
+        -4626.2
       ],
       "heading_deg": 190.0,
       "rotation_y_rad": -3.316126,
       "satellite_alignment": {
         "tile_id": "T_E00_N02",
-        "address": "3-5-7 Mai Anh Đào, Phường 8, Đà Lạt"
+        "address": "3-5-7 Mai Anh Đào, Phường 8, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          340.5,
+          4626.2
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 621.65,
+        "v26_road_overlap_pct": 9.41,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:43.750587+00:00"
       },
       "architectural_metadata": {
         "architect_and_developer": "Vallée d'Amour (1930s) / Đập Đa Thiện (1972) / TTC Hospitality Cầu Kính Ngàn Thông 7D (19/08/2023)",
@@ -1338,22 +1542,34 @@
       "slot": 22,
       "tile_id": "T_W01_N02",
       "ring": 1,
-      "lat": 11.9738,
-      "lon": 108.4272,
-      "elev_msl_m": 1502.801,
-      "x_m": -1966.822,
-      "y_m": 3715.956,
-      "z_local_m": 24.801,
+      "lat": 11.971262,
+      "lon": 108.421826,
+      "elev_msl_m": 1547.829,
+      "x_m": -2552.111,
+      "y_m": 3433.427,
+      "z_local_m": 69.829,
       "gltf_position": [
-        -1966.822,
-        24.801,
-        -3715.956
+        -2552.111,
+        69.829,
+        -3433.427
       ],
-      "heading_deg": 155.0,
-      "rotation_y_rad": -2.70526,
+      "heading_deg": 65.0,
+      "rotation_y_rad": -1.134464,
       "satellite_alignment": {
         "tile_id": "T_W01_N02",
-        "address": "116 Xô Viết Nghệ Tĩnh, Phường 7, Đà Lạt"
+        "address": "116 Xô Viết Nghệ Tĩnh, Phường 7, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -2552.11,
+          3433.43
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 0.0,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:26:33.703922+00:00"
       },
       "architectural_metadata": {
         "original_builder": "Học viện Dòng Chúa Cứu Thế (Redemptorist Stone Monastery, 1950)",
@@ -1405,24 +1621,36 @@
       "name_en": "Langbiang Radar Peak Observatory (1929m MSL) Ultra-LOD0 Masterpiece",
       "wave": 6,
       "slot": 22,
-      "tile_id": "T_E00_N06",
+      "tile_id": "T_W02_N05",
       "ring": 2,
-      "lat": 12.0467,
-      "lon": 108.4383,
-      "elev_msl_m": 1929.0,
-      "x_m": -757.911,
-      "y_m": 11831.147,
-      "z_local_m": 524.551,
+      "lat": 12.0327002,
+      "lon": 108.4130997,
+      "elev_msl_m": 1924.098,
+      "x_m": -3502.5,
+      "y_m": 10272.7,
+      "z_local_m": 446.098,
       "gltf_position": [
-        -757.911,
-        524.551,
-        -11831.147
+        -3502.5,
+        446.098,
+        -10272.7
       ],
       "heading_deg": 180.0,
       "rotation_y_rad": -3.141593,
       "satellite_alignment": {
         "tile_id": "T_E00_N06",
-        "address": "Thị trấn Lạc Dương, Lâm Đồng"
+        "address": "Thị trấn Lạc Dương, Lâm Đồng",
+        "v26_mesh_center_xy_m": [
+          -3502.5,
+          10272.7
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 3156.19,
+        "v26_road_overlap_pct": 5.58,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:48.367532+00:00"
       },
       "architectural_metadata": {
         "authority": "Khu Dự trữ Sinh quyển Thế giới Langbiang (Đỉnh Radar 1.929m / Núi Ông 2.124m / Núi Bà 2.167m)",
@@ -1473,24 +1701,36 @@
       "name_en": "Cau Dat Heritage Tea Terraces (1927) & Wind Power Turbines (1650m MSL) Ultra-LOD0 Masterpiece",
       "wave": 6,
       "slot": 22,
-      "tile_id": "T_E07_S04",
+      "tile_id": "T_E07_S03",
       "ring": 2,
-      "lat": 11.8695,
-      "lon": 108.567,
-      "elev_msl_m": 1650.0,
-      "x_m": 13258.922,
-      "y_m": -7894.667,
-      "z_local_m": 97.168,
+      "lat": 11.8800522,
+      "lon": 108.5728402,
+      "elev_msl_m": 1549.793,
+      "x_m": 13895.0,
+      "y_m": -6718.922,
+      "z_local_m": 71.793,
       "gltf_position": [
-        13258.922,
-        97.168,
-        7894.667
+        13895.0,
+        71.793,
+        6718.922
       ],
       "heading_deg": 90.0,
       "rotation_y_rad": -1.570796,
       "satellite_alignment": {
         "tile_id": "T_E07_S04",
-        "address": "Xã Xuân Trường, Đà Lạt"
+        "address": "Xã Xuân Trường, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          13895.0,
+          -6720.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          -1.08
+        ],
+        "v26_moved_from_v25_m": 1336.78,
+        "v26_road_overlap_pct": 3.36,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:50.826906+00:00"
       },
       "architectural_metadata": {
         "heritage_and_energy": "Sở trà Cầu Đất Pháp (1927, rộng 230 ha ở độ cao 1.650m) & Nhà máy Điện gió Cầu Đất (2022)",
@@ -1541,24 +1781,36 @@
       "name_en": "Ankroet Heritage Hydroelectric Powerhouse (1945) & Stepped Granite Dam Ultra-LOD0 Masterpiece",
       "wave": 7,
       "slot": 22,
-      "tile_id": "T_W04_N04",
+      "tile_id": "T_W04_N03",
       "ring": 2,
-      "lat": 12.0035,
-      "lon": 108.3745,
-      "elev_msl_m": 1418.0,
-      "x_m": -7706.426,
-      "y_m": 7022.145,
-      "z_local_m": -60.0,
+      "lat": 11.9920003,
+      "lon": 108.3707027,
+      "elev_msl_m": 1407.691,
+      "x_m": -8120.0,
+      "y_m": 5742.0,
+      "z_local_m": -70.309,
       "gltf_position": [
-        -7706.426,
-        -60.0,
-        -7022.145
+        -8120.0,
+        -70.309,
+        -5742.0
       ],
       "heading_deg": 210.0,
       "rotation_y_rad": -3.665191,
       "satellite_alignment": {
         "tile_id": "T_W04_N04",
-        "address": "Quần thể Hồ Dankia - Suối Vàng, huyện Lạc Dương, Lâm Đồng"
+        "address": "Quần thể Hồ Dankia - Suối Vàng, huyện Lạc Dương, Lâm Đồng",
+        "v26_mesh_center_xy_m": [
+          -8120.0,
+          5742.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 32.62,
+        "v26_road_overlap_pct": 3.49,
+        "v26_water_overlap_pct": 19.28,
+        "v26_verified_utc": "2026-12-09T03:26:37.834620+00:00"
       },
       "architectural_metadata": {
         "architect_and_engineer": "Kỹ sư thủy điện Pháp Đông Dương (khởi công 10/1942, vận hành 1945)",
@@ -1614,21 +1866,33 @@
       "tile_id": "T_W06_S06",
       "ring": 3,
       "lat": 11.8245,
-      "lon": 108.334,
-      "elev_msl_m": 915.0,
+      "lon": 108.3340001,
+      "elev_msl_m": 927.303,
       "x_m": -12117.318,
       "y_m": -12904.044,
-      "z_local_m": -544.5,
+      "z_local_m": -550.697,
       "gltf_position": [
         -12117.318,
-        -544.5,
+        -550.697,
         12904.044
       ],
       "heading_deg": 140.0,
       "rotation_y_rad": -2.443461,
       "satellite_alignment": {
         "tile_id": "T_W06_S06",
-        "address": "Thị trấn Nam Ban, huyện Lâm Hà, Lâm Đồng"
+        "address": "Thị trấn Nam Ban, huyện Lâm Hà, Lâm Đồng",
+        "v26_mesh_center_xy_m": [
+          -12117.32,
+          -12904.04
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 0.0,
+        "v26_road_overlap_pct": 8.9,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:16:58.972967+00:00"
       },
       "architectural_metadata": {
         "founder_and_architect": "Thượng tọa Thích Tâm Vị khởi dựng (1993) & Đại tượng Quan Thế Âm cao 71m hoàn thành năm 2019",
@@ -1682,22 +1946,34 @@
       "slot": 22,
       "tile_id": "T_E00_N01",
       "ring": 1,
-      "lat": 11.9554,
-      "lon": 108.4442,
-      "elev_msl_m": 1515.975,
-      "x_m": -115.337,
-      "y_m": 1667.677,
-      "z_local_m": 37.975,
+      "lat": 11.955384,
+      "lon": 108.4439662,
+      "elev_msl_m": 1515.123,
+      "x_m": -140.8,
+      "y_m": 1665.9,
+      "z_local_m": 37.123,
       "gltf_position": [
-        -115.337,
-        37.975,
-        -1667.677
+        -140.8,
+        37.123,
+        -1665.9
       ],
-      "heading_deg": 205.0,
-      "rotation_y_rad": -3.577925,
+      "heading_deg": 167.0,
+      "rotation_y_rad": -2.9147,
       "satellite_alignment": {
         "tile_id": "T_E00_N01",
-        "address": "01 Phù Đổng Thiên Vương & 01 Nguyên Tử Lực, Phường 8, Đà Lạt"
+        "address": "01 Phù Đổng Thiên Vương & 01 Nguyên Tử Lực, Phường 8, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -140.8,
+          1665.9
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 25.52,
+        "v26_road_overlap_pct": 6.2,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:01.951339+00:00"
       },
       "architectural_metadata": {
         "architects": "KTS Ngô Viết Thụ (Viện Nghiên cứu Nguyên tử Đà Lạt 1961-1963) & các KTS Viện Đại học Đà Lạt (1957)",
@@ -1751,22 +2027,34 @@
       "slot": 22,
       "tile_id": "T_W01_N00",
       "ring": 0,
-      "lat": 11.933056,
-      "lon": 108.427222,
-      "elev_msl_m": 1529.767,
-      "x_m": -1964.426,
-      "y_m": -819.645,
-      "z_local_m": 51.767,
+      "lat": 11.9333151,
+      "lon": 108.4273012,
+      "elev_msl_m": 1530.631,
+      "x_m": -1955.8,
+      "y_m": -790.8,
+      "z_local_m": 52.631,
       "gltf_position": [
-        -1964.426,
-        51.767,
-        819.645
+        -1955.8,
+        52.631,
+        790.8
       ],
       "heading_deg": 115.0,
       "rotation_y_rad": -2.007129,
       "satellite_alignment": {
         "tile_id": "T_W01_N00",
-        "address": "18 Lê Hồng Phong, Phường 4, Đà Lạt"
+        "address": "18 Lê Hồng Phong, Phường 4, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -1955.8,
+          -790.8
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 30.11,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:05.994583+00:00"
       },
       "architectural_metadata": {
         "founder_and_patron": "Bác sĩ Alexandre Yersin đề xuất thành lập (khởi công 1932, hoàn thành 1935-1936)",
@@ -1819,22 +2107,34 @@
       "slot": 22,
       "tile_id": "T_W01_N00",
       "ring": 0,
-      "lat": 11.9428,
-      "lon": 108.4192,
-      "elev_msl_m": 1454.896,
-      "x_m": -2838.109,
-      "y_m": 265.052,
-      "z_local_m": -23.104,
+      "lat": 11.9439099,
+      "lon": 108.4220125,
+      "elev_msl_m": 1503.892,
+      "x_m": -2531.8,
+      "y_m": 388.6,
+      "z_local_m": 25.892,
       "gltf_position": [
-        -2838.109,
-        -23.104,
-        -265.052
+        -2531.8,
+        25.892,
+        -388.6
       ],
       "heading_deg": 155.0,
       "rotation_y_rad": -2.70526,
       "satellite_alignment": {
         "tile_id": "T_W01_N00",
-        "address": "11 Nguyễn Khuyến, Phường 5, Đà Lạt"
+        "address": "11 Nguyễn Khuyến, Phường 5, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -2531.8,
+          388.6
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 330.29,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:10.008329+00:00"
       },
       "architectural_metadata": {
         "architect_and_founder": "Linh mục Boutary & KTS Nguyễn Mỹ Lộc (thi công: Nguyễn Thanh Hồ, 1960-1968)",
@@ -1886,24 +2186,36 @@
       "name_en": "Cu Lan Cultural Village & K'Ho Communal Rong House (2011) Ultra-LOD0 Masterpiece",
       "wave": 8,
       "slot": 22,
-      "tile_id": "T_W05_N05",
+      "tile_id": "T_W04_N05",
       "ring": 2,
-      "lat": 12.0365,
-      "lon": 108.3525,
-      "elev_msl_m": 1445.0,
-      "x_m": -10102.466,
-      "y_m": 10695.688,
-      "z_local_m": -92.899,
+      "lat": 12.0273041,
+      "lon": 108.363192,
+      "elev_msl_m": 1405.87,
+      "x_m": -8938.0,
+      "y_m": 9672.0,
+      "z_local_m": -72.13,
       "gltf_position": [
-        -10102.466,
-        -92.899,
-        -10695.688
+        -8938.0,
+        -72.13,
+        -9672.0
       ],
       "heading_deg": 160.0,
       "rotation_y_rad": -2.792527,
       "satellite_alignment": {
         "tile_id": "T_W05_N05",
-        "address": "ĐT722, thôn Suối Cạn, xã Lát, huyện Lạc Dương, Lâm Đồng"
+        "address": "ĐT722, thôn Suối Cạn, xã Lát, huyện Lạc Dương, Lâm Đồng",
+        "v26_mesh_center_xy_m": [
+          -8938.0,
+          9672.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 20.91,
+        "v26_road_overlap_pct": 1.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:26:43.143062+00:00"
       },
       "architectural_metadata": {
         "architect_and_culture": "Kiến trúc bản địa dân tộc K'Ho thôn Suối Cạn dưới chân núi Langbiang",
@@ -1956,22 +2268,34 @@
       "slot": 22,
       "tile_id": "T_W07_S11",
       "ring": 3,
-      "lat": 11.7515,
-      "lon": 108.3125,
-      "elev_msl_m": 1085.0,
-      "x_m": -14458.902,
-      "y_m": -21030.367,
-      "z_local_m": -592.453,
+      "lat": 11.7463829,
+      "lon": 108.31855,
+      "elev_msl_m": 874.482,
+      "x_m": -13800.0,
+      "y_m": -21600.0,
+      "z_local_m": -603.518,
       "gltf_position": [
-        -14458.902,
-        -592.453,
-        21030.367
+        -13800.0,
+        -603.518,
+        21600.0
       ],
       "heading_deg": 165.0,
       "rotation_y_rad": -2.879793,
       "satellite_alignment": {
         "tile_id": "T_W07_S11",
-        "address": "Đồi 45, xã Lộc Thành, Bảo Lâm, Lâm Đồng"
+        "address": "Đồi 45, xã Lộc Thành, Bảo Lâm, Lâm Đồng",
+        "v26_mesh_center_xy_m": [
+          -13800.0,
+          -21600.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 1198.83,
+        "v26_road_overlap_pct": 0.88,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:26:45.819168+00:00"
       },
       "architectural_metadata": {
         "founder": "Đại đức Thích Minh Thành kiến tạo trên Đồi 45 (núi Quy Ô, khởi dựng năm 2006)",
@@ -2020,24 +2344,36 @@
       "name_en": "Dalat Map Enterprise Building (Service Geographique de l'Indochine 1939-1943) Ultra-LOD0 Masterpiece",
       "wave": 8,
       "slot": 22,
-      "tile_id": "T_E01_N00",
+      "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.9438,
-      "lon": 108.4548,
-      "elev_msl_m": 1501.734,
-      "x_m": 1039.119,
-      "y_m": 376.371,
-      "z_local_m": 23.734,
+      "lat": 11.9436341,
+      "lon": 108.4523115,
+      "elev_msl_m": 1497.802,
+      "x_m": 768.1,
+      "y_m": 357.9,
+      "z_local_m": 19.802,
       "gltf_position": [
-        1039.119,
-        23.734,
-        -376.371
+        768.1,
+        19.802,
+        -357.9
       ],
       "heading_deg": 170.0,
       "rotation_y_rad": -2.96706,
       "satellite_alignment": {
         "tile_id": "T_E01_N00",
-        "address": "14 Yersin, Phường 10, Đà Lạt"
+        "address": "14 Yersin, Phường 10, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          768.1,
+          357.9
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 271.65,
+        "v26_road_overlap_pct": 9.45,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:22.496379+00:00"
       },
       "architectural_metadata": {
         "agency_and_architect": "Sở Địa dư Đông Dương (Service Géographique de l'Indochine, khởi công 1939, hoàn thành 1943)",
@@ -2090,22 +2426,34 @@
       "slot": 22,
       "tile_id": "T_E00_N01",
       "ring": 0,
-      "lat": 11.9612,
-      "lon": 108.4418,
-      "elev_msl_m": 1508.532,
-      "x_m": -376.723,
-      "y_m": 2313.33,
-      "z_local_m": 30.532,
+      "lat": 11.9639764,
+      "lon": 108.4438395,
+      "elev_msl_m": 1540.235,
+      "x_m": -154.6,
+      "y_m": 2622.4,
+      "z_local_m": 62.235,
       "gltf_position": [
-        -376.723,
-        30.532,
-        -2313.33
+        -154.6,
+        62.235,
+        -2622.4
       ],
       "heading_deg": 125.0,
       "rotation_y_rad": -2.181662,
       "satellite_alignment": {
         "tile_id": "T_E00_N01",
-        "address": "39 Phù Đổng Thiên Vương, Phường 8, Đà Lạt"
+        "address": "39 Phù Đổng Thiên Vương, Phường 8, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -154.6,
+          2622.4
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 380.61,
+        "v26_road_overlap_pct": 2.3,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:26.375524+00:00"
       },
       "architectural_metadata": {
         "architect_and_sculptor": "Hòa thượng Thích Viên Thanh chỉ đạo thiết kế & Điêu khắc gia Thùy Lam thực hiện (khởi lập 1952, đúc tượng 14/04/2002)",
@@ -2156,24 +2504,36 @@
       "name_en": "Du Sinh Catholic Church & Oriental Palace-Style Bell Tower (1955-1957) Ultra-LOD0 Masterpiece",
       "wave": 9,
       "slot": 22,
-      "tile_id": "T_W01_S01",
+      "tile_id": "T_W01_N00",
       "ring": 0,
-      "lat": 11.9285,
-      "lon": 108.4235,
-      "elev_msl_m": 1481.085,
-      "x_m": -2369.792,
-      "y_m": -1326.817,
-      "z_local_m": 3.085,
+      "lat": 11.9336933,
+      "lon": 108.4183343,
+      "elev_msl_m": 1541.354,
+      "x_m": -2932.4,
+      "y_m": -748.779,
+      "z_local_m": 63.354,
       "gltf_position": [
-        -2369.792,
-        3.085,
-        1326.817
+        -2932.4,
+        63.354,
+        748.779
       ],
-      "heading_deg": 145.0,
-      "rotation_y_rad": -2.530727,
+      "heading_deg": 87.0,
+      "rotation_y_rad": -1.518436,
       "satellite_alignment": {
         "tile_id": "T_W01_S01",
-        "address": "12B / 40/8 Huyền Trân Công Chúa, Phường 4, Đà Lạt"
+        "address": "12B / 40/8 Huyền Trân Công Chúa, Phường 4, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -2932.4,
+          -748.7
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.08
+        ],
+        "v26_moved_from_v25_m": 806.69,
+        "v26_road_overlap_pct": 4.02,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:31.504836+00:00"
       },
       "architectural_metadata": {
         "architect_and_founder": "Linh mục Thiên Phong Bửu Dưỡng thiết kế & khởi dựng (khởi công 1955, khánh thành Giáng sinh 1957, trùng tu tháp chuông 1962)",
@@ -2224,24 +2584,36 @@
       "name_en": "Da Lat Red-Basalt Clay Tunnel Sculpture Park & Infinity Lake (2010-2019) Ultra-LOD0 Masterpiece",
       "wave": 9,
       "slot": 22,
-      "tile_id": "T_W01_S03",
+      "tile_id": "T_W02_S03",
       "ring": 1,
-      "lat": 11.8845,
-      "lon": 108.4185,
-      "elev_msl_m": 1438.0,
-      "x_m": -2914.347,
-      "y_m": -6224.875,
-      "z_local_m": -96.35,
+      "lat": 11.8828711,
+      "lon": 108.411222,
+      "elev_msl_m": 1401.494,
+      "x_m": -3707.0,
+      "y_m": -6406.2,
+      "z_local_m": -76.506,
       "gltf_position": [
-        -2914.347,
-        -96.35,
-        6224.875
+        -3707.0,
+        -76.506,
+        6406.2
       ],
       "heading_deg": 190.0,
       "rotation_y_rad": -3.316126,
       "satellite_alignment": {
         "tile_id": "T_W01_S03",
-        "address": "Khu du lịch Quốc gia Hồ Tuyền Lâm, Phường 4, Đà Lạt"
+        "address": "Khu du lịch Quốc gia Hồ Tuyền Lâm, Phường 4, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -3707.0,
+          -6406.2
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 813.13,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:35.042475+00:00"
       },
       "architectural_metadata": {
         "founder_and_artist": "Nghệ nhân - Kỹ sư Trịnh Bá Dũng khởi xướng & chế tác bằng đất đỏ bazan không nung (2010-2019)",
@@ -2292,24 +2664,36 @@
       "name_en": "Couvent des Oiseaux Colonial Boarding School (Paul Veysseyre, 1934-1936) Ultra-LOD0 Masterpiece",
       "wave": 9,
       "slot": 22,
-      "tile_id": "T_W01_S01",
+      "tile_id": "T_W01_N00",
       "ring": 0,
-      "lat": 11.9308,
-      "lon": 108.4254,
-      "elev_msl_m": 1547.165,
-      "x_m": -2162.862,
-      "y_m": -1070.782,
-      "z_local_m": 69.165,
+      "lat": 11.9383951,
+      "lon": 108.4223421,
+      "elev_msl_m": 1499.063,
+      "x_m": -2495.9,
+      "y_m": -225.3,
+      "z_local_m": 21.063,
       "gltf_position": [
-        -2162.862,
-        69.165,
-        1070.782
+        -2495.9,
+        21.063,
+        225.3
       ],
       "heading_deg": 135.0,
       "rotation_y_rad": -2.356194,
       "satellite_alignment": {
         "tile_id": "T_W01_S01",
-        "address": "02 Huyền Trân Công Chúa, Phường 5, Đà Lạt"
+        "address": "02 Huyền Trân Công Chúa, Phường 5, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -2495.9,
+          -225.3
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 908.71,
+        "v26_road_overlap_pct": 5.79,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:38.789714+00:00"
       },
       "architectural_metadata": {
         "architect": "KTS Paul Veysseyre & Alexandre Léonard (Dòng Đức Bà Truyền giáo Notre-Dame des Missions, 1934-1936)",
@@ -2360,24 +2744,36 @@
       "name_en": "Lien Khuong International Airport (Wild Sunflower Terminal 2009 & 32m ATC Tower) Ultra-LOD0 Masterpiece",
       "wave": 10,
       "slot": 22,
-      "tile_id": "T_W04_S10",
+      "tile_id": "T_W04_S11",
       "ring": 3,
-      "lat": 11.753382,
-      "lon": 108.368021,
-      "elev_msl_m": 962.0,
-      "x_m": -8412.06,
-      "y_m": -20820.864,
-      "z_local_m": -516.0,
+      "lat": 11.7490509,
+      "lon": 108.3683007,
+      "elev_msl_m": 948.787,
+      "x_m": -8381.6,
+      "y_m": -21303.0,
+      "z_local_m": -529.213,
       "gltf_position": [
-        -8412.06,
-        -516.0,
-        20820.864
+        -8381.6,
+        -529.213,
+        21303.0
       ],
       "heading_deg": 0.0,
       "rotation_y_rad": -0.0,
       "satellite_alignment": {
         "tile_id": "T_W04_S10",
-        "address": "Quốc lộ 20, thị trấn Liên Nghĩa, huyện Đức Trọng, Lâm Đồng"
+        "address": "Quốc lộ 20, thị trấn Liên Nghĩa, huyện Đức Trọng, Lâm Đồng",
+        "v26_mesh_center_xy_m": [
+          -8381.6,
+          -21303.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 12.0,
+        "v26_road_overlap_pct": 10.01,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:26:49.403613+00:00"
       },
       "architectural_metadata": {
         "operator_and_architect": "Tổng công ty Cảng hàng không Việt Nam (ACV, khởi công 24/12/2007, khánh thành 26/12/2009)",
@@ -2430,22 +2826,34 @@
       "slot": 22,
       "tile_id": "T_E00_N01",
       "ring": 0,
-      "lat": 11.9502674,
-      "lon": 108.4370046,
-      "elev_msl_m": 1503.16,
-      "x_m": -898.997,
-      "y_m": 1096.317,
-      "z_local_m": 25.158,
+      "lat": 11.9502744,
+      "lon": 108.4370202,
+      "elev_msl_m": 1503.184,
+      "x_m": -897.3,
+      "y_m": 1097.1,
+      "z_local_m": 25.184,
       "gltf_position": [
-        -898.997,
-        25.158,
-        -1096.317
+        -897.3,
+        25.184,
+        -1097.1
       ],
       "heading_deg": 245.0,
       "rotation_y_rad": -4.276057,
       "satellite_alignment": {
         "tile_id": "T_E00_N00",
-        "address": "120 Nguyễn Văn Trỗi, Phường 2, Đà Lạt"
+        "address": "120 Nguyễn Văn Trỗi, Phường 2, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -897.3,
+          1097.1
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 1.87,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:46.604530+00:00"
       },
       "architectural_metadata": {
         "patron_and_founder": "Đoan Huy Hoàng thái hậu (Đức Từ Cung) & Hội Phật học Trung Phần khởi dựng (1938-1940, HT. Thích Trí Thủ trụ trì đầu tiên)",
@@ -2497,24 +2905,36 @@
       "name_en": "Former Governor's Mansion of Da Lat (c. 1910 Neoclassical Hilltop Residence & Belvedere) Ultra-LOD0 Masterpiece",
       "wave": 10,
       "slot": 22,
-      "tile_id": "T_W01_N00",
+      "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.9422,
-      "lon": 108.4332,
-      "elev_msl_m": 1481.075,
-      "x_m": -1313.357,
-      "y_m": 198.26,
-      "z_local_m": 3.075,
+      "lat": 11.9457963,
+      "lon": 108.4373727,
+      "elev_msl_m": 1530.348,
+      "x_m": -858.9,
+      "y_m": 598.6,
+      "z_local_m": 52.348,
       "gltf_position": [
-        -1313.357,
-        3.075,
-        -198.26
+        -858.9,
+        52.348,
+        -598.6
       ],
       "heading_deg": 110.0,
       "rotation_y_rad": -1.919862,
       "satellite_alignment": {
         "tile_id": "T_W01_N00",
-        "address": "01 Lý Tự Trọng, Đồi Hòa Bình, Phường 1, Đà Lạt"
+        "address": "01 Lý Tự Trọng, Đồi Hòa Bình, Phường 1, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          -858.9,
+          598.6
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 605.64,
+        "v26_road_overlap_pct": 2.49,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:49.804576+00:00"
       },
       "architectural_metadata": {
         "architect_and_history": "Kiến trúc sư Pháp thời kỳ đầu kiến thiết Đà Lạt (xây dựng trước 1910, dinh Thị trưởng Đà Lạt & Tỉnh trưởng Tuyên Đức)",
@@ -2567,22 +2987,34 @@
       "slot": 22,
       "tile_id": "T_E06_S04",
       "ring": 2,
-      "lat": 11.8742,
-      "lon": 108.5625,
-      "elev_msl_m": 1635.0,
-      "x_m": 12768.823,
-      "y_m": -7371.465,
-      "z_local_m": 101.869,
+      "lat": 11.8680867,
+      "lon": 108.5631534,
+      "elev_msl_m": 1586.332,
+      "x_m": 12840.0,
+      "y_m": -8052.0,
+      "z_local_m": 108.332,
       "gltf_position": [
-        12768.823,
-        101.869,
-        7371.465
+        12840.0,
+        108.332,
+        8052.0
       ],
       "heading_deg": 165.0,
       "rotation_y_rad": -2.879793,
       "satellite_alignment": {
         "tile_id": "T_E06_S04",
-        "address": "Thôn Cầu Đất, xã Xuân Trường, Phường 12, Đà Lạt"
+        "address": "Thôn Cầu Đất, xã Xuân Trường, Phường 12, Đà Lạt",
+        "v26_mesh_center_xy_m": [
+          12840.0,
+          -8052.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 30.89,
+        "v26_road_overlap_pct": 12.1,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:26:52.527917+00:00"
       },
       "architectural_metadata": {
         "founder_and_agency": "Sở Đồn điền Trà Cầu Đất của người Pháp (Société des Plantations de Thé de Cầu Đất, thành lập năm 1927)",
@@ -2635,16 +3067,16 @@
       "slot": 22,
       "tile_id": "T_W01_N00",
       "ring": 0,
-      "lat": 11.9435,
-      "lon": 108.4265,
-      "elev_msl_m": 1487.658,
-      "x_m": -2043.06,
-      "y_m": 342.975,
-      "z_local_m": 9.658,
+      "lat": 11.9435739,
+      "lon": 108.4263573,
+      "elev_msl_m": 1487.919,
+      "x_m": -2058.6,
+      "y_m": 351.2,
+      "z_local_m": 9.919,
       "gltf_position": [
-        -2043.06,
-        9.658,
-        -342.975
+        -2058.6,
+        9.919,
+        -351.2
       ],
       "heading_deg": 140.0,
       "rotation_y_rad": -2.443461,
@@ -2680,6 +3112,20 @@
         ],
         "sha256": "b5985db0c293fe529d1a0013273eafc2b619f82e4944a2fbf2c4786f12468844",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          -2058.6,
+          351.2
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 17.58,
+        "v26_road_overlap_pct": 8.76,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:55.859373+00:00"
       }
     },
     {
@@ -2692,16 +3138,16 @@
       "slot": 22,
       "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.948926,
-      "lon": 108.4420729,
-      "elev_msl_m": 1505.781,
-      "x_m": -347.0,
-      "y_m": 947.0,
-      "z_local_m": 27.781,
+      "lat": 11.9489701,
+      "lon": 108.4423888,
+      "elev_msl_m": 1508.183,
+      "x_m": -312.6,
+      "y_m": 951.9,
+      "z_local_m": 30.183,
       "gltf_position": [
-        -347.0,
-        27.781,
-        -947.0
+        -312.6,
+        30.183,
+        -951.9
       ],
       "heading_deg": 165.0,
       "rotation_y_rad": -2.879793,
@@ -2737,6 +3183,20 @@
         ],
         "sha256": "1a8dc40522195d99cb6c1d7a0905f1fdfa8ee366b739242493ba14253bd2b673",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          -312.6,
+          951.9
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 34.75,
+        "v26_road_overlap_pct": 1.87,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:17:58.507031+00:00"
       }
     },
     {
@@ -2749,16 +3209,16 @@
       "slot": 22,
       "tile_id": "T_W02_N00",
       "ring": 1,
-      "lat": 11.9362,
-      "lon": 108.4168,
-      "elev_msl_m": 1528.754,
-      "x_m": -3099.495,
-      "y_m": -469.657,
-      "z_local_m": 50.754,
+      "lat": 11.9429954,
+      "lon": 108.4151335,
+      "elev_msl_m": 1526.116,
+      "x_m": -3281.0,
+      "y_m": 286.8,
+      "z_local_m": 48.116,
       "gltf_position": [
-        -3099.495,
-        50.754,
-        469.657
+        -3281.0,
+        48.116,
+        -286.8
       ],
       "heading_deg": 170.0,
       "rotation_y_rad": -2.96706,
@@ -2794,6 +3254,20 @@
         ],
         "sha256": "aa7d9ac098e867c39954d21f7e431c99f451f556755362e99fbe253dae5d6989",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          -3281.0,
+          286.8
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 777.93,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:18:01.793040+00:00"
       }
     },
     {
@@ -2806,16 +3280,16 @@
       "slot": 22,
       "tile_id": "T_E01_S01",
       "ring": 0,
-      "lat": 11.9265,
-      "lon": 108.4685,
-      "elev_msl_m": 1412.75,
-      "x_m": 2531.198,
-      "y_m": -1549.456,
-      "z_local_m": -65.25,
+      "lat": 11.9259426,
+      "lon": 108.45959,
+      "elev_msl_m": 1467.096,
+      "x_m": 1560.8,
+      "y_m": -1611.5,
+      "z_local_m": -10.904,
       "gltf_position": [
-        2531.198,
-        -65.25,
-        1549.456
+        1560.8,
+        -10.904,
+        1611.5
       ],
       "heading_deg": 215.0,
       "rotation_y_rad": -3.752458,
@@ -2851,6 +3325,20 @@
         ],
         "sha256": "0444680dfad429dd668843fc9c8216ce8d6ca739d0ce0eb15995bc4ee304b0ea",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          1560.8,
+          -1611.5
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 972.38,
+        "v26_road_overlap_pct": 5.95,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:18:04.928598+00:00"
       }
     },
     {
@@ -2861,18 +3349,18 @@
       "name_en": "Tran Hung Dao Heritage French Colonial Villa Ensemble — Dalat Cadasa Resort (1920s)",
       "wave": 11,
       "slot": 22,
-      "tile_id": "T_E01_N00",
+      "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.9395,
-      "lon": 108.4562,
-      "elev_msl_m": 1514.15,
-      "x_m": 1191.594,
-      "y_m": -102.303,
-      "z_local_m": 36.15,
+      "lat": 11.9380205,
+      "lon": 108.4543949,
+      "elev_msl_m": 1511.6,
+      "x_m": 995.0,
+      "y_m": -267.0,
+      "z_local_m": 33.6,
       "gltf_position": [
-        1191.594,
-        36.15,
-        102.303
+        995.0,
+        33.6,
+        267.0
       ],
       "heading_deg": 165.0,
       "rotation_y_rad": -2.879793,
@@ -2908,6 +3396,20 @@
         ],
         "sha256": "7112c37a59a72696087d0c1483d661cc695899e61a9957621dbe224cfa831c5f",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          995.0,
+          -267.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 22.2,
+        "v26_road_overlap_pct": 11.96,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:26:56.206668+00:00"
       }
     },
     {
@@ -2918,18 +3420,18 @@
       "name_en": "Thanh Mau Parish Church (1964, 89/117 Thanh Mau Street, Ward 7, Da Lat)",
       "wave": 11,
       "slot": 22,
-      "tile_id": "T_W01_N02",
+      "tile_id": "T_E00_N02",
       "ring": 1,
-      "lat": 11.9728,
-      "lon": 108.4275,
-      "elev_msl_m": 1530.089,
-      "x_m": -1934.149,
-      "y_m": 3604.636,
-      "z_local_m": 52.089,
+      "lat": 11.9734321,
+      "lon": 108.436371,
+      "elev_msl_m": 1548.932,
+      "x_m": -968.0,
+      "y_m": 3675.0,
+      "z_local_m": 70.932,
       "gltf_position": [
-        -1934.149,
-        52.089,
-        -3604.636
+        -968.0,
+        70.932,
+        -3675.0
       ],
       "heading_deg": 150.0,
       "rotation_y_rad": -2.617994,
@@ -2965,6 +3467,20 @@
         ],
         "sha256": "8b6fc9a6db28747bb0b23e8a3405a77ecf41bd80950e5042bda0d790bc5065b7",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          -968.0,
+          3675.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 144.59,
+        "v26_road_overlap_pct": 4.83,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:27:00.819157+00:00"
       }
     },
     {
@@ -2977,16 +3493,16 @@
       "slot": 22,
       "tile_id": "T_W01_N01",
       "ring": 0,
-      "lat": 11.956929,
-      "lon": 108.4284067,
-      "elev_msl_m": 1492.352,
-      "x_m": -1835.396,
-      "y_m": 1837.884,
-      "z_local_m": 14.352,
+      "lat": 11.9569444,
+      "lon": 108.428415,
+      "elev_msl_m": 1492.251,
+      "x_m": -1834.5,
+      "y_m": 1839.6,
+      "z_local_m": 14.251,
       "gltf_position": [
-        -1835.396,
-        14.352,
-        -1837.884
+        -1834.5,
+        14.251,
+        -1839.6
       ],
       "heading_deg": 210.0,
       "rotation_y_rad": -3.665191,
@@ -3022,6 +3538,20 @@
         ],
         "sha256": "bdb86b59ecd87f572d76630a37da114c2709c41df81f590ce497b79c3d36fc8c",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          -1834.5,
+          1839.6
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 1.94,
+        "v26_road_overlap_pct": 6.29,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:18:14.471957+00:00"
       }
     },
     {
@@ -3032,18 +3562,18 @@
       "name_en": "Da Lat Army Academy & Ceremonial Parade Ground (02B Lu Gia, Ward 9)",
       "wave": 11,
       "slot": 22,
-      "tile_id": "T_E01_N00",
+      "tile_id": "T_E01_N01",
       "ring": 0,
-      "lat": 11.9488,
-      "lon": 108.4632,
-      "elev_msl_m": 1512.196,
-      "x_m": 1953.97,
-      "y_m": 932.969,
-      "z_local_m": 34.196,
+      "lat": 11.9556544,
+      "lon": 108.4673872,
+      "elev_msl_m": 1511.649,
+      "x_m": 2410.0,
+      "y_m": 1696.0,
+      "z_local_m": 33.649,
       "gltf_position": [
-        1953.97,
-        34.196,
-        -932.969
+        2410.0,
+        33.649,
+        -1696.0
       ],
       "heading_deg": 175.0,
       "rotation_y_rad": -3.054326,
@@ -3079,6 +3609,20 @@
         ],
         "sha256": "899e69a65f643204364af6a2283943117ebef80fbc0b117f12c5cd2036e0b2cf",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          2410.0,
+          1696.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 22.0,
+        "v26_road_overlap_pct": 8.78,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:27:03.913978+00:00"
       }
     },
     {
@@ -3089,18 +3633,18 @@
       "name_en": "Chi Lang Parish Church & 32.5m Modernist-Gothic Bell Tower (1970–2006)",
       "wave": 12,
       "slot": 22,
-      "tile_id": "T_E01_N00",
+      "tile_id": "T_E01_N01",
       "ring": 0,
-      "lat": 11.9465,
-      "lon": 108.4598,
-      "elev_msl_m": 1519.53,
-      "x_m": 1583.673,
-      "y_m": 676.934,
-      "z_local_m": 41.53,
+      "lat": 11.955906,
+      "lon": 108.4711701,
+      "elev_msl_m": 1490.375,
+      "x_m": 2822.0,
+      "y_m": 1724.0,
+      "z_local_m": 12.375,
       "gltf_position": [
-        1583.673,
-        41.53,
-        -676.934
+        2822.0,
+        12.375,
+        -1724.0
       ],
       "heading_deg": 160.0,
       "rotation_y_rad": -2.792527,
@@ -3136,6 +3680,20 @@
         ],
         "sha256": "03b62582cbc38e5ba351d09523cc8aafe4f83efa7e1c6d3bc6cecc34b517fe4e",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          2822.0,
+          1724.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 6.56,
+        "v26_road_overlap_pct": 6.61,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:27:07.449124+00:00"
       }
     },
     {
@@ -3148,16 +3706,16 @@
       "slot": 22,
       "tile_id": "T_E02_N01",
       "ring": 1,
-      "lat": 11.9585,
-      "lon": 108.4772,
-      "elev_msl_m": 1514.578,
-      "x_m": 3478.723,
-      "y_m": 2012.768,
-      "z_local_m": 36.578,
+      "lat": 11.9571726,
+      "lon": 108.478084,
+      "elev_msl_m": 1507.747,
+      "x_m": 3575.0,
+      "y_m": 1865.0,
+      "z_local_m": 29.747,
       "gltf_position": [
-        3478.723,
-        36.578,
-        -2012.768
+        3575.0,
+        29.747,
+        -1865.0
       ],
       "heading_deg": 195.0,
       "rotation_y_rad": -3.403392,
@@ -3193,6 +3751,20 @@
         ],
         "sha256": "8a130572dacaa11e1c8110bd4e1d5bbb31635c9b1573d80b3525c8dcb6bf1610",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          3575.0,
+          1865.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 33.54,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 1.91,
+        "v26_verified_utc": "2026-12-09T03:27:11.508857+00:00"
       }
     },
     {
@@ -3203,18 +3775,18 @@
       "name_en": "Da Lat Stadium & Grandstand Complex Ultra-LOD0",
       "wave": 12,
       "slot": 22,
-      "tile_id": "T_W01_N02",
+      "tile_id": "T_W01_N01",
       "ring": 1,
-      "lat": 11.9682,
-      "lon": 108.4312,
-      "elev_msl_m": 1491.66,
-      "x_m": -1531.178,
-      "y_m": 3092.567,
-      "z_local_m": 13.66,
+      "lat": 11.9593995,
+      "lon": 108.4323448,
+      "elev_msl_m": 1524.324,
+      "x_m": -1406.5,
+      "y_m": 2112.9,
+      "z_local_m": 46.324,
       "gltf_position": [
-        -1531.178,
-        13.66,
-        -3092.567
+        -1406.5,
+        46.324,
+        -2112.9
       ],
       "heading_deg": 145.0,
       "rotation_y_rad": -2.530727,
@@ -3250,6 +3822,20 @@
         ],
         "sha256": "41f3f556f2cf62bc0bdee93fe94963f56ed637b119626b642851a86d171f4119",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          -1406.5,
+          2112.9
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 987.57,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:18:26.892906+00:00"
       }
     },
     {
@@ -3260,18 +3846,18 @@
       "name_en": "Samten Hills Great Prayer Wheel Stupa (37.22m) Ultra-LOD0",
       "wave": 12,
       "slot": 22,
-      "tile_id": "T_E02_S10",
+      "tile_id": "T_W01_S14",
       "ring": 3,
-      "lat": 11.7585,
-      "lon": 108.4865,
-      "elev_msl_m": 1004.456,
-      "x_m": 4491.594,
-      "y_m": -20251.13,
-      "z_local_m": -473.544,
+      "lat": 11.6923941,
+      "lon": 108.4239388,
+      "elev_msl_m": 1149.732,
+      "x_m": -2322.0,
+      "y_m": -27610.0,
+      "z_local_m": -328.268,
       "gltf_position": [
-        4491.594,
-        -473.544,
-        20251.13
+        -2322.0,
+        -328.268,
+        27610.0
       ],
       "heading_deg": 180.0,
       "rotation_y_rad": -3.141593,
@@ -3307,6 +3893,20 @@
         ],
         "sha256": "8a90aaaad2b4063d7534b121d5ae99a1ed1618390fc607d10555c0ae55278d3c",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          -2322.0,
+          -27610.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 52.9,
+        "v26_road_overlap_pct": 2.19,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:27:13.944951+00:00"
       }
     },
     {
@@ -3319,16 +3919,16 @@
       "slot": 22,
       "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.9428,
-      "lon": 108.4368,
-      "elev_msl_m": 1483.733,
-      "x_m": -921.277,
-      "y_m": 265.052,
-      "z_local_m": 5.733,
+      "lat": 11.9427438,
+      "lon": 108.4364123,
+      "elev_msl_m": 1490.501,
+      "x_m": -963.5,
+      "y_m": 258.8,
+      "z_local_m": 12.501,
       "gltf_position": [
-        -921.277,
-        5.733,
-        -265.052
+        -963.5,
+        12.501,
+        -258.8
       ],
       "heading_deg": 170.0,
       "rotation_y_rad": -2.96706,
@@ -3364,6 +3964,20 @@
         ],
         "sha256": "d4cb5e3004c26696b2a4b43ff49e037291f113136041b34863fd7e89676ef64d",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          -963.5,
+          258.8
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 42.68,
+        "v26_road_overlap_pct": 6.19,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:18:32.640351+00:00"
       }
     },
     {
@@ -3376,16 +3990,16 @@
       "slot": 22,
       "tile_id": "T_E01_S01",
       "ring": 0,
-      "lat": 11.9288,
-      "lon": 108.4624,
-      "elev_msl_m": 1422.139,
-      "x_m": 1866.842,
-      "y_m": -1293.421,
-      "z_local_m": -55.861,
+      "lat": 11.9296572,
+      "lon": 108.4648346,
+      "elev_msl_m": 1470.016,
+      "x_m": 2132.0,
+      "y_m": -1198.0,
+      "z_local_m": -7.984,
       "gltf_position": [
-        1866.842,
-        -55.861,
-        1293.421
+        2132.0,
+        -7.984,
+        1198.0
       ],
       "heading_deg": 200.0,
       "rotation_y_rad": -3.490659,
@@ -3421,6 +4035,20 @@
         ],
         "sha256": "0f1ebba17a1c53a36ccdb4aa4f960312a317e376540a69bf637f6a8ae0c0ddbf",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          2132.0,
+          -1198.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 14.45,
+        "v26_road_overlap_pct": 11.54,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:27:16.636937+00:00"
       }
     },
     {
@@ -3433,16 +4061,16 @@
       "slot": 22,
       "tile_id": "T_E00_N00",
       "ring": 0,
-      "lat": 11.9472,
-      "lon": 108.4448,
-      "elev_msl_m": 1504.337,
-      "x_m": -49.99,
-      "y_m": 754.857,
-      "z_local_m": 26.337,
+      "lat": 11.9464997,
+      "lon": 108.4445997,
+      "elev_msl_m": 1503.656,
+      "x_m": -71.8,
+      "y_m": 676.9,
+      "z_local_m": 25.656,
       "gltf_position": [
-        -49.99,
-        26.337,
-        -754.857
+        -71.8,
+        25.656,
+        -676.9
       ],
       "heading_deg": 155.0,
       "rotation_y_rad": -2.70526,
@@ -3478,6 +4106,20 @@
         ],
         "sha256": "f83254771b700722f2db7ad8b4fe2275a687e2d24d124513e1e15c5407613916",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          -71.8,
+          676.9
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 80.95,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:18:38.772539+00:00"
       }
     },
     {
@@ -3488,18 +4130,18 @@
       "name_en": "Ka Don Wooden Church Don Duong Ultra-LOD0",
       "wave": 12,
       "slot": 22,
-      "tile_id": "T_E05_S11",
+      "tile_id": "T_E03_S12",
       "ring": 3,
-      "lat": 11.7345,
-      "lon": 108.532,
-      "elev_msl_m": 1044.911,
-      "x_m": 9447.041,
-      "y_m": -22922.798,
-      "z_local_m": -433.089,
+      "lat": 11.7250389,
+      "lon": 108.5012001,
+      "elev_msl_m": 1016.343,
+      "x_m": 6092.6,
+      "y_m": -23976.0,
+      "z_local_m": -461.657,
       "gltf_position": [
-        9447.041,
-        -433.089,
-        22922.798
+        6092.6,
+        -461.657,
+        23976.0
       ],
       "heading_deg": 165.0,
       "rotation_y_rad": -2.879793,
@@ -3535,6 +4177,20 @@
         ],
         "sha256": "10a7d285c16350b7b2b1dac53370a5e9aaec7d132eab6ae14404cb8bb8cca543",
         "local_pivot_compatible": true
+      },
+      "satellite_alignment": {
+        "v26_mesh_center_xy_m": [
+          6092.6,
+          -23976.0
+        ],
+        "v26_pivot_offset_m": [
+          0.0,
+          0.0
+        ],
+        "v26_moved_from_v25_m": 29.06,
+        "v26_road_overlap_pct": 0.0,
+        "v26_water_overlap_pct": 0.0,
+        "v26_verified_utc": "2026-12-09T03:27:19.727613+00:00"
       }
     }
   ]

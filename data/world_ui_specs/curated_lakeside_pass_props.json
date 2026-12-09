@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "project": "DALAT_3D_SIMULATION",
   "generator": "scripts/build_curated_props_placements.py",
-  "updated_at_utc": "2026-12-04T09:54:18.014909+00:00",
+  "updated_at_utc": "2026-12-09T03:46:34.784523+00:00",
   "count": 30,
   "props": [
     {
@@ -142,7 +142,7 @@
       "url": "./assets/sourced_library/urban_props/prop_03_lakeside_wooden_pier.glb",
       "gltf_position": [
         409.0,
-        -0.1617,
+        -0.162,
         33.9
       ],
       "rotation_y_rad": -0.39,
@@ -154,7 +154,7 @@
       "url": "./assets/sourced_library/urban_props/prop_03_lakeside_wooden_pier.glb",
       "gltf_position": [
         -401.2,
-        -0.0504,
+        -0.05,
         144.1
       ],
       "rotation_y_rad": -3.13,
@@ -165,9 +165,9 @@
       "id": "tuyen_lam_pier_east",
       "url": "./assets/sourced_library/urban_props/prop_03_lakeside_wooden_pier.glb",
       "gltf_position": [
-        -725.6,
-        -98.4701,
-        3936.7
+        -714.513,
+        -97.42,
+        3932.108
       ],
       "rotation_y_rad": -0.4,
       "tile_id": "T_E00_S02",
@@ -178,7 +178,7 @@
       "url": "./assets/sourced_library/urban_props/prop_06_dalat_wooden_park_bench.glb",
       "gltf_position": [
         -85.0,
-        1.0169,
+        1.017,
         130.0
       ],
       "rotation_y_rad": -3.01,
@@ -190,7 +190,7 @@
       "url": "./assets/sourced_library/urban_props/prop_06_dalat_wooden_park_bench.glb",
       "gltf_position": [
         160.0,
-        2.2473,
+        2.247,
         55.0
       ],
       "rotation_y_rad": -2.47,
@@ -202,7 +202,7 @@
       "url": "./assets/sourced_library/urban_props/prop_06_dalat_wooden_park_bench.glb",
       "gltf_position": [
         -300.0,
-        2.2006,
+        2.201,
         160.0
       ],
       "rotation_y_rad": -3.05,
@@ -214,7 +214,7 @@
       "url": "./assets/sourced_library/urban_props/prop_07_dalat_flower_pergola_arch.glb",
       "gltf_position": [
         25.0,
-        1.8457,
+        1.846,
         115.0
       ],
       "rotation_y_rad": -1.02,
@@ -226,7 +226,7 @@
       "url": "./assets/sourced_library/urban_props/prop_07_dalat_flower_pergola_arch.glb",
       "gltf_position": [
         385.0,
-        2.0808,
+        2.081,
         115.0
       ],
       "rotation_y_rad": -1.38,
@@ -238,7 +238,7 @@
       "url": "./assets/sourced_library/urban_props/prop_13_dalat_horse_carriage_and_vintage_car.glb",
       "gltf_position": [
         530.0,
-        0.7707,
+        0.771,
         100.0
       ],
       "rotation_y_rad": -0.04,
@@ -250,7 +250,7 @@
       "url": "./assets/sourced_library/urban_props/prop_13_dalat_horse_carriage_and_vintage_car.glb",
       "gltf_position": [
         -335.0,
-        3.7688,
+        3.769,
         175.0
       ],
       "rotation_y_rad": -1.67,
@@ -262,7 +262,7 @@
       "url": "./assets/sourced_library/urban_props/prop_20_dalat_flower_festival_arch_and_wooden_signpost.glb",
       "gltf_position": [
         -20.0,
-        2.2269,
+        2.227,
         115.0
       ],
       "rotation_y_rad": -2.75,
@@ -274,7 +274,7 @@
       "url": "./assets/sourced_library/urban_props/prop_20_dalat_flower_festival_arch_and_wooden_signpost.glb",
       "gltf_position": [
         475.0,
-        1.0382,
+        1.038,
         100.0
       ],
       "rotation_y_rad": -1.67,
@@ -286,7 +286,7 @@
       "url": "./assets/sourced_library/urban_props/prop_15_dalat_night_market_soy_milk_stall_and_umbrella_set.glb",
       "gltf_position": [
         -860.0,
-        5.4717,
+        5.472,
         -182.0
       ],
       "rotation_y_rad": 0.25,
@@ -297,8 +297,8 @@
       "id": "cho_da_lat_soy_milk_2",
       "url": "./assets/sourced_library/urban_props/prop_15_dalat_night_market_soy_milk_stall_and_umbrella_set.glb",
       "gltf_position": [
-        -896.0,
-        2.8158,
+        -893.0,
+        2.619,
         -122.0
       ],
       "rotation_y_rad": -0.35,
@@ -309,9 +309,9 @@
       "id": "prenn_pass_mirror_1",
       "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
       "gltf_position": [
-        674.3,
-        -115.5572,
-        4241.1
+        675.448,
+        -115.632,
+        4238.328
       ],
       "rotation_y_rad": 0.92,
       "tile_id": "T_E00_S02",
@@ -321,9 +321,9 @@
       "id": "prenn_pass_mirror_2",
       "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
       "gltf_position": [
-        561.8,
-        -119.5584,
-        4293.5
+        562.948,
+        -119.488,
+        4290.728
       ],
       "rotation_y_rad": 0.61,
       "tile_id": "T_E00_S02",
@@ -334,7 +334,7 @@
       "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
       "gltf_position": [
         -4447.1,
-        49.7614,
+        49.761,
         2712.1
       ],
       "rotation_y_rad": 0.7,
@@ -346,7 +346,7 @@
       "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
       "gltf_position": [
         -3697.0,
-        -40.9545,
+        -40.955,
         2218.2
       ],
       "rotation_y_rad": 2.32,
@@ -358,7 +358,7 @@
       "url": "./assets/sourced_library/urban_props/prop_10_cau_dat_wooden_cloud_hunting_deck.glb",
       "gltf_position": [
         9820.0,
-        -30.1247,
+        -30.125,
         2660.0
       ],
       "rotation_y_rad": 0.52,

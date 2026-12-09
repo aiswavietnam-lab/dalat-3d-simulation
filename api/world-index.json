@@ -4,7 +4,7 @@
   "dem_source": "ESA Copernicus GLO-30 DEM + Official OSM API v0.6 + Esri World Imagery",
   "static_build": true,
   "has_real_assets": true,
-  "total_glb_count": 808,
+  "total_glb_count": 802,
   "discovered_tile_ids": [
     "T_E00_N00",
     "T_E00_N01",
@@ -175,6 +175,7 @@
     "T_W01_S10",
     "T_W01_S11",
     "T_W01_S13",
+    "T_W01_S14",
     "T_W02_N00",
     "T_W02_N01",
     "T_W02_N02",
@@ -324,7 +325,7 @@
     "water_bodies": 56,
     "vegetation_models": 18,
     "vegetation_instances": 220,
-    "landmarks": 192,
+    "landmarks": 186,
     "lakeside_props": 30,
     "urban_props": 30,
     "roads_infrastructure": 33,
@@ -1882,7 +1883,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N00",
         "url": "./assets/vegetation/instances_T_E00_N00.json",
-        "size_bytes": 100747
+        "size_bytes": 96963
       },
       {
         "id": "instances_T_E00_N01",
@@ -1890,7 +1891,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N01",
         "url": "./assets/vegetation/instances_T_E00_N01.json",
-        "size_bytes": 184068
+        "size_bytes": 167577
       },
       {
         "id": "instances_T_E00_S01",
@@ -1898,7 +1899,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S01",
         "url": "./assets/vegetation/instances_T_E00_S01.json",
-        "size_bytes": 304101
+        "size_bytes": 292691
       },
       {
         "id": "instances_T_E01_N00",
@@ -1906,7 +1907,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N00",
         "url": "./assets/vegetation/instances_T_E01_N00.json",
-        "size_bytes": 209674
+        "size_bytes": 205034
       },
       {
         "id": "instances_T_W01_N00",
@@ -1914,7 +1915,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N00",
         "url": "./assets/vegetation/instances_T_W01_N00.json",
-        "size_bytes": 174815
+        "size_bytes": 167785
       },
       {
         "id": "instances_T_E01_N01",
@@ -1922,7 +1923,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N01",
         "url": "./assets/vegetation/instances_T_E01_N01.json",
-        "size_bytes": 49771
+        "size_bytes": 46523
       },
       {
         "id": "instances_T_E01_S01",
@@ -1930,7 +1931,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S01",
         "url": "./assets/vegetation/instances_T_E01_S01.json",
-        "size_bytes": 248858
+        "size_bytes": 242880
       },
       {
         "id": "instances_T_W01_N01",
@@ -1938,7 +1939,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N01",
         "url": "./assets/vegetation/instances_T_W01_N01.json",
-        "size_bytes": 201770
+        "size_bytes": 185921
       },
       {
         "id": "instances_T_W01_S01",
@@ -1946,7 +1947,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S01",
         "url": "./assets/vegetation/instances_T_W01_S01.json",
-        "size_bytes": 213414
+        "size_bytes": 203078
       },
       {
         "id": "instances_T_E00_N02",
@@ -1954,7 +1955,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N02",
         "url": "./assets/vegetation/instances_T_E00_N02.json",
-        "size_bytes": 334456
+        "size_bytes": 312139
       },
       {
         "id": "instances_T_E00_S02",
@@ -1962,7 +1963,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S02",
         "url": "./assets/vegetation/instances_T_E00_S02.json",
-        "size_bytes": 339212
+        "size_bytes": 327251
       },
       {
         "id": "instances_T_E02_N00",
@@ -1970,7 +1971,7 @@
         "ext": ".json",
         "tile_id": "T_E02_N00",
         "url": "./assets/vegetation/instances_T_E02_N00.json",
-        "size_bytes": 432324
+        "size_bytes": 397674
       },
       {
         "id": "instances_T_W02_N00",
@@ -1978,7 +1979,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N00",
         "url": "./assets/vegetation/instances_T_W02_N00.json",
-        "size_bytes": 468136
+        "size_bytes": 442035
       },
       {
         "id": "instances_T_E01_N02",
@@ -1986,7 +1987,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N02",
         "url": "./assets/vegetation/instances_T_E01_N02.json",
-        "size_bytes": 420185
+        "size_bytes": 409011
       },
       {
         "id": "instances_T_E01_S02",
@@ -1994,7 +1995,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S02",
         "url": "./assets/vegetation/instances_T_E01_S02.json",
-        "size_bytes": 451747
+        "size_bytes": 432961
       },
       {
         "id": "instances_T_E02_N01",
@@ -2002,7 +2003,7 @@
         "ext": ".json",
         "tile_id": "T_E02_N01",
         "url": "./assets/vegetation/instances_T_E02_N01.json",
-        "size_bytes": 264990
+        "size_bytes": 246585
       },
       {
         "id": "instances_T_E02_S01",
@@ -2010,7 +2011,7 @@
         "ext": ".json",
         "tile_id": "T_E02_S01",
         "url": "./assets/vegetation/instances_T_E02_S01.json",
-        "size_bytes": 559294
+        "size_bytes": 556631
       },
       {
         "id": "instances_T_W01_N02",
@@ -2018,7 +2019,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N02",
         "url": "./assets/vegetation/instances_T_W01_N02.json",
-        "size_bytes": 265363
+        "size_bytes": 246632
       },
       {
         "id": "instances_T_W01_S02",
@@ -2026,7 +2027,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S02",
         "url": "./assets/vegetation/instances_T_W01_S02.json",
-        "size_bytes": 118371
+        "size_bytes": 114025
       },
       {
         "id": "instances_T_W02_N01",
@@ -2034,7 +2035,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N01",
         "url": "./assets/vegetation/instances_T_W02_N01.json",
-        "size_bytes": 480244
+        "size_bytes": 465646
       },
       {
         "id": "instances_T_W02_S01",
@@ -2042,7 +2043,7 @@
         "ext": ".json",
         "tile_id": "T_W02_S01",
         "url": "./assets/vegetation/instances_T_W02_S01.json",
-        "size_bytes": 486797
+        "size_bytes": 475211
       },
       {
         "id": "instances_T_E02_N02",
@@ -2050,7 +2051,7 @@
         "ext": ".json",
         "tile_id": "T_E02_N02",
         "url": "./assets/vegetation/instances_T_E02_N02.json",
-        "size_bytes": 432820
+        "size_bytes": 432456
       },
       {
         "id": "instances_T_E02_S02",
@@ -2058,7 +2059,7 @@
         "ext": ".json",
         "tile_id": "T_E02_S02",
         "url": "./assets/vegetation/instances_T_E02_S02.json",
-        "size_bytes": 474578
+        "size_bytes": 457355
       },
       {
         "id": "instances_T_W02_N02",
@@ -2066,7 +2067,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N02",
         "url": "./assets/vegetation/instances_T_W02_N02.json",
-        "size_bytes": 296118
+        "size_bytes": 295870
       },
       {
         "id": "instances_T_W02_S02",
@@ -2074,7 +2075,7 @@
         "ext": ".json",
         "tile_id": "T_W02_S02",
         "url": "./assets/vegetation/instances_T_W02_S02.json",
-        "size_bytes": 528678
+        "size_bytes": 528438
       },
       {
         "id": "instances_T_E00_N03",
@@ -2082,7 +2083,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N03",
         "url": "./assets/vegetation/instances_T_E00_N03.json",
-        "size_bytes": 283840
+        "size_bytes": 280231
       },
       {
         "id": "instances_T_E00_S03",
@@ -2090,7 +2091,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S03",
         "url": "./assets/vegetation/instances_T_E00_S03.json",
-        "size_bytes": 483644
+        "size_bytes": 467045
       },
       {
         "id": "instances_T_E03_N00",
@@ -2098,7 +2099,7 @@
         "ext": ".json",
         "tile_id": "T_E03_N00",
         "url": "./assets/vegetation/instances_T_E03_N00.json",
-        "size_bytes": 470286
+        "size_bytes": 443620
       },
       {
         "id": "instances_T_W03_N00",
@@ -2106,7 +2107,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N00",
         "url": "./assets/vegetation/instances_T_W03_N00.json",
-        "size_bytes": 472605
+        "size_bytes": 466092
       },
       {
         "id": "instances_T_E01_N03",
@@ -2122,7 +2123,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S03",
         "url": "./assets/vegetation/instances_T_E01_S03.json",
-        "size_bytes": 522589
+        "size_bytes": 519483
       },
       {
         "id": "instances_T_E03_N01",
@@ -2130,7 +2131,7 @@
         "ext": ".json",
         "tile_id": "T_E03_N01",
         "url": "./assets/vegetation/instances_T_E03_N01.json",
-        "size_bytes": 495878
+        "size_bytes": 495058
       },
       {
         "id": "instances_T_E03_S01",
@@ -2138,7 +2139,7 @@
         "ext": ".json",
         "tile_id": "T_E03_S01",
         "url": "./assets/vegetation/instances_T_E03_S01.json",
-        "size_bytes": 535730
+        "size_bytes": 535774
       },
       {
         "id": "instances_T_W01_N03",
@@ -2146,7 +2147,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N03",
         "url": "./assets/vegetation/instances_T_W01_N03.json",
-        "size_bytes": 545894
+        "size_bytes": 545670
       },
       {
         "id": "instances_T_W01_S03",
@@ -2154,7 +2155,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S03",
         "url": "./assets/vegetation/instances_T_W01_S03.json",
-        "size_bytes": 407420
+        "size_bytes": 406129
       },
       {
         "id": "instances_T_W03_N01",
@@ -2162,7 +2163,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N01",
         "url": "./assets/vegetation/instances_T_W03_N01.json",
-        "size_bytes": 515383
+        "size_bytes": 515200
       },
       {
         "id": "instances_T_W03_S01",
@@ -2170,7 +2171,7 @@
         "ext": ".json",
         "tile_id": "T_W03_S01",
         "url": "./assets/vegetation/instances_T_W03_S01.json",
-        "size_bytes": 330976
+        "size_bytes": 328766
       },
       {
         "id": "instances_T_E02_N03",
@@ -2218,7 +2219,7 @@
         "ext": ".json",
         "tile_id": "T_W02_S03",
         "url": "./assets/vegetation/instances_T_W02_S03.json",
-        "size_bytes": 538469
+        "size_bytes": 538351
       },
       {
         "id": "instances_T_W03_N02",
@@ -2242,7 +2243,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N04",
         "url": "./assets/vegetation/instances_T_E00_N04.json",
-        "size_bytes": 499003
+        "size_bytes": 488437
       },
       {
         "id": "instances_T_E00_S04",
@@ -2250,7 +2251,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S04",
         "url": "./assets/vegetation/instances_T_E00_S04.json",
-        "size_bytes": 328449
+        "size_bytes": 328350
       },
       {
         "id": "instances_T_E04_N00",
@@ -2258,7 +2259,7 @@
         "ext": ".json",
         "tile_id": "T_E04_N00",
         "url": "./assets/vegetation/instances_T_E04_N00.json",
-        "size_bytes": 280586
+        "size_bytes": 268374
       },
       {
         "id": "instances_T_W04_N00",
@@ -2266,7 +2267,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N00",
         "url": "./assets/vegetation/instances_T_W04_N00.json",
-        "size_bytes": 486121
+        "size_bytes": 484145
       },
       {
         "id": "instances_T_E01_N04",
@@ -2274,7 +2275,7 @@
         "ext": ".json",
         "tile_id": "T_E01_N04",
         "url": "./assets/vegetation/instances_T_E01_N04.json",
-        "size_bytes": 496688
+        "size_bytes": 496713
       },
       {
         "id": "instances_T_E01_S04",
@@ -2290,7 +2291,7 @@
         "ext": ".json",
         "tile_id": "T_E04_N01",
         "url": "./assets/vegetation/instances_T_E04_N01.json",
-        "size_bytes": 372016
+        "size_bytes": 372039
       },
       {
         "id": "instances_T_E04_S01",
@@ -2298,7 +2299,7 @@
         "ext": ".json",
         "tile_id": "T_E04_S01",
         "url": "./assets/vegetation/instances_T_E04_S01.json",
-        "size_bytes": 326659
+        "size_bytes": 326647
       },
       {
         "id": "instances_T_W01_N04",
@@ -2306,7 +2307,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N04",
         "url": "./assets/vegetation/instances_T_W01_N04.json",
-        "size_bytes": 320236
+        "size_bytes": 320259
       },
       {
         "id": "instances_T_W01_S04",
@@ -2314,7 +2315,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S04",
         "url": "./assets/vegetation/instances_T_W01_S04.json",
-        "size_bytes": 331381
+        "size_bytes": 331364
       },
       {
         "id": "instances_T_W04_N01",
@@ -2322,7 +2323,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N01",
         "url": "./assets/vegetation/instances_T_W04_N01.json",
-        "size_bytes": 372726
+        "size_bytes": 371910
       },
       {
         "id": "instances_T_W04_S01",
@@ -2330,7 +2331,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S01",
         "url": "./assets/vegetation/instances_T_W04_S01.json",
-        "size_bytes": 401325
+        "size_bytes": 401366
       },
       {
         "id": "instances_T_E03_N03",
@@ -2354,7 +2355,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N03",
         "url": "./assets/vegetation/instances_T_W03_N03.json",
-        "size_bytes": 546104
+        "size_bytes": 545460
       },
       {
         "id": "instances_T_W03_S03",
@@ -2394,7 +2395,7 @@
         "ext": ".json",
         "tile_id": "T_E04_S02",
         "url": "./assets/vegetation/instances_T_E04_S02.json",
-        "size_bytes": 492637
+        "size_bytes": 492565
       },
       {
         "id": "instances_T_W02_N04",
@@ -2426,7 +2427,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S02",
         "url": "./assets/vegetation/instances_T_W04_S02.json",
-        "size_bytes": 324586
+        "size_bytes": 324358
       },
       {
         "id": "instances_T_E00_N05",
@@ -2434,7 +2435,7 @@
         "ext": ".json",
         "tile_id": "T_E00_N05",
         "url": "./assets/vegetation/instances_T_E00_N05.json",
-        "size_bytes": 481106
+        "size_bytes": 481095
       },
       {
         "id": "instances_T_E00_S05",
@@ -2474,7 +2475,7 @@
         "ext": ".json",
         "tile_id": "T_E04_S03",
         "url": "./assets/vegetation/instances_T_E04_S03.json",
-        "size_bytes": 545173
+        "size_bytes": 545217
       },
       {
         "id": "instances_T_E05_N00",
@@ -2482,7 +2483,7 @@
         "ext": ".json",
         "tile_id": "T_E05_N00",
         "url": "./assets/vegetation/instances_T_E05_N00.json",
-        "size_bytes": 524865
+        "size_bytes": 451543
       },
       {
         "id": "instances_T_W03_N04",
@@ -2506,7 +2507,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N03",
         "url": "./assets/vegetation/instances_T_W04_N03.json",
-        "size_bytes": 248157
+        "size_bytes": 245526
       },
       {
         "id": "instances_T_W04_S03",
@@ -2546,7 +2547,7 @@
         "ext": ".json",
         "tile_id": "T_E05_N01",
         "url": "./assets/vegetation/instances_T_E05_N01.json",
-        "size_bytes": 389445
+        "size_bytes": 337436
       },
       {
         "id": "instances_T_E05_S01",
@@ -2586,7 +2587,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S01",
         "url": "./assets/vegetation/instances_T_W05_S01.json",
-        "size_bytes": 465194
+        "size_bytes": 465069
       },
       {
         "id": "instances_T_E02_S05",
@@ -2610,7 +2611,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S02",
         "url": "./assets/vegetation/instances_T_E05_S02.json",
-        "size_bytes": 544595
+        "size_bytes": 544558
       },
       {
         "id": "instances_T_W02_N05",
@@ -2618,7 +2619,7 @@
         "ext": ".json",
         "tile_id": "T_W02_N05",
         "url": "./assets/vegetation/instances_T_W02_N05.json",
-        "size_bytes": 418051
+        "size_bytes": 417150
       },
       {
         "id": "instances_T_W02_S05",
@@ -2642,7 +2643,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S02",
         "url": "./assets/vegetation/instances_T_W05_S02.json",
-        "size_bytes": 237571
+        "size_bytes": 236489
       },
       {
         "id": "instances_T_E04_N04",
@@ -2658,7 +2659,7 @@
         "ext": ".json",
         "tile_id": "T_E04_S04",
         "url": "./assets/vegetation/instances_T_E04_S04.json",
-        "size_bytes": 631874
+        "size_bytes": 631919
       },
       {
         "id": "instances_T_W04_N04",
@@ -2666,7 +2667,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N04",
         "url": "./assets/vegetation/instances_T_W04_N04.json",
-        "size_bytes": 121726
+        "size_bytes": 120559
       },
       {
         "id": "instances_T_W04_S04",
@@ -2698,7 +2699,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S03",
         "url": "./assets/vegetation/instances_T_E05_S03.json",
-        "size_bytes": 527355
+        "size_bytes": 513503
       },
       {
         "id": "instances_T_W03_N05",
@@ -2722,7 +2723,7 @@
         "ext": ".json",
         "tile_id": "T_W05_N03",
         "url": "./assets/vegetation/instances_T_W05_N03.json",
-        "size_bytes": 400526
+        "size_bytes": 398608
       },
       {
         "id": "instances_T_W05_S03",
@@ -2778,7 +2779,7 @@
         "ext": ".json",
         "tile_id": "T_E06_S02",
         "url": "./assets/vegetation/instances_T_E06_S02.json",
-        "size_bytes": 619917
+        "size_bytes": 540604
       },
       {
         "id": "instances_T_W06_S02",
@@ -2786,7 +2787,7 @@
         "ext": ".json",
         "tile_id": "T_W06_S02",
         "url": "./assets/vegetation/instances_T_W06_S02.json",
-        "size_bytes": 540938
+        "size_bytes": 540980
       },
       {
         "id": "instances_T_E04_S05",
@@ -2810,7 +2811,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S04",
         "url": "./assets/vegetation/instances_T_E05_S04.json",
-        "size_bytes": 383656
+        "size_bytes": 380817
       },
       {
         "id": "instances_T_W04_N05",
@@ -2818,7 +2819,7 @@
         "ext": ".json",
         "tile_id": "T_W04_N05",
         "url": "./assets/vegetation/instances_T_W04_N05.json",
-        "size_bytes": 257636
+        "size_bytes": 256519
       },
       {
         "id": "instances_T_W04_S05",
@@ -2834,7 +2835,7 @@
         "ext": ".json",
         "tile_id": "T_W05_N04",
         "url": "./assets/vegetation/instances_T_W05_N04.json",
-        "size_bytes": 386670
+        "size_bytes": 386370
       },
       {
         "id": "instances_T_W05_S04",
@@ -2842,7 +2843,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S04",
         "url": "./assets/vegetation/instances_T_W05_S04.json",
-        "size_bytes": 533118
+        "size_bytes": 532142
       },
       {
         "id": "instances_T_E06_S03",
@@ -2850,7 +2851,7 @@
         "ext": ".json",
         "tile_id": "T_E06_S03",
         "url": "./assets/vegetation/instances_T_E06_S03.json",
-        "size_bytes": 649678
+        "size_bytes": 620258
       },
       {
         "id": "instances_T_W03_N06",
@@ -2858,7 +2859,7 @@
         "ext": ".json",
         "tile_id": "T_W03_N06",
         "url": "./assets/vegetation/instances_T_W03_N06.json",
-        "size_bytes": 485499
+        "size_bytes": 421355
       },
       {
         "id": "instances_T_E05_S05",
@@ -2890,7 +2891,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S05",
         "url": "./assets/vegetation/instances_T_W05_S05.json",
-        "size_bytes": 733227
+        "size_bytes": 641916
       },
       {
         "id": "instances_T_E04_S06",
@@ -2906,7 +2907,7 @@
         "ext": ".json",
         "tile_id": "T_E06_S04",
         "url": "./assets/vegetation/instances_T_E06_S04.json",
-        "size_bytes": 520170
+        "size_bytes": 518396
       },
       {
         "id": "instances_T_W04_S06",
@@ -2914,7 +2915,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S06",
         "url": "./assets/vegetation/instances_T_W04_S06.json",
-        "size_bytes": 646950
+        "size_bytes": 564679
       },
       {
         "id": "instances_T_W06_S04",
@@ -2922,7 +2923,7 @@
         "ext": ".json",
         "tile_id": "T_W06_S04",
         "url": "./assets/vegetation/instances_T_W06_S04.json",
-        "size_bytes": 671946
+        "size_bytes": 586565
       },
       {
         "id": "instances_T_E07_N02",
@@ -2946,7 +2947,7 @@
         "ext": ".json",
         "tile_id": "T_E07_S03",
         "url": "./assets/vegetation/instances_T_E07_S03.json",
-        "size_bytes": 662107
+        "size_bytes": 656251
       },
       {
         "id": "instances_T_E05_S06",
@@ -2962,7 +2963,7 @@
         "ext": ".json",
         "tile_id": "T_E06_S05",
         "url": "./assets/vegetation/instances_T_E06_S05.json",
-        "size_bytes": 620327
+        "size_bytes": 620328
       },
       {
         "id": "instances_T_W05_S06",
@@ -2970,7 +2971,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S06",
         "url": "./assets/vegetation/instances_T_W05_S06.json",
-        "size_bytes": 407121
+        "size_bytes": 355204
       },
       {
         "id": "instances_T_W06_S05",
@@ -3002,7 +3003,7 @@
         "ext": ".json",
         "tile_id": "T_E02_S08",
         "url": "./assets/vegetation/instances_T_E02_S08.json",
-        "size_bytes": 320333
+        "size_bytes": 278091
       },
       {
         "id": "instances_T_E08_N02",
@@ -3018,7 +3019,7 @@
         "ext": ".json",
         "tile_id": "T_E06_S06",
         "url": "./assets/vegetation/instances_T_E06_S06.json",
-        "size_bytes": 399660
+        "size_bytes": 346992
       },
       {
         "id": "instances_T_W06_S06",
@@ -3026,7 +3027,7 @@
         "ext": ".json",
         "tile_id": "T_W06_S06",
         "url": "./assets/vegetation/instances_T_W06_S06.json",
-        "size_bytes": 499594
+        "size_bytes": 436391
       },
       {
         "id": "instances_T_E03_S08",
@@ -3034,7 +3035,7 @@
         "ext": ".json",
         "tile_id": "T_E03_S08",
         "url": "./assets/vegetation/instances_T_E03_S08.json",
-        "size_bytes": 669983
+        "size_bytes": 583835
       },
       {
         "id": "instances_T_E08_S03",
@@ -3058,7 +3059,7 @@
         "ext": ".json",
         "tile_id": "T_E07_S05",
         "url": "./assets/vegetation/instances_T_E07_S05.json",
-        "size_bytes": 660663
+        "size_bytes": 659681
       },
       {
         "id": "instances_T_E08_N04",
@@ -3082,7 +3083,7 @@
         "ext": ".json",
         "tile_id": "T_E01_S09",
         "url": "./assets/vegetation/instances_T_E01_S09.json",
-        "size_bytes": 664075
+        "size_bytes": 578556
       },
       {
         "id": "instances_T_E02_S09",
@@ -3090,7 +3091,7 @@
         "ext": ".json",
         "tile_id": "T_E02_S09",
         "url": "./assets/vegetation/instances_T_E02_S09.json",
-        "size_bytes": 440809
+        "size_bytes": 378775
       },
       {
         "id": "instances_T_E07_S06",
@@ -3098,7 +3099,7 @@
         "ext": ".json",
         "tile_id": "T_E07_S06",
         "url": "./assets/vegetation/instances_T_E07_S06.json",
-        "size_bytes": 507563
+        "size_bytes": 440733
       },
       {
         "id": "instances_T_W06_S07",
@@ -3130,7 +3131,7 @@
         "ext": ".json",
         "tile_id": "T_E08_S05",
         "url": "./assets/vegetation/instances_T_E08_S05.json",
-        "size_bytes": 348153
+        "size_bytes": 303297
       },
       {
         "id": "instances_T_W09_S03",
@@ -3170,7 +3171,7 @@
         "ext": ".json",
         "tile_id": "T_E08_S06",
         "url": "./assets/vegetation/instances_T_E08_S06.json",
-        "size_bytes": 159261
+        "size_bytes": 139546
       },
       {
         "id": "instances_T_E01_S10",
@@ -3186,7 +3187,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S10",
         "url": "./assets/vegetation/instances_T_W01_S10.json",
-        "size_bytes": 671920
+        "size_bytes": 587636
       },
       {
         "id": "instances_T_E02_S10",
@@ -3202,7 +3203,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S09",
         "url": "./assets/vegetation/instances_T_E05_S09.json",
-        "size_bytes": 473032
+        "size_bytes": 411890
       },
       {
         "id": "instances_T_E09_N05",
@@ -3218,7 +3219,7 @@
         "ext": ".json",
         "tile_id": "T_E09_S05",
         "url": "./assets/vegetation/instances_T_E09_S05.json",
-        "size_bytes": 678749
+        "size_bytes": 591443
       },
       {
         "id": "instances_T_E03_S10",
@@ -3258,7 +3259,7 @@
         "ext": ".json",
         "tile_id": "T_E04_S10",
         "url": "./assets/vegetation/instances_T_E04_S10.json",
-        "size_bytes": 662650
+        "size_bytes": 577828
       },
       {
         "id": "instances_T_E10_N04",
@@ -3282,7 +3283,7 @@
         "ext": ".json",
         "tile_id": "T_E09_S06",
         "url": "./assets/vegetation/instances_T_E09_S06.json",
-        "size_bytes": 663831
+        "size_bytes": 581503
       },
       {
         "id": "instances_T_E00_S11",
@@ -3290,7 +3291,7 @@
         "ext": ".json",
         "tile_id": "T_E00_S11",
         "url": "./assets/vegetation/instances_T_E00_S11.json",
-        "size_bytes": 573148
+        "size_bytes": 495686
       },
       {
         "id": "instances_T_E01_S11",
@@ -3306,7 +3307,7 @@
         "ext": ".json",
         "tile_id": "T_W01_S11",
         "url": "./assets/vegetation/instances_T_W01_S11.json",
-        "size_bytes": 473775
+        "size_bytes": 414241
       },
       {
         "id": "instances_T_E05_S10",
@@ -3314,7 +3315,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S10",
         "url": "./assets/vegetation/instances_T_E05_S10.json",
-        "size_bytes": 488534
+        "size_bytes": 422461
       },
       {
         "id": "instances_T_E10_N05",
@@ -3330,7 +3331,7 @@
         "ext": ".json",
         "tile_id": "T_W08_S08",
         "url": "./assets/vegetation/instances_T_W08_S08.json",
-        "size_bytes": 698978
+        "size_bytes": 613051
       },
       {
         "id": "instances_T_E03_S11",
@@ -3338,7 +3339,7 @@
         "ext": ".json",
         "tile_id": "T_E03_S11",
         "url": "./assets/vegetation/instances_T_E03_S11.json",
-        "size_bytes": 451808
+        "size_bytes": 392823
       },
       {
         "id": "instances_T_W03_S11",
@@ -3386,7 +3387,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S11",
         "url": "./assets/vegetation/instances_T_W04_S11.json",
-        "size_bytes": 674801
+        "size_bytes": 590079
       },
       {
         "id": "instances_T_W08_S09",
@@ -3394,7 +3395,7 @@
         "ext": ".json",
         "tile_id": "T_W08_S09",
         "url": "./assets/vegetation/instances_T_W08_S09.json",
-        "size_bytes": 673739
+        "size_bytes": 589681
       },
       {
         "id": "instances_T_W09_S08",
@@ -3402,7 +3403,7 @@
         "ext": ".json",
         "tile_id": "T_W09_S08",
         "url": "./assets/vegetation/instances_T_W09_S08.json",
-        "size_bytes": 617521
+        "size_bytes": 541874
       },
       {
         "id": "instances_T_E05_S11",
@@ -3410,7 +3411,7 @@
         "ext": ".json",
         "tile_id": "T_E05_S11",
         "url": "./assets/vegetation/instances_T_E05_S11.json",
-        "size_bytes": 668639
+        "size_bytes": 585048
       },
       {
         "id": "instances_T_W05_S11",
@@ -3450,7 +3451,7 @@
         "ext": ".json",
         "tile_id": "T_E03_S12",
         "url": "./assets/vegetation/instances_T_E03_S12.json",
-        "size_bytes": 451311
+        "size_bytes": 392211
       },
       {
         "id": "instances_T_E06_S11",
@@ -3474,7 +3475,7 @@
         "ext": ".json",
         "tile_id": "T_E04_S12",
         "url": "./assets/vegetation/instances_T_E04_S12.json",
-        "size_bytes": 219931
+        "size_bytes": 191628
       },
       {
         "id": "instances_T_W09_S09",
@@ -3490,7 +3491,7 @@
         "ext": ".json",
         "tile_id": "T_W08_S10",
         "url": "./assets/vegetation/instances_T_W08_S10.json",
-        "size_bytes": 654091
+        "size_bytes": 571331
       },
       {
         "id": "instances_T_W05_S12",
@@ -3498,7 +3499,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S12",
         "url": "./assets/vegetation/instances_T_W05_S12.json",
-        "size_bytes": 483567
+        "size_bytes": 423932
       },
       {
         "id": "instances_T_W07_S11",
@@ -3506,7 +3507,7 @@
         "ext": ".json",
         "tile_id": "T_W07_S11",
         "url": "./assets/vegetation/instances_T_W07_S11.json",
-        "size_bytes": 705378
+        "size_bytes": 617330
       },
       {
         "id": "instances_T_W11_S07",
@@ -3530,7 +3531,7 @@
         "ext": ".json",
         "tile_id": "T_W06_S12",
         "url": "./assets/vegetation/instances_T_W06_S12.json",
-        "size_bytes": 575299
+        "size_bytes": 503232
       },
       {
         "id": "instances_T_W12_S06",
@@ -3546,7 +3547,7 @@
         "ext": ".json",
         "tile_id": "T_W09_S10",
         "url": "./assets/vegetation/instances_T_W09_S10.json",
-        "size_bytes": 546818
+        "size_bytes": 478094
       },
       {
         "id": "instances_T_W08_S11",
@@ -3562,7 +3563,7 @@
         "ext": ".json",
         "tile_id": "T_W07_S12",
         "url": "./assets/vegetation/instances_T_W07_S12.json",
-        "size_bytes": 486839
+        "size_bytes": 427066
       },
       {
         "id": "instances_T_W05_S13",
@@ -3663,11 +3664,11 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_02_ga_da_lat.glb",
         "size_bytes": 2325224,
         "gltf_position": [
-          1060.901,
-          15.536,
-          -175.996
+          1014.147,
+          16.811,
+          -153.362
         ],
-        "rotation_y_rad": -3.577925,
+        "rotation_y_rad": -2.530727,
         "name_vi": "Nhà Ga Đà Lạt Ultra-LOD0 (3 Mái Chóp Normandy Langbiang, Đồng Hồ Yersin & Đầu Máy Răng Cưa HG 4/4)",
         "name_en": "Da Lat Railway Station & Abt Cog Railway Ultra-LOD0 Masterpiece",
         "is_french_villa": false
@@ -3680,9 +3681,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_03_nha_tho_con_ga.glb",
         "size_bytes": 2535388,
         "gltf_position": [
-          -829.787,
-          15.413,
-          459.574
+          -824.1,
+          16.091,
+          474.7
         ],
         "rotation_y_rad": -0.20944,
         "name_vi": "Nhà thờ Chính tòa Đà Lạt / Nhà thờ Con Gà Ultra-LOD0 (70 Cửa Kính Màu Grenoble, Cửa Sổ Hoa Hồng, Tháp Chuông 47m & Gà Trống Thu Lôi)",
@@ -3697,11 +3698,11 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_04_truong_cdsp_dalat.glb",
         "size_bytes": 2513044,
         "gltf_position": [
-          823.329,
-          29.98,
-          -578.925
+          822.6,
+          30.649,
+          -565.7
         ],
-        "rotation_y_rad": -3.490659,
+        "rotation_y_rad": -3.595379,
         "name_vi": "Trường Cao đẳng Sư phạm Đà Lạt / Grand Lycée Yersin Ultra-LOD0 (Dãy Giảng Đường Gạch Đỏ Cong & Tháp Chuông 54m)",
         "name_en": "Pedagogical College of Da Lat (Grand Lycee Yersin) Ultra-LOD0 Masterpiece",
         "is_french_villa": false
@@ -3732,7 +3733,7 @@
         "size_bytes": 2129084,
         "gltf_position": [
           -355.319,
-          0.25,
+          0.442,
           74.468
         ],
         "rotation_y_rad": -0.139626,
@@ -3748,9 +3749,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_07_dinh_3_bao_dai.glb",
         "size_bytes": 2782432,
         "gltf_position": [
-          -1693.379,
-          63.905,
-          1147.006
+          -1692.9,
+          63.96,
+          1148.6
         ],
         "rotation_y_rad": -1.134464,
         "name_vi": "Dinh Bảo Đại III Ultra-LOD0 (Biệt Điện Mùa Hè Đá Rửa Vàng, Sảnh Porte-Cochère & Vườn Thượng Uyển Ái Ân)",
@@ -3765,9 +3766,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_08_dinh_2_bao_dai.glb",
         "size_bytes": 2858376,
         "gltf_position": [
-          295.599,
-          61.643,
-          534.187
+          294.4,
+          61.795,
+          533.2
         ],
         "rotation_y_rad": -5.410521,
         "name_vi": "Dinh Bảo Đại II / Dinh Toàn Quyền Jean Decoux Ultra-LOD0 (Lâu Đài 25 Phòng Đá Rửa Vàng & Hiên Vòm Loggia)",
@@ -3782,9 +3783,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_09_dinh_1_bao_dai.glb",
         "size_bytes": 2469844,
         "gltf_position": [
-          2313.376,
-          -68.419,
-          881.539
+          2680.191,
+          76.053,
+          -449.285
         ],
         "rotation_y_rad": -4.886922,
         "name_vi": "Dinh Bảo Đại I Ultra-LOD0 (Biệt Điện Tân Cổ Điển Pháp Mái Ngói Đỏ & Đại Lộ Tràm Cổ Thụ Trắng)",
@@ -3799,11 +3800,11 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_10_domaine_de_marie.glb",
         "size_bytes": 2159044,
         "gltf_position": [
-          -1645.961,
-          35.837,
-          -1032.165
+          -1648.144,
+          35.82,
+          -1033.7
         ],
-        "rotation_y_rad": -2.094395,
+        "rotation_y_rad": -1.082104,
         "name_vi": "Nhà thờ Domaine de Marie (Nhà thờ Mai Anh) Ultra-LOD0 (Mái Dốc Nhà Rông Tây Nguyên, Tường Vôi Hồng Normandie, Cửa Sổ Hoa Hồng & Tu Viện Vinh Sơn)",
         "name_en": "Domaine de Marie Rose-Pink Rong-Roof Chapel & Convent Ultra-LOD0 Masterpiece",
         "is_french_villa": false
@@ -3816,9 +3817,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_11_crazy_house.glb",
         "size_bytes": 2584820,
         "gltf_position": [
-          -1592.277,
-          36.24,
-          634.187
+          -1612.5,
+          34.222,
+          609.8
         ],
         "rotation_y_rad": -1.570796,
         "name_vi": "Biệt thự Hằng Nga (Crazy House) Ultra-LOD0 (Quần Thể 5 Gốc Cây Cổ Thụ Hữu Cơ, Cầu Dây Leo Bầu Trời, Phòng Trà Hươu Cao Cổ & Mạng Nhện Sắt Rèn)",
@@ -3834,7 +3835,7 @@
         "size_bytes": 3133080,
         "gltf_position": [
           -531.788,
-          30.358,
+          30.29,
           321.027
         ],
         "rotation_y_rad": -0.383972,
@@ -3850,9 +3851,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_13_bao_tang_lam_dong.glb",
         "size_bytes": 1507904,
         "gltf_position": [
-          1801.495,
-          47.766,
-          -86.941
+          1595.0,
+          50.032,
+          -17.4
         ],
         "rotation_y_rad": -3.054326,
         "name_vi": "Bảo tàng Lâm Đồng & Cung Nam Phương Hoàng hậu (Dinh Nguyễn Hữu Hào 1932) Ultra-LOD0 (Mái Mansard Đá Phiến, Cầu Hành Lang & Nhà Sàn K'Ho)",
@@ -3867,9 +3868,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_14_vuon_hoa_tp.glb",
         "size_bytes": 1681192,
         "gltf_position": [
-          478.228,
-          1.422,
-          -1161.174
+          495.0,
+          1.856,
+          -1170.0
         ],
         "rotation_y_rad": -3.490659,
         "name_vi": "Vườn Hoa Thành Phố Đà Lạt Ultra-LOD0 (Cổng Vòm Kết Hoa 3 Nhịp, Đài Phun Nước 24 Vòi & Cụm 4 Nhà Kính Hoa Lan)",
@@ -3880,13 +3881,13 @@
         "id": "ultra_lm_15_thien_vien_truc_lam",
         "filename": "ultra_lm_15_thien_vien_truc_lam.glb",
         "ext": ".glb",
-        "tile_id": "T_E00_S02",
+        "tile_id": "T_W01_S02",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_15_thien_vien_truc_lam.glb",
         "size_bytes": 2942352,
         "gltf_position": [
-          -512.208,
-          -59.727,
-          4715.828
+          -1140.6,
+          -44.379,
+          4036.6
         ],
         "rotation_y_rad": -3.752458,
         "name_vi": "Thiền viện Trúc Lâm Đà Lạt & Nhà ga Cáp treo Đồi Phụng Hoàng Ultra-LOD0 (Cổng Tam Quan, Chánh Điện Mái Đao, Lầu Chuông & Hồ Tĩnh Tâm)",
@@ -3901,9 +3902,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_16_chua_linh_phuoc.glb",
         "size_bytes": 2290052,
         "gltf_position": [
-          5906.896,
-          64.886,
-          -429.231
+          5902.6,
+          64.733,
+          -426.1
         ],
         "rotation_y_rad": -3.141593,
         "name_vi": "Chùa Linh Phước (Chùa Ve Chai Trại Mát) Ultra-LOD0 (Bảo Tháp 7 Tầng 37m, Đại Hồng Chung 8.500kg, Rồng Khảm Sành 49m & Tượng Quán Thế Âm 600.000 Hoa Bất Tử)",
@@ -3918,9 +3919,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_17_thung_lung_tinh_yeu.glb",
         "size_bytes": 904916,
         "gltf_position": [
-          461.891,
-          29.098,
-          -4016.519
+          340.5,
+          32.479,
+          -4626.2
         ],
         "rotation_y_rad": -3.316126,
         "name_vi": "Khu Du lịch Thung Lũng Tình Yêu & Cầu Kính Ngàn Thông 7D Ultra-LOD0 (Hồ Đa Thiện, Mê Cung Trái Tim 24.000 Cây Si & Cầu Kính Dây Văng)",
@@ -3935,11 +3936,11 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_18_phan_vien_sinh_hoc.glb",
         "size_bytes": 1153420,
         "gltf_position": [
-          -1966.822,
-          24.801,
-          -3715.956
+          -2552.111,
+          69.829,
+          -3433.427
         ],
-        "rotation_y_rad": -2.70526,
+        "rotation_y_rad": -1.134464,
         "name_vi": "Phân viện Sinh học Tây Nguyên (Bảo tàng Sinh học Đồi Tùng Lâm 1950) Ultra-LOD0 (Lâu Đài Đá Chẻ Gothic Pháp 4 Tầng 115 Phòng)",
         "name_en": "Tay Nguyen Institute of Scientific Research (1950 Gothic Stone Monastery) Ultra-LOD0 Masterpiece",
         "is_french_villa": false
@@ -3948,13 +3949,13 @@
         "id": "ultra_lm_19_thuy_dien_ankroet",
         "filename": "ultra_lm_19_thuy_dien_ankroet.glb",
         "ext": ".glb",
-        "tile_id": "T_W04_N04",
+        "tile_id": "T_W04_N03",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_19_thuy_dien_ankroet.glb",
         "size_bytes": 2825212,
         "gltf_position": [
-          -7706.426,
-          -60.0,
-          -7022.145
+          -8120.0,
+          -70.309,
+          -5742.0
         ],
         "rotation_y_rad": -3.665191,
         "name_vi": "Nhà máy Thủy điện cổ Ankroet 1945 & Đập đá Suối Vàng Ultra-LOD0 (Gian Máy Đá Hoa Cương Xanh, Đập Đá Bậc Thang 18m & Đôi Ống Áp Lực Thép)",
@@ -3965,13 +3966,13 @@
         "id": "ultra_lm_20_dinh_langbiang",
         "filename": "ultra_lm_20_dinh_langbiang.glb",
         "ext": ".glb",
-        "tile_id": "T_E00_N06",
+        "tile_id": "T_W02_N05",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_20_dinh_langbiang.glb",
         "size_bytes": 1924060,
         "gltf_position": [
-          -757.911,
-          524.551,
-          -11831.147
+          -3502.5,
+          446.098,
+          -10272.7
         ],
         "rotation_y_rad": -3.141593,
         "name_vi": "Đỉnh Radar 1.929m & Đài Vọng Cảnh Núi Langbiang Ultra-LOD0 (Vòm Cầu Radome, Tháp Vi Ba, Tượng K'Lang - H'Biang & Sàn Gỗ Săn Mây)",
@@ -3982,13 +3983,13 @@
         "id": "ultra_lm_21_lang_cu_lan",
         "filename": "ultra_lm_21_lang_cu_lan.glb",
         "ext": ".glb",
-        "tile_id": "T_W05_N05",
+        "tile_id": "T_W04_N05",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_21_lang_cu_lan.glb",
         "size_bytes": 2903404,
         "gltf_position": [
-          -10102.466,
-          -92.899,
-          -10695.688
+          -8938.0,
+          -72.13,
+          -9672.0
         ],
         "rotation_y_rad": -2.792527,
         "name_vi": "Khu Du lịch Làng Cù Lần & Nhà Rông K'Ho Suối Cạn Ultra-LOD0 (Nhà Rông 16.5m, Cây Nêu Lửa Trại, 6 Nhà Sàn Gỗ, Cầu Treo & Hồ Trái Tim)",
@@ -3999,13 +4000,13 @@
         "id": "ultra_lm_22_dien_gio_cau_dat",
         "filename": "ultra_lm_22_dien_gio_cau_dat.glb",
         "ext": ".glb",
-        "tile_id": "T_E07_S04",
+        "tile_id": "T_E07_S03",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_22_dien_gio_cau_dat.glb",
         "size_bytes": 1873784,
         "gltf_position": [
-          13258.922,
-          97.168,
-          7894.667
+          13895.0,
+          71.793,
+          6718.922
         ],
         "rotation_y_rad": -1.570796,
         "name_vi": "Đồi Chè Cổ Cầu Đất 1927 & Cụm Tuabin Điện Gió Cầu Đất 1.650m Ultra-LOD0 (3 Tháp Tuabin 85m, 18 Bậc Thang Chè Cổ & Cầu Gỗ Săn Mây)",
@@ -4016,13 +4017,13 @@
         "id": "ultra_lm_23_san_bay_lien_khuong",
         "filename": "ultra_lm_23_san_bay_lien_khuong.glb",
         "ext": ".glb",
-        "tile_id": "T_W04_S10",
+        "tile_id": "T_W04_S11",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_23_san_bay_lien_khuong.glb",
         "size_bytes": 2199400,
         "gltf_position": [
-          -8412.06,
-          -516.0,
-          20820.864
+          -8381.6,
+          -529.213,
+          21303.0
         ],
         "rotation_y_rad": 0.0,
         "name_vi": "Nhà ga Hoa Dã Quỳ — Sân bay Quốc tế Liên Khương Ultra-LOD0 (Nhà Ga 2 Tầng 12.400m² Mái Vòm 18 Cánh Hoa Dã Quỳ Vàng, Cầu Cạn Ga Đi, 2 Cầu Ống Lồng & Đài Không Lưu 32m)",
@@ -4038,7 +4039,7 @@
         "size_bytes": 2718884,
         "gltf_position": [
           -12117.318,
-          -544.5,
+          -550.697,
           12904.044
         ],
         "rotation_y_rad": -2.443461,
@@ -4054,11 +4055,11 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_25_dai_hoc_da_lat.glb",
         "size_bytes": 944280,
         "gltf_position": [
-          -115.337,
-          37.975,
-          -1667.677
+          -140.8,
+          37.123,
+          -1665.9
         ],
-        "rotation_y_rad": -3.577925,
+        "rotation_y_rad": -2.9147,
         "name_vi": "Trường Đại học Đà Lạt (1957) & Viện Nghiên cứu Hạt nhân Đà Lạt (KTS Ngô Viết Thụ) Ultra-LOD0 (Lò Phản Ứng TRIGA Vòm Tròn Bát Quái, Giảng Đường Minh Thành & Tháp Chuông Tam Giác 24m)",
         "name_en": "Dalat University (1957) & Dalat Nuclear Research Institute (Architect Ngo Viet Thu) Ultra-LOD0 Masterpiece",
         "is_french_villa": false
@@ -4071,9 +4072,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_26_nha_tho_cam_ly.glb",
         "size_bytes": 933924,
         "gltf_position": [
-          -2838.109,
-          -23.104,
-          -265.052
+          -2531.8,
+          25.892,
+          -388.6
         ],
         "rotation_y_rad": -2.70526,
         "name_vi": "Nhà thờ Cam Ly (Nhà thờ Sơn Cước Mái Nhà Rông K'Ho 1968) Ultra-LOD0 (Mái Nhà Rông 17m Lợp 80.000 Viên Ngói, Cặp Sừng Trâu & Kính Màu Thổ Cẩm)",
@@ -4088,9 +4089,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_27_vien_pasteur_da_lat.glb",
         "size_bytes": 858196,
         "gltf_position": [
-          -1964.426,
-          51.767,
-          819.645
+          -1955.8,
+          52.631,
+          790.8
         ],
         "rotation_y_rad": -2.007129,
         "name_vi": "Viện Pasteur Đà Lạt (1936) & Khu Di sản Bác sĩ Alexandre Yersin Ultra-LOD0 (Khối Sảnh Tháp Trung Tâm, Hai Cánh Phòng Thí Nghiệm Chữ U & Vườn Thảo Dược Yersin)",
@@ -4105,9 +4106,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_28_chua_linh_quy_phap_an.glb",
         "size_bytes": 3358764,
         "gltf_position": [
-          -14458.902,
-          -592.453,
-          21030.367
+          -13800.0,
+          -603.518,
+          21600.0
         ],
         "rotation_y_rad": -2.879793,
         "name_vi": "Chùa Linh Quy Pháp Ấn & Cổng Trời Quán Chiếu Đường Ultra-LOD0 (Quán Chiếu Đường 2 Tầng Mái Đao, 3 Cổng Trời Torii & Vườn Sỏi Thiền Định)",
@@ -4118,13 +4119,13 @@
         "id": "ultra_lm_29_cuc_ban_do_dalat",
         "filename": "ultra_lm_29_cuc_ban_do_dalat.glb",
         "ext": ".glb",
-        "tile_id": "T_E01_N00",
+        "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_29_cuc_ban_do_dalat.glb",
         "size_bytes": 1156516,
         "gltf_position": [
-          1039.119,
-          23.734,
-          -376.371
+          768.1,
+          19.802,
+          -357.9
         ],
         "rotation_y_rad": -2.96706,
         "name_vi": "Tòa nhà Cục Bản đồ Đà Lạt (Sở Địa dư Đông Dương 1939–1943) Ultra-LOD0 (Dinh Thự 3 Tầng Dài 74m, Mái Đá Mansard Normandie & 8 Trụ Đá Hoa Cương)",
@@ -4139,9 +4140,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_30_thien_vien_van_hanh.glb",
         "size_bytes": 948988,
         "gltf_position": [
-          -376.723,
-          30.532,
-          -2313.33
+          -154.6,
+          62.235,
+          -2622.4
         ],
         "rotation_y_rad": -2.181662,
         "name_vi": "Thiền viện Vạn Hạnh & Đại tượng Phật Thích Ca Niêm Hoa Vi Tiếu Ultra-LOD0 (Bảo Tượng Vàng 24m Trên Đài Sen & Hang Giả Sơn Cao 30m, Chánh Điện Mái Đao & Cổng Tam Quan Gỗ Quý)",
@@ -4152,15 +4153,15 @@
         "id": "ultra_lm_31_nha_tho_du_sinh",
         "filename": "ultra_lm_31_nha_tho_du_sinh.glb",
         "ext": ".glb",
-        "tile_id": "T_W01_S01",
+        "tile_id": "T_W01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_31_nha_tho_du_sinh.glb",
         "size_bytes": 876652,
         "gltf_position": [
-          -2369.792,
-          3.085,
-          1326.817
+          -2932.4,
+          63.354,
+          748.779
         ],
-        "rotation_y_rad": -2.530727,
+        "rotation_y_rad": -1.518436,
         "name_vi": "Nhà thờ Du Sinh & Tháp Chuông Cung Đình Á Đông (1955–1957) Ultra-LOD0 (Tháp Chuông 3 Tầng Mái Đao Cong 21m, Thánh Đường Ngói Lưu Ly & Cổng Tam Quan Lưỡng Long)",
         "name_en": "Du Sinh Catholic Church & Oriental Palace-Style Bell Tower (1955-1957) Ultra-LOD0 Masterpiece",
         "is_french_villa": false
@@ -4169,13 +4170,13 @@
         "id": "ultra_lm_32_duong_ham_dieu_khac",
         "filename": "ultra_lm_32_duong_ham_dieu_khac.glb",
         "ext": ".glb",
-        "tile_id": "T_W01_S03",
+        "tile_id": "T_W02_S03",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_32_duong_ham_dieu_khac.glb",
         "size_bytes": 908768,
         "gltf_position": [
-          -2914.347,
-          -96.35,
-          6224.875
+          -3707.0,
+          -76.506,
+          6406.2
         ],
         "rotation_y_rad": -3.316126,
         "name_vi": "Đường hầm Điêu khắc Đất sét & Hồ Vô Cực Tuyền Lâm Ultra-LOD0 (Hồ Vô Cực Đôi Tượng K'Lang - H'Biang 9.5m, Cổng Đôi Rồng Đất Đỏ 14m & Nhà Đất Đỏ Bản Đồ Việt Nam)",
@@ -4186,13 +4187,13 @@
         "id": "ultra_lm_33_couvent_des_oiseaux",
         "filename": "ultra_lm_33_couvent_des_oiseaux.glb",
         "ext": ".glb",
-        "tile_id": "T_W01_S01",
+        "tile_id": "T_W01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_33_couvent_des_oiseaux.glb",
         "size_bytes": 1155148,
         "gltf_position": [
-          -2162.862,
-          69.165,
-          1070.782
+          -2495.9,
+          21.063,
+          225.3
         ],
         "rotation_y_rad": -2.356194,
         "name_vi": "Trường Nữ Couvent des Oiseaux (Trường Đức Bà Lâm Viên 1934) Ultra-LOD0 (Dãy Học Đường 3 Tầng Dài 78m Mái Mansard Khắc Chữ N.D. Du Langbian & Nhà Nguyện Tháp Chuông 20m)",
@@ -4207,9 +4208,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_34_chua_linh_son.glb",
         "size_bytes": 942356,
         "gltf_position": [
-          -898.997,
-          25.158,
-          -1096.317
+          -897.3,
+          25.184,
+          -1097.1
         ],
         "rotation_y_rad": -4.276057,
         "name_vi": "Chùa Linh Sơn Cổ Tự (1938–1940) Ultra-LOD0 (Chánh Điện Cung Đình Huế Mái Đao Tứ Linh, Bảo Tháp Bát Giác 3 Tầng 17.5m, Đài Quán Thế Âm Hồ Sen & Cổng Tam Quan)",
@@ -4220,13 +4221,13 @@
         "id": "ultra_lm_35_dinh_tinh_truong",
         "filename": "ultra_lm_35_dinh_tinh_truong.glb",
         "ext": ".glb",
-        "tile_id": "T_W01_N00",
+        "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_35_dinh_tinh_truong.glb",
         "size_bytes": 891204,
         "gltf_position": [
-          -1313.357,
-          3.075,
-          -198.26
+          -858.9,
+          52.348,
+          -598.6
         ],
         "rotation_y_rad": -1.919862,
         "name_vi": "Dinh Tỉnh Trưởng Đà Lạt (1910, Đồi Hòa Bình) Ultra-LOD0 (Dinh Thự Tân Cổ Điển Pháp 2 Tầng Lầu Trên Hầm Đá Chẻ, Tháp Vọng Cảnh 16m, Sảnh Porte-Cochère & Rừng Thông Trăm Tuổi)",
@@ -4241,9 +4242,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_36_nha_may_che_cau_dat_1927.glb",
         "size_bytes": 2668892,
         "gltf_position": [
-          12768.823,
-          101.869,
-          7371.465
+          12840.0,
+          108.332,
+          8052.0
         ],
         "rotation_y_rad": -2.879793,
         "name_vi": "Nhà máy Chè cổ Cầu Đất 1927 & Bảo tàng Trà Cầu Đất Farm Ultra-LOD0 (Tổ Hợp 3 Gian Xưởng Chè Cổ Nhất Đông Nam Á Mái Tôn Xanh Cổ Vịt, Ống Khói Lò Sấy Gạch Đỏ 16.5m & Đồi Chè Bậc Thang)",
@@ -4258,9 +4259,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_37_biet_dien_tran_le_xuan.glb",
         "size_bytes": 2581764,
         "gltf_position": [
-          -2043.06,
-          9.658,
-          -342.975
+          -2058.6,
+          9.919,
+          -351.2
         ],
         "rotation_y_rad": -2.443461,
         "name_vi": "Biệt điện Trần Lệ Xuân — Trung tâm Lưu trữ Quốc gia IV & Mộc bản Triều Nguyễn UNESCO (1958)",
@@ -4277,9 +4278,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_38_giao_hoang_hoc_vien.glb",
         "size_bytes": 2196864,
         "gltf_position": [
-          -347.0,
-          27.781,
-          -947.0
+          -312.6,
+          30.183,
+          -951.9
         ],
         "rotation_y_rad": -2.879793,
         "name_vi": "Giáo hoàng Học viện Thánh Piô X Đà Lạt — Di Sản Kiến Trúc Đại Học Triết Học & Thần Học Dòng Tên (Pontificium Collegium Pii X Dalat — Societas Jesu SJ, Thành Lập Ngày 13/09/1958 & Xây Dựng Năm 1961–1963 Theo Đồ Án KTS Tô Công Văn Trên Khuôn Viên Đồi Thông 8 Hecta Đường Phù Đổng Thiên Vương – Đinh Tiên Hoàng, Phường 8 / Phường Lâm Viên, TP. Đà Lạt — Khu Nguyện Đường & Học Viện Kiến Trúc Hiện Đại Cao Nguyên Phối Đá Cắt Pháp Kem Ngà, Hệ Lam Chắn Nắng Brise-Soleil, Tháp Chuông Cao 32.3m Gắn Huy Hiệu Mặt Trời Tỏa Sáng IHS Dòng Tên & Thư Viện 50,000 Đầu Sách — VÒNG 2 DEEP POLISH LÔ SỐ CHÍNH PHƯƠNG 49: CÁN MỐC #202 [= 2×101] MANIFEST, 194/344 [= 97/172 = 56.40%] MÔ HÌNH VÒNG 2 & CHÍNH THỨC VƯỢT >57.5% VÙNG LÕI RING_0+1 VỚI 194/336 [= 57.74% > 57.5%]!)",
@@ -4296,9 +4297,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_39_lang_nguyen_huu_hao.glb",
         "size_bytes": 2114844,
         "gltf_position": [
-          -3099.495,
-          50.754,
-          469.657
+          -3281.0,
+          48.116,
+          -286.8
         ],
         "rotation_y_rad": -2.96706,
         "name_vi": "Lăng Nguyễn Hữu Hào — Quần thể Lăng mộ Thân phụ Nam Phương Hoàng hậu (1937–1941, Đồi thông Hoàng Văn Thụ)",
@@ -4315,9 +4316,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_40_thien_vuong_co_sat.glb",
         "size_bytes": 2445360,
         "gltf_position": [
-          2531.198,
-          -65.25,
-          1549.456
+          1560.8,
+          -10.904,
+          1611.5
         ],
         "rotation_y_rad": -3.752458,
         "name_vi": "Chùa Thiên Vương Cổ Sát — Chùa Tàu Phật Trầm Đồi Rồng 1958 (385 Khe Sanh)",
@@ -4330,13 +4331,13 @@
         "id": "ultra_lm_41_lang_biet_thu_co_cadasa",
         "filename": "ultra_lm_41_lang_biet_thu_co_cadasa.glb",
         "ext": ".glb",
-        "tile_id": "T_E01_N00",
+        "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_41_lang_biet_thu_co_cadasa.glb",
         "size_bytes": 2390044,
         "gltf_position": [
-          1191.594,
-          36.15,
-          102.303
+          995.0,
+          33.6,
+          267.0
         ],
         "rotation_y_rad": -2.879793,
         "name_vi": "Quần thể Biệt thự Cổ Pháp Đường Trần Hưng Đạo — Dalat Cadasa Resort (1920s–1930s, 16 Trần Hưng Đạo)",
@@ -4349,13 +4350,13 @@
         "id": "ultra_lm_42_nha_tho_thanh_mau",
         "filename": "ultra_lm_42_nha_tho_thanh_mau.glb",
         "ext": ".glb",
-        "tile_id": "T_W01_N02",
+        "tile_id": "T_E00_N02",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_42_nha_tho_thanh_mau.glb",
         "size_bytes": 1967232,
         "gltf_position": [
-          -1934.149,
-          52.089,
-          -3604.636
+          -968.0,
+          70.932,
+          -3675.0
         ],
         "rotation_y_rad": -2.617994,
         "name_vi": "Nhà thờ Giáo xứ Thánh Mẫu Đà Lạt (1964, Số 89/117 Đường Thánh Mẫu, Phường 7)",
@@ -4372,9 +4373,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_43_chua_linh_quang.glb",
         "size_bytes": 2725896,
         "gltf_position": [
-          -1835.396,
-          14.352,
-          -1837.884
+          -1834.5,
+          14.251,
+          -1839.6
         ],
         "rotation_y_rad": -3.665191,
         "name_vi": "Chùa Linh Quang — Linh Quang Tổ Đình Sắc Tứ 1931 (133 Hai Bà Trưng)",
@@ -4387,13 +4388,13 @@
         "id": "ultra_lm_44_hoc_vien_luc_quan_dalat",
         "filename": "ultra_lm_44_hoc_vien_luc_quan_dalat.glb",
         "ext": ".glb",
-        "tile_id": "T_E01_N00",
+        "tile_id": "T_E01_N01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_44_hoc_vien_luc_quan_dalat.glb",
         "size_bytes": 2074092,
         "gltf_position": [
-          1953.97,
-          34.196,
-          -932.969
+          2410.0,
+          33.649,
+          -1696.0
         ],
         "rotation_y_rad": -3.054326,
         "name_vi": "Học viện Lục quân Đà Lạt & Vũ đình trường Duyệt binh (02B Lữ Gia, Phường 9)",
@@ -4406,13 +4407,13 @@
         "id": "ultra_lm_45_nha_tho_chi_lang",
         "filename": "ultra_lm_45_nha_tho_chi_lang.glb",
         "ext": ".glb",
-        "tile_id": "T_E01_N00",
+        "tile_id": "T_E01_N01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_45_nha_tho_chi_lang.glb",
         "size_bytes": 2090432,
         "gltf_position": [
-          1583.673,
-          41.53,
-          -676.934
+          2822.0,
+          12.375,
+          -1724.0
         ],
         "rotation_y_rad": -2.792527,
         "name_vi": "Nhà thờ Giáo xứ Chi Lăng & Tháp Chuông Đồi Chi Lăng – Ngô Văn Sở (1970–2006, 07–34 Ngô Văn Sở, Phường 9)",
@@ -4429,9 +4430,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_46_ho_than_tho_doi_thong_hai_mo.glb",
         "size_bytes": 2965212,
         "gltf_position": [
-          3478.723,
-          36.578,
-          -2012.768
+          3575.0,
+          29.747,
+          -1865.0
         ],
         "rotation_y_rad": -3.403392,
         "name_vi": "Danh thắng Quốc gia Hồ Than Thở (1999) & Đồi Thông Hai Mộ (Đường Hồ Xuân Hương)",
@@ -4444,13 +4445,13 @@
         "id": "ultra_lm_47_san_van_dong_da_lat",
         "filename": "ultra_lm_47_san_van_dong_da_lat.glb",
         "ext": ".glb",
-        "tile_id": "T_W01_N02",
+        "tile_id": "T_W01_N01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_47_san_van_dong_da_lat.glb",
         "size_bytes": 68300,
         "gltf_position": [
-          -1531.178,
-          13.66,
-          -3092.567
+          -1406.5,
+          46.324,
+          -2112.9
         ],
         "rotation_y_rad": -2.530727,
         "name_vi": "Sân vận động Đà Lạt Khu Văn hóa Thể thao Langbiang Ultra-LOD0",
@@ -4463,13 +4464,13 @@
         "id": "ultra_lm_48_samten_hills_kinh_luan_dran",
         "filename": "ultra_lm_48_samten_hills_kinh_luan_dran.glb",
         "ext": ".glb",
-        "tile_id": "T_E02_S10",
+        "tile_id": "T_W01_S14",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_48_samten_hills_kinh_luan_dran.glb",
         "size_bytes": 66240,
         "gltf_position": [
-          4491.594,
-          -473.544,
-          20251.13
+          -2322.0,
+          -328.268,
+          27610.0
         ],
         "rotation_y_rad": -3.141593,
         "name_vi": "Đại Bảo Tháp Kinh Luân Drigung Kagyu Samten Hills (Cao 37.22m Đồng Mạ Vàng) Ultra-LOD0",
@@ -4486,9 +4487,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_49_rap_hoa_binh_khu_hoa_binh.glb",
         "size_bytes": 77516,
         "gltf_position": [
-          -921.277,
-          5.733,
-          -265.052
+          -963.5,
+          12.501,
+          -258.8
         ],
         "rotation_y_rad": -2.96706,
         "name_vi": "Rạp Hòa Bình & Cụm Di Sản Modernist Khu Hòa Bình Đà Lạt Ultra-LOD0",
@@ -4505,9 +4506,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_50_chua_linh_phong_su_nu.glb",
         "size_bytes": 1935832,
         "gltf_position": [
-          1866.842,
-          -55.861,
-          1293.421
+          2132.0,
+          -7.984,
+          1198.0
         ],
         "rotation_y_rad": -3.490659,
         "name_vi": "Chùa Sư Nữ Linh Phong Cổ Tự (1940, Số 72C Hoàng Hoa Thám, Phường 10)",
@@ -4524,9 +4525,9 @@
         "url": "./assets/hero_landmarks_ultra/ultra_lm_51_nha_cau_lac_bo_golf_doi_cu.glb",
         "size_bytes": 2748592,
         "gltf_position": [
-          -49.99,
-          26.337,
-          -754.857
+          -71.8,
+          25.656,
+          -676.9
         ],
         "rotation_y_rad": -2.70526,
         "name_vi": "Tòa nhà Câu lạc bộ Sân Golf Đồi Cù Đà Lạt — Dalat Palace Golf Club Clubhouse (1922, 02 Trần Nhân Tông)",
@@ -4539,13 +4540,13 @@
         "id": "ultra_lm_52_nha_tho_ka_don_don_duong",
         "filename": "ultra_lm_52_nha_tho_ka_don_don_duong.glb",
         "ext": ".glb",
-        "tile_id": "T_E05_S11",
+        "tile_id": "T_E03_S12",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_52_nha_tho_ka_don_don_duong.glb",
         "size_bytes": 43808,
         "gltf_position": [
-          9447.041,
-          -433.089,
-          22922.798
+          6092.6,
+          -461.657,
+          23976.0
         ],
         "rotation_y_rad": -2.879793,
         "name_vi": "Nhà thờ Gỗ Ka Đơn Đơn Dương (Kiến trúc Gỗ Thông Bản Địa Đạt Giải Thưởng Quốc Tế) Ultra-LOD0",
@@ -4563,7 +4564,7 @@
         "size_bytes": 1437972,
         "gltf_position": [
           1456.0,
-          13.78,
+          12.799,
           180.0
         ],
         "rotation_y_rad": -2.86234,
@@ -4581,7 +4582,7 @@
         "size_bytes": 1438788,
         "gltf_position": [
           1430.0,
-          7.995,
+          6.762,
           246.0
         ],
         "rotation_y_rad": -2.86234,
@@ -4599,7 +4600,7 @@
         "size_bytes": 1399664,
         "gltf_position": [
           1394.0,
-          19.129,
+          18.973,
           218.0
         ],
         "rotation_y_rad": -2.6529,
@@ -4616,11 +4617,11 @@
         "url": "./assets/french_villas/fv_bt_08_bao_tang_lam_dong_ethnology_pavilion.glb",
         "size_bytes": 1400476,
         "gltf_position": [
-          1494.0,
-          27.907,
-          224.0
+          1482.022,
+          21.631,
+          220.157
         ],
-        "rotation_y_rad": -3.071779,
+        "rotation_y_rad": -3.333578,
         "name_vi": "Biệt thự Pháp Cổ Khu Trưng Bày Dân Tộc Học & Sinh Thái Tây Nguyên — Bảo Tàng Lâm Đồng (Số 04C Hùng Vương)",
         "name_en": "Lam Dong Museum Central Highlands Ethnology & Pine Ecology French Pavilion (No. 04C Hung Vuong)",
         "is_french_villa": true,
@@ -4635,7 +4636,7 @@
         "size_bytes": 1399652,
         "gltf_position": [
           -120.0,
-          23.066,
+          23.05,
           -620.0
         ],
         "rotation_y_rad": -2.007129,
@@ -4671,7 +4672,7 @@
         "size_bytes": 1399704,
         "gltf_position": [
           -215.0,
-          20.1,
+          19.548,
           -1040.0
         ],
         "rotation_y_rad": -2.129302,
@@ -4688,9 +4689,9 @@
         "url": "./assets/french_villas/fv_cb_04_cuc_ban_do_dalat_mansard_main_hq.glb",
         "size_bytes": 1496052,
         "gltf_position": [
-          925.0,
-          8.916,
-          -362.0
+          756.901,
+          15.731,
+          -424.049
         ],
         "rotation_y_rad": -4.153884,
         "name_vi": "Cục Bản Đồ Đà Lạt — Trụ Sở Sở Địa Dư Đông Dương (Số 14 Yersin — Dinh Thự Mái Đá Chẻ Mansard 2 Tầng Giật Cấp 1939–1943)",
@@ -4706,9 +4707,9 @@
         "url": "./assets/french_villas/fv_cb_05_cuc_ban_do_cartography_printing_wing.glb",
         "size_bytes": 1399652,
         "gltf_position": [
-          972.0,
-          11.497,
-          -392.0
+          803.497,
+          16.086,
+          -329.951
         ],
         "rotation_y_rad": -4.153884,
         "name_vi": "Khối Nhà In Bản Đồ & Kho Lưu Trữ Bản Kẽm Địa Dư Đông Dương — Cục Bản Đồ Đà Lạt (Số 14A Yersin — Mái Mansard Đá Chẻ)",
@@ -4725,7 +4726,7 @@
         "size_bytes": 1399660,
         "gltf_position": [
           882.0,
-          6.572,
+          6.733,
           -324.0
         ],
         "rotation_y_rad": -3.926991,
@@ -4743,7 +4744,7 @@
         "size_bytes": 1437960,
         "gltf_position": [
           356.0,
-          7.61,
+          7.618,
           196.0
         ],
         "rotation_y_rad": -5.899213,
@@ -4760,11 +4761,11 @@
         "url": "./assets/french_villas/fv_cd_08_nha_khach_cong_doan_phuong_tim_villa.glb",
         "size_bytes": 1399684,
         "gltf_position": [
-          412.0,
-          8.006,
-          172.0
+          416.951,
+          8.225,
+          169.879
         ],
-        "rotation_y_rad": -5.969026,
+        "rotation_y_rad": -5.707227,
         "name_vi": "Biệt thự Pháp Cổ Phượng Tím — Nhà Khách Công Đoàn Đà Lạt (Số 01A Yersin — Normandy Colombage Khung Gỗ Lộ Thiên 1936)",
         "name_en": "Phuong Tim Heritage French Villa — Dalat Trade Union Guesthouse (01A Yersin — Normandy Half-Timbered Villa, 1936)",
         "is_french_villa": true,
@@ -4779,7 +4780,7 @@
         "size_bytes": 1400472,
         "gltf_position": [
           464.0,
-          8.553,
+          7.336,
           148.0
         ],
         "rotation_y_rad": -6.021386,
@@ -4796,11 +4797,11 @@
         "url": "./assets/french_villas/fv_cg_01_co_giang_villa_01_03_grand_estate.glb",
         "size_bytes": 1372292,
         "gltf_position": [
-          1245.0,
-          24.986,
-          -442.0
+          1268.032,
+          23.369,
+          -427.944
         ],
-        "rotation_y_rad": -3.211406,
+        "rotation_y_rad": -1.813748,
         "name_vi": "Biệt Thự Pháp Cổ Số 01–03 Cô Giang — Dinh Thự 391m² Trên Khuôn Viên Đồi Thông 1.775m² (Phường 9, Đà Lạt)",
         "name_en": "Villa No. 01-03 Co Giang — Grand French Colonial Pine-Estate Manor (391m2 Footprint on 1,775m2 Grounds, Ward 9)",
         "is_french_villa": true,
@@ -4832,11 +4833,11 @@
         "url": "./assets/french_villas/fv_cg_03_co_giang_villa_07_09_hoa_hong_manor.glb",
         "size_bytes": 1399664,
         "gltf_position": [
-          1372.0,
-          22.964,
-          -484.0
+          1391.486,
+          24.466,
+          -484.428
         ],
-        "rotation_y_rad": -3.351032,
+        "rotation_y_rad": -3.874631,
         "name_vi": "Biệt Thự Pháp Cổ Số 07–09 Cô Giang — Cụm Biệt Thự Hoa Hồng & Mái Đá Chẻ Bretagne (Phường 9, Đà Lạt)",
         "name_en": "Villa No. 07-09 Co Giang — Rose Garden & Brittany Split-Slate Heritage Manor (Ward 9, Dalat)",
         "is_french_villa": true,
@@ -4850,11 +4851,11 @@
         "url": "./assets/french_villas/fv_ch_02_crazy_house_original_french_villa_1930.glb",
         "size_bytes": 1399696,
         "gltf_position": [
-          -1552.0,
-          32.664,
-          624.0
+          -1522.962,
+          30.954,
+          617.942
         ],
-        "rotation_y_rad": -3.001966,
+        "rotation_y_rad": -3.263765,
         "name_vi": "Biệt thự Pháp Cổ Nguyên Bản Khuôn Viên Biệt Thự Hằng Nga — Số 03 Huỳnh Thúc Kháng (Khối Lưu Trú & Phòng Trưng Bày TS.KTS Đặng Việt Nga)",
         "name_en": "Original 1930s French Colonial Heritage Villa at Hang Nga Crazy House Compound (No. 03 Huynh Thuc Khang)",
         "is_french_villa": true,
@@ -4868,9 +4869,9 @@
         "url": "./assets/french_villas/fv_ch_03_crazy_house_spider_web_aquarium_pavilion.glb",
         "size_bytes": 1476900,
         "gltf_position": [
-          -1626.0,
-          39.842,
-          666.0
+          -1628.686,
+          42.236,
+          702.717
         ],
         "rotation_y_rad": -3.420845,
         "name_vi": "Khối Biệt thự Hang Động Đại Dương & Café Vườn Mạng Nhện — Biệt Thự Hằng Nga (Số 03B Huỳnh Thúc Kháng)",
@@ -4886,9 +4887,9 @@
         "url": "./assets/french_villas/fv_ch_04_huynh_thuc_khang_rose_street_villa.glb",
         "size_bytes": 1399688,
         "gltf_position": [
-          -1512.0,
-          30.194,
-          608.0
+          -1492.058,
+          26.092,
+          586.052
         ],
         "rotation_y_rad": -2.897247,
         "name_vi": "Biệt thự Pháp Cổ Số 05 Huỳnh Thúc Kháng (Dinh Thự Đường Hoa Hồng Cũ — Bretagne Mái Đá Chẻ & Cửa Chớp Xanh)",
@@ -4904,11 +4905,11 @@
         "url": "./assets/french_villas/fv_cl_08_tran_hung_dao_49_creative_heritage_villa.glb",
         "size_bytes": 1400452,
         "gltf_position": [
-          1068.0,
-          -6.566,
-          428.0
+          1070.993,
+          -7.949,
+          425.637
         ],
-        "rotation_y_rad": -3.071779,
+        "rotation_y_rad": -2.80998,
         "name_vi": "Biệt Thự Pháp Cổ Số 49 Trần Hưng Đạo — Không Gian Văn Hóa Sáng Tạo & Triển Lãm Di Sản Kiến Trúc Pháp",
         "name_en": "Villa No. 49 Tran Hung Dao — Creative Cultural Heritage French Manor (East Tran Hung Dao Axis)",
         "is_french_villa": true,
@@ -4940,9 +4941,9 @@
         "url": "./assets/french_villas/fv_cl_10_chi_lang_la_cerise_french_villa_12.glb",
         "size_bytes": 1399696,
         "gltf_position": [
-          1765.0,
-          32.194,
-          -612.0
+          1769.5,
+          31.809,
+          -604.206
         ],
         "rotation_y_rad": -3.630285,
         "name_vi": "Biệt Thự Pháp Cổ Số 12 Chi Lăng — Khu Biệt Thự Đồi Thông La Cerise Chi Lăng (Kiến Trúc Basque – Normandy, Phường 9)",
@@ -4958,11 +4959,11 @@
         "url": "./assets/french_villas/fv_hb_01_khu_hoa_binh_central_arcade_shophouses.glb",
         "size_bytes": 1495836,
         "gltf_position": [
-          -852.0,
-          1.126,
-          -64.0
+          -836.319,
+          2.069,
+          -63.828
         ],
-        "rotation_y_rad": -3.420845,
+        "rotation_y_rad": -3.944444,
         "name_vi": "Dãy Phố Pháp Vòm Cuốn & Mái Đá Chẻ Mansard Trung Tâm Khu Hòa Bình (Số 01–09 Khu Hòa Bình, Phường 1)",
         "name_en": "Khu Hoa Binh Central French Colonial Commercial Arcade & Mansard Shophouse Row (01-09 Khu Hoa Binh)",
         "is_french_villa": true,
@@ -4976,11 +4977,11 @@
         "url": "./assets/french_villas/fv_hb_02_doc_le_dai_hanh_stepped_mansard_row.glb",
         "size_bytes": 1438016,
         "gltf_position": [
-          -792.0,
-          -1.495,
-          68.0
+          -847.446,
+          -3.151,
+          78.746
         ],
-        "rotation_y_rad": -3.560472,
+        "rotation_y_rad": -2.775074,
         "name_vi": "Dãy Shophouse Pháp Giật Cấp & Hành Lang Vòm Đá Dốc Lê Đại Hành (Số 15–25 Lê Đại Hành, Phường 1)",
         "name_en": "Doc Le Dai Hanh Stepped Hillside French Mansard & Normandy Arcade Terrace (15-25 Le Dai Hanh)",
         "is_french_villa": true,
@@ -4994,11 +4995,11 @@
         "url": "./assets/french_villas/fv_hb_03_nguyet_vong_lau_corner_shophouse.glb",
         "size_bytes": 1437992,
         "gltf_position": [
-          -914.0,
-          6.948,
-          -168.0
+          -919.394,
+          7.427,
+          -164.075
         ],
-        "rotation_y_rad": -2.6529,
+        "rotation_y_rad": -2.914699,
         "name_vi": "Cụm Nhà Phố Pháp Cổ Góc Dốc Nguyệt Vọng Lầu — Ngã Ba Trương Công Định & Tăng Bạt Hổ (Phường 1)",
         "name_en": "Nguyet Vong Lau Iconic Corner Stepped French Colonial Shophouse (Truong Cong Dinh - Tang Bat Ho Corner)",
         "is_french_villa": true,
@@ -5012,11 +5013,11 @@
         "url": "./assets/french_villas/fv_hb_04_truong_cong_dinh_upper_stepped_shophouses.glb",
         "size_bytes": 1437952,
         "gltf_position": [
-          -952.0,
-          9.268,
-          -226.0
+          -945.423,
+          9.729,
+          -206.774
         ],
-        "rotation_y_rad": -2.583087,
+        "rotation_y_rad": -4.088818,
         "name_vi": "Dãy Phố Pháp Giật Cấp & Ban Công Sắt Rèn Đường Trương Công Định Đoạn Trên (Số 18–28 Trương Công Định)",
         "name_en": "Upper Truong Cong Dinh Stepped Hillside French Townhouse Row with Wrought-Iron Balconies (18-28 Truong Cong Dinh)",
         "is_french_villa": true,
@@ -5030,11 +5031,11 @@
         "url": "./assets/french_villas/fv_hb_05_truong_cong_dinh_lower_normandy_row.glb",
         "size_bytes": 1438012,
         "gltf_position": [
-          -988.0,
-          15.827,
-          -286.0
+          -976.143,
+          13.787,
+          -296.333
         ],
-        "rotation_y_rad": -2.530727,
+        "rotation_y_rad": -2.792526,
         "name_vi": "Dãy Phố Pháp Normandy Colombage Khung Gỗ Lộ Thiên Đường Trương Công Định Đoạn Dưới (Số 42–52 Trương Công Định)",
         "name_en": "Lower Truong Cong Dinh Normandy Half-Timbered Colombage Stepped Hillside Shophouses (42-52 Truong Cong Dinh)",
         "is_french_villa": true,
@@ -5066,11 +5067,11 @@
         "url": "./assets/french_villas/fv_hb_07_tang_bat_ho_doc_song_lo_stepped_villas.glb",
         "size_bytes": 1438012,
         "gltf_position": [
-          -956.0,
-          13.809,
-          -332.0
+          -956.025,
+          13.48,
+          -333.09
         ],
-        "rotation_y_rad": -2.722714,
+        "rotation_y_rad": -1.151918,
         "name_vi": "Cụm Biệt Thự Phố Giật Cấp & Bậc Thang Đá Rêu Phong Dốc Sông Lô (Nối Trương Công Định – Tăng Bạt Hổ – Nguyễn Văn Trỗi)",
         "name_en": "Doc Song Lo Stepped French Town-Villas Flanking 70-Step Mossy Granite Stairway (Tang Bat Ho - Truong Cong Dinh)",
         "is_french_villa": true,
@@ -5085,7 +5086,7 @@
         "size_bytes": 1400452,
         "gltf_position": [
           1510.0,
-          40.253,
+          39.028,
           640.0
         ],
         "rotation_y_rad": -3.403392,
@@ -5102,11 +5103,11 @@
         "url": "./assets/french_villas/fv_hht_09_hoang_hoa_tham_14_savoy_stone_timber_chalet.glb",
         "size_bytes": 1399664,
         "gltf_position": [
-          1625.0,
-          34.99,
-          705.0
+          1623.812,
+          35.991,
+          692.228
         ],
-        "rotation_y_rad": -3.281219,
+        "rotation_y_rad": -3.766125,
         "name_vi": "Biệt Thự Pháp Cổ Số 14 Hoàng Hoa Thám — Kiến Trúc Savoy – Bretagne Tầng Hầm Đá Chẻ & Khung Gỗ Đồi Thông (Phường 10)",
         "name_en": "Villa No. 14 Hoang Hoa Tham — Savoy Split-Stone Plinth & Timber Highland Chalet (Ward 10, Dalat)",
         "is_french_villa": true,
@@ -5121,7 +5122,7 @@
         "size_bytes": 1400460,
         "gltf_position": [
           1745.0,
-          0.0,
+          -2.436,
           765.0
         ],
         "rotation_y_rad": -3.176499,
@@ -5138,11 +5139,11 @@
         "url": "./assets/french_villas/fv_hv_08_vien_pasteur_dalat_main.glb",
         "size_bytes": 1438012,
         "gltf_position": [
-          -1285.0,
-          7.935,
-          345.0
+          -1313.629,
+          7.977,
+          335.466
         ],
-        "rotation_y_rad": -2.827433,
+        "rotation_y_rad": -1.746816,
         "name_vi": "Dinh thự & Khối Nghiên cứu Chính Viện Pasteur Đà Lạt (KTS Charles Christian 1935)",
         "name_en": "Pasteur Institute of Dalat Main Heritage Building (Arch. Charles Christian, 1935)",
         "is_french_villa": true,
@@ -5156,9 +5157,9 @@
         "url": "./assets/french_villas/fv_hv_09_pasteur_director_residence.glb",
         "size_bytes": 1437996,
         "gltf_position": [
-          -1368.0,
-          12.591,
-          382.0
+          -1365.0,
+          12.942,
+          376.804
         ],
         "rotation_y_rad": -2.932153,
         "name_vi": "Dinh thự Viện Trưởng Viện Pasteur Đà Lạt (Mái Đá Chẻ Mansard 2 Tầng Giật Cấp 1934)",
@@ -5174,9 +5175,9 @@
         "url": "./assets/french_villas/fv_hv_10_hung_vuong_phi_anh_manor.glb",
         "size_bytes": 1438004,
         "gltf_position": [
-          1545.0,
-          29.952,
-          318.0
+          1551.981,
+          32.388,
+          281.069
         ],
         "rotation_y_rad": -2.897247,
         "name_vi": "Biệt thự Cổ Phi Ánh — Dinh Trịnh Minh Thế (Sườn Đồi Thông Hùng Vương, Thập niên 1920s)",
@@ -5193,7 +5194,7 @@
         "size_bytes": 1437992,
         "gltf_position": [
           1765.0,
-          -29.402,
+          -30.243,
           332.0
         ],
         "rotation_y_rad": -6.073746,
@@ -5210,11 +5211,11 @@
         "url": "./assets/french_villas/fv_hv_12_hung_vuong_pine_ridge_manor.glb",
         "size_bytes": 1438784,
         "gltf_position": [
-          1995.0,
-          25.362,
-          212.0
+          1989.927,
+          22.051,
+          191.225
         ],
-        "rotation_y_rad": -2.879793,
+        "rotation_y_rad": -2.579068,
         "name_vi": "Dinh thự Đồi Thông Hùng Vương Số 18 (Bretagne Mái Đá Chẻ 2 Cánh Đối Xứng)",
         "name_en": "Hung Vuong Pine Ridge Manor No. 18 (Brittany Twin-Wing Slate Mansion)",
         "is_french_villa": true,
@@ -5228,11 +5229,11 @@
         "url": "./assets/french_villas/fv_lhp_04_le_hong_phong_villa_04_normandy_chalet.glb",
         "size_bytes": 1399680,
         "gltf_position": [
-          -1248.0,
-          8.036,
-          612.0
+          -1259.408,
+          9.077,
+          626.438
         ],
-        "rotation_y_rad": -2.059489,
+        "rotation_y_rad": -1.53589,
         "name_vi": "Biệt Thự Pháp Cổ Số 04 Lê Hồng Phong — Kiến Trúc Normandy Khung Gỗ Colombage Dưới Rừng Thông Phường 4",
         "name_en": "Villa No. 04 Le Hong Phong — Normandy Half-Timbered Colombage Pine-Forest Villa (Ward 4, Dalat)",
         "is_french_villa": true,
@@ -5246,11 +5247,11 @@
         "url": "./assets/french_villas/fv_lhp_05_le_hong_phong_villa_18_brittany_manor.glb",
         "size_bytes": 1399692,
         "gltf_position": [
-          -1315.0,
-          15.026,
-          668.0
+          -1305.894,
+          13.568,
+          671.857
         ],
-        "rotation_y_rad": -2.164208,
+        "rotation_y_rad": -1.640609,
         "name_vi": "Biệt Thự Pháp Cổ Số 18 Lê Hồng Phong — Dinh Thự Đá Chẻ Bretagne & 2 Ống Khói Đá Cao (Phường 4, Đà Lạt)",
         "name_en": "Villa No. 18 Le Hong Phong — Brittany Split-Slate & Granite Quoin Manor (Ward 4, Dalat)",
         "is_french_villa": true,
@@ -5264,9 +5265,9 @@
         "url": "./assets/french_villas/fv_lhp_06_pasteur_villa_28_mansard_noble_manor.glb",
         "size_bytes": 1399708,
         "gltf_position": [
-          -1178.0,
-          -5.014,
-          565.0
+          -1182.379,
+          -3.151,
+          549.611
         ],
         "rotation_y_rad": -3.001966,
         "name_vi": "Dinh Thự Pháp Cổ Số 28 Pasteur — Kiến Trúc Tân Cổ Điển Mái Mansard Đá Chẻ & Hành Lang Vòm (Phường 4, Đà Lạt)",
@@ -5282,11 +5283,11 @@
         "url": "./assets/french_villas/fv_lhp_07_villa_dhiver_02_ngo_thi_sy_savoy_manor.glb",
         "size_bytes": 1399684,
         "gltf_position": [
-          -1382.0,
-          12.429,
-          724.0
+          -1381.895,
+          13.572,
+          714.541
         ],
-        "rotation_y_rad": -2.356194,
+        "rotation_y_rad": -1.832595,
         "name_vi": "Biệt Thự Pháp Cổ Villa d'Hiver (Số 02 Ngô Thì Sỹ — Phong Cách Savoy Đá Chẻ & Gỗ Thông Đồi Phường 4, Đà Lạt)",
         "name_en": "Villa d'Hiver Heritage French Chalet (02 Ngo Thi Sy Street — Savoy Split-Stone & Timber Manor, Ward 4)",
         "is_french_villa": true,
@@ -5300,9 +5301,9 @@
         "url": "./assets/french_villas/fv_ll_01_ana_mandara_le_petit_manor.glb",
         "size_bytes": 1484200,
         "gltf_position": [
-          -1865.0,
-          -4.401,
-          -62.0
+          -2381.46,
+          10.437,
+          -554.065
         ],
         "rotation_y_rad": -3.420845,
         "name_vi": "Dinh thự Trung tâm Le Petit Dalat — Ana Mandara Số 02 Lê Lai (Đại tá Jean O'Neill 1929)",
@@ -5318,9 +5319,9 @@
         "url": "./assets/french_villas/fv_ll_02_ana_mandara_villa_03_normandy.glb",
         "size_bytes": 1437992,
         "gltf_position": [
-          -1928.0,
-          -3.06,
-          -88.0
+          -2403.282,
+          6.935,
+          -597.848
         ],
         "rotation_y_rad": -3.211406,
         "name_vi": "Biệt thự Pháp cổ Villa 03 Ana Mandara Lê Lai (Normandy Colombage Khung Gỗ Lộ Thiên)",
@@ -5336,9 +5337,9 @@
         "url": "./assets/french_villas/fv_ll_03_ana_mandara_villa_07_brittany_pool.glb",
         "size_bytes": 1438004,
         "gltf_position": [
-          -1992.0,
-          -1.079,
-          -46.0
+          -2437.441,
+          11.458,
+          -564.445
         ],
         "rotation_y_rad": -3.630285,
         "name_vi": "Biệt thự Pháp cổ Villa 07 Ana Mandara Lê Lai (Bretagne Mái Đá Chẻ & Hồ Bơi Nước Ấm Đồi Thông)",
@@ -5354,9 +5355,9 @@
         "url": "./assets/french_villas/fv_ll_04_ana_mandara_villa_11_provence.glb",
         "size_bytes": 1438012,
         "gltf_position": [
-          -2056.0,
-          -3.341,
-          -14.0
+          -2404.263,
+          23.529,
+          -493.274
         ],
         "rotation_y_rad": -3.001966,
         "name_vi": "Biệt thự Pháp cổ Villa 11 Ana Mandara Lê Lai (Vòm Cuốn Romanesque Provence)",
@@ -5372,9 +5373,9 @@
         "url": "./assets/french_villas/fv_ll_05_ana_mandara_villa_14_cochinchine_spa.glb",
         "size_bytes": 1438012,
         "gltf_position": [
-          -2118.0,
-          -1.783,
-          22.0
+          -2318.009,
+          2.114,
+          -524.949
         ],
         "rotation_y_rad": -3.403392,
         "name_vi": "Biệt thự Pháp cổ Villa 14 La Cochinchine Spa — Ana Mandara Lê Lai (Tháp Tròn & Mái Vảy Cá)",
@@ -5390,9 +5391,9 @@
         "url": "./assets/french_villas/fv_ll_06_ana_mandara_villa_17_basque.glb",
         "size_bytes": 1438012,
         "gltf_position": [
-          -2175.0,
-          -8.502,
-          -38.0
+          -2285.47,
+          -6.494,
+          -539.99
         ],
         "rotation_y_rad": -2.879793,
         "name_vi": "Biệt thự Pháp cổ Villa 17 Ana Mandara Lê Lai (Basque Mái Hiên Rộng & Ban Công Gỗ Thông)",
@@ -5408,9 +5409,9 @@
         "url": "./assets/french_villas/fv_ll_07_ana_mandara_villa_22_savoy_chalet.glb",
         "size_bytes": 1474112,
         "gltf_position": [
-          -2035.0,
-          0.135,
-          78.0
+          -2373.679,
+          -0.635,
+          -662.339
         ],
         "rotation_y_rad": -3.700098,
         "name_vi": "Biệt thự Pháp cổ Villa 22 Ana Mandara Lê Lai (Chalet Savoie Đá Chẻ Xám Xanh & Gỗ Thông)",
@@ -5426,9 +5427,9 @@
         "url": "./assets/french_villas/fv_ltk_01_ly_thuong_kiet_02_normandy_hill_manor.glb",
         "size_bytes": 1399692,
         "gltf_position": [
-          1520.0,
-          19.445,
-          -420.0
+          1539.71,
+          13.756,
+          -396.32
         ],
         "rotation_y_rad": -3.577925,
         "name_vi": "Dinh Thự Pháp Cổ Số 02 Lý Thường Kiệt — Kiến Trúc Normandy Tháp Tròn Đồi Đông Bắc Ga Đà Lạt (Phường 9)",
@@ -5462,9 +5463,9 @@
         "url": "./assets/french_villas/fv_ltk_03_ly_thuong_kiet_18_brittany_slate_villa.glb",
         "size_bytes": 1399664,
         "gltf_position": [
-          1670.0,
-          28.527,
-          -530.0
+          1696.979,
+          28.843,
+          -538.288
         ],
         "rotation_y_rad": -3.735005,
         "name_vi": "Biệt Thự Pháp Cổ Số 18 Lý Thường Kiệt — Kiến Trúc Bretagne Mái Đá Chẻ & Chân Đế Đá Hoa Cương (Phường 9)",
@@ -5480,11 +5481,11 @@
         "url": "./assets/french_villas/fv_ltk_04_ly_thuong_kiet_26_mansard_noble_manor.glb",
         "size_bytes": 1399676,
         "gltf_position": [
-          1745.0,
-          31.275,
-          -585.0
+          1746.414,
+          30.93,
+          -582.502
         ],
-        "rotation_y_rad": -3.804818,
+        "rotation_y_rad": -4.066617,
         "name_vi": "Dinh Thự Pháp Cổ Số 26 Lý Thường Kiệt — Kiến Trúc Tân Cổ Điển Mái Mansard 2 Độ Dốc (Phường 9, Đà Lạt)",
         "name_en": "Villa No. 26 Ly Thuong Kiet — French Neo-Classical Double-Slope Mansard Slate Manor (Ward 9, Dalat)",
         "is_french_villa": true,
@@ -5498,9 +5499,9 @@
         "url": "./assets/french_villas/fv_nb_08_doc_nha_bo_dao_duy_tu_lower_stair_shophouses.glb",
         "size_bytes": 1437964,
         "gltf_position": [
-          -1285.0,
-          4.06,
-          735.0
+          -1270.567,
+          4.675,
+          719.765
         ],
         "rotation_y_rad": -3.769911,
         "name_vi": "Dãy Phố Pháp Giật Cấp & Bậc Thang Đá Chẻ Chân Dốc Nhà Bò (Đầu Đường Đào Duy Từ, Phường 3, Đà Lạt)",
@@ -5516,9 +5517,9 @@
         "url": "./assets/french_villas/fv_nb_09_doc_nha_bo_mid_slope_retaining_villas.glb",
         "size_bytes": 1372296,
         "gltf_position": [
-          -1342.0,
-          -3.629,
-          808.0
+          -1325.175,
+          -6.19,
+          818.813
         ],
         "rotation_y_rad": -3.839724,
         "name_vi": "Cụm Biệt Thự Phố Giật Cấp & Tường Kè Đá Chẻ Lưng Chừng Dốc Nhà Bò (Đường Đào Duy Từ, Phường 3, Đà Lạt)",
@@ -5535,7 +5536,7 @@
         "size_bytes": 1373056,
         "gltf_position": [
           -1396.0,
-          5.514,
+          3.801,
           882.0
         ],
         "rotation_y_rad": -3.700098,
@@ -5552,9 +5553,9 @@
         "url": "./assets/french_villas/fv_nd_04_mercure_nguyen_du_main_chateau_03.glb",
         "size_bytes": 1372296,
         "gltf_position": [
-          1365.0,
-          9.278,
-          -248.0
+          1532.447,
+          39.493,
+          -650.953
         ],
         "rotation_y_rad": -3.455752,
         "name_vi": "Dinh Thự Pháp Cổ Trung Tâm Grand Mercure Dalat Resort (Số 03 Nguyễn Du, Phường 9 — Mái Mansard Đá Chẻ & Vòm Cuốn)",
@@ -5570,9 +5571,9 @@
         "url": "./assets/french_villas/fv_nd_05_mercure_nguyen_du_normandy_pool_villa.glb",
         "size_bytes": 1399684,
         "gltf_position": [
-          1422.0,
-          9.883,
-          -268.0
+          1596.753,
+          35.842,
+          -599.128
         ],
         "rotation_y_rad": -3.525565,
         "name_vi": "Biệt Thự Pháp Cổ Khu Vườn Thông & Hồ Bơi Nước Ấm Grand Mercure (Số 03A Nguyễn Du, Phường 9 — Normandy Colombage)",
@@ -5588,9 +5589,9 @@
         "url": "./assets/french_villas/fv_nd_06_nguyen_du_villa_09_brittany_slate.glb",
         "size_bytes": 1399688,
         "gltf_position": [
-          1488.0,
-          11.595,
-          -294.0
+          1453.903,
+          9.641,
+          -277.278
         ],
         "rotation_y_rad": -3.403392,
         "name_vi": "Biệt Thự Pháp Cổ Số 09 Nguyễn Du — Kiến Trúc Đá Chẻ Bretagne Dưới Tán Thông Cổ Thụ (Phường 9, Đà Lạt)",
@@ -5606,11 +5607,11 @@
         "url": "./assets/french_villas/fv_nd_07_nguyen_du_villa_25_provence_rose_manor.glb",
         "size_bytes": 1399684,
         "gltf_position": [
-          1564.0,
-          13.407,
-          -326.0
+          1560.413,
+          13.655,
+          -324.852
         ],
-        "rotation_y_rad": -3.577925,
+        "rotation_y_rad": -4.363323,
         "name_vi": "Biệt Thự Pháp Cổ Số 25–27 Nguyễn Du — Phong Cách Provence – Savoy Vườn Hồng & Giàn Gỗ Thông (Phường 9, Đà Lạt)",
         "name_en": "Villa No. 25-27 Nguyen Du — Provence-Savoy Rose Garden Heritage French Villa (Ward 9, Dalat)",
         "is_french_villa": true,
@@ -5624,9 +5625,9 @@
         "url": "./assets/french_villas/fv_nvt_08_nguyen_van_troi_12_colonial_avenue_villa.glb",
         "size_bytes": 1399680,
         "gltf_position": [
-          -680.0,
-          23.882,
-          -480.0
+          -666.903,
+          19.908,
+          -495.115
         ],
         "rotation_y_rad": -1.675516,
         "name_vi": "Biệt Thự Pháp Cổ Số 12 Nguyễn Văn Trỗi — Trục Phố Kiến Trúc Thời Pháp Thuộc Trung Tâm Phường 2 (Đà Lạt)",
@@ -5642,9 +5643,9 @@
         "url": "./assets/french_villas/fv_nvt_09_nguyen_van_troi_48_savoy_brittany_manor.glb",
         "size_bytes": 1399596,
         "gltf_position": [
-          -730.0,
-          35.425,
-          -690.0
+          -714.165,
+          37.148,
+          -703.774
         ],
         "rotation_y_rad": -1.780236,
         "name_vi": "Biệt Thự Pháp Cổ Số 48 Nguyễn Văn Trỗi — Kiến Trúc Savoy – Bretagne Tầng Hầm Đá Chẻ & Mái Đá Phiến (Phường 2)",
@@ -5660,11 +5661,11 @@
         "url": "./assets/french_villas/fv_pdp_10_phan_dinh_phung_60_grand_mansard_manor.glb",
         "size_bytes": 1399704,
         "gltf_position": [
-          -840.0,
-          55.325,
-          -610.0
+          -815.116,
+          53.553,
+          -610.455
         ],
-        "rotation_y_rad": -2.356194,
+        "rotation_y_rad": -1.832595,
         "name_vi": "Dinh Thự Pháp Cổ Số 60–96 Phan Đình Phùng — Kiến Trúc Tân Cổ Điển Mái Mansard Trung Tâm Phường 2 (Đà Lạt)",
         "name_en": "Villa No. 60-96 Phan Dinh Phung — Grand French Neoclassical Mansard Slate Avenue Manor (Ward 2, Dalat)",
         "is_french_villa": true,
@@ -5679,7 +5680,7 @@
         "size_bytes": 1399700,
         "gltf_position": [
           -445.0,
-          35.244,
+          35.053,
           -1068.0
         ],
         "rotation_y_rad": -1.884956,
@@ -5696,9 +5697,9 @@
         "url": "./assets/french_villas/fv_pdtv_09_phu_dong_thien_vuong_02_normandy_manor.glb",
         "size_bytes": 1399672,
         "gltf_position": [
-          -388.0,
-          25.95,
-          -1485.0
+          -385.154,
+          26.889,
+          -1465.204
         ],
         "rotation_y_rad": -1.954769,
         "name_vi": "Dinh Thự Pháp Cổ Số 02 Phù Đổng Thiên Vương — Kiến Trúc Normandy Tháp Tròn Gần Ngã Năm Đại Học (Phường 8)",
@@ -5714,11 +5715,11 @@
         "url": "./assets/french_villas/fv_pdtv_10_phu_dong_thien_vuong_15_anada_pine_villa.glb",
         "size_bytes": 1399684,
         "gltf_position": [
-          -342.0,
-          23.485,
-          -1720.0
+          -342.369,
+          22.906,
+          -1709.975
         ],
-        "rotation_y_rad": -2.024582,
+        "rotation_y_rad": -2.80998,
         "name_vi": "Biệt Thự Pháp Cổ Số 15 Phù Đổng Thiên Vương — Khu Biệt Thự Đồi Thông Anada (Kiến Trúc Savoy – Bretagne, Phường 8)",
         "name_en": "Villa No. 15 Phu Dong Thien Vuong — Anada Pine-Hillside Savoy-Brittany Heritage Villa (Ward 8, Dalat)",
         "is_french_villa": true,
@@ -5733,7 +5734,7 @@
         "size_bytes": 1494236,
         "gltf_position": [
           -2305.0,
-          3.737,
+          3.765,
           -3295.0
         ],
         "rotation_y_rad": -3.001966,
@@ -5751,7 +5752,7 @@
         "size_bytes": 1400460,
         "gltf_position": [
           -2256.0,
-          9.86,
+          8.291,
           -3264.0
         ],
         "rotation_y_rad": -3.403392,
@@ -5769,7 +5770,7 @@
         "size_bytes": 1399704,
         "gltf_position": [
           -2354.0,
-          3.746,
+          3.87,
           -3255.0
         ],
         "rotation_y_rad": -2.687807,
@@ -5786,9 +5787,9 @@
         "url": "./assets/french_villas/fv_qt_08_quang_trung_basque_spanish_villa_03.glb",
         "size_bytes": 1372296,
         "gltf_position": [
-          1318.0,
-          23.046,
-          -92.0
+          1290.931,
+          22.683,
+          -78.02
         ],
         "rotation_y_rad": -5.096361,
         "name_vi": "Biệt Thự Cổ Phong Cách Xứ Basque – Pháp Đường Quang Trung (Số 03 Quang Trung, Phường 9 — Mái Dốc Rộng & Vòm Loggia Đá Chẻ)",
@@ -5804,9 +5805,9 @@
         "url": "./assets/french_villas/fv_qt_09_quang_trung_railway_quarter_manor_07.glb",
         "size_bytes": 1372296,
         "gltf_position": [
-          1396.0,
-          26.042,
-          -136.0
+          1377.316,
+          22.869,
+          -158.081
         ],
         "rotation_y_rad": -5.026548,
         "name_vi": "Biệt Thự Pháp Cổ Khu Quan Chức Hỏa Xa Đông Dương (Số 07 Quang Trung — Đối Diện Ga Đà Lạt, Normandy Tháp Tròn 1938)",
@@ -5822,9 +5823,9 @@
         "url": "./assets/french_villas/fv_qt_10_quang_trung_yersin_junction_mansard_15.glb",
         "size_bytes": 1372292,
         "gltf_position": [
-          1474.0,
-          25.502,
-          -178.0
+          1487.839,
+          27.62,
+          -163.821
         ],
         "rotation_y_rad": -5.148721,
         "name_vi": "Dinh Thự Pháp Cổ Số 15 Quang Trung — Mái Đá Chẻ Mansard 2 Độ Dốc & Cửa Chớp Xanh Lá Thông (Phường 9, Đà Lạt)",
@@ -5877,7 +5878,7 @@
         "size_bytes": 1399596,
         "gltf_position": [
           1168.0,
-          21.199,
+          20.619,
           -298.0
         ],
         "rotation_y_rad": -3.926991,
@@ -5895,7 +5896,7 @@
         "size_bytes": 1399676,
         "gltf_position": [
           1228.0,
-          23.02,
+          22.363,
           -342.0
         ],
         "rotation_y_rad": -3.839724,
@@ -5913,7 +5914,7 @@
         "size_bytes": 1476724,
         "gltf_position": [
           830.522,
-          -6.511,
+          -8.505,
           517.827
         ],
         "rotation_y_rad": -6.211103,
@@ -5930,11 +5931,11 @@
         "url": "./assets/french_villas/fv_thd_02_villa_15_brittany.glb",
         "size_bytes": 1479484,
         "gltf_position": [
-          851.496,
-          2.079,
-          461.169
+          856.371,
+          -3.704,
+          468.157
         ],
-        "rotation_y_rad": -3.069511,
+        "rotation_y_rad": -2.807712,
         "name_vi": "Biệt thự Pháp cổ Số 15 Trần Hưng Đạo (Biệt thự Đá Chẻ Bretagne)",
         "name_en": "Villa No. 15 Tran Hung Dao (Brittany Split-Slate Manor)",
         "is_french_villa": true,
@@ -5949,7 +5950,7 @@
         "size_bytes": 1477388,
         "gltf_position": [
           912.392,
-          -30.689,
+          -32.006,
           511.572
         ],
         "rotation_y_rad": -6.139196,
@@ -5967,7 +5968,7 @@
         "size_bytes": 1436928,
         "gltf_position": [
           987.294,
-          -30.046,
+          -31.581,
           497.441
         ],
         "rotation_y_rad": -6.098879,
@@ -5985,7 +5986,7 @@
         "size_bytes": 1436932,
         "gltf_position": [
           942.261,
-          -20.066,
+          -21.723,
           446.835
         ],
         "rotation_y_rad": -2.957286,
@@ -6003,7 +6004,7 @@
         "size_bytes": 1436924,
         "gltf_position": [
           1033.337,
-          -4.193,
+          -6.254,
           430.086
         ],
         "rotation_y_rad": -2.943323,
@@ -6021,7 +6022,7 @@
         "size_bytes": 1436916,
         "gltf_position": [
           1068.295,
-          -23.84,
+          -25.722,
           482.22
         ],
         "rotation_y_rad": -6.084916,
@@ -6038,11 +6039,11 @@
         "url": "./assets/french_villas/fv_thd_08_villa_19_brittany_manor.glb",
         "size_bytes": 1436856,
         "gltf_position": [
-          1118.767,
-          -7.86,
-          412.153
+          1119.535,
+          -8.675,
+          409.454
         ],
-        "rotation_y_rad": -2.953272,
+        "rotation_y_rad": -4.524068,
         "name_vi": "Biệt thự Pháp cổ Số 19 Trần Hưng Đạo (Dinh thự Mái Đá Chẻ Bretagne)",
         "name_en": "Villa No. 19 Tran Hung Dao (Brittany Twin-Wing Slate Residence)",
         "is_french_villa": true,
@@ -6057,7 +6058,7 @@
         "size_bytes": 1436948,
         "gltf_position": [
           1152.126,
-          -28.277,
+          -30.053,
           464.33
         ],
         "rotation_y_rad": -6.094864,
@@ -6075,7 +6076,7 @@
         "size_bytes": 1436916,
         "gltf_position": [
           1234.967,
-          -39.412,
+          -42.358,
           450.695
         ],
         "rotation_y_rad": -6.097133,
@@ -6092,9 +6093,9 @@
         "url": "./assets/french_villas/fv_thd_11_villa_26_basque_veranda.glb",
         "size_bytes": 1436956,
         "gltf_position": [
-          1207.441,
-          -11.767,
-          396.349
+          1208.917,
+          -20.49,
+          412.281
         ],
         "rotation_y_rad": -2.955541,
         "name_vi": "Biệt thự Pháp cổ Số 26 Trần Hưng Đạo (Biệt thự Hiên Gỗ Đồi Thông)",
@@ -6111,7 +6112,7 @@
         "size_bytes": 1436916,
         "gltf_position": [
           1319.534,
-          -36.259,
+          -37.876,
           432.232
         ],
         "rotation_y_rad": -6.078807,
@@ -6129,7 +6130,7 @@
         "size_bytes": 1436944,
         "gltf_position": [
           1299.829,
-          -21.4,
+          -25.334,
           376.572
         ],
         "rotation_y_rad": -2.937215,
@@ -6147,7 +6148,7 @@
         "size_bytes": 1373068,
         "gltf_position": [
           -644.0,
-          16.494,
+          15.175,
           429.0
         ],
         "rotation_y_rad": -5.969026,
@@ -6164,9 +6165,9 @@
         "url": "./assets/french_villas/fv_tp_02_sammy_tran_phu_normandy_grand_manor.glb",
         "size_bytes": 1372296,
         "gltf_position": [
-          -485.0,
-          21.002,
-          396.0
+          -491.145,
+          18.309,
+          432.913
         ],
         "rotation_y_rad": -6.073746,
         "name_vi": "Dinh Thự Pháp Cổ Số 01 Trần Phú — Khu Biệt Thự Sammy Đà Lạt (Normandy Tháp Tròn & Hành Lang Vòm Cuốn)",
@@ -6182,11 +6183,11 @@
         "url": "./assets/french_villas/fv_tp_03_toa_giam_muc_domaine_bishopric_manor.glb",
         "size_bytes": 1372296,
         "gltf_position": [
-          -1068.0,
-          8.97,
-          528.0
+          -1057.384,
+          11.262,
+          516.55
         ],
-        "rotation_y_rad": -2.879793,
+        "rotation_y_rad": -3.141592,
         "name_vi": "Dinh Thự Pháp Cổ Đồi Tòa Giám Mục Đà Lạt (Số 09 Nguyễn Thái Học – Trục Đồi Trần Phú — Bretagne Đá Chẻ 1938)",
         "name_en": "Dalat Bishopric Hill Heritage French Brittany Split-Slate Manor (09 Nguyen Thai Hoc - Tran Phu Hill)",
         "is_french_villa": true,
@@ -6200,11 +6201,11 @@
         "url": "./assets/french_villas/fv_tqd_05_tran_quang_dieu_02_royal_guard_manor.glb",
         "size_bytes": 1400484,
         "gltf_position": [
-          1895.0,
-          -42.492,
-          790.0
+          1914.439,
+          -51.464,
+          783.632
         ],
-        "rotation_y_rad": -2.827433,
+        "rotation_y_rad": -2.565634,
         "name_vi": "Dinh Thự Pháp Cổ Số 02 Trần Quang Diệu — Tư Dinh & Biệt Thự Cận Vệ Rừng Thông Đồi Dinh I (Phường 10, Đà Lạt)",
         "name_en": "Villa No. 02 Tran Quang Dieu — King I Palace Guard & Aide-de-Camp French Neoclassical Manor (Ward 10, Dalat)",
         "is_french_villa": true,
@@ -6219,7 +6220,7 @@
         "size_bytes": 1400448,
         "gltf_position": [
           2010.0,
-          -30.7,
+          -33.728,
           850.0
         ],
         "rotation_y_rad": -2.932153,
@@ -6236,9 +6237,9 @@
         "url": "./assets/french_villas/fv_tqd_07_tran_quang_dieu_18_brittany_pine_estate.glb",
         "size_bytes": 1399652,
         "gltf_position": [
-          2135.0,
-          -10.547,
-          915.0
+          2143.308,
+          -11.054,
+          896.807
         ],
         "rotation_y_rad": -3.036873,
         "name_vi": "Biệt Thự Pháp Cổ Số 18 Trần Quang Diệu — Dinh Thự Đá Chẻ Bretagne Rừng Thông Đồi Dinh I (Phường 10, Đà Lạt)",
@@ -6254,11 +6255,11 @@
         "url": "./assets/french_villas/fv_tvv_01_trieu_viet_vuong_02_dinh3_gate_normandy_manor.glb",
         "size_bytes": 1400464,
         "gltf_position": [
-          -1185.0,
-          19.42,
-          965.0
+          -1189.33,
+          17.939,
+          963.644
         ],
-        "rotation_y_rad": -3.630285,
+        "rotation_y_rad": -3.106686,
         "name_vi": "Dinh Thự Pháp Cổ Số 02 Triệu Việt Vương — Đầu Cổng Đồi Dinh III (Khuôn Viên 1.356,38m², Kiến Trúc Normandy Tháp Tròn, Phường 4)",
         "name_en": "Villa No. 02 Trieu Viet Vuong — Palace III Gatehouse Normandy Conical-Turret 1,356m2 Heritage Manor (Ward 4, Dalat)",
         "is_french_villa": true,
@@ -6272,9 +6273,9 @@
         "url": "./assets/french_villas/fv_tvv_02_trieu_viet_vuong_16_colombage_pine_villa.glb",
         "size_bytes": 1399684,
         "gltf_position": [
-          -1255.0,
-          26.908,
-          1060.0
+          -1240.071,
+          26.325,
+          1039.947
         ],
         "rotation_y_rad": -3.752458,
         "name_vi": "Biệt Thự Pháp Cổ Số 16 Triệu Việt Vương — Kiến Trúc Normandy Khung Gỗ Lộ Thiên Colombage Giữa Rừng Thông (Phường 4)",
@@ -6291,7 +6292,7 @@
         "size_bytes": 1399664,
         "gltf_position": [
           -1330.0,
-          25.689,
+          25.65,
           1155.0
         ],
         "rotation_y_rad": -3.700098,
@@ -6308,11 +6309,11 @@
         "url": "./assets/french_villas/fv_tvv_04_trieu_viet_vuong_36_mansard_forest_manor.glb",
         "size_bytes": 1399668,
         "gltf_position": [
-          -1410.0,
-          33.083,
-          1250.0
+          -1380.283,
+          27.893,
+          1248.398
         ],
-        "rotation_y_rad": -3.525565,
+        "rotation_y_rad": -5.096361,
         "name_vi": "Dinh Thự Pháp Cổ Số 36 Triệu Việt Vương — Kiến Trúc Tân Cổ Điển Mái Mansard Cửa Ngõ Rừng Thông Tuyền Lâm (Phường 3)",
         "name_en": "Villa No. 36 Trieu Viet Vuong — French Neo-Classical Double-Slope Mansard Pine-Forest Manor (Ward 3, Dalat)",
         "is_french_villa": true,
@@ -6362,34 +6363,15 @@
         "url": "./assets/french_villas/fv_yk_03_biet_dien_tran_le_xuan_hong_ngoc_villa.glb",
         "size_bytes": 1399664,
         "gltf_position": [
-          -1526.0,
-          -3.437,
-          -148.0
+          -1519.183,
+          -3.748,
+          -138.124
         ],
         "rotation_y_rad": -2.408554,
         "name_vi": "Biệt Thự Hồng Ngọc & Vườn Hoa Nhật Bản — Quần Thể Biệt Điện Trần Lệ Xuân (Số 02B Yết Kiêu, Phường 5, Đà Lạt)",
         "name_en": "Hong Ngoc (Ruby) Heritage French Villa & Japanese Garden — Tran Le Xuan Palace Complex (02B Yet Kieu)",
         "is_french_villa": true,
         "architectural_style": "Normandy Conical-Turret & Rose-Tinted Stucco Heritage Villa"
-      },
-      {
-        "id": "tc_01_thien_vien_truc_lam_complex",
-        "filename": "tc_01_thien_vien_truc_lam_complex.glb",
-        "ext": ".glb",
-        "tile_id": "T_E00_S02",
-        "url": "./assets/tourism_complexes/tc_01_thien_vien_truc_lam_complex.glb",
-        "size_bytes": 1819584,
-        "gltf_position": [
-          -985.0,
-          -76.378,
-          3795.0
-        ],
-        "rotation_y_rad": -3.752458,
-        "name_vi": "Quần thể Thiền viện Trúc Lâm Đà Lạt & Bến Hồ Tuyền Lâm (LOD0)",
-        "name_en": "Truc Lam Zen Monastery Complex & Tuyen Lam Lakeside Steps (LOD0)",
-        "is_french_villa": false,
-        "architectural_style": "Vietnamese Truc Lam Zen Buddhist Architecture (2-Tier Curved Pagoda Roofs)",
-        "description_vi": "Quần thể Thiền viện Trúc Lâm Đà Lạt cấp LOD0 trên đỉnh núi Phượng Hoàng (khởi dựng 1993-1994): Chánh điện 192m2 mái đao cong 2 tầng có cổ lầu, Lầu Chuông Đại Hồng Chung 1,1 tấn, Gác Trống, Tổ Đường, Nội viện Tăng - Ni, Vườn hoa giàn Móng Cọp, Hồ Tĩnh Tâm và 140 bậc thang đá qua 3 Cổng Tam Quan dẫn thẳng xuống bến thuyền Hồ Tuyền Lâm (1375.0m MSL)."
       },
       {
         "id": "tc_02_cap_treo_doi_robin_truc_lam",
@@ -6399,9 +6381,9 @@
         "url": "./assets/tourism_complexes/tc_02_cap_treo_doi_robin_truc_lam.glb",
         "size_bytes": 1821012,
         "gltf_position": [
-          0.0,
-          0.0,
-          0.0
+          -165.0,
+          77.034,
+          1894.35
         ],
         "rotation_y_rad": 0.0,
         "name_vi": "Tuyến Cáp treo Đồi Robin – Trúc Lâm 2,26km (2 Nhà ga, 12 Trụ thép & 24 Cabin)",
@@ -6409,101 +6391,6 @@
         "is_french_villa": false,
         "architectural_style": "Doppelmayr Austrian Alpine Ropeway & Da Lat Panorama Terminals",
         "description_vi": "Tuyến Cáp treo Đà Lạt (Đồi Robin – Thiền viện Trúc Lâm) dài 2.267m công nghệ Doppelmayr (Áo) khánh thành năm 2003: gồm Nhà ga Đồi Robin (1517m) kèm đài ngắm cảnh Panorama, Nhà ga Trúc Lâm trên núi Phượng Hoàng, 12 trụ tháp thép lattice xuyên rừng thông (đỉnh cao nhất tại trụ T04-T05), hệ dây cáp đôi võng catenary và 24 cabin đa sắc tỏa sáng ấm vào ban đêm."
-      },
-      {
-        "id": "tc_06_chua_linh_an_71m_and_samten_hills",
-        "filename": "tc_06_chua_linh_an_71m_and_samten_hills.glb",
-        "ext": ".glb",
-        "tile_id": "T_W06_S06",
-        "url": "./assets/tourism_complexes/tc_06_chua_linh_an_71m_and_samten_hills.glb",
-        "size_bytes": 1813052,
-        "gltf_position": [
-          0.0,
-          0.0,
-          0.0
-        ],
-        "rotation_y_rad": 0.0,
-        "name_vi": "Quần thể Chùa Linh Ẩn Nam Ban (Đại Tượng Quan Thế Âm 71m, 500 Tượng Quan Âm) & Khu Tâm linh Samten Hills Dalat (Đại Bảo Tháp Kinh Luân 37,22m) (LOD0)",
-        "name_en": "Linh An Pagoda Complex (71m Colossal Guanyin, 500 Guanyin Garden) & Samten Hills Dalat Vajrayana Sanctuary (37.22m 200-Ton 24K Gold Prayer Wheel) (LOD0)",
-        "is_french_villa": false,
-        "architectural_style": "Vietnamese Mahayana Hillside Sanctuary (71m Colossal Guanyin) & Himalayan Vajrayana Golden Prayer Wheel (37.22m Guinness Record)",
-        "description_vi": "Tổ hợp 2 quần thể du lịch văn hóa – tâm linh quy mô kỷ lục vùng vành đai RING_3 ngoại vi Đà Lạt cấp LOD0: (1) Quần thể Chùa Linh Ẩn (Đường Ba Đình, Thị trấn Nam Ban, Huyện Lâm Hà, sát Thác Voi — ô T_W06_S06) rộng 4ha với Đại tượng Bồ Tát Quan Thế Âm lộ thiên cao đúng 71.0m (cao nhất Lâm Đồng / Việt Nam, có 250 bậc thang trong lòng tượng), Chánh điện rộng 1.400m² mái ngói đỏ đao cong 2 tầng kèm cặp rồng xi măng dài 22m, Tượng Phật Di Lặc trắng cao 12.5m (rộng 6.5m, ngang 9.0m) và Vườn Tịnh Thánh quy tụ gần 500 pho tượng Quan Thế Âm xếp hàng trang nghiêm; (2) Quần thể Không gian Văn hóa Tâm linh Phật giáo Kim Cương Thừa Samten Hills Dalat (Thôn Kambute, Xã Tu Tra, Huyện Đơn Dương — ô T_E01_S12) với Đại Bảo Tháp Kinh Luân Drigung Kagyu Rinchen Khorchen Khorwe Go Gek bằng đồng tinh khiết dát vàng 24K cao đúng 37.22m, đường kính 16.53m, nặng 200 tấn (Kỷ lục Guinness Thế giới), Nhà trưng bày Di sản Phật giáo Himalaya, Tượng Phật Vô Lượng Thọ 10.5m, Tượng Phật Di Lặc thếp vàng 10.5m và Nhà Dâng Đèn Bơ."
-      },
-      {
-        "id": "tc_07_thung_lung_vang_lang_cu_lan_and_linh_quy_phap_an",
-        "filename": "tc_07_thung_lung_vang_lang_cu_lan_and_linh_quy_phap_an.glb",
-        "ext": ".glb",
-        "tile_id": "T_W04_N03",
-        "url": "./assets/tourism_complexes/tc_07_thung_lung_vang_lang_cu_lan_and_linh_quy_phap_an.glb",
-        "size_bytes": 1819624,
-        "gltf_position": [
-          0.0,
-          0.0,
-          0.0
-        ],
-        "rotation_y_rad": 0.0,
-        "name_vi": "Quần thể Khu Du lịch Sinh thái Thung lũng Vàng – Làng Văn hóa K'Ho Làng Cù Lần & Chùa Linh Quy Pháp Ấn (Cổng Trời Quán Chiếu Đường) (LOD0)",
-        "name_en": "Golden Valley Bonsai Park – Cu Lan K'Ho Cultural Village (16.5m Nha Rong, Heart Lake) & Linh Quy Phap An Cloud Pagoda (Quan Chieu Duong & 3 Torii Sky Gates) (LOD0)",
-        "is_french_villa": false,
-        "architectural_style": "K'Ho Central Highlands Nha Rong Stilt Village & Zen Cloud Sanctuary with Torii Sky Gates",
-        "description_vi": "Tổ hợp 2 quần thể du lịch sinh thái – văn hóa bản địa và thiền viện săn mây vùng vành đai RING_2 / RING_3 cấp LOD0: (1) Quần thể Khu Du lịch Sinh thái Thung lũng Vàng & Làng Văn hóa K'Ho Làng Cù Lần (Xã Lát, Huyện Lạc Dương — ô T_W04_N03) rộng 30ha dưới chân núi Lang Biang với Nhà Rông truyền thống của người K'Ho cao 16.5m, sân lửa trại cồng chiêng, Chợ Chồm Hổm, 8 ngôi nhà sàn mái tranh, Hồ Trái Tim (alphaMode BLEND) kèm cầu treo dây văng gỗ dài 42m bắc qua Suối Cạn và Vườn Thiền Bonsai Tùng La Hán – Lầu Vọng Cảnh lục giác; (2) Quần thể Chùa Linh Quy Pháp Ấn – Cổng Trời Quán Chiếu Đường (Đồi 45, Xã Lộc Thành, Huyện Bảo Lâm — ô T_W06_S15) với điện Quán Chiếu Đường mái ngói nâu đen đao cong 2 tầng, sân vọng cảnh săn mây gắn 3 Cổng Trời Thần Đạo (Torii Sky Gates) tại 3 hướng Đông - Tây - Nam, Vườn Sỏi Thiền Định Tịnh Tâm Karesansui, Tam Giải Thoát Môn và bậc đá rừng trúc."
-      },
-      {
-        "id": "tc_08_thien_vien_van_hanh_linh_quang_and_clay_tunnel",
-        "filename": "tc_08_thien_vien_van_hanh_linh_quang_and_clay_tunnel.glb",
-        "ext": ".glb",
-        "tile_id": "T_E00_N01",
-        "url": "./assets/tourism_complexes/tc_08_thien_vien_van_hanh_linh_quang_and_clay_tunnel.glb",
-        "size_bytes": 1821012,
-        "gltf_position": [
-          0.0,
-          0.0,
-          0.0
-        ],
-        "rotation_y_rad": 0.0,
-        "name_vi": "Quần thể Thiền viện Vạn Hạnh (Bảo tượng Phật Thích Ca 24m) – Tổ đình Cổ tự Linh Quang (1931) & Khu Du lịch Đường Hầm Điêu Khắc Đất Sét – Hồ Vô Cực (LOD0)",
-        "name_en": "Van Hanh Zen Monastery (24m Sakyamuni Statue) – Linh Quang 1931 Ancient Pagoda (100m Dragon) & Da Lat Basalt Clay Sculpture Tunnel – Infinity Lake (LOD0)",
-        "is_french_villa": false,
-        "architectural_style": "Vietnamese Zen Monastery (24m Colossal Golden Sakyamuni & 1931 Ceramic Dragon) & Unfired Basalt Red Clay Sculpture Park",
-        "description_vi": "Tổ hợp 2 quần thể tâm linh – nghệ thuật điêu khắc biểu tượng của Đà Lạt cấp LOD0: (1) Quần thể Thiền viện Vạn Hạnh (Số 39/142 Phù Đổng Thiên Vương — ô T_E00_N01) với Bảo tượng Phật Thích Ca Niêm Hoa Vi Tiếu lộ thiên màu vàng cao đúng 24.0m, rộng 20.0m, nặng trên 60 tấn đặt trên đài sen và giả sơn hang động Tổ sư tham thiền, Chánh điện mái đao cong 2 tầng, kết hợp Tổ đình Cổ tự Linh Quang (khai sơn 1931) với tượng đài Quán Thế Âm trên thân rồng khảm sành dài 100m và Voi trắng 6 ngà (6m x 3m); (2) Quần thể Khu Du lịch Đường Hầm Điêu Khắc Đất Sét & Hồ Vô Cực (Đường Hoa Hồng, Hồ Tuyền Lâm — ô T_W01_S03) với Hồ Vô Cực đường kính 28.0m (alphaMode BLEND) có đôi tượng gương mặt Chàng K'Lang và Nàng H'Biang cao 6.2m hướng vào nhau, hào điêu khắc đất đỏ bazan không nung dài 1,2km và Ngôi nhà đất sét 90m² mái đắp nổi Bản đồ Việt Nam."
-      },
-      {
-        "id": "tc_09_chua_linh_son_linh_phong_and_la_phong_koi_garden",
-        "filename": "tc_09_chua_linh_son_linh_phong_and_la_phong_koi_garden.glb",
-        "ext": ".glb",
-        "tile_id": "T_W01_N00",
-        "url": "./assets/tourism_complexes/tc_09_chua_linh_son_linh_phong_and_la_phong_koi_garden.glb",
-        "size_bytes": 1819928,
-        "gltf_position": [
-          0.0,
-          0.0,
-          0.0
-        ],
-        "rotation_y_rad": 0.0,
-        "name_vi": "Quần thể Chùa Linh Sơn (1938) – Chùa Sư Nữ Linh Phong (1940) & Khu Du lịch Rừng Lá Phong Đà Lạt (Ngôi Nhà 132 Mái, Nhà Trống & Hồ Cá Koi Kokoro) (LOD0)",
-        "name_en": "Linh Son 1938 Pagoda (1,250kg Bronze Buddha) – Linh Phong 1940 Nunnery & Dalat Maple Forest Park (132-Roof Origami House, Drum House & Kokoro Koi Pond) (LOD0)",
-        "is_french_villa": false,
-        "architectural_style": "Vietnamese Imperial Heritage Buddhist Pagodas (1938-1940) & 132-Roof Origami Maple Bonsai Ecological Park",
-        "description_vi": "Tổ hợp 2 quần thể cổ tự Phật giáo lịch sử thập niên 1930–1940 và khu du lịch sinh thái kiến trúc Origami – Nhật Bản cấp LOD0: (1) Quần thể Chùa Linh Sơn (120 Nguyễn Văn Trỗi, xây dựng 1938–1940 trên đồi thông 4ha — ô T_W01_N00) với Cổng Tam Quan hướng Tây Nam, Chánh điện mái đao cong 2 tầng tôn trí Tượng Phật Thích Ca bằng đồng đúc năm 1952 (cao 1.7m, nặng 1.250kg) và Đại Hồng Chung 450kg, Bảo tháp bát giác 3 tầng, kết hợp Chùa Sư Nữ Linh Phong (72C Hoàng Hoa Thám, khởi dựng 1940); (2) Quần thể Khu Du lịch Rừng Lá Phong Đà Lạt (45 Đặng Thái Thân — ô T_E00_S01) rộng gần 5ha với Ngôi Nhà 132 Mái Origami, Nhà Trống ghép từ 20 mặt trống kính màu phát sáng ban đêm (alphaMode BLEND), Hồ Cá Koi Nhật Bản dài 36m kèm cầu gỗ đỏ, Quán cà phê Kokoro, Cổng Quần Long Hội Tụ và rừng hơn 2.000 cây Lá Phong Đỏ ôn đới."
-      },
-      {
-        "id": "tc_10_chua_thien_vuong_co_sat_and_van_thanh_flower_village",
-        "filename": "tc_10_chua_thien_vuong_co_sat_and_van_thanh_flower_village.glb",
-        "ext": ".glb",
-        "tile_id": "T_E01_S01",
-        "url": "./assets/tourism_complexes/tc_10_chua_thien_vuong_co_sat_and_van_thanh_flower_village.glb",
-        "size_bytes": 1817996,
-        "gltf_position": [
-          0.0,
-          0.0,
-          0.0
-        ],
-        "rotation_y_rad": 0.0,
-        "name_vi": "Quần thể Chùa Thiên Vương Cổ Sát (Chùa Tàu 1958 – 3 Tượng Phật Trầm Hương 1.500kg & Bàn Xoay Kỳ Diệu) & Khu Du lịch Làng Hoa Vạn Thành – Fresh Garden Đà Lạt (LOD0)",
-        "name_en": "Thien Vuong Co Sat 1958 Chinese Pagoda (Three 1,500kg Agarwood Buddhas & Magic Spinning Table) & Van Thanh 200ha Flower Village – Fresh Garden Dalat (LOD0)",
-        "is_french_villa": false,
-        "architectural_style": "Huayan Chinese Buddhist Monastery (1958) & European Windmill / Highland Agricultural Glasshouse Park",
-        "description_vi": "Tổ hợp quần thể tâm linh kiến trúc Hoa Nghiêm Tông và làng hoa du lịch sinh thái nhà kính cấp LOD0: (1) Quần thể Chùa Thiên Vương Cổ Sát (Chùa Tàu / Chùa Phật Trầm, số 385 Khe Sanh, Đồi Rồng — ô T_E01_S01) khởi dựng năm 1958 bởi Hòa thượng Thọ Dã với Cổng Tam Quan ngói lưu ly vàng, Từ Bi Bảo Điện thờ Phật Di Lặc cao 3m, Tứ Đại Thiên Vương và Chiếc Bàn Xoay Kỳ Diệu bằng gỗ, Quang Minh Bảo Điện hình tứ giác 12x12m cao 2 tầng (12m) tôn trí 3 pho tượng Tây Phương Tam Thánh bằng gỗ Trầm Hương cao 4m nặng 1.500kg mỗi pho thỉnh từ Hồng Kông năm 1958, cùng Đại tượng Phật Thích Ca lộ thiên cao trên 10m ngự đài sen trước bức phù điêu Cửu Long (9 rồng); (2) Quần thể Làng Hoa Truyền Thống Vạn Thành (200ha, 300 hộ trồng hoa) & KDL Fresh Garden Đà Lạt (40 - 90B Vạn Thành — ô T_W02_N00) với hệ thống nhà lồng kính vòm thép trồng hoa hồng/đồng tiền phát sáng 2700K ban đêm (alphaMode BLEND), Cối Xay Gió Hà Lan khổng lồ kết hoa Ngọc Thảo, Ngôi Nhà Hoa, Cổng Trời Âu, Hồ Nước Xanh và Động Băng Thiên Thần."
       },
       {
         "id": "agri_greenhouses_east_T_E02_N00",
@@ -6900,7 +6787,7 @@
         "url": "./assets/sourced_library/urban_props/prop_03_lakeside_wooden_pier.glb",
         "gltf_position": [
           409.0,
-          -0.1617,
+          -0.162,
           33.9
         ],
         "rotation_y_rad": -0.39,
@@ -6912,7 +6799,7 @@
         "url": "./assets/sourced_library/urban_props/prop_03_lakeside_wooden_pier.glb",
         "gltf_position": [
           -401.2,
-          -0.0504,
+          -0.05,
           144.1
         ],
         "rotation_y_rad": -3.13,
@@ -6923,9 +6810,9 @@
         "id": "tuyen_lam_pier_east",
         "url": "./assets/sourced_library/urban_props/prop_03_lakeside_wooden_pier.glb",
         "gltf_position": [
-          -725.6,
-          -98.4701,
-          3936.7
+          -714.513,
+          -97.42,
+          3932.108
         ],
         "rotation_y_rad": -0.4,
         "tile_id": "T_E00_S02",
@@ -6936,7 +6823,7 @@
         "url": "./assets/sourced_library/urban_props/prop_06_dalat_wooden_park_bench.glb",
         "gltf_position": [
           -85.0,
-          1.0169,
+          1.017,
           130.0
         ],
         "rotation_y_rad": -3.01,
@@ -6948,7 +6835,7 @@
         "url": "./assets/sourced_library/urban_props/prop_06_dalat_wooden_park_bench.glb",
         "gltf_position": [
           160.0,
-          2.2473,
+          2.247,
           55.0
         ],
         "rotation_y_rad": -2.47,
@@ -6960,7 +6847,7 @@
         "url": "./assets/sourced_library/urban_props/prop_06_dalat_wooden_park_bench.glb",
         "gltf_position": [
           -300.0,
-          2.2006,
+          2.201,
           160.0
         ],
         "rotation_y_rad": -3.05,
@@ -6972,7 +6859,7 @@
         "url": "./assets/sourced_library/urban_props/prop_07_dalat_flower_pergola_arch.glb",
         "gltf_position": [
           25.0,
-          1.8457,
+          1.846,
           115.0
         ],
         "rotation_y_rad": -1.02,
@@ -6984,7 +6871,7 @@
         "url": "./assets/sourced_library/urban_props/prop_07_dalat_flower_pergola_arch.glb",
         "gltf_position": [
           385.0,
-          2.0808,
+          2.081,
           115.0
         ],
         "rotation_y_rad": -1.38,
@@ -6996,7 +6883,7 @@
         "url": "./assets/sourced_library/urban_props/prop_13_dalat_horse_carriage_and_vintage_car.glb",
         "gltf_position": [
           530.0,
-          0.7707,
+          0.771,
           100.0
         ],
         "rotation_y_rad": -0.04,
@@ -7008,7 +6895,7 @@
         "url": "./assets/sourced_library/urban_props/prop_13_dalat_horse_carriage_and_vintage_car.glb",
         "gltf_position": [
           -335.0,
-          3.7688,
+          3.769,
           175.0
         ],
         "rotation_y_rad": -1.67,
@@ -7020,7 +6907,7 @@
         "url": "./assets/sourced_library/urban_props/prop_20_dalat_flower_festival_arch_and_wooden_signpost.glb",
         "gltf_position": [
           -20.0,
-          2.2269,
+          2.227,
           115.0
         ],
         "rotation_y_rad": -2.75,
@@ -7032,7 +6919,7 @@
         "url": "./assets/sourced_library/urban_props/prop_20_dalat_flower_festival_arch_and_wooden_signpost.glb",
         "gltf_position": [
           475.0,
-          1.0382,
+          1.038,
           100.0
         ],
         "rotation_y_rad": -1.67,
@@ -7044,7 +6931,7 @@
         "url": "./assets/sourced_library/urban_props/prop_15_dalat_night_market_soy_milk_stall_and_umbrella_set.glb",
         "gltf_position": [
           -860.0,
-          5.4717,
+          5.472,
           -182.0
         ],
         "rotation_y_rad": 0.25,
@@ -7055,8 +6942,8 @@
         "id": "cho_da_lat_soy_milk_2",
         "url": "./assets/sourced_library/urban_props/prop_15_dalat_night_market_soy_milk_stall_and_umbrella_set.glb",
         "gltf_position": [
-          -896.0,
-          2.8158,
+          -893.0,
+          2.619,
           -122.0
         ],
         "rotation_y_rad": -0.35,
@@ -7067,9 +6954,9 @@
         "id": "prenn_pass_mirror_1",
         "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
         "gltf_position": [
-          674.3,
-          -115.5572,
-          4241.1
+          675.448,
+          -115.632,
+          4238.328
         ],
         "rotation_y_rad": 0.92,
         "tile_id": "T_E00_S02",
@@ -7079,9 +6966,9 @@
         "id": "prenn_pass_mirror_2",
         "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
         "gltf_position": [
-          561.8,
-          -119.5584,
-          4293.5
+          562.948,
+          -119.488,
+          4290.728
         ],
         "rotation_y_rad": 0.61,
         "tile_id": "T_E00_S02",
@@ -7092,7 +6979,7 @@
         "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
         "gltf_position": [
           -4447.1,
-          49.7614,
+          49.761,
           2712.1
         ],
         "rotation_y_rad": 0.7,
@@ -7104,7 +6991,7 @@
         "url": "./assets/sourced_library/urban_props/prop_17_dalat_mountain_pass_convex_mirror_km_marker_and_guardrail_kit.glb",
         "gltf_position": [
           -3697.0,
-          -40.9545,
+          -40.955,
           2218.2
         ],
         "rotation_y_rad": 2.32,
@@ -7116,7 +7003,7 @@
         "url": "./assets/sourced_library/urban_props/prop_10_cau_dat_wooden_cloud_hunting_deck.glb",
         "gltf_position": [
           9820.0,
-          -30.1247,
+          -30.125,
           2660.0
         ],
         "rotation_y_rad": 0.52,
@@ -7677,7 +7564,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N00_Q2.glb",
-        "size_bytes": 2599576
+        "size_bytes": 2599572
       },
       {
         "id": "osm_buildings_T_E00_N00_Q3",
@@ -7701,7 +7588,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N01_Q1.glb",
-        "size_bytes": 6351112
+        "size_bytes": 6351108
       },
       {
         "id": "osm_buildings_T_E00_N01_Q2",
@@ -7717,7 +7604,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N01_Q3.glb",
-        "size_bytes": 5779076
+        "size_bytes": 5779072
       },
       {
         "id": "osm_buildings_T_E00_N01_Q4",
@@ -7725,7 +7612,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N01_Q4.glb",
-        "size_bytes": 4188048
+        "size_bytes": 4188044
       },
       {
         "id": "osm_buildings_T_E00_S01_Q1",
@@ -7733,7 +7620,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S01_Q1.glb",
-        "size_bytes": 8838352
+        "size_bytes": 8838348
       },
       {
         "id": "osm_buildings_T_E00_S01_Q2",
@@ -7749,7 +7636,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S01_Q3.glb",
-        "size_bytes": 4416288
+        "size_bytes": 4416284
       },
       {
         "id": "osm_buildings_T_E00_S01_Q4",
@@ -7757,7 +7644,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S01_Q4.glb",
-        "size_bytes": 4394348
+        "size_bytes": 4394340
       },
       {
         "id": "osm_buildings_T_E01_N00_Q1",
@@ -7789,7 +7676,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N00_Q4.glb",
-        "size_bytes": 4765988
+        "size_bytes": 4765980
       },
       {
         "id": "osm_buildings_T_W01_N00_Q1",
@@ -7797,7 +7684,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N00_Q1.glb",
-        "size_bytes": 4266440
+        "size_bytes": 4266436
       },
       {
         "id": "osm_buildings_T_W01_N00_Q2",
@@ -7821,7 +7708,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N00_Q4.glb",
-        "size_bytes": 5828124
+        "size_bytes": 5828120
       },
       {
         "id": "osm_buildings_T_E01_N01_Q1",
@@ -7837,7 +7724,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N01_Q2.glb",
-        "size_bytes": 5700872
+        "size_bytes": 5700868
       },
       {
         "id": "osm_buildings_T_E01_N01_Q3",
@@ -7845,7 +7732,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N01_Q3.glb",
-        "size_bytes": 6462388
+        "size_bytes": 6462384
       },
       {
         "id": "osm_buildings_T_E01_N01_Q4",
@@ -7853,7 +7740,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N01_Q4.glb",
-        "size_bytes": 5945868
+        "size_bytes": 5945864
       },
       {
         "id": "osm_buildings_T_E01_S01_Q1",
@@ -7869,7 +7756,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S01_Q2.glb",
-        "size_bytes": 6042200
+        "size_bytes": 6042196
       },
       {
         "id": "osm_buildings_T_E01_S01_Q3",
@@ -7877,7 +7764,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S01_Q3.glb",
-        "size_bytes": 4069028
+        "size_bytes": 4069024
       },
       {
         "id": "osm_buildings_T_E01_S01_Q4",
@@ -7885,7 +7772,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S01_Q4.glb",
-        "size_bytes": 5338136
+        "size_bytes": 5338132
       },
       {
         "id": "osm_buildings_T_W01_N01_Q1",
@@ -7917,7 +7804,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N01_Q4.glb",
-        "size_bytes": 6829900
+        "size_bytes": 6829896
       },
       {
         "id": "osm_buildings_T_W01_S01_Q1",
@@ -7941,7 +7828,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S01_Q3.glb",
-        "size_bytes": 1001240
+        "size_bytes": 1001232
       },
       {
         "id": "osm_buildings_T_W01_S01_Q4",
@@ -7965,7 +7852,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N02_Q2.glb",
-        "size_bytes": 2125400
+        "size_bytes": 2125392
       },
       {
         "id": "osm_buildings_T_E00_N02_Q3",
@@ -7989,7 +7876,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q1.glb",
-        "size_bytes": 4105988
+        "size_bytes": 4105968
       },
       {
         "id": "osm_buildings_T_E00_S02_Q2",
@@ -7997,7 +7884,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q2.glb",
-        "size_bytes": 5964336
+        "size_bytes": 5964332
       },
       {
         "id": "osm_buildings_T_E00_S02_Q3",
@@ -8005,7 +7892,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q3.glb",
-        "size_bytes": 4098516
+        "size_bytes": 4098504
       },
       {
         "id": "osm_buildings_T_E00_S02_Q4",
@@ -8013,7 +7900,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S02_Q4.glb",
-        "size_bytes": 4245884
+        "size_bytes": 4245872
       },
       {
         "id": "osm_buildings_T_E02_N00_Q1",
@@ -8021,7 +7908,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q1.glb",
-        "size_bytes": 2355268
+        "size_bytes": 2355264
       },
       {
         "id": "osm_buildings_T_E02_N00_Q2",
@@ -8029,7 +7916,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q2.glb",
-        "size_bytes": 2246668
+        "size_bytes": 2246664
       },
       {
         "id": "osm_buildings_T_E02_N00_Q3",
@@ -8037,7 +7924,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N00_Q3.glb",
-        "size_bytes": 2105268
+        "size_bytes": 2105264
       },
       {
         "id": "osm_buildings_T_E02_N00_Q4",
@@ -8053,7 +7940,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q1.glb",
-        "size_bytes": 4221352
+        "size_bytes": 4221344
       },
       {
         "id": "osm_buildings_T_W02_N00_Q2",
@@ -8061,7 +7948,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q2.glb",
-        "size_bytes": 4726720
+        "size_bytes": 4726712
       },
       {
         "id": "osm_buildings_T_W02_N00_Q3",
@@ -8069,7 +7956,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N00_Q3.glb",
-        "size_bytes": 4345284
+        "size_bytes": 4345276
       },
       {
         "id": "osm_buildings_T_W02_N00_Q4",
@@ -8085,7 +7972,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q1.glb",
-        "size_bytes": 1873488
+        "size_bytes": 1873484
       },
       {
         "id": "osm_buildings_T_E01_N02_Q2",
@@ -8093,7 +7980,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q2.glb",
-        "size_bytes": 1891968
+        "size_bytes": 1891964
       },
       {
         "id": "osm_buildings_T_E01_N02_Q3",
@@ -8109,7 +7996,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N02_Q4.glb",
-        "size_bytes": 2107464
+        "size_bytes": 2107452
       },
       {
         "id": "osm_buildings_T_E01_S02_Q1",
@@ -8117,7 +8004,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q1.glb",
-        "size_bytes": 2192320
+        "size_bytes": 2192316
       },
       {
         "id": "osm_buildings_T_E01_S02_Q2",
@@ -8125,7 +8012,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q2.glb",
-        "size_bytes": 2379664
+        "size_bytes": 2379660
       },
       {
         "id": "osm_buildings_T_E01_S02_Q3",
@@ -8133,7 +8020,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q3.glb",
-        "size_bytes": 1984772
+        "size_bytes": 1984756
       },
       {
         "id": "osm_buildings_T_E01_S02_Q4",
@@ -8141,7 +8028,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_S02_Q4.glb",
-        "size_bytes": 2431700
+        "size_bytes": 2431696
       },
       {
         "id": "osm_buildings_T_E02_N01_Q1",
@@ -8165,7 +8052,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N01_Q3.glb",
-        "size_bytes": 4717284
+        "size_bytes": 4717280
       },
       {
         "id": "osm_buildings_T_E02_N01_Q4",
@@ -8181,7 +8068,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q1.glb",
-        "size_bytes": 1886056
+        "size_bytes": 1886040
       },
       {
         "id": "osm_buildings_T_E02_S01_Q2",
@@ -8189,7 +8076,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q2.glb",
-        "size_bytes": 1983224
+        "size_bytes": 1983212
       },
       {
         "id": "osm_buildings_T_E02_S01_Q3",
@@ -8197,7 +8084,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q3.glb",
-        "size_bytes": 1886520
+        "size_bytes": 1886504
       },
       {
         "id": "osm_buildings_T_E02_S01_Q4",
@@ -8205,7 +8092,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S01_Q4.glb",
-        "size_bytes": 1980148
+        "size_bytes": 1980136
       },
       {
         "id": "osm_buildings_T_W01_N02_Q1",
@@ -8229,7 +8116,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N02_Q3.glb",
-        "size_bytes": 2368592
+        "size_bytes": 2368588
       },
       {
         "id": "osm_buildings_T_W01_N02_Q4",
@@ -8245,7 +8132,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q1.glb",
-        "size_bytes": 2054412
+        "size_bytes": 2054396
       },
       {
         "id": "osm_buildings_T_W01_S02_Q2",
@@ -8253,7 +8140,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q2.glb",
-        "size_bytes": 479776
+        "size_bytes": 479752
       },
       {
         "id": "osm_buildings_T_W01_S02_Q3",
@@ -8261,7 +8148,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q3.glb",
-        "size_bytes": 1311368
+        "size_bytes": 1311352
       },
       {
         "id": "osm_buildings_T_W01_S02_Q4",
@@ -8269,7 +8156,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S02_Q4.glb",
-        "size_bytes": 62652
+        "size_bytes": 62648
       },
       {
         "id": "osm_buildings_T_W02_N01_Q1",
@@ -8277,7 +8164,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q1.glb",
-        "size_bytes": 2057588
+        "size_bytes": 2057584
       },
       {
         "id": "osm_buildings_T_W02_N01_Q2",
@@ -8293,7 +8180,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q3.glb",
-        "size_bytes": 2175256
+        "size_bytes": 2175252
       },
       {
         "id": "osm_buildings_T_W02_N01_Q4",
@@ -8301,7 +8188,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N01_Q4.glb",
-        "size_bytes": 2505632
+        "size_bytes": 2505628
       },
       {
         "id": "osm_buildings_T_W02_S01_Q1",
@@ -8309,7 +8196,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q1.glb",
-        "size_bytes": 2012160
+        "size_bytes": 2012144
       },
       {
         "id": "osm_buildings_T_W02_S01_Q2",
@@ -8317,7 +8204,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q2.glb",
-        "size_bytes": 2621528
+        "size_bytes": 2621524
       },
       {
         "id": "osm_buildings_T_W02_S01_Q3",
@@ -8325,7 +8212,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q3.glb",
-        "size_bytes": 2022908
+        "size_bytes": 2022896
       },
       {
         "id": "osm_buildings_T_W02_S01_Q4",
@@ -8333,7 +8220,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S01_Q4.glb",
-        "size_bytes": 2497520
+        "size_bytes": 2497516
       },
       {
         "id": "osm_buildings_T_E02_N02_Q1",
@@ -8341,7 +8228,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q1.glb",
-        "size_bytes": 1900080
+        "size_bytes": 1900076
       },
       {
         "id": "osm_buildings_T_E02_N02_Q2",
@@ -8357,7 +8244,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q3.glb",
-        "size_bytes": 1973496
+        "size_bytes": 1973492
       },
       {
         "id": "osm_buildings_T_E02_N02_Q4",
@@ -8365,7 +8252,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N02_Q4.glb",
-        "size_bytes": 1944552
+        "size_bytes": 1944548
       },
       {
         "id": "osm_buildings_T_E02_S02_Q1",
@@ -8373,7 +8260,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q1.glb",
-        "size_bytes": 1911816
+        "size_bytes": 1911796
       },
       {
         "id": "osm_buildings_T_E02_S02_Q2",
@@ -8381,7 +8268,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q2.glb",
-        "size_bytes": 1927968
+        "size_bytes": 1927956
       },
       {
         "id": "osm_buildings_T_E02_S02_Q3",
@@ -8389,7 +8276,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q3.glb",
-        "size_bytes": 1924460
+        "size_bytes": 1924444
       },
       {
         "id": "osm_buildings_T_E02_S02_Q4",
@@ -8397,7 +8284,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_S02_Q4.glb",
-        "size_bytes": 1858736
+        "size_bytes": 1858724
       },
       {
         "id": "osm_buildings_T_W02_N02_Q1",
@@ -8421,7 +8308,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N02_Q3.glb",
-        "size_bytes": 1934808
+        "size_bytes": 1934804
       },
       {
         "id": "osm_buildings_T_W02_N02_Q4",
@@ -8429,7 +8316,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_N02_Q4.glb",
-        "size_bytes": 1926844
+        "size_bytes": 1926840
       },
       {
         "id": "osm_buildings_T_W02_S02_Q1",
@@ -8437,7 +8324,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q1.glb",
-        "size_bytes": 1890476
+        "size_bytes": 1890452
       },
       {
         "id": "osm_buildings_T_W02_S02_Q2",
@@ -8445,7 +8332,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q2.glb",
-        "size_bytes": 1877856
+        "size_bytes": 1877836
       },
       {
         "id": "osm_buildings_T_W02_S02_Q3",
@@ -8453,7 +8340,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q3.glb",
-        "size_bytes": 1884108
+        "size_bytes": 1884076
       },
       {
         "id": "osm_buildings_T_W02_S02_Q4",
@@ -8461,7 +8348,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W02_S02_Q4.glb",
-        "size_bytes": 1883384
+        "size_bytes": 1883368
       },
       {
         "id": "osm_buildings_T_E00_N03_Q1",
@@ -8477,7 +8364,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N03_Q2.glb",
-        "size_bytes": 2126212
+        "size_bytes": 2126204
       },
       {
         "id": "osm_buildings_T_E00_N03_Q3",
@@ -8493,7 +8380,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N03_Q4.glb",
-        "size_bytes": 2143468
+        "size_bytes": 2143464
       },
       {
         "id": "osm_buildings_T_E00_S03_Q1",
@@ -8501,7 +8388,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S03_Q1.glb",
-        "size_bytes": 1863948
+        "size_bytes": 1863936
       },
       {
         "id": "osm_buildings_T_E00_S03_Q2",
@@ -8509,7 +8396,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S03_Q2.glb",
-        "size_bytes": 1779676
+        "size_bytes": 1779660
       },
       {
         "id": "osm_buildings_T_E00_S03_Q3",
@@ -8517,7 +8404,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S03_Q3.glb",
-        "size_bytes": 1941296
+        "size_bytes": 1941288
       },
       {
         "id": "osm_buildings_T_E00_S03_Q4",
@@ -8525,7 +8412,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_S03_Q4.glb",
-        "size_bytes": 2745392
+        "size_bytes": 2745388
       },
       {
         "id": "osm_buildings_T_E03_N00_Q1",
@@ -8549,7 +8436,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N00_Q3.glb",
-        "size_bytes": 1991264
+        "size_bytes": 1991260
       },
       {
         "id": "osm_buildings_T_E03_N00_Q4",
@@ -8557,7 +8444,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N00_Q4.glb",
-        "size_bytes": 2055880
+        "size_bytes": 2055876
       },
       {
         "id": "osm_buildings_T_W03_N00_Q1",
@@ -8565,7 +8452,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N00_Q1.glb",
-        "size_bytes": 2308020
+        "size_bytes": 2308016
       },
       {
         "id": "osm_buildings_T_W03_N00_Q2",
@@ -8573,7 +8460,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N00_Q2.glb",
-        "size_bytes": 2186732
+        "size_bytes": 2186712
       },
       {
         "id": "osm_buildings_T_W03_N00_Q3",
@@ -8581,7 +8468,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N00_Q3.glb",
-        "size_bytes": 1905892
+        "size_bytes": 1905868
       },
       {
         "id": "osm_buildings_T_W03_N00_Q4",
@@ -8589,7 +8476,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N00_Q4.glb",
-        "size_bytes": 1999128
+        "size_bytes": 1999108
       },
       {
         "id": "osm_buildings_T_E01_N03_Q1",
@@ -8597,7 +8484,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N03_Q1.glb",
-        "size_bytes": 1961876
+        "size_bytes": 1961872
       },
       {
         "id": "osm_buildings_T_E01_N03_Q2",
@@ -8605,7 +8492,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N03_Q2.glb",
-        "size_bytes": 1882672
+        "size_bytes": 1882668
       },
       {
         "id": "osm_buildings_T_E01_N03_Q3",
@@ -8613,7 +8500,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N03_Q3.glb",
-        "size_bytes": 1883564
+        "size_bytes": 1883556
       },
       {
         "id": "osm_buildings_T_E01_N03_Q4",
@@ -8621,7 +8508,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E01_N03_Q4.glb",
-        "size_bytes": 1926108
+        "size_bytes": 1926092
       },
       {
         "id": "osm_buildings_T_E03_N01_Q1",
@@ -8629,7 +8516,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N01_Q1.glb",
-        "size_bytes": 1868816
+        "size_bytes": 1868808
       },
       {
         "id": "osm_buildings_T_E03_N01_Q2",
@@ -8637,7 +8524,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N01_Q2.glb",
-        "size_bytes": 1897432
+        "size_bytes": 1897424
       },
       {
         "id": "osm_buildings_T_E03_N01_Q3",
@@ -8661,7 +8548,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_S01_Q1.glb",
-        "size_bytes": 1823096
+        "size_bytes": 1823092
       },
       {
         "id": "osm_buildings_T_E03_S01_Q2",
@@ -8677,7 +8564,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_S01_Q3.glb",
-        "size_bytes": 1913604
+        "size_bytes": 1913596
       },
       {
         "id": "osm_buildings_T_E03_S01_Q4",
@@ -8685,7 +8572,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_S01_Q4.glb",
-        "size_bytes": 1944788
+        "size_bytes": 1944780
       },
       {
         "id": "osm_buildings_T_W01_N03_Q1",
@@ -8693,7 +8580,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N03_Q1.glb",
-        "size_bytes": 1911560
+        "size_bytes": 1911556
       },
       {
         "id": "osm_buildings_T_W01_N03_Q2",
@@ -8725,7 +8612,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S03_Q1.glb",
-        "size_bytes": 1935060
+        "size_bytes": 1935056
       },
       {
         "id": "osm_buildings_T_W01_S03_Q2",
@@ -8733,7 +8620,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S03_Q2.glb",
-        "size_bytes": 1942016
+        "size_bytes": 1942012
       },
       {
         "id": "osm_buildings_T_W01_S03_Q3",
@@ -8741,7 +8628,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S03_Q3.glb",
-        "size_bytes": 1947584
+        "size_bytes": 1947576
       },
       {
         "id": "osm_buildings_T_W01_S03_Q4",
@@ -8749,7 +8636,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_S03_Q4.glb",
-        "size_bytes": 1048296
+        "size_bytes": 1048288
       },
       {
         "id": "buildings_T_E01_S03",
@@ -8757,7 +8644,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S03",
         "url": "./assets/building_tiles/buildings_T_E01_S03.glb",
-        "size_bytes": 1657080
+        "size_bytes": 1657068
       },
       {
         "id": "buildings_T_W03_N01",
@@ -8765,7 +8652,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N01",
         "url": "./assets/building_tiles/buildings_T_W03_N01.glb",
-        "size_bytes": 2162820
+        "size_bytes": 2162808
       },
       {
         "id": "buildings_T_W03_S01",
@@ -8773,7 +8660,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_S01",
         "url": "./assets/building_tiles/buildings_T_W03_S01.glb",
-        "size_bytes": 1659376
+        "size_bytes": 1659364
       },
       {
         "id": "osm_buildings_T_E02_N03_Q1",
@@ -8781,7 +8668,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N03_Q1.glb",
-        "size_bytes": 1911464
+        "size_bytes": 1911460
       },
       {
         "id": "osm_buildings_T_E02_N03_Q2",
@@ -8797,7 +8684,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N03_Q3.glb",
-        "size_bytes": 1950284
+        "size_bytes": 1950272
       },
       {
         "id": "osm_buildings_T_E02_N03_Q4",
@@ -8805,7 +8692,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E02_N03_Q4.glb",
-        "size_bytes": 1916732
+        "size_bytes": 1916728
       },
       {
         "id": "osm_buildings_T_E03_N02_Q1",
@@ -8821,7 +8708,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N02_Q2.glb",
-        "size_bytes": 1933672
+        "size_bytes": 1933668
       },
       {
         "id": "osm_buildings_T_E03_N02_Q3",
@@ -8829,7 +8716,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N02_Q3.glb",
-        "size_bytes": 1980060
+        "size_bytes": 1980052
       },
       {
         "id": "osm_buildings_T_E03_N02_Q4",
@@ -8837,7 +8724,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E03_N02_Q4.glb",
-        "size_bytes": 1912012
+        "size_bytes": 1912008
       },
       {
         "id": "buildings_T_E02_S03",
@@ -8845,7 +8732,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S03",
         "url": "./assets/building_tiles/buildings_T_E02_S03.glb",
-        "size_bytes": 1903388
+        "size_bytes": 1903364
       },
       {
         "id": "buildings_T_E03_S02",
@@ -8853,7 +8740,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S02",
         "url": "./assets/building_tiles/buildings_T_E03_S02.glb",
-        "size_bytes": 1923628
+        "size_bytes": 1923616
       },
       {
         "id": "buildings_T_W02_N03",
@@ -8869,7 +8756,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S03",
         "url": "./assets/building_tiles/buildings_T_W02_S03.glb",
-        "size_bytes": 1219036
+        "size_bytes": 1219024
       },
       {
         "id": "buildings_T_W03_N02",
@@ -8877,7 +8764,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N02",
         "url": "./assets/building_tiles/buildings_T_W03_N02.glb",
-        "size_bytes": 1077656
+        "size_bytes": 1077652
       },
       {
         "id": "buildings_T_W03_S02",
@@ -8885,7 +8772,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_S02",
         "url": "./assets/building_tiles/buildings_T_W03_S02.glb",
-        "size_bytes": 1957084
+        "size_bytes": 1957048
       },
       {
         "id": "osm_buildings_T_E04_N00_Q1",
@@ -8901,7 +8788,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N00_Q2.glb",
-        "size_bytes": 796660
+        "size_bytes": 796656
       },
       {
         "id": "osm_buildings_T_E04_N00_Q3",
@@ -8909,7 +8796,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N00_Q3.glb",
-        "size_bytes": 753728
+        "size_bytes": 753724
       },
       {
         "id": "osm_buildings_T_E04_N00_Q4",
@@ -8917,7 +8804,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N00_Q4.glb",
-        "size_bytes": 746008
+        "size_bytes": 746004
       },
       {
         "id": "osm_buildings_T_W04_N00_Q1",
@@ -8925,7 +8812,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N00_Q1.glb",
-        "size_bytes": 648424
+        "size_bytes": 648420
       },
       {
         "id": "osm_buildings_T_W04_N00_Q2",
@@ -8933,7 +8820,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N00_Q2.glb",
-        "size_bytes": 803188
+        "size_bytes": 803184
       },
       {
         "id": "osm_buildings_T_W04_N00_Q3",
@@ -8941,7 +8828,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N00_Q3.glb",
-        "size_bytes": 790200
+        "size_bytes": 790196
       },
       {
         "id": "osm_buildings_T_W04_N00_Q4",
@@ -8949,7 +8836,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N00",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N00_Q4.glb",
-        "size_bytes": 685304
+        "size_bytes": 685296
       },
       {
         "id": "buildings_T_E00_N04",
@@ -8957,7 +8844,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N04",
         "url": "./assets/building_tiles/buildings_T_E00_N04.glb",
-        "size_bytes": 1942548
+        "size_bytes": 1942536
       },
       {
         "id": "buildings_T_E00_S04",
@@ -8965,7 +8852,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S04",
         "url": "./assets/building_tiles/buildings_T_E00_S04.glb",
-        "size_bytes": 1567868
+        "size_bytes": 1567848
       },
       {
         "id": "osm_buildings_T_E04_N01_Q1",
@@ -8981,7 +8868,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N01_Q2.glb",
-        "size_bytes": 783232
+        "size_bytes": 783228
       },
       {
         "id": "osm_buildings_T_E04_N01_Q3",
@@ -8997,7 +8884,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_N01_Q4.glb",
-        "size_bytes": 793208
+        "size_bytes": 793200
       },
       {
         "id": "osm_buildings_T_W04_S01_Q1",
@@ -9005,7 +8892,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_S01_Q1.glb",
-        "size_bytes": 784976
+        "size_bytes": 784964
       },
       {
         "id": "osm_buildings_T_W04_S01_Q2",
@@ -9013,7 +8900,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_S01_Q2.glb",
-        "size_bytes": 781636
+        "size_bytes": 781628
       },
       {
         "id": "osm_buildings_T_W04_S01_Q3",
@@ -9021,7 +8908,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_S01_Q3.glb",
-        "size_bytes": 786700
+        "size_bytes": 786692
       },
       {
         "id": "osm_buildings_T_W04_S01_Q4",
@@ -9029,7 +8916,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_S01_Q4.glb",
-        "size_bytes": 782024
+        "size_bytes": 782012
       },
       {
         "id": "buildings_T_E01_N04",
@@ -9037,7 +8924,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N04",
         "url": "./assets/building_tiles/buildings_T_E01_N04.glb",
-        "size_bytes": 1901824
+        "size_bytes": 1901816
       },
       {
         "id": "buildings_T_E01_S04",
@@ -9045,7 +8932,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S04",
         "url": "./assets/building_tiles/buildings_T_E01_S04.glb",
-        "size_bytes": 2130936
+        "size_bytes": 2130920
       },
       {
         "id": "buildings_T_E04_S01",
@@ -9053,7 +8940,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S01",
         "url": "./assets/building_tiles/buildings_T_E04_S01.glb",
-        "size_bytes": 1998760
+        "size_bytes": 1998752
       },
       {
         "id": "buildings_T_W01_N04",
@@ -9061,7 +8948,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N04",
         "url": "./assets/building_tiles/buildings_T_W01_N04.glb",
-        "size_bytes": 1801624
+        "size_bytes": 1801620
       },
       {
         "id": "buildings_T_W01_S04",
@@ -9069,7 +8956,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S04",
         "url": "./assets/building_tiles/buildings_T_W01_S04.glb",
-        "size_bytes": 2098392
+        "size_bytes": 2098348
       },
       {
         "id": "buildings_T_W04_N01",
@@ -9077,7 +8964,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N01",
         "url": "./assets/building_tiles/buildings_T_W04_N01.glb",
-        "size_bytes": 2485932
+        "size_bytes": 2485916
       },
       {
         "id": "buildings_T_E03_N03",
@@ -9085,7 +8972,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N03",
         "url": "./assets/building_tiles/buildings_T_E03_N03.glb",
-        "size_bytes": 1783020
+        "size_bytes": 1783016
       },
       {
         "id": "buildings_T_E03_S03",
@@ -9093,7 +8980,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S03",
         "url": "./assets/building_tiles/buildings_T_E03_S03.glb",
-        "size_bytes": 1941460
+        "size_bytes": 1941444
       },
       {
         "id": "buildings_T_W03_N03",
@@ -9101,7 +8988,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N03",
         "url": "./assets/building_tiles/buildings_T_W03_N03.glb",
-        "size_bytes": 526048
+        "size_bytes": 526040
       },
       {
         "id": "buildings_T_W03_S03",
@@ -9109,7 +8996,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_S03",
         "url": "./assets/building_tiles/buildings_T_W03_S03.glb",
-        "size_bytes": 1212276
+        "size_bytes": 1212232
       },
       {
         "id": "osm_buildings_T_E04_S02_Q1",
@@ -9117,7 +9004,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_S02_Q1.glb",
-        "size_bytes": 781948
+        "size_bytes": 781936
       },
       {
         "id": "osm_buildings_T_E04_S02_Q2",
@@ -9125,7 +9012,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_S02_Q2.glb",
-        "size_bytes": 787260
+        "size_bytes": 787244
       },
       {
         "id": "osm_buildings_T_E04_S02_Q3",
@@ -9133,7 +9020,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_S02_Q3.glb",
-        "size_bytes": 793096
+        "size_bytes": 793088
       },
       {
         "id": "osm_buildings_T_E04_S02_Q4",
@@ -9141,7 +9028,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E04_S02_Q4.glb",
-        "size_bytes": 790424
+        "size_bytes": 790412
       },
       {
         "id": "buildings_T_E02_N04",
@@ -9149,7 +9036,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N04",
         "url": "./assets/building_tiles/buildings_T_E02_N04.glb",
-        "size_bytes": 1844724
+        "size_bytes": 1844720
       },
       {
         "id": "buildings_T_E04_N02",
@@ -9157,7 +9044,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N02",
         "url": "./assets/building_tiles/buildings_T_E04_N02.glb",
-        "size_bytes": 2258692
+        "size_bytes": 2258684
       },
       {
         "id": "buildings_T_W02_N04",
@@ -9173,7 +9060,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N02",
         "url": "./assets/building_tiles/buildings_T_W04_N02.glb",
-        "size_bytes": 2377656
+        "size_bytes": 2377648
       },
       {
         "id": "osm_buildings_T_E00_N05_Q1",
@@ -9181,7 +9068,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N05_Q1.glb",
-        "size_bytes": 783972
+        "size_bytes": 783944
       },
       {
         "id": "osm_buildings_T_E00_N05_Q2",
@@ -9189,7 +9076,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N05_Q2.glb",
-        "size_bytes": 728452
+        "size_bytes": 728412
       },
       {
         "id": "osm_buildings_T_E00_N05_Q3",
@@ -9197,7 +9084,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N05_Q3.glb",
-        "size_bytes": 779580
+        "size_bytes": 779564
       },
       {
         "id": "osm_buildings_T_E00_N05_Q4",
@@ -9205,7 +9092,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E00_N05_Q4.glb",
-        "size_bytes": 790440
+        "size_bytes": 790416
       },
       {
         "id": "osm_buildings_T_W03_N04_Q1",
@@ -9213,7 +9100,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N04_Q1.glb",
-        "size_bytes": 783404
+        "size_bytes": 783392
       },
       {
         "id": "osm_buildings_T_W03_N04_Q2",
@@ -9229,7 +9116,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N04_Q3.glb",
-        "size_bytes": 787476
+        "size_bytes": 787472
       },
       {
         "id": "osm_buildings_T_W03_N04_Q4",
@@ -9237,7 +9124,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W03_N04_Q4.glb",
-        "size_bytes": 786008
+        "size_bytes": 786004
       },
       {
         "id": "osm_buildings_T_W04_N03_Q1",
@@ -9245,7 +9132,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N03_Q1.glb",
-        "size_bytes": 788788
+        "size_bytes": 788776
       },
       {
         "id": "osm_buildings_T_W04_N03_Q2",
@@ -9253,7 +9140,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N03_Q2.glb",
-        "size_bytes": 799412
+        "size_bytes": 799408
       },
       {
         "id": "osm_buildings_T_W04_N03_Q3",
@@ -9261,7 +9148,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N03_Q3.glb",
-        "size_bytes": 728716
+        "size_bytes": 728704
       },
       {
         "id": "osm_buildings_T_W04_N03_Q4",
@@ -9277,7 +9164,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S05",
         "url": "./assets/building_tiles/buildings_T_E00_S05.glb",
-        "size_bytes": 1841912
+        "size_bytes": 1841892
       },
       {
         "id": "buildings_T_E03_N04",
@@ -9285,7 +9172,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N04",
         "url": "./assets/building_tiles/buildings_T_E03_N04.glb",
-        "size_bytes": 1774888
+        "size_bytes": 1774876
       },
       {
         "id": "buildings_T_E04_N03",
@@ -9293,7 +9180,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N03",
         "url": "./assets/building_tiles/buildings_T_E04_N03.glb",
-        "size_bytes": 2414328
+        "size_bytes": 2414316
       },
       {
         "id": "buildings_T_E04_S03",
@@ -9301,7 +9188,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S03",
         "url": "./assets/building_tiles/buildings_T_E04_S03.glb",
-        "size_bytes": 1794540
+        "size_bytes": 1794520
       },
       {
         "id": "buildings_T_W05_N00",
@@ -9309,7 +9196,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N00",
         "url": "./assets/building_tiles/buildings_T_W05_N00.glb",
-        "size_bytes": 2496428
+        "size_bytes": 2496420
       },
       {
         "id": "osm_buildings_T_W01_N05_Q1",
@@ -9317,7 +9204,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N05_Q1.glb",
-        "size_bytes": 778256
+        "size_bytes": 778232
       },
       {
         "id": "osm_buildings_T_W01_N05_Q2",
@@ -9325,7 +9212,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N05_Q2.glb",
-        "size_bytes": 794924
+        "size_bytes": 794892
       },
       {
         "id": "osm_buildings_T_W01_N05_Q3",
@@ -9333,7 +9220,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W01_N05_Q3.glb",
-        "size_bytes": 778996
+        "size_bytes": 778988
       },
       {
         "id": "osm_buildings_T_W01_N05_Q4",
@@ -9357,7 +9244,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S01_Q2.glb",
-        "size_bytes": 797384
+        "size_bytes": 797380
       },
       {
         "id": "osm_buildings_T_W05_S01_Q3",
@@ -9365,7 +9252,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S01_Q3.glb",
-        "size_bytes": 785476
+        "size_bytes": 785472
       },
       {
         "id": "osm_buildings_T_W05_S01_Q4",
@@ -9373,7 +9260,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S01",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S01_Q4.glb",
-        "size_bytes": 783576
+        "size_bytes": 783560
       },
       {
         "id": "buildings_T_E01_N05",
@@ -9381,7 +9268,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N05",
         "url": "./assets/building_tiles/buildings_T_E01_N05.glb",
-        "size_bytes": 1855224
+        "size_bytes": 1855212
       },
       {
         "id": "buildings_T_E01_S05",
@@ -9389,7 +9276,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S05",
         "url": "./assets/building_tiles/buildings_T_E01_S05.glb",
-        "size_bytes": 1755468
+        "size_bytes": 1755460
       },
       {
         "id": "buildings_T_E05_S01",
@@ -9397,7 +9284,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S01",
         "url": "./assets/building_tiles/buildings_T_E05_S01.glb",
-        "size_bytes": 2068120
+        "size_bytes": 2068100
       },
       {
         "id": "buildings_T_W01_S05",
@@ -9405,7 +9292,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S05",
         "url": "./assets/building_tiles/buildings_T_W01_S05.glb",
-        "size_bytes": 1813188
+        "size_bytes": 1813124
       },
       {
         "id": "buildings_T_W05_N01",
@@ -9413,7 +9300,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N01",
         "url": "./assets/building_tiles/buildings_T_W05_N01.glb",
-        "size_bytes": 2590432
+        "size_bytes": 2590424
       },
       {
         "id": "osm_buildings_T_W05_S02_Q1",
@@ -9421,7 +9308,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S02_Q1.glb",
-        "size_bytes": 787948
+        "size_bytes": 787940
       },
       {
         "id": "osm_buildings_T_W05_S02_Q2",
@@ -9429,7 +9316,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S02_Q2.glb",
-        "size_bytes": 794464
+        "size_bytes": 794440
       },
       {
         "id": "osm_buildings_T_W05_S02_Q3",
@@ -9437,7 +9324,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S02_Q3.glb",
-        "size_bytes": 791448
+        "size_bytes": 791444
       },
       {
         "id": "osm_buildings_T_W05_S02_Q4",
@@ -9445,7 +9332,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_S02",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_S02_Q4.glb",
-        "size_bytes": 789120
+        "size_bytes": 789112
       },
       {
         "id": "buildings_T_E02_N05",
@@ -9453,7 +9340,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N05",
         "url": "./assets/building_tiles/buildings_T_E02_N05.glb",
-        "size_bytes": 1884200
+        "size_bytes": 1884192
       },
       {
         "id": "buildings_T_E02_S05",
@@ -9461,7 +9348,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S05",
         "url": "./assets/building_tiles/buildings_T_E02_S05.glb",
-        "size_bytes": 1728500
+        "size_bytes": 1728484
       },
       {
         "id": "buildings_T_E05_S02",
@@ -9469,7 +9356,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S02",
         "url": "./assets/building_tiles/buildings_T_E05_S02.glb",
-        "size_bytes": 2230264
+        "size_bytes": 2230248
       },
       {
         "id": "buildings_T_W02_N05",
@@ -9485,7 +9372,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S05",
         "url": "./assets/building_tiles/buildings_T_W02_S05.glb",
-        "size_bytes": 1816356
+        "size_bytes": 1816320
       },
       {
         "id": "buildings_T_W05_N02",
@@ -9493,7 +9380,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N02",
         "url": "./assets/building_tiles/buildings_T_W05_N02.glb",
-        "size_bytes": 2346048
+        "size_bytes": 2346032
       },
       {
         "id": "osm_buildings_T_W04_N04_Q1",
@@ -9501,7 +9388,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N04_Q1.glb",
-        "size_bytes": 778044
+        "size_bytes": 778036
       },
       {
         "id": "osm_buildings_T_W04_N04_Q2",
@@ -9509,7 +9396,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N04_Q2.glb",
-        "size_bytes": 797424
+        "size_bytes": 797404
       },
       {
         "id": "osm_buildings_T_W04_N04_Q3",
@@ -9517,7 +9404,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N04_Q3.glb",
-        "size_bytes": 780928
+        "size_bytes": 780920
       },
       {
         "id": "osm_buildings_T_W04_N04_Q4",
@@ -9525,7 +9412,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N04_Q4.glb",
-        "size_bytes": 779640
+        "size_bytes": 779616
       },
       {
         "id": "buildings_T_E04_N04",
@@ -9533,7 +9420,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N04",
         "url": "./assets/building_tiles/buildings_T_E04_N04.glb",
-        "size_bytes": 1856608
+        "size_bytes": 1856592
       },
       {
         "id": "osm_buildings_T_E05_S03_Q1",
@@ -9541,7 +9428,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S03_Q1.glb",
-        "size_bytes": 772768
+        "size_bytes": 772752
       },
       {
         "id": "osm_buildings_T_E05_S03_Q2",
@@ -9549,7 +9436,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S03_Q2.glb",
-        "size_bytes": 627256
+        "size_bytes": 627252
       },
       {
         "id": "osm_buildings_T_E05_S03_Q3",
@@ -9557,7 +9444,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S03_Q3.glb",
-        "size_bytes": 586836
+        "size_bytes": 586824
       },
       {
         "id": "osm_buildings_T_E05_S03_Q4",
@@ -9565,7 +9452,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S03_Q4.glb",
-        "size_bytes": 775112
+        "size_bytes": 775104
       },
       {
         "id": "buildings_T_E03_N05",
@@ -9573,7 +9460,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N05",
         "url": "./assets/building_tiles/buildings_T_E03_N05.glb",
-        "size_bytes": 1822176
+        "size_bytes": 1822168
       },
       {
         "id": "buildings_T_W03_N05",
@@ -9581,7 +9468,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N05",
         "url": "./assets/building_tiles/buildings_T_W03_N05.glb",
-        "size_bytes": 1800700
+        "size_bytes": 1800688
       },
       {
         "id": "buildings_T_W05_N03",
@@ -9589,7 +9476,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N03",
         "url": "./assets/building_tiles/buildings_T_W05_N03.glb",
-        "size_bytes": 2309132
+        "size_bytes": 2309124
       },
       {
         "id": "buildings_T_E00_N06",
@@ -9597,7 +9484,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N06",
         "url": "./assets/building_tiles/buildings_T_E00_N06.glb",
-        "size_bytes": 1275076
+        "size_bytes": 1275024
       },
       {
         "id": "buildings_T_E00_S06",
@@ -9605,7 +9492,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S06",
         "url": "./assets/building_tiles/buildings_T_E00_S06.glb",
-        "size_bytes": 1780192
+        "size_bytes": 1780180
       },
       {
         "id": "buildings_T_W06_N00",
@@ -9613,7 +9500,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_N00",
         "url": "./assets/building_tiles/buildings_T_W06_N00.glb",
-        "size_bytes": 2692716
+        "size_bytes": 2692712
       },
       {
         "id": "buildings_T_E01_N06",
@@ -9621,7 +9508,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N06",
         "url": "./assets/building_tiles/buildings_T_E01_N06.glb",
-        "size_bytes": 1544396
+        "size_bytes": 1544372
       },
       {
         "id": "buildings_T_E01_S06",
@@ -9629,7 +9516,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S06",
         "url": "./assets/building_tiles/buildings_T_E01_S06.glb",
-        "size_bytes": 1775932
+        "size_bytes": 1775924
       },
       {
         "id": "buildings_T_W01_N06",
@@ -9637,7 +9524,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N06",
         "url": "./assets/building_tiles/buildings_T_W01_N06.glb",
-        "size_bytes": 1517600
+        "size_bytes": 1517584
       },
       {
         "id": "buildings_T_W01_S06",
@@ -9645,7 +9532,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S06",
         "url": "./assets/building_tiles/buildings_T_W01_S06.glb",
-        "size_bytes": 1817500
+        "size_bytes": 1817480
       },
       {
         "id": "buildings_T_W06_N01",
@@ -9653,7 +9540,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_N01",
         "url": "./assets/building_tiles/buildings_T_W06_N01.glb",
-        "size_bytes": 2678152
+        "size_bytes": 2678144
       },
       {
         "id": "buildings_T_E02_N06",
@@ -9661,7 +9548,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_N06",
         "url": "./assets/building_tiles/buildings_T_E02_N06.glb",
-        "size_bytes": 2165260
+        "size_bytes": 2165252
       },
       {
         "id": "buildings_T_E02_S06",
@@ -9669,7 +9556,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S06",
         "url": "./assets/building_tiles/buildings_T_E02_S06.glb",
-        "size_bytes": 1668812
+        "size_bytes": 1668796
       },
       {
         "id": "buildings_T_E06_S02",
@@ -9677,7 +9564,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S02",
         "url": "./assets/building_tiles/buildings_T_E06_S02.glb",
-        "size_bytes": 1842644
+        "size_bytes": 1842624
       },
       {
         "id": "buildings_T_W02_N06",
@@ -9685,7 +9572,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N06",
         "url": "./assets/building_tiles/buildings_T_W02_N06.glb",
-        "size_bytes": 2210632
+        "size_bytes": 2210628
       },
       {
         "id": "buildings_T_W02_S06",
@@ -9693,7 +9580,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S06",
         "url": "./assets/building_tiles/buildings_T_W02_S06.glb",
-        "size_bytes": 2451280
+        "size_bytes": 2451256
       },
       {
         "id": "buildings_T_W06_N02",
@@ -9701,7 +9588,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_N02",
         "url": "./assets/building_tiles/buildings_T_W06_N02.glb",
-        "size_bytes": 2548356
+        "size_bytes": 2548352
       },
       {
         "id": "buildings_T_W06_S02",
@@ -9709,7 +9596,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_S02",
         "url": "./assets/building_tiles/buildings_T_W06_S02.glb",
-        "size_bytes": 1933212
+        "size_bytes": 1933208
       },
       {
         "id": "osm_buildings_T_E05_S04_Q1",
@@ -9717,7 +9604,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S04_Q1.glb",
-        "size_bytes": 743260
+        "size_bytes": 743236
       },
       {
         "id": "osm_buildings_T_E05_S04_Q2",
@@ -9725,7 +9612,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S04_Q2.glb",
-        "size_bytes": 789812
+        "size_bytes": 789788
       },
       {
         "id": "osm_buildings_T_E05_S04_Q3",
@@ -9733,7 +9620,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S04_Q3.glb",
-        "size_bytes": 788556
+        "size_bytes": 788536
       },
       {
         "id": "osm_buildings_T_E05_S04_Q4",
@@ -9741,7 +9628,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E05_S04_Q4.glb",
-        "size_bytes": 786032
+        "size_bytes": 786008
       },
       {
         "id": "osm_buildings_T_W04_N05_Q1",
@@ -9749,7 +9636,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N05_Q1.glb",
-        "size_bytes": 792844
+        "size_bytes": 792840
       },
       {
         "id": "osm_buildings_T_W04_N05_Q2",
@@ -9765,7 +9652,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N05_Q3.glb",
-        "size_bytes": 793632
+        "size_bytes": 793628
       },
       {
         "id": "osm_buildings_T_W04_N05_Q4",
@@ -9773,7 +9660,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W04_N05_Q4.glb",
-        "size_bytes": 785792
+        "size_bytes": 785776
       },
       {
         "id": "osm_buildings_T_W05_N04_Q1",
@@ -9789,7 +9676,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_N04_Q2.glb",
-        "size_bytes": 775684
+        "size_bytes": 775680
       },
       {
         "id": "osm_buildings_T_W05_N04_Q3",
@@ -9797,7 +9684,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_N04_Q3.glb",
-        "size_bytes": 780448
+        "size_bytes": 780444
       },
       {
         "id": "osm_buildings_T_W05_N04_Q4",
@@ -9805,7 +9692,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_W05_N04_Q4.glb",
-        "size_bytes": 793208
+        "size_bytes": 793196
       },
       {
         "id": "buildings_T_E04_N05",
@@ -9813,7 +9700,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_N05",
         "url": "./assets/building_tiles/buildings_T_E04_N05.glb",
-        "size_bytes": 1904740
+        "size_bytes": 1904732
       },
       {
         "id": "buildings_T_E05_N04",
@@ -9821,7 +9708,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_N04",
         "url": "./assets/building_tiles/buildings_T_E05_N04.glb",
-        "size_bytes": 1974260
+        "size_bytes": 1974240
       },
       {
         "id": "osm_buildings_T_E06_S03_Q1",
@@ -9829,7 +9716,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S03_Q1.glb",
-        "size_bytes": 797244
+        "size_bytes": 797232
       },
       {
         "id": "osm_buildings_T_E06_S03_Q2",
@@ -9837,7 +9724,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S03_Q2.glb",
-        "size_bytes": 778072
+        "size_bytes": 778056
       },
       {
         "id": "osm_buildings_T_E06_S03_Q3",
@@ -9845,7 +9732,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S03_Q3.glb",
-        "size_bytes": 755312
+        "size_bytes": 755304
       },
       {
         "id": "osm_buildings_T_E06_S03_Q4",
@@ -9853,7 +9740,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S03_Q4.glb",
-        "size_bytes": 791844
+        "size_bytes": 791828
       },
       {
         "id": "buildings_T_E03_N06",
@@ -9861,7 +9748,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_N06",
         "url": "./assets/building_tiles/buildings_T_E03_N06.glb",
-        "size_bytes": 2086016
+        "size_bytes": 2086012
       },
       {
         "id": "buildings_T_E03_S06",
@@ -9869,7 +9756,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S06",
         "url": "./assets/building_tiles/buildings_T_E03_S06.glb",
-        "size_bytes": 1716108
+        "size_bytes": 1716080
       },
       {
         "id": "buildings_T_W03_N06",
@@ -9877,7 +9764,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N06",
         "url": "./assets/building_tiles/buildings_T_W03_N06.glb",
-        "size_bytes": 1746172
+        "size_bytes": 1746164
       },
       {
         "id": "buildings_T_W06_N03",
@@ -9893,7 +9780,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_S03",
         "url": "./assets/building_tiles/buildings_T_W06_S03.glb",
-        "size_bytes": 1705892
+        "size_bytes": 1705884
       },
       {
         "id": "buildings_T_E00_N07",
@@ -9901,7 +9788,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N07",
         "url": "./assets/building_tiles/buildings_T_E00_N07.glb",
-        "size_bytes": 2327196
+        "size_bytes": 2327176
       },
       {
         "id": "buildings_T_E00_S07",
@@ -9909,7 +9796,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S07",
         "url": "./assets/building_tiles/buildings_T_E00_S07.glb",
-        "size_bytes": 1675308
+        "size_bytes": 1675296
       },
       {
         "id": "buildings_T_W07_N00",
@@ -9925,7 +9812,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N07",
         "url": "./assets/building_tiles/buildings_T_E01_N07.glb",
-        "size_bytes": 2467412
+        "size_bytes": 2467396
       },
       {
         "id": "buildings_T_E01_S07",
@@ -9933,7 +9820,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S07",
         "url": "./assets/building_tiles/buildings_T_E01_S07.glb",
-        "size_bytes": 1760664
+        "size_bytes": 1760628
       },
       {
         "id": "buildings_T_E05_N05",
@@ -9941,7 +9828,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_N05",
         "url": "./assets/building_tiles/buildings_T_E05_N05.glb",
-        "size_bytes": 2159320
+        "size_bytes": 2159308
       },
       {
         "id": "buildings_T_W01_N07",
@@ -9949,7 +9836,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N07",
         "url": "./assets/building_tiles/buildings_T_W01_N07.glb",
-        "size_bytes": 2756916
+        "size_bytes": 2756896
       },
       {
         "id": "buildings_T_W01_S07",
@@ -9957,7 +9844,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S07",
         "url": "./assets/building_tiles/buildings_T_W01_S07.glb",
-        "size_bytes": 2109636
+        "size_bytes": 2109632
       },
       {
         "id": "buildings_T_W05_N05",
@@ -9965,7 +9852,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N05",
         "url": "./assets/building_tiles/buildings_T_W05_N05.glb",
-        "size_bytes": 1986860
+        "size_bytes": 1986844
       },
       {
         "id": "buildings_T_W07_N01",
@@ -9973,7 +9860,7 @@
         "ext": ".glb",
         "tile_id": "T_W07_N01",
         "url": "./assets/building_tiles/buildings_T_W07_N01.glb",
-        "size_bytes": 2370000
+        "size_bytes": 2369992
       },
       {
         "id": "osm_buildings_T_E06_S04_Q1",
@@ -9981,7 +9868,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S04_Q1.glb",
-        "size_bytes": 791200
+        "size_bytes": 791184
       },
       {
         "id": "osm_buildings_T_E06_S04_Q2",
@@ -9989,7 +9876,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S04_Q2.glb",
-        "size_bytes": 798164
+        "size_bytes": 798156
       },
       {
         "id": "osm_buildings_T_E06_S04_Q3",
@@ -9997,7 +9884,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S04_Q3.glb",
-        "size_bytes": 772588
+        "size_bytes": 772576
       },
       {
         "id": "osm_buildings_T_E06_S04_Q4",
@@ -10005,7 +9892,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E06_S04_Q4.glb",
-        "size_bytes": 788096
+        "size_bytes": 788084
       },
       {
         "id": "buildings_T_E06_N04",
@@ -10013,7 +9900,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_N04",
         "url": "./assets/building_tiles/buildings_T_E06_N04.glb",
-        "size_bytes": 2215348
+        "size_bytes": 2215324
       },
       {
         "id": "buildings_T_W04_N06",
@@ -10021,7 +9908,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N06",
         "url": "./assets/building_tiles/buildings_T_W04_N06.glb",
-        "size_bytes": 1950024
+        "size_bytes": 1950016
       },
       {
         "id": "buildings_T_W06_N04",
@@ -10029,7 +9916,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_N04",
         "url": "./assets/building_tiles/buildings_T_W06_N04.glb",
-        "size_bytes": 1827452
+        "size_bytes": 1827448
       },
       {
         "id": "buildings_T_E02_S07",
@@ -10037,7 +9924,7 @@
         "ext": ".glb",
         "tile_id": "T_E02_S07",
         "url": "./assets/building_tiles/buildings_T_E02_S07.glb",
-        "size_bytes": 2205980
+        "size_bytes": 2205940
       },
       {
         "id": "buildings_T_W02_N07",
@@ -10045,7 +9932,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N07",
         "url": "./assets/building_tiles/buildings_T_W02_N07.glb",
-        "size_bytes": 2528628
+        "size_bytes": 2528616
       },
       {
         "id": "buildings_T_W02_S07",
@@ -10053,7 +9940,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_S07",
         "url": "./assets/building_tiles/buildings_T_W02_S07.glb",
-        "size_bytes": 2153552
+        "size_bytes": 2153524
       },
       {
         "id": "buildings_T_W07_N02",
@@ -10069,7 +9956,7 @@
         "ext": ".glb",
         "tile_id": "T_W07_S02",
         "url": "./assets/building_tiles/buildings_T_W07_S02.glb",
-        "size_bytes": 1756244
+        "size_bytes": 1756240
       },
       {
         "id": "osm_buildings_T_E07_S03_Q1",
@@ -10077,7 +9964,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S03_Q1.glb",
-        "size_bytes": 782056
+        "size_bytes": 782044
       },
       {
         "id": "osm_buildings_T_E07_S03_Q2",
@@ -10085,7 +9972,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S03_Q2.glb",
-        "size_bytes": 793136
+        "size_bytes": 793112
       },
       {
         "id": "osm_buildings_T_E07_S03_Q3",
@@ -10093,7 +9980,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S03_Q3.glb",
-        "size_bytes": 789004
+        "size_bytes": 788996
       },
       {
         "id": "osm_buildings_T_E07_S03_Q4",
@@ -10101,7 +9988,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S03",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S03_Q4.glb",
-        "size_bytes": 803708
+        "size_bytes": 803692
       },
       {
         "id": "buildings_T_E03_S07",
@@ -10109,7 +9996,7 @@
         "ext": ".glb",
         "tile_id": "T_E03_S07",
         "url": "./assets/building_tiles/buildings_T_E03_S07.glb",
-        "size_bytes": 2184368
+        "size_bytes": 2184332
       },
       {
         "id": "buildings_T_W03_N07",
@@ -10117,7 +10004,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_N07",
         "url": "./assets/building_tiles/buildings_T_W03_N07.glb",
-        "size_bytes": 2310024
+        "size_bytes": 2310012
       },
       {
         "id": "buildings_T_W03_S07",
@@ -10125,7 +10012,7 @@
         "ext": ".glb",
         "tile_id": "T_W03_S07",
         "url": "./assets/building_tiles/buildings_T_W03_S07.glb",
-        "size_bytes": 2228272
+        "size_bytes": 2228260
       },
       {
         "id": "buildings_T_W07_N03",
@@ -10141,7 +10028,7 @@
         "ext": ".glb",
         "tile_id": "T_W07_S03",
         "url": "./assets/building_tiles/buildings_T_W07_S03.glb",
-        "size_bytes": 1903784
+        "size_bytes": 1903772
       },
       {
         "id": "buildings_T_E06_N05",
@@ -10149,7 +10036,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_N05",
         "url": "./assets/building_tiles/buildings_T_E06_N05.glb",
-        "size_bytes": 2140436
+        "size_bytes": 2140420
       },
       {
         "id": "buildings_T_W05_N06",
@@ -10157,7 +10044,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N06",
         "url": "./assets/building_tiles/buildings_T_W05_N06.glb",
-        "size_bytes": 1945996
+        "size_bytes": 1945980
       },
       {
         "id": "buildings_T_W06_N05",
@@ -10165,7 +10052,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_N05",
         "url": "./assets/building_tiles/buildings_T_W06_N05.glb",
-        "size_bytes": 2024260
+        "size_bytes": 2024240
       },
       {
         "id": "buildings_T_W08_N00",
@@ -10173,7 +10060,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_N00",
         "url": "./assets/building_tiles/buildings_T_W08_N00.glb",
-        "size_bytes": 2485892
+        "size_bytes": 2485884
       },
       {
         "id": "osm_buildings_T_E07_S04_Q1",
@@ -10181,7 +10068,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S04_Q1.glb",
-        "size_bytes": 797396
+        "size_bytes": 797384
       },
       {
         "id": "osm_buildings_T_E07_S04_Q2",
@@ -10189,7 +10076,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S04_Q2.glb",
-        "size_bytes": 777944
+        "size_bytes": 777928
       },
       {
         "id": "osm_buildings_T_E07_S04_Q3",
@@ -10197,7 +10084,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S04_Q3.glb",
-        "size_bytes": 730860
+        "size_bytes": 730844
       },
       {
         "id": "osm_buildings_T_E07_S04_Q4",
@@ -10205,7 +10092,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S04",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S04_Q4.glb",
-        "size_bytes": 797700
+        "size_bytes": 797688
       },
       {
         "id": "buildings_T_E04_S07",
@@ -10213,7 +10100,7 @@
         "ext": ".glb",
         "tile_id": "T_E04_S07",
         "url": "./assets/building_tiles/buildings_T_E04_S07.glb",
-        "size_bytes": 2134172
+        "size_bytes": 2134132
       },
       {
         "id": "buildings_T_W04_N07",
@@ -10221,7 +10108,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_N07",
         "url": "./assets/building_tiles/buildings_T_W04_N07.glb",
-        "size_bytes": 2345188
+        "size_bytes": 2345172
       },
       {
         "id": "buildings_T_W04_S07",
@@ -10229,7 +10116,7 @@
         "ext": ".glb",
         "tile_id": "T_W04_S07",
         "url": "./assets/building_tiles/buildings_T_W04_S07.glb",
-        "size_bytes": 2126412
+        "size_bytes": 2126400
       },
       {
         "id": "buildings_T_W07_N04",
@@ -10237,7 +10124,7 @@
         "ext": ".glb",
         "tile_id": "T_W07_N04",
         "url": "./assets/building_tiles/buildings_T_W07_N04.glb",
-        "size_bytes": 1850788
+        "size_bytes": 1850784
       },
       {
         "id": "buildings_T_W08_N01",
@@ -10245,7 +10132,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_N01",
         "url": "./assets/building_tiles/buildings_T_W08_N01.glb",
-        "size_bytes": 2489784
+        "size_bytes": 2489772
       },
       {
         "id": "buildings_T_W08_S01",
@@ -10253,7 +10140,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_S01",
         "url": "./assets/building_tiles/buildings_T_W08_S01.glb",
-        "size_bytes": 2344892
+        "size_bytes": 2344884
       },
       {
         "id": "buildings_T_E08_S02",
@@ -10261,7 +10148,7 @@
         "ext": ".glb",
         "tile_id": "T_E08_S02",
         "url": "./assets/building_tiles/buildings_T_E08_S02.glb",
-        "size_bytes": 2013692
+        "size_bytes": 2013676
       },
       {
         "id": "buildings_T_W08_N02",
@@ -10269,7 +10156,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_N02",
         "url": "./assets/building_tiles/buildings_T_W08_N02.glb",
-        "size_bytes": 2524548
+        "size_bytes": 2524536
       },
       {
         "id": "buildings_T_W08_S02",
@@ -10277,7 +10164,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_S02",
         "url": "./assets/building_tiles/buildings_T_W08_S02.glb",
-        "size_bytes": 1990532
+        "size_bytes": 1990524
       },
       {
         "id": "buildings_T_W06_N06",
@@ -10285,7 +10172,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_N06",
         "url": "./assets/building_tiles/buildings_T_W06_N06.glb",
-        "size_bytes": 2023584
+        "size_bytes": 2023556
       },
       {
         "id": "buildings_T_E08_S03",
@@ -10293,7 +10180,7 @@
         "ext": ".glb",
         "tile_id": "T_E08_S03",
         "url": "./assets/building_tiles/buildings_T_E08_S03.glb",
-        "size_bytes": 1933688
+        "size_bytes": 1933652
       },
       {
         "id": "buildings_T_W08_N03",
@@ -10301,7 +10188,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_N03",
         "url": "./assets/building_tiles/buildings_T_W08_N03.glb",
-        "size_bytes": 2570732
+        "size_bytes": 2570720
       },
       {
         "id": "buildings_T_W08_S03",
@@ -10309,7 +10196,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_S03",
         "url": "./assets/building_tiles/buildings_T_W08_S03.glb",
-        "size_bytes": 1904828
+        "size_bytes": 1904812
       },
       {
         "id": "osm_buildings_T_E07_S05_Q1",
@@ -10317,7 +10204,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S05_Q1.glb",
-        "size_bytes": 789300
+        "size_bytes": 789292
       },
       {
         "id": "osm_buildings_T_E07_S05_Q2",
@@ -10325,7 +10212,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S05_Q2.glb",
-        "size_bytes": 784712
+        "size_bytes": 784700
       },
       {
         "id": "osm_buildings_T_E07_S05_Q3",
@@ -10333,7 +10220,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S05_Q3.glb",
-        "size_bytes": 737484
+        "size_bytes": 737476
       },
       {
         "id": "osm_buildings_T_E07_S05_Q4",
@@ -10341,7 +10228,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_S05",
         "url": "./assets/osm_true_buildings/osm_buildings_T_E07_S05_Q4.glb",
-        "size_bytes": 779800
+        "size_bytes": 779788
       },
       {
         "id": "buildings_T_E05_S07",
@@ -10349,7 +10236,7 @@
         "ext": ".glb",
         "tile_id": "T_E05_S07",
         "url": "./assets/building_tiles/buildings_T_E05_S07.glb",
-        "size_bytes": 2166624
+        "size_bytes": 2166576
       },
       {
         "id": "buildings_T_E07_N05",
@@ -10357,7 +10244,7 @@
         "ext": ".glb",
         "tile_id": "T_E07_N05",
         "url": "./assets/building_tiles/buildings_T_E07_N05.glb",
-        "size_bytes": 2164420
+        "size_bytes": 2164404
       },
       {
         "id": "buildings_T_W05_N07",
@@ -10365,7 +10252,7 @@
         "ext": ".glb",
         "tile_id": "T_W05_N07",
         "url": "./assets/building_tiles/buildings_T_W05_N07.glb",
-        "size_bytes": 2196692
+        "size_bytes": 2196652
       },
       {
         "id": "buildings_T_W07_N05",
@@ -10373,7 +10260,7 @@
         "ext": ".glb",
         "tile_id": "T_W07_N05",
         "url": "./assets/building_tiles/buildings_T_W07_N05.glb",
-        "size_bytes": 1787296
+        "size_bytes": 1787280
       },
       {
         "id": "buildings_T_E08_S04",
@@ -10381,7 +10268,7 @@
         "ext": ".glb",
         "tile_id": "T_E08_S04",
         "url": "./assets/building_tiles/buildings_T_E08_S04.glb",
-        "size_bytes": 1837548
+        "size_bytes": 1837512
       },
       {
         "id": "buildings_T_W08_N04",
@@ -10389,7 +10276,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_N04",
         "url": "./assets/building_tiles/buildings_T_W08_N04.glb",
-        "size_bytes": 2361748
+        "size_bytes": 2361728
       },
       {
         "id": "buildings_T_W08_S04",
@@ -10397,7 +10284,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_S04",
         "url": "./assets/building_tiles/buildings_T_W08_S04.glb",
-        "size_bytes": 2166296
+        "size_bytes": 2166284
       },
       {
         "id": "buildings_T_E09_S01",
@@ -10405,7 +10292,7 @@
         "ext": ".glb",
         "tile_id": "T_E09_S01",
         "url": "./assets/building_tiles/buildings_T_E09_S01.glb",
-        "size_bytes": 2289012
+        "size_bytes": 2288972
       },
       {
         "id": "buildings_T_E06_S07",
@@ -10413,7 +10300,7 @@
         "ext": ".glb",
         "tile_id": "T_E06_S07",
         "url": "./assets/building_tiles/buildings_T_E06_S07.glb",
-        "size_bytes": 2165940
+        "size_bytes": 2165916
       },
       {
         "id": "buildings_T_E09_S02",
@@ -10421,7 +10308,7 @@
         "ext": ".glb",
         "tile_id": "T_E09_S02",
         "url": "./assets/building_tiles/buildings_T_E09_S02.glb",
-        "size_bytes": 2286420
+        "size_bytes": 2286388
       },
       {
         "id": "buildings_T_W06_N07",
@@ -10429,7 +10316,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_N07",
         "url": "./assets/building_tiles/buildings_T_W06_N07.glb",
-        "size_bytes": 2214484
+        "size_bytes": 2214436
       },
       {
         "id": "buildings_T_W07_N06",
@@ -10437,7 +10324,7 @@
         "ext": ".glb",
         "tile_id": "T_W07_N06",
         "url": "./assets/building_tiles/buildings_T_W07_N06.glb",
-        "size_bytes": 1852120
+        "size_bytes": 1852080
       },
       {
         "id": "buildings_T_E08_N05",
@@ -10445,7 +10332,7 @@
         "ext": ".glb",
         "tile_id": "T_E08_N05",
         "url": "./assets/building_tiles/buildings_T_E08_N05.glb",
-        "size_bytes": 2302452
+        "size_bytes": 2302428
       },
       {
         "id": "buildings_T_E08_S05",
@@ -10453,7 +10340,7 @@
         "ext": ".glb",
         "tile_id": "T_E08_S05",
         "url": "./assets/building_tiles/buildings_T_E08_S05.glb",
-        "size_bytes": 1898852
+        "size_bytes": 1898812
       },
       {
         "id": "buildings_T_W08_N05",
@@ -10461,7 +10348,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_N05",
         "url": "./assets/building_tiles/buildings_T_W08_N05.glb",
-        "size_bytes": 2166580
+        "size_bytes": 2166560
       },
       {
         "id": "buildings_T_E09_S03",
@@ -10469,7 +10356,7 @@
         "ext": ".glb",
         "tile_id": "T_E09_S03",
         "url": "./assets/building_tiles/buildings_T_E09_S03.glb",
-        "size_bytes": 2283164
+        "size_bytes": 2283144
       },
       {
         "id": "buildings_T_E09_S04",
@@ -10477,7 +10364,7 @@
         "ext": ".glb",
         "tile_id": "T_E09_S04",
         "url": "./assets/building_tiles/buildings_T_E09_S04.glb",
-        "size_bytes": 1833832
+        "size_bytes": 1833828
       },
       {
         "id": "buildings_T_W07_N07",
@@ -10485,7 +10372,7 @@
         "ext": ".glb",
         "tile_id": "T_W07_N07",
         "url": "./assets/building_tiles/buildings_T_W07_N07.glb",
-        "size_bytes": 2138748
+        "size_bytes": 2138680
       },
       {
         "id": "buildings_T_W08_N06",
@@ -10493,7 +10380,7 @@
         "ext": ".glb",
         "tile_id": "T_W08_N06",
         "url": "./assets/building_tiles/buildings_T_W08_N06.glb",
-        "size_bytes": 2151012
+        "size_bytes": 2150972
       },
       {
         "id": "buildings_T_E10_S01",
@@ -10501,7 +10388,7 @@
         "ext": ".glb",
         "tile_id": "T_E10_S01",
         "url": "./assets/building_tiles/buildings_T_E10_S01.glb",
-        "size_bytes": 2273456
+        "size_bytes": 2273412
       },
       {
         "id": "buildings_T_E10_S02",
@@ -10509,7 +10396,7 @@
         "ext": ".glb",
         "tile_id": "T_E10_S02",
         "url": "./assets/building_tiles/buildings_T_E10_S02.glb",
-        "size_bytes": 2282696
+        "size_bytes": 2282660
       },
       {
         "id": "buildings_T_E09_S05",
@@ -10517,7 +10404,7 @@
         "ext": ".glb",
         "tile_id": "T_E09_S05",
         "url": "./assets/building_tiles/buildings_T_E09_S05.glb",
-        "size_bytes": 1901292
+        "size_bytes": 1901288
       },
       {
         "id": "buildings_T_E10_S03",
@@ -10525,7 +10412,7 @@
         "ext": ".glb",
         "tile_id": "T_E10_S03",
         "url": "./assets/building_tiles/buildings_T_E10_S03.glb",
-        "size_bytes": 2340108
+        "size_bytes": 2340060
       },
       {
         "id": "buildings_T_E10_S04",
@@ -10533,7 +10420,7 @@
         "ext": ".glb",
         "tile_id": "T_E10_S04",
         "url": "./assets/building_tiles/buildings_T_E10_S04.glb",
-        "size_bytes": 1842092
+        "size_bytes": 1842060
       },
       {
         "id": "buildings_T_E10_S05",
@@ -10541,7 +10428,7 @@
         "ext": ".glb",
         "tile_id": "T_E10_S05",
         "url": "./assets/building_tiles/buildings_T_E10_S05.glb",
-        "size_bytes": 1717908
+        "size_bytes": 1717892
       },
       {
         "id": "buildings_T_E11_S05",
@@ -10549,7 +10436,7 @@
         "ext": ".glb",
         "tile_id": "T_E11_S05",
         "url": "./assets/building_tiles/buildings_T_E11_S05.glb",
-        "size_bytes": 2101328
+        "size_bytes": 2101324
       }
     ]
   }

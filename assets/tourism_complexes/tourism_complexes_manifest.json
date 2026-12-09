@@ -5,7 +5,7 @@
   "display_slot_name": "ĐÀ LẠT - 07",
   "lane": "SPIRITUAL_TOURISM_COMPLEXES",
   "wave_completed": 10,
-  "updated_at_utc": "2026-11-24T11:41:32.251609+00:00",
+  "updated_at_utc": "2026-12-09T03:27:22.986936+00:00",
   "coordinate_origin": {
     "name": "Tam_Ho_Xuan_Huong_Da_Lat",
     "lat0": 11.940419,
@@ -26,7 +26,7 @@
       "wave": 1,
       "slot": 8,
       "ring": 1,
-      "status": "built",
+      "status": "superseded_v26",
       "built": true,
       "lat": 11.9063279,
       "lon": 108.4362149,
@@ -125,7 +125,8 @@
       "architect": "HT. Thích Thanh Từ (quy hoạch), KTS Vũ Xuân Hùng, Trần Đức Lộc & Ngô Viết Thụ",
       "year_completed": "1994",
       "source_url": "https://vi.wikipedia.org/wiki/Thi%E1%BB%81n_vi%E1%BB%87n_Tr%C3%BAc_L%C3%A2m_%C4%90%C3%A0_L%E1%BA%A1t",
-      "description_vi": "Quần thể Thiền viện Trúc Lâm Đà Lạt cấp LOD0 trên đỉnh núi Phượng Hoàng (khởi dựng 1993-1994): Chánh điện 192m2 mái đao cong 2 tầng có cổ lầu, Lầu Chuông Đại Hồng Chung 1,1 tấn, Gác Trống, Tổ Đường, Nội viện Tăng - Ni, Vườn hoa giàn Móng Cọp, Hồ Tĩnh Tâm và 140 bậc thang đá qua 3 Cổng Tam Quan dẫn thẳng xuống bến thuyền Hồ Tuyền Lâm (1375.0m MSL)."
+      "description_vi": "Quần thể Thiền viện Trúc Lâm Đà Lạt cấp LOD0 trên đỉnh núi Phượng Hoàng (khởi dựng 1993-1994): Chánh điện 192m2 mái đao cong 2 tầng có cổ lầu, Lầu Chuông Đại Hồng Chung 1,1 tấn, Gác Trống, Tổ Đường, Nội viện Tăng - Ni, Vườn hoa giàn Móng Cọp, Hồ Tĩnh Tâm và 140 bậc thang đá qua 3 Cổng Tam Quan dẫn thẳng xuống bến thuyền Hồ Tuyền Lâm (1375.0m MSL).",
+      "superseded_by_hero_landmark": true
     },
     {
       "id": "tc_02_cap_treo_doi_robin_truc_lam",
@@ -137,17 +138,17 @@
       "ring": 1,
       "status": "built",
       "built": true,
-      "coordinate_space": "world_gltf_y_up",
-      "lat": 11.9258,
-      "lon": 108.4422,
-      "elev_msl_m": 1478.9,
-      "x_m": -333.158,
-      "y_m": -1627.38,
-      "z_local_m": 0.0,
+      "coordinate_space": "local_pivot_at_robin_hill",
+      "lat": 11.9234408,
+      "lon": 108.443744,
+      "elev_msl_m": 1555.034,
+      "x_m": -165.0,
+      "y_m": -1894.35,
+      "z_local_m": 77.034,
       "gltf_position": [
-        0.0,
-        0.0,
-        0.0
+        -165.0,
+        77.034,
+        1894.35
       ],
       "robin_terminal_gltf": [
         -333.158,
@@ -178,7 +179,7 @@
         "T_E00_S02",
         "T_W01_S02"
       ],
-      "heading_deg": 199.51,
+      "heading_deg": 0.0,
       "rotation_y_rad": 0.0,
       "scale": [
         1.0,
@@ -243,14 +244,14 @@
       ],
       "camera_preset": {
         "eye_gltf": [
-          -408.158,
-          43.104,
-          1562.38
+          -70.0,
+          129.03,
+          1994.35
         ],
         "target_gltf": [
-          -348.158,
-          19.104,
-          1712.38
+          -165.0,
+          87.03,
+          1894.35
         ],
         "fov_deg": 45.0
       },
@@ -258,7 +259,11 @@
       "architect": "Doppelmayr Seilbahnen GmbH (Áo) & Dalattourist",
       "year_completed": "2003",
       "source_url": "https://vi.wikipedia.org/wiki/C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t",
-      "description_vi": "Tuyến Cáp treo Đà Lạt (Đồi Robin – Thiền viện Trúc Lâm) dài 2.267m công nghệ Doppelmayr (Áo) khánh thành năm 2003: gồm Nhà ga Đồi Robin (1517m) kèm đài ngắm cảnh Panorama, Nhà ga Trúc Lâm trên núi Phượng Hoàng, 12 trụ tháp thép lattice xuyên rừng thông (đỉnh cao nhất tại trụ T04-T05), hệ dây cáp đôi võng catenary và 24 cabin đa sắc tỏa sáng ấm vào ban đêm."
+      "description_vi": "Tuyến Cáp treo Đà Lạt (Đồi Robin – Thiền viện Trúc Lâm) dài 2.267m công nghệ Doppelmayr (Áo) khánh thành năm 2003: gồm Nhà ga Đồi Robin (1517m) kèm đài ngắm cảnh Panorama, Nhà ga Trúc Lâm trên núi Phượng Hoàng, 12 trụ tháp thép lattice xuyên rừng thông (đỉnh cao nhất tại trụ T04-T05), hệ dây cáp đôi võng catenary và 24 cabin đa sắc tỏa sáng ấm vào ban đêm.",
+      "mesh_center_xy_m": [
+        -165.0,
+        -1890.0
+      ]
     },
     {
       "id": "tc_03_chua_linh_phuoc_ve_chai_complex",
@@ -268,7 +273,7 @@
       "wave": 3,
       "slot": 8,
       "ring": 1,
-      "status": "built",
+      "status": "superseded_v26",
       "built": true,
       "lat": 11.94455,
       "lon": 108.50085,
@@ -368,7 +373,8 @@
       "architect": "Thượng tọa Thích Tâm Vị & nghệ nhân khảm sành Huế - Đà Lạt",
       "year_completed": "1950 (trùng tu khảm sành 1990 - 2010)",
       "source_url": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Linh_Ph%C6%B0%E1%BB%9Bc",
-      "description_vi": "Quần thể Chùa Linh Phước (Chùa Ve Chai — 120 Tự Phước, Trại Mát) cấp LOD0: gồm Bảo tháp chuông Linh Tháp 7 tầng lục giác cao đúng 37.0m treo Đại Hồng Chung 8,5 tấn, Long Hoa Viên với tượng rồng uốn lượn dài 49.0m kết từ 12.000 vỏ chai bia quanh tượng Phật Di Lặc, Chánh điện 33m x 12m có 2 hàng cột rồng khảm sành, Điện Quan Thế Âm 3 tầng và Bảo đài tượng Quan Thế Âm kết từ 600.000 hoa bất tử cao 18.0m."
+      "description_vi": "Quần thể Chùa Linh Phước (Chùa Ve Chai — 120 Tự Phước, Trại Mát) cấp LOD0: gồm Bảo tháp chuông Linh Tháp 7 tầng lục giác cao đúng 37.0m treo Đại Hồng Chung 8,5 tấn, Long Hoa Viên với tượng rồng uốn lượn dài 49.0m kết từ 12.000 vỏ chai bia quanh tượng Phật Di Lặc, Chánh điện 33m x 12m có 2 hàng cột rồng khảm sành, Điện Quan Thế Âm 3 tầng và Bảo đài tượng Quan Thế Âm kết từ 600.000 hoa bất tử cao 18.0m.",
+      "superseded_by_hero_landmark": true
     },
     {
       "id": "tc_04_domaine_de_marie_and_cam_ly_churches",
@@ -378,7 +384,7 @@
       "wave": 4,
       "slot": 8,
       "ring": 0,
-      "status": "built",
+      "status": "superseded_v26",
       "built": true,
       "coordinate_space": "world_gltf_y_up",
       "lat": 11.94885,
@@ -556,7 +562,8 @@
       "architect": "Dòng Nữ tử Bác Ái Vinh Sơn / KTS Jonchère (Domaine de Marie) & Linh mục Boutary / KTS Kermarrec / Đỗ Kiều (Nhà thờ Cam Ly)",
       "year_completed": "1943 (Domaine de Marie) & 1968 (Nhà thờ Cam Ly)",
       "source_url": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_Domaine_de_Marie",
-      "description_vi": "Tổ hợp 2 quần thể kiến trúc Công giáo giao thoa bản địa Tây Nguyên đặc sắc nhất Đà Lạt tại ô T_W01_N00: (1) Nhà thờ Domaine de Marie (1940–1943, Số 1 Ngô Quyền) mặt bằng chữ thập 33m x 11m, tường đá chẻ Normandie quét vôi hồng đất, tiền đình tam giác cân có cửa sổ hoa hồng & bậc thang đôi hội tụ, mái dốc dáng nhà Rông gắn 10 cửa sổ mái kính màu Pháp, tháp chuông sau, 3 dãy tu viện 3 tầng vàng kem bao quanh vườn hoa hải đường và phần mộ Phu nhân Toàn quyền Decoux (1944); (2) Nhà thờ Cam Ly / Nhà thờ Sơn Cước (1960–1968, Số 11 Nguyễn Khuyến) mặt bằng 324m2 (27m x 12m), 16 cột bê tông trần 3m đỡ giàn kèo gỗ ghép 12m, mái nhà Rông cao 17m hình mũi tên / lưỡi búa lợp 80.000 viên ngói phẳng, kính màu hoa văn dân tộc K'Ho, tiền sảnh Cọp – Phượng Hoàng, bàn thờ gỗ thông già 3,9m và 3 sừng trâu."
+      "description_vi": "Tổ hợp 2 quần thể kiến trúc Công giáo giao thoa bản địa Tây Nguyên đặc sắc nhất Đà Lạt tại ô T_W01_N00: (1) Nhà thờ Domaine de Marie (1940–1943, Số 1 Ngô Quyền) mặt bằng chữ thập 33m x 11m, tường đá chẻ Normandie quét vôi hồng đất, tiền đình tam giác cân có cửa sổ hoa hồng & bậc thang đôi hội tụ, mái dốc dáng nhà Rông gắn 10 cửa sổ mái kính màu Pháp, tháp chuông sau, 3 dãy tu viện 3 tầng vàng kem bao quanh vườn hoa hải đường và phần mộ Phu nhân Toàn quyền Decoux (1944); (2) Nhà thờ Cam Ly / Nhà thờ Sơn Cước (1960–1968, Số 11 Nguyễn Khuyến) mặt bằng 324m2 (27m x 12m), 16 cột bê tông trần 3m đỡ giàn kèo gỗ ghép 12m, mái nhà Rông cao 17m hình mũi tên / lưỡi búa lợp 80.000 viên ngói phẳng, kính màu hoa văn dân tộc K'Ho, tiền sảnh Cọp – Phượng Hoàng, bàn thờ gỗ thông già 3,9m và 3 sừng trâu.",
+      "superseded_by_hero_landmark": true
     },
     {
       "id": "tc_05_vuon_hoa_tp_and_thung_lung_tinh_yeu",
@@ -566,7 +573,7 @@
       "wave": 5,
       "slot": 8,
       "ring": 1,
-      "status": "built",
+      "status": "superseded_v26",
       "built": true,
       "coordinate_space": "world_gltf_y_up",
       "lat": 11.94825,
@@ -744,7 +751,8 @@
       "architect": "Công ty Công trình Đô thị Đà Lạt (Vườn Hoa TP) & Tập đoàn TTC (Thung lũng Tình Yêu - Cầu Kính Ngàn Thông 7D)",
       "year_completed": "1966 / 1985 (Vườn Hoa TP) & 1972 / 2023 (Thung lũng Tình Yêu - Cầu Kính Ngàn Thông)",
       "source_url": "https://nhandan.vn/cau-kinh-cong-nghe-7d-dai-325m-tai-da-lat-chinh-thuc-phuc-vu-du-khach-post768199.html",
-      "description_vi": "Tổ hợp 2 danh thắng du lịch sinh thái – cảnh quan biểu tượng phía Bắc Đà Lạt cấp LOD0: (1) Vườn Hoa Thành Phố Đà Lạt (Số 2 Trần Nhân Tông, ô T_E00_N00) rộng 7ha với Cổng vòm hoa 3 nhịp rộng 64m kết từ hàng ngàn chậu hoa, Đài phun nước trung tâm đường kính 24m, thảm hoa 300+ loài, 2 Nhà kính Hoa Lan cấy mô và Nhà vòm kính Xương rồng Châu Phi đường kính 28.8m; (2) Khu Du lịch Thung lũng Tình Yêu & Cầu Kính Ngàn Thông 7D (Số 3-5-7 Mai Anh Đào, ô T_E00_N02) với Cầu treo dây võng đáy kính 5 lớp dày 4cm dài đúng 325.0m, khổ cầu 3.0m, cao 90.0m nối Đồi Mộng Mơ và Đồi Vọng Cảnh, Mê Cung Tình Yêu hình trái tim 24.000 cây si, Nhà Vọng Cảnh và Sân khấu Cồng Chiêng."
+      "description_vi": "Tổ hợp 2 danh thắng du lịch sinh thái – cảnh quan biểu tượng phía Bắc Đà Lạt cấp LOD0: (1) Vườn Hoa Thành Phố Đà Lạt (Số 2 Trần Nhân Tông, ô T_E00_N00) rộng 7ha với Cổng vòm hoa 3 nhịp rộng 64m kết từ hàng ngàn chậu hoa, Đài phun nước trung tâm đường kính 24m, thảm hoa 300+ loài, 2 Nhà kính Hoa Lan cấy mô và Nhà vòm kính Xương rồng Châu Phi đường kính 28.8m; (2) Khu Du lịch Thung lũng Tình Yêu & Cầu Kính Ngàn Thông 7D (Số 3-5-7 Mai Anh Đào, ô T_E00_N02) với Cầu treo dây võng đáy kính 5 lớp dày 4cm dài đúng 325.0m, khổ cầu 3.0m, cao 90.0m nối Đồi Mộng Mơ và Đồi Vọng Cảnh, Mê Cung Tình Yêu hình trái tim 24.000 cây si, Nhà Vọng Cảnh và Sân khấu Cồng Chiêng.",
+      "superseded_by_hero_landmark": true
     },
     {
       "id": "tc_06_chua_linh_an_71m_and_samten_hills",
@@ -754,7 +762,7 @@
       "wave": 6,
       "slot": 8,
       "ring": 3,
-      "status": "built",
+      "status": "superseded_v26",
       "built": true,
       "coordinate_space": "world_gltf_y_up",
       "lat": 11.82528,
@@ -933,7 +941,8 @@
       "architect": "Thượng tọa Thích Tâm Vị (Chùa Linh Ẩn) & Đại lão Hòa thượng Drubwang Sonam Jorfel Rinpoche - Kim Phát (Samten Hills Dalat)",
       "year_completed": "1993 / 1999 / 2017 (Chùa Linh Ẩn) & 2022 / 2023 (Samten Hills Dalat)",
       "source_url": "https://travel.com.vn/tin-tuc-du-lich/chua-linh-an-da-lat-v18543.aspx",
-      "description_vi": "Tổ hợp 2 quần thể du lịch văn hóa – tâm linh quy mô kỷ lục vùng vành đai RING_3 ngoại vi Đà Lạt cấp LOD0: (1) Quần thể Chùa Linh Ẩn (Đường Ba Đình, Thị trấn Nam Ban, Huyện Lâm Hà, sát Thác Voi — ô T_W06_S06) rộng 4ha với Đại tượng Bồ Tát Quan Thế Âm lộ thiên cao đúng 71.0m (cao nhất Lâm Đồng / Việt Nam, có 250 bậc thang trong lòng tượng), Chánh điện rộng 1.400m² mái ngói đỏ đao cong 2 tầng kèm cặp rồng xi măng dài 22m, Tượng Phật Di Lặc trắng cao 12.5m (rộng 6.5m, ngang 9.0m) và Vườn Tịnh Thánh quy tụ gần 500 pho tượng Quan Thế Âm xếp hàng trang nghiêm; (2) Quần thể Không gian Văn hóa Tâm linh Phật giáo Kim Cương Thừa Samten Hills Dalat (Thôn Kambute, Xã Tu Tra, Huyện Đơn Dương — ô T_E01_S12) với Đại Bảo Tháp Kinh Luân Drigung Kagyu Rinchen Khorchen Khorwe Go Gek bằng đồng tinh khiết dát vàng 24K cao đúng 37.22m, đường kính 16.53m, nặng 200 tấn (Kỷ lục Guinness Thế giới), Nhà trưng bày Di sản Phật giáo Himalaya, Tượng Phật Vô Lượng Thọ 10.5m, Tượng Phật Di Lặc thếp vàng 10.5m và Nhà Dâng Đèn Bơ."
+      "description_vi": "Tổ hợp 2 quần thể du lịch văn hóa – tâm linh quy mô kỷ lục vùng vành đai RING_3 ngoại vi Đà Lạt cấp LOD0: (1) Quần thể Chùa Linh Ẩn (Đường Ba Đình, Thị trấn Nam Ban, Huyện Lâm Hà, sát Thác Voi — ô T_W06_S06) rộng 4ha với Đại tượng Bồ Tát Quan Thế Âm lộ thiên cao đúng 71.0m (cao nhất Lâm Đồng / Việt Nam, có 250 bậc thang trong lòng tượng), Chánh điện rộng 1.400m² mái ngói đỏ đao cong 2 tầng kèm cặp rồng xi măng dài 22m, Tượng Phật Di Lặc trắng cao 12.5m (rộng 6.5m, ngang 9.0m) và Vườn Tịnh Thánh quy tụ gần 500 pho tượng Quan Thế Âm xếp hàng trang nghiêm; (2) Quần thể Không gian Văn hóa Tâm linh Phật giáo Kim Cương Thừa Samten Hills Dalat (Thôn Kambute, Xã Tu Tra, Huyện Đơn Dương — ô T_E01_S12) với Đại Bảo Tháp Kinh Luân Drigung Kagyu Rinchen Khorchen Khorwe Go Gek bằng đồng tinh khiết dát vàng 24K cao đúng 37.22m, đường kính 16.53m, nặng 200 tấn (Kỷ lục Guinness Thế giới), Nhà trưng bày Di sản Phật giáo Himalaya, Tượng Phật Vô Lượng Thọ 10.5m, Tượng Phật Di Lặc thếp vàng 10.5m và Nhà Dâng Đèn Bơ.",
+      "superseded_by_hero_landmark": true
     },
     {
       "id": "tc_07_thung_lung_vang_lang_cu_lan_and_linh_quy_phap_an",
@@ -943,7 +952,7 @@
       "wave": 7,
       "slot": 8,
       "ring": 3,
-      "status": "built",
+      "status": "superseded_v26",
       "built": true,
       "coordinate_space": "world_gltf_y_up",
       "lat": 12.0012,
@@ -1121,7 +1130,8 @@
       "architect": "KDL Thung lũng Vàng – Làng Cù Lần (Văn hóa K'Ho Lạc Dương) & Đại đức Thích Minh Thành (Chùa Linh Quy Pháp Ấn)",
       "year_completed": "2005 / 2011 (Thung lũng Vàng & Làng Cù Lần) & 2006 / 2015 (Chùa Linh Quy Pháp Ấn)",
       "source_url": "https://vietnamtourism.gov.vn/post/34974",
-      "description_vi": "Tổ hợp 2 quần thể du lịch sinh thái – văn hóa bản địa và thiền viện săn mây vùng vành đai RING_2 / RING_3 cấp LOD0: (1) Quần thể Khu Du lịch Sinh thái Thung lũng Vàng & Làng Văn hóa K'Ho Làng Cù Lần (Xã Lát, Huyện Lạc Dương — ô T_W04_N03) rộng 30ha dưới chân núi Lang Biang với Nhà Rông truyền thống của người K'Ho cao 16.5m, sân lửa trại cồng chiêng, Chợ Chồm Hổm, 8 ngôi nhà sàn mái tranh, Hồ Trái Tim (alphaMode BLEND) kèm cầu treo dây văng gỗ dài 42m bắc qua Suối Cạn và Vườn Thiền Bonsai Tùng La Hán – Lầu Vọng Cảnh lục giác; (2) Quần thể Chùa Linh Quy Pháp Ấn – Cổng Trời Quán Chiếu Đường (Đồi 45, Xã Lộc Thành, Huyện Bảo Lâm — ô T_W06_S15) với điện Quán Chiếu Đường mái ngói nâu đen đao cong 2 tầng, sân vọng cảnh săn mây gắn 3 Cổng Trời Thần Đạo (Torii Sky Gates) tại 3 hướng Đông - Tây - Nam, Vườn Sỏi Thiền Định Tịnh Tâm Karesansui, Tam Giải Thoát Môn và bậc đá rừng trúc."
+      "description_vi": "Tổ hợp 2 quần thể du lịch sinh thái – văn hóa bản địa và thiền viện săn mây vùng vành đai RING_2 / RING_3 cấp LOD0: (1) Quần thể Khu Du lịch Sinh thái Thung lũng Vàng & Làng Văn hóa K'Ho Làng Cù Lần (Xã Lát, Huyện Lạc Dương — ô T_W04_N03) rộng 30ha dưới chân núi Lang Biang với Nhà Rông truyền thống của người K'Ho cao 16.5m, sân lửa trại cồng chiêng, Chợ Chồm Hổm, 8 ngôi nhà sàn mái tranh, Hồ Trái Tim (alphaMode BLEND) kèm cầu treo dây văng gỗ dài 42m bắc qua Suối Cạn và Vườn Thiền Bonsai Tùng La Hán – Lầu Vọng Cảnh lục giác; (2) Quần thể Chùa Linh Quy Pháp Ấn – Cổng Trời Quán Chiếu Đường (Đồi 45, Xã Lộc Thành, Huyện Bảo Lâm — ô T_W06_S15) với điện Quán Chiếu Đường mái ngói nâu đen đao cong 2 tầng, sân vọng cảnh săn mây gắn 3 Cổng Trời Thần Đạo (Torii Sky Gates) tại 3 hướng Đông - Tây - Nam, Vườn Sỏi Thiền Định Tịnh Tâm Karesansui, Tam Giải Thoát Môn và bậc đá rừng trúc.",
+      "superseded_by_hero_landmark": true
     },
     {
       "id": "tc_08_thien_vien_van_hanh_linh_quang_and_clay_tunnel",
@@ -1131,7 +1141,7 @@
       "wave": 8,
       "slot": 8,
       "ring": 2,
-      "status": "built",
+      "status": "superseded_v26",
       "built": true,
       "coordinate_space": "world_gltf_y_up",
       "lat": 11.9585,
@@ -1309,7 +1319,8 @@
       "architect": "Thượng tọa Thích Viên Thanh - Nghệ nhân Thùy Lam (Thiền viện Vạn Hạnh), HT. Thích Nhân Thứ (Chùa Linh Quang) & KDL Đường Hầm Điêu Khắc",
       "year_completed": "1931 / 1952 / 2002 (Linh Quang & Vạn Hạnh) & 2012 / 2019 (Đường Hầm Điêu Khắc Đất Sét & Hồ Vô Cực)",
       "source_url": "https://vinpearl.com/vi/thien-vien-van-hanh",
-      "description_vi": "Tổ hợp 2 quần thể tâm linh – nghệ thuật điêu khắc biểu tượng của Đà Lạt cấp LOD0: (1) Quần thể Thiền viện Vạn Hạnh (Số 39/142 Phù Đổng Thiên Vương — ô T_E00_N01) với Bảo tượng Phật Thích Ca Niêm Hoa Vi Tiếu lộ thiên màu vàng cao đúng 24.0m, rộng 20.0m, nặng trên 60 tấn đặt trên đài sen và giả sơn hang động Tổ sư tham thiền, Chánh điện mái đao cong 2 tầng, kết hợp Tổ đình Cổ tự Linh Quang (khai sơn 1931) với tượng đài Quán Thế Âm trên thân rồng khảm sành dài 100m và Voi trắng 6 ngà (6m x 3m); (2) Quần thể Khu Du lịch Đường Hầm Điêu Khắc Đất Sét & Hồ Vô Cực (Đường Hoa Hồng, Hồ Tuyền Lâm — ô T_W01_S03) với Hồ Vô Cực đường kính 28.0m (alphaMode BLEND) có đôi tượng gương mặt Chàng K'Lang và Nàng H'Biang cao 6.2m hướng vào nhau, hào điêu khắc đất đỏ bazan không nung dài 1,2km và Ngôi nhà đất sét 90m² mái đắp nổi Bản đồ Việt Nam."
+      "description_vi": "Tổ hợp 2 quần thể tâm linh – nghệ thuật điêu khắc biểu tượng của Đà Lạt cấp LOD0: (1) Quần thể Thiền viện Vạn Hạnh (Số 39/142 Phù Đổng Thiên Vương — ô T_E00_N01) với Bảo tượng Phật Thích Ca Niêm Hoa Vi Tiếu lộ thiên màu vàng cao đúng 24.0m, rộng 20.0m, nặng trên 60 tấn đặt trên đài sen và giả sơn hang động Tổ sư tham thiền, Chánh điện mái đao cong 2 tầng, kết hợp Tổ đình Cổ tự Linh Quang (khai sơn 1931) với tượng đài Quán Thế Âm trên thân rồng khảm sành dài 100m và Voi trắng 6 ngà (6m x 3m); (2) Quần thể Khu Du lịch Đường Hầm Điêu Khắc Đất Sét & Hồ Vô Cực (Đường Hoa Hồng, Hồ Tuyền Lâm — ô T_W01_S03) với Hồ Vô Cực đường kính 28.0m (alphaMode BLEND) có đôi tượng gương mặt Chàng K'Lang và Nàng H'Biang cao 6.2m hướng vào nhau, hào điêu khắc đất đỏ bazan không nung dài 1,2km và Ngôi nhà đất sét 90m² mái đắp nổi Bản đồ Việt Nam.",
+      "superseded_by_hero_landmark": true
     },
     {
       "id": "tc_09_chua_linh_son_linh_phong_and_la_phong_koi_garden",
@@ -1319,7 +1330,7 @@
       "wave": 9,
       "slot": 8,
       "ring": 1,
-      "status": "built",
+      "status": "superseded_v26",
       "built": true,
       "coordinate_space": "world_gltf_y_up",
       "lat": 11.9472,
@@ -1496,7 +1507,8 @@
       "architect": "Hội Phật học Trung phần & Sư bà Thích Nữ Từ Hương (Linh Sơn – Linh Phong) & KDL Lá Phong Đà Lạt",
       "year_completed": "1938 / 1940 (Chùa Linh Sơn & Chùa Sư Nữ Linh Phong) & 2016 (Khu Du lịch Lá Phong Đà Lạt)",
       "source_url": "https://dalat.vn/vi/chualinhson",
-      "description_vi": "Tổ hợp 2 quần thể cổ tự Phật giáo lịch sử thập niên 1930–1940 và khu du lịch sinh thái kiến trúc Origami – Nhật Bản cấp LOD0: (1) Quần thể Chùa Linh Sơn (120 Nguyễn Văn Trỗi, xây dựng 1938–1940 trên đồi thông 4ha — ô T_W01_N00) với Cổng Tam Quan hướng Tây Nam, Chánh điện mái đao cong 2 tầng tôn trí Tượng Phật Thích Ca bằng đồng đúc năm 1952 (cao 1.7m, nặng 1.250kg) và Đại Hồng Chung 450kg, Bảo tháp bát giác 3 tầng, kết hợp Chùa Sư Nữ Linh Phong (72C Hoàng Hoa Thám, khởi dựng 1940); (2) Quần thể Khu Du lịch Rừng Lá Phong Đà Lạt (45 Đặng Thái Thân — ô T_E00_S01) rộng gần 5ha với Ngôi Nhà 132 Mái Origami, Nhà Trống ghép từ 20 mặt trống kính màu phát sáng ban đêm (alphaMode BLEND), Hồ Cá Koi Nhật Bản dài 36m kèm cầu gỗ đỏ, Quán cà phê Kokoro, Cổng Quần Long Hội Tụ và rừng hơn 2.000 cây Lá Phong Đỏ ôn đới."
+      "description_vi": "Tổ hợp 2 quần thể cổ tự Phật giáo lịch sử thập niên 1930–1940 và khu du lịch sinh thái kiến trúc Origami – Nhật Bản cấp LOD0: (1) Quần thể Chùa Linh Sơn (120 Nguyễn Văn Trỗi, xây dựng 1938–1940 trên đồi thông 4ha — ô T_W01_N00) với Cổng Tam Quan hướng Tây Nam, Chánh điện mái đao cong 2 tầng tôn trí Tượng Phật Thích Ca bằng đồng đúc năm 1952 (cao 1.7m, nặng 1.250kg) và Đại Hồng Chung 450kg, Bảo tháp bát giác 3 tầng, kết hợp Chùa Sư Nữ Linh Phong (72C Hoàng Hoa Thám, khởi dựng 1940); (2) Quần thể Khu Du lịch Rừng Lá Phong Đà Lạt (45 Đặng Thái Thân — ô T_E00_S01) rộng gần 5ha với Ngôi Nhà 132 Mái Origami, Nhà Trống ghép từ 20 mặt trống kính màu phát sáng ban đêm (alphaMode BLEND), Hồ Cá Koi Nhật Bản dài 36m kèm cầu gỗ đỏ, Quán cà phê Kokoro, Cổng Quần Long Hội Tụ và rừng hơn 2.000 cây Lá Phong Đỏ ôn đới.",
+      "superseded_by_hero_landmark": true
     },
     {
       "id": "tc_10_chua_thien_vuong_co_sat_and_van_thanh_flower_village",
@@ -1506,7 +1518,7 @@
       "wave": 10,
       "slot": 8,
       "ring": 2,
-      "status": "built",
+      "status": "superseded_v26",
       "built": true,
       "coordinate_space": "world_gltf_y_up",
       "lat": 11.9308,
@@ -1686,7 +1698,8 @@
       "architect": "Hòa thượng Thọ Dã – Hội quán Triều Châu (Chùa Thiên Vương Cổ Sát) & Làng Hoa Vạn Thành – KDL Fresh Garden",
       "year_completed": "1958 / 1989 (Chùa Thiên Vương Cổ Sát) & 2012 / 2019 (Làng Hoa Vạn Thành & Fresh Garden Đà Lạt)",
       "source_url": "https://vi.wikipedia.org/wiki/Thi%C3%AAn_V%C6%B0%C6%A1ng_C%E1%BB%95_S%C3%A1t",
-      "description_vi": "Tổ hợp quần thể tâm linh kiến trúc Hoa Nghiêm Tông và làng hoa du lịch sinh thái nhà kính cấp LOD0: (1) Quần thể Chùa Thiên Vương Cổ Sát (Chùa Tàu / Chùa Phật Trầm, số 385 Khe Sanh, Đồi Rồng — ô T_E01_S01) khởi dựng năm 1958 bởi Hòa thượng Thọ Dã với Cổng Tam Quan ngói lưu ly vàng, Từ Bi Bảo Điện thờ Phật Di Lặc cao 3m, Tứ Đại Thiên Vương và Chiếc Bàn Xoay Kỳ Diệu bằng gỗ, Quang Minh Bảo Điện hình tứ giác 12x12m cao 2 tầng (12m) tôn trí 3 pho tượng Tây Phương Tam Thánh bằng gỗ Trầm Hương cao 4m nặng 1.500kg mỗi pho thỉnh từ Hồng Kông năm 1958, cùng Đại tượng Phật Thích Ca lộ thiên cao trên 10m ngự đài sen trước bức phù điêu Cửu Long (9 rồng); (2) Quần thể Làng Hoa Truyền Thống Vạn Thành (200ha, 300 hộ trồng hoa) & KDL Fresh Garden Đà Lạt (40 - 90B Vạn Thành — ô T_W02_N00) với hệ thống nhà lồng kính vòm thép trồng hoa hồng/đồng tiền phát sáng 2700K ban đêm (alphaMode BLEND), Cối Xay Gió Hà Lan khổng lồ kết hoa Ngọc Thảo, Ngôi Nhà Hoa, Cổng Trời Âu, Hồ Nước Xanh và Động Băng Thiên Thần."
+      "description_vi": "Tổ hợp quần thể tâm linh kiến trúc Hoa Nghiêm Tông và làng hoa du lịch sinh thái nhà kính cấp LOD0: (1) Quần thể Chùa Thiên Vương Cổ Sát (Chùa Tàu / Chùa Phật Trầm, số 385 Khe Sanh, Đồi Rồng — ô T_E01_S01) khởi dựng năm 1958 bởi Hòa thượng Thọ Dã với Cổng Tam Quan ngói lưu ly vàng, Từ Bi Bảo Điện thờ Phật Di Lặc cao 3m, Tứ Đại Thiên Vương và Chiếc Bàn Xoay Kỳ Diệu bằng gỗ, Quang Minh Bảo Điện hình tứ giác 12x12m cao 2 tầng (12m) tôn trí 3 pho tượng Tây Phương Tam Thánh bằng gỗ Trầm Hương cao 4m nặng 1.500kg mỗi pho thỉnh từ Hồng Kông năm 1958, cùng Đại tượng Phật Thích Ca lộ thiên cao trên 10m ngự đài sen trước bức phù điêu Cửu Long (9 rồng); (2) Quần thể Làng Hoa Truyền Thống Vạn Thành (200ha, 300 hộ trồng hoa) & KDL Fresh Garden Đà Lạt (40 - 90B Vạn Thành — ô T_W02_N00) với hệ thống nhà lồng kính vòm thép trồng hoa hồng/đồng tiền phát sáng 2700K ban đêm (alphaMode BLEND), Cối Xay Gió Hà Lan khổng lồ kết hoa Ngọc Thảo, Ngôi Nhà Hoa, Cổng Trời Âu, Hồ Nước Xanh và Động Băng Thiên Thần.",
+      "superseded_by_hero_landmark": true
     }
   ],
   "total_triangles_built": 111503

@@ -540,14 +540,19 @@ def build_index() -> tuple[list[dict[str, Any]], dict[str, Any]]:
             "tour_waypoints",
         )
 
-    # 3. 10 Quần thể du lịch (tourism_complexes_manifest.json)
+    # 3. Quần thể du lịch (chỉ giữ tc_02 Cáp treo Đồi Robin; loại các tc_* đã có Hero thay thế)
     for tc in tc_list:
+        if tc.get("superseded_by_hero_landmark"):
+            continue
+        gp = tc.get("gltf_position", [0.0, 0.0, 0.0])
         cp = tc.get("camera_preset", {})
-        eye = cp.get("eye_gltf", [0.0, 60.0, 120.0])
-        tgt = cp.get("target_gltf")
-        if not tgt:
-            gp = tc.get("gltf_position", [0.0, 0.0, 0.0])
-            tgt = gp
+        eye = cp.get("eye_gltf", [gp[0] + 95.0, gp[1] + 52.0, gp[2] + 100.0])
+        tgt_old = cp.get("target_gltf", gp)
+        if math.hypot(gp[0] - tgt_old[0], gp[2] - tgt_old[2]) > 20.0:
+            tgt = [gp[0], gp[1] + 10.0, gp[2]]
+            eye = [gp[0] + 95.0, gp[1] + 52.0, gp[2] + 100.0]
+        else:
+            tgt = tgt_old
 
         tgt_ground = sampler.sample(tgt[0], tgt[2])
         # Một số quần thể dùng elev_msl_m=1478.9 placeholder nên cần neo target về mặt đất thực

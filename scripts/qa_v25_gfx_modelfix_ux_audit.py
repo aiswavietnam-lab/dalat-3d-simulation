@@ -117,9 +117,9 @@ def build_v25_shots() -> list[dict[str, Any]]:
     specs: list[dict[str, Any]] = [
         {
             "id": "01_con_ga_fixed_no_white_block",
-            "title_vi": "Nhà thờ Con Gà: Đã tách biệt sạch sẽ khỏi khối trắng xám (v2.5)",
-            "position": [-722.0, round(_dem(-722.0, 398.0) + 16.5, 2), 398.0],
-            "target": [-828.0, round(_dem(-828.0, 458.0) + 12.0, 2), 458.0],
+            "title_vi": "Nhà thờ Con Gà: Đã tách biệt sạch sẽ khỏi khối trắng xám (v2.6)",
+            "position": [-722.0, round(_dem(-722.0, 412.0) + 16.5, 2), 412.0],
+            "target": [-824.1, round(_dem(-824.1, 474.7) + 12.0, 2), 474.7],
             "climate": "highland_noon",
             "fog_pct": 100,
             "quality": "ultra",

@@ -651,7 +651,7 @@ def compute_shadowed_paths(folder_cache: dict, pbr_buildings_scope: str = "core2
                 or rel_sub.startswith("sourced_library/landmarks/")
                 or (sub_norm == "landmarks" and base.startswith("lm_"))
                 or (sub_norm == "osm_true_roads_hydro" and not base.startswith("osm_real_roads_"))
-                or (sub_norm == "tourism_complexes" and base.startswith(("tc_03", "tc_04", "tc_05")))
+                or (sub_norm == "tourism_complexes" and not base.startswith("tc_02"))
                 or (sub_norm == "water_bodies" and base in _water_ring0_legacy)
                 or sub_norm in ("vegetation", "vegetation_expanded")
             ):
@@ -1254,9 +1254,15 @@ def rebuild_world_index():
     raw_landmarks += scan_dir("sourced_library/landmarks", {".glb", ".gltf"})
 
     superseded_tourism_ids = {
+        "tc_01_thien_vien_truc_lam_complex",       # superseded by ultra_lm_15_thien_vien_truc_lam
         "tc_03_chua_linh_phuoc_ve_chai_complex",       # superseded by ultra_lm_16_chua_linh_phuoc
         "tc_04_domaine_de_marie_and_cam_ly_churches",  # superseded by ultra_lm_10_domaine_de_marie & ultra_lm_26_nha_tho_cam_ly
         "tc_05_vuon_hoa_tp_and_thung_lung_tinh_yeu",   # superseded by ultra_lm_14_vuon_hoa_tp (fixed OSM coords) & ultra_lm_17_thung_lung_tinh_yeu
+        "tc_06_chua_linh_son_linh_phong_va_su_nu",     # superseded by ultra_lm_27 & ultra_lm_50
+        "tc_07_thac_datanla_and_cam_ly_scenic",        # superseded by ultra_lm_11 & waterfall meshes
+        "tc_08_doi_cu_dalat_palace_golf_clubhouse",    # superseded by ultra_lm_51_doi_cu_golf_clubhouse
+        "tc_09_dinh_iii_bao_dai_and_dinh_ii_toan_quyen",  # superseded by ultra_lm_07 & ultra_lm_08
+        "tc_10_chua_thien_vuong_co_sat_and_van_thanh_flower_village", # superseded by ultra_lm_40 & flower village
     }
     landmarks_glb = []
     seen_lm_ids = set()
@@ -1275,7 +1281,7 @@ def rebuild_world_index():
 
         if meta and isinstance(meta.get("gltf_position"), list) and len(meta["gltf_position"]) == 3:
             gp = meta["gltf_position"]
-            # World-baked multi-site complexes (tc_02, tc_06..tc_10) have gp=[0,0,0] and non-local world bbox
+            # Chỉ dùng world-baked nếu mesh không nằm ở local pivot quanh (0,0,0) và manifest để gltf_position=[0,0,0]
             is_world_baked = (not is_local_pivot) and _math.hypot(float(gp[0]), float(gp[2])) < 1.0
             it["gltf_position"] = [0.0, 0.0, 0.0] if is_world_baked else gp
             it["rotation_y_rad"] = 0.0 if is_world_baked else meta.get("rotation_y_rad", 0.0)

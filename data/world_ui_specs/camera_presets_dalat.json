@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "DALAT_3D_SIMULATION",
-  "wave": "T5_AUTO_R2_1056TILES_4224KM2_33X32_1056_FULL_BLOCK_CLOSURE_E17_CORNERS_1M23_BLDGS_794K_RES_439K_GH_34M_TRIS_646_ROADS_9975KM_13M_ROAD_TRIS_778K_LAMPS_324_PRESETS_SUPREME_HISTORIC_MILESTONE",
+  "wave": "W11_SATELLITE_ALIGNMENT_V26",
   "coordinate_origin": {
     "name": "Tam_Ho_Xuan_Huong_Da_Lat",
     "lat": 11.940419,
@@ -80,14 +80,14 @@
       "landmark_id": "lm_02_ga_da_lat",
       "tile_id": "T_E01_N00",
       "position_gltf": [
-        860.0,
-        110.0,
-        60.0
+        806.25,
+        89.66,
+        85.81
       ],
       "target_gltf": [
-        1060.9,
-        28.0,
-        -176.0
+        1007.15,
+        26.82,
+        -150.19
       ],
       "fov": 45,
       "duration_ms": 1400,
@@ -100,14 +100,14 @@
       "landmark_id": "lm_04_truong_cdsp_dalat",
       "tile_id": "T_E00_N00",
       "position_gltf": [
-        610.0,
-        118.0,
-        -420.0
+        609.27,
+        97.55,
+        -406.77
       ],
       "target_gltf": [
-        835.6,
-        36.0,
-        -659.0
+        834.87,
+        39.81,
+        -645.77
       ],
       "fov": 45,
       "duration_ms": 1400,
@@ -120,14 +120,14 @@
       "landmark_id": "lm_03_nha_tho_con_ga",
       "tile_id": "T_E00_N00",
       "position_gltf": [
-        -640.0,
-        125.0,
-        610.0
+        -634.31,
+        65.49,
+        625.13
       ],
       "target_gltf": [
-        -841.8,
-        46.0,
-        405.1
+        -836.11,
+        21.5,
+        420.23
       ],
       "fov": 45,
       "duration_ms": 1350,
@@ -179,14 +179,14 @@
       "landmark_id": "lm_08_dinh_2",
       "tile_id": "T_E00_N00",
       "position_gltf": [
-        420.0,
-        165.0,
-        820.0
+        418.8,
+        95.82,
+        819.01
       ],
       "target_gltf": [
-        723.3,
-        52.0,
-        547.6
+        722.1,
+        19.05,
+        546.61
       ],
       "fov": 48,
       "duration_ms": 1400,

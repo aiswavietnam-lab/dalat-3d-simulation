@@ -63,9 +63,15 @@ def _load_landmarks_list():
     ]
     replaced_slot4_ids = set()
     superseded_tourism_ids = {
+        "tc_01_thien_vien_truc_lam_complex",
         "tc_03_chua_linh_phuoc_ve_chai_complex",
         "tc_04_domaine_de_marie_and_cam_ly_churches",
         "tc_05_vuon_hoa_tp_and_thung_lung_tinh_yeu",
+        "tc_06_chua_linh_son_linh_phong_va_su_nu",
+        "tc_07_thac_datanla_and_cam_ly_scenic",
+        "tc_08_doi_cu_dalat_palace_golf_clubhouse",
+        "tc_09_dinh_iii_bao_dai_and_dinh_ii_toan_quyen",
+        "tc_10_chua_thien_vuong_co_sat_and_van_thanh_flower_village",
     }
     loaded_docs = []
     for fp, key, url_base, is_fv in specs:

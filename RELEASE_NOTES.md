@@ -1,3 +1,32 @@
+# DALAT 3D SIMULATION v2.6 — Chuẩn Hóa Vị Trí 1:1 Theo Ảnh Vệ Tinh Google Z18/Z19 & OSM (2026-12-09)
+
+## Nâng cấp nổi bật trong v2.6
+
+### 1. Giải phóng chồng lấn tại tâm Hồ Xuân Hương & Chuẩn hóa 52 Hero Landmarks + Đồi Robin (`scripts/fix_satellite_alignment_landmarks_v26.py`)
+- **Xử lý triệt để đống chồng `tourism_complexes` tại `(0,0,0)`**: Gỡ bỏ 6 quần thể trùng lặp (`tc_01`, `tc_06..tc_10`) khỏi `assets/tourism_complexes/`, cập nhật `superseded_tourism_ids` trong `scripts/sync_from_drive.py` và `scripts/audit_urban_plan_vs_satellite.py`, đồng thời đặt lại `tc_02_cap_treo_doi_robin_truc_lam` lên đúng nóc nhà ga cáp treo Đồi Robin (`(-165.0, -1890.0)`, bám DEM `y = 77.03m`).
+- **Hiệu chỉnh tọa độ, góc xoay, pivot GLB & cao độ DEM cho 52 Hero Landmarks**: Xác minh trực quan qua Google Satellite Z18/Z19 + OSM + Photon, khử hoàn toàn độ lệch tại các điểm lớn như Đại Bảo Tháp Samten Hills (`d = 9.992m`), Nhà thờ Gỗ Ka Đơn (`d = 3.507m`), Đỉnh Radar Langbiang 1.929m (`d = 3.156m`), Nhà thờ Chi Lăng (`d = 1.621m`), Làng Cù Lần (`d = 1.535m`), Dinh I Bảo Đại (`d = 1.381m`), Cụm Điện gió Cầu Đất (`d = 1.337m`), Thủy điện Ankroet (`d = 1.313m`), Sân vận động Langbiang (`d = 988m`), Thiên Vương Cổ Sát (`d = 972m`), Thiền viện Trúc Lâm (`d = 925m`), Couvent des Oiseaux (`d = 909m`), Học viện Lục quân (`d = 878m`), Nhà thờ Thánh Mẫu (`d = 864m`), Đường hầm Điêu khắc (`d = 813m`), Nhà thờ Du Sinh (`d = 807m`), Lăng Nguyễn Hữu Hào (`d = 778m`), Nhà máy chè Cầu Đất 1927 (`d = 656m`), Phân viện Sinh học (`d = 650m` & xoay `-65°`), Thung lũng Tình Yêu (`d = 622m`), Dinh Tỉnh Trưởng (`d = 606m`), Sân bay Liên Khương (`d = 471m` tách khỏi đường băng), Ga Đà Lạt (`d = 60m` & xoay `-145°` khớp đường ray).
+
+### 2. Căn chỉnh 101 Biệt Thự Pháp theo OSM, đường nhựa 3D & khu nghỉ dưỡng thực địa (`scripts/fix_satellite_alignment_villas_v26.py`)
+- Đưa trọn 7 biệt thự `fv_ll_01..07` về đúng các mái ngói cổ khu đồi thông Ana Mandara Villas Dalat trên đường Lê Lai (`d = 514–814m`, `road = 0.0%`), đưa cụm Mercure Dalat Resort (`fv_nd_04..05`, `d = 374–436m`) và Cục Bản đồ (`fv_cb_04..05`, `d = 179m`) về đúng khuôn viên, giải phóng `fv_hb_02` khỏi bùng binh dốc Lê Đại Hành.
+- Xử lý sạch `61` biệt thự Pháp từng vi phạm lòng đường/khuôn viên -> **`0 / 101` căn còn lấn đường >= 5%**, `0%` ngập nước, `0%` va chạm Hero, cập nhật đồng bộ `camera_preset` cho `60` biệt thự.
+
+### 3. Dọn nhà dân OSM, nhà vùng ven, cây xanh & đạo cụ ven hồ (`scripts/clean_buildings_vs_satellite_v26.py`)
+- **57 ô lõi `osm_true_buildings` (`228` mảnh GLB)**: Tách cụm công trình hoàn chỉnh qua lượng tử hóa đỉnh 3D 3 cm across ALL material primitives; xóa `129.003` cụm nhà vi phạm (`2.442.227` tam giác) đâm xuyên tim đường, ngập nước 3D (`52` tệp `water_bodies`), đè Hero/Villa và xóa sạch `16` cụm nhà infill giả mọc trên thảm cỏ Sân Golf Đồi Cù (`T_E00_N00`).
+- **133 ô vùng ven `building_tiles/`**: Kết hợp ảnh vệ tinh JPEG nhúng trong `terrain_real_*.glb`, độ dốc DEM và mặt nạ nước/đường 3D để loại bỏ `187.042` cụm nhà giả mọc giữa rừng thông nguyên sinh & mặt hồ thủy lợi, giữ lại `115.425` cụm nhà dân thật dọc quốc lộ và thung lũng (`2.222.006` tam giác đã lọc).
+- **Cây xanh & Đạo cụ ven hồ**: Dọn `13.392 / 2.474.573` cây vi phạm đường/nước/công trình trên `111` tệp `assets/vegetation/instances_T_*.json`, cộng thêm `4.148` cây trên đường băng Sân bay Liên Khương và `28` cây trong lòng SVĐ Langbiang (tổng `17.568` cây); kiểm định `30` đạo cụ ven hồ `curated_lakeside_pass_props.json` (hiệu chỉnh `4` điểm).
+- **Đồng bộ chỉ mục & cache**: Chạy `sync_from_drive.py --rebuild-index-only` (`802` GLBs, `306` tiles) và `build_atlas_search_index.py` (`454` địa danh, lọc bỏ `tc_*` trùng lặp, `all_cameras_safe_above_22m = true`); nâng `index.html` lên `?v=20261209a` và `sw.js` lên `dalat-3d-assets-v26`.
+
+### 4. Kết quả Kiểm định Kép & Chỉ số Phát hành v2.6
+- **Kiểm định 1 — Ảnh Vệ Tinh Google Z17–Z19**: Xác nhận trực quan trên `T_E00_N00_NW/NE/SW/SE_v26.jpg`, `zoom_osm_buildings_vs_sat_v26.jpg`, `legacy_building_tiles_vs_sat_v26.jpg`, `heroes_refined_16_qa.jpg` và `villas_after_sat_1..4.jpg` (đạt chuẩn 1:1, sạch đống chồng `(0,0,0)` & Sân Golf Đồi Cù).
+- **Kiểm định 2 — WebGL 3D Playwright GPU D3D11**:
+  - `qa_v26_3d_relocated_sheet.jpg` (`8` góc mới dời): **`0` lỗi**.
+  - `qa_v25_gfx_modelfix_ux_audit.py`: **`passed = true`** (`11/11` UX checks, **60–61 FPS**, `0` page/console/HTTP/GL errors).
+  - `qa_streetscape_balcony_v24_audit.py`: **`12/12` góc đạt `60 FPS`**, `0` WebGL error.
+  - `golden_suite_12views_audit.py`: **`passed = true`** (`16/16` góc + Atlas UI, **54–60 FPS**, `0` lỗi).
+- **Ngân sách & Tệp**: Tổng dung lượng `assets/` **`1.492 GB`** (`<= 1.54 GB`), `0` tệp vượt `25 MB`.
+
+---
+
 # DALAT 3D SIMULATION v2.5 — Nâng Cấp Đồ Họa Realtime, Sửa Lỗi Mô Hình 3D & Tối Ưu Thao Tác (2026-12-08)
 
 ## Nâng cấp nổi bật trong v2.5
