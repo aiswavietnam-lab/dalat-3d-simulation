@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dalat-3d-assets-v26';
+const CACHE_NAME = 'dalat-3d-assets-v27';
 const MAX_ENTRIES = 400;
 
 self.addEventListener('install', event => {
@@ -9,7 +9,7 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys =>
       Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))
-    ).then(() => self.clients.claim())
+    ).then(() => self.clients.claim()).catch(() => {})
   );
 });
 
@@ -22,11 +22,13 @@ function isCacheableAsset(url) {
 }
 
 async function trimCache(cache) {
-  const keys = await cache.keys();
-  const excess = keys.length - MAX_ENTRIES;
-  for (let i = 0; i < excess; i++) {
-    await cache.delete(keys[i]);
-  }
+  try {
+    const keys = await cache.keys();
+    const excess = keys.length - MAX_ENTRIES;
+    for (let i = 0; i < excess; i++) {
+      await cache.delete(keys[i]);
+    }
+  } catch (_) {}
 }
 
 self.addEventListener('fetch', event => {
@@ -35,16 +37,21 @@ self.addEventListener('fetch', event => {
   const url = new URL(req.url);
   if (!isCacheableAsset(url)) return;
 
-  event.respondWith(
-    caches.open(CACHE_NAME).then(async cache => {
+  event.respondWith((async () => {
+    try {
+      const cache = await caches.open(CACHE_NAME);
       const cached = await cache.match(req);
       if (cached) return cached;
       const res = await fetch(req);
       if (res && res.ok && res.status === 200) {
-        await cache.put(req, res.clone());
-        await trimCache(cache);
+        try {
+          await cache.put(req, res.clone());
+          await trimCache(cache);
+        } catch (_) {}
       }
       return res;
-    })
-  );
+    } catch (_) {
+      return fetch(req);
+    }
+  })());
 });

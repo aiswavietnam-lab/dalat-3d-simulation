@@ -22,57 +22,61 @@
       id: 'early_mist',
       name_vi: 'Sương sớm (06:15)',
       sky_hex: '#92BCE3',
-      fog_hex: '#C4D9EC',
-      fog_density: 0.00014,
-      sun_hex: '#FFE4B5',
-      sun_intensity: 2.05,
+      fog_hex: '#CADEEF',
+      fog_density: 0.000145,
+      sun_hex: '#FFE6B8',
+      sun_intensity: 2.15,
       sun_elevation_deg: 28,
       sun_azimuth_deg: 95,
-      ambient_hex: '#8EB3D6',
-      ambient_intensity: 0.42,
-      emissive_scale: 0.25,
+      ambient_hex: '#94B8DC',
+      ambient_intensity: 0.46,
+      ground_hex: '#3E4B3B',
+      emissive_scale: 0.28,
     },
     {
       id: 'highland_noon',
       name_vi: 'Trưa cao nguyên (11:30)',
       sky_hex: '#5D9EE2',
-      fog_hex: '#B0D0EC',
-      fog_density: 0.00009,
-      sun_hex: '#FFF9EB',
-      sun_intensity: 2.45,
+      fog_hex: '#B4D3EE',
+      fog_density: 0.000085,
+      sun_hex: '#FFF9EC',
+      sun_intensity: 2.42,
       sun_elevation_deg: 66,
       sun_azimuth_deg: 155,
-      ambient_hex: '#A6C8E8',
-      ambient_intensity: 0.44,
+      ambient_hex: '#A8CAEA',
+      ambient_intensity: 0.48,
+      ground_hex: '#465442',
       emissive_scale: 0.0,
     },
     {
       id: 'sunset_lake',
       name_vi: 'Hoàng hôn (17:30)',
       sky_hex: '#D97F62',
-      fog_hex: '#DB9075',
-      fog_density: 0.00018,
-      sun_hex: '#FF9248',
-      sun_intensity: 2.25,
+      fog_hex: '#DF987B',
+      fog_density: 0.000175,
+      sun_hex: '#FF9A52',
+      sun_intensity: 2.32,
       sun_elevation_deg: 16,
       sun_azimuth_deg: 265,
-      ambient_hex: '#8C6378',
-      ambient_intensity: 0.38,
-      emissive_scale: 0.65,
+      ambient_hex: '#9A6F82',
+      ambient_intensity: 0.44,
+      ground_hex: '#46373B',
+      emissive_scale: 0.72,
     },
     {
       id: 'mountain_night',
       name_vi: 'Đêm phố núi (20:00)',
       sky_hex: '#0B162C',
-      fog_hex: '#101E38',
-      fog_density: 0.00028,
-      sun_hex: '#7BA0D4',
-      sun_intensity: 0.52,
+      fog_hex: '#12223E',
+      fog_density: 0.00025,
+      sun_hex: '#82A7DA',
+      sun_intensity: 0.56,
       sun_elevation_deg: 38,
       sun_azimuth_deg: 220,
-      ambient_hex: '#1E3357',
-      ambient_intensity: 0.32,
-      emissive_scale: 1.48,
+      ambient_hex: '#243A60',
+      ambient_intensity: 0.36,
+      ground_hex: '#201B18',
+      emissive_scale: 1.56,
     },
   ];
 
@@ -84,15 +88,15 @@
   };
 
   const SOLAR_KEYFRAMES = [
-    { h: 5.0, sky: '#182442', fog: '#2B3B5E', dens: 0.00024, sun: '#FFAA6E', si: 0.65, amb: '#3A4F7A', ai: 0.30, em: 1.15, mist: 0.65 },
-    { h: 6.25, sky: '#92BCE3', fog: '#C4D9EC', dens: 0.00014, sun: '#FFE4B5', si: 2.05, amb: '#8EB3D6', ai: 0.42, em: 0.25, mist: 0.58 },
-    { h: 9.0, sky: '#6EA8E4', fog: '#BCD7EE', dens: 0.00011, sun: '#FFF2D6', si: 2.30, amb: '#9AC0E4', ai: 0.44, em: 0.0, mist: 0.32 },
-    { h: 11.5, sky: '#5D9EE2', fog: '#B0D0EC', dens: 0.00009, sun: '#FFF9EB', si: 2.45, amb: '#A6C8E8', ai: 0.44, em: 0.0, mist: 0.14 },
-    { h: 15.2, sky: '#70A8DF', fog: '#C4D7E8', dens: 0.00011, sun: '#FFEBC8', si: 2.30, amb: '#9ABBE0', ai: 0.42, em: 0.05, mist: 0.22 },
-    { h: 17.5, sky: '#D97F62', fog: '#DB9075', dens: 0.00018, sun: '#FF9248', si: 2.25, amb: '#8C6378', ai: 0.38, em: 0.68, mist: 0.48 },
-    { h: 18.25, sky: '#494774', fog: '#5A517B', dens: 0.00024, sun: '#E07B68', si: 0.90, amb: '#4D4B7A', ai: 0.36, em: 1.25, mist: 0.56 },
-    { h: 20.0, sky: '#0B162C', fog: '#101E38', dens: 0.00028, sun: '#7BA0D4', si: 0.52, amb: '#1E3357', ai: 0.32, em: 1.48, mist: 0.52 },
-    { h: 23.0, sky: '#071022', fog: '#0D1930', dens: 0.00028, sun: '#6F93C7', si: 0.48, amb: '#192B4B', ai: 0.30, em: 1.52, mist: 0.5 },
+    { h: 5.0, sky: '#182442', fog: '#2B3B5E', dens: 0.00024, sun: '#FFAA6E', si: 0.65, amb: '#3A4F7A', ai: 0.32, gnd: '#242A28', em: 1.15, mist: 0.65 },
+    { h: 6.25, sky: '#92BCE3', fog: '#CADEEF', dens: 0.000145, sun: '#FFE6B8', si: 2.15, amb: '#94B8DC', ai: 0.46, gnd: '#3E4B3B', em: 0.28, mist: 0.58 },
+    { h: 9.0, sky: '#6EA8E4', fog: '#BCD7EE', dens: 0.00011, sun: '#FFF2D6', si: 2.30, amb: '#9AC0E4', ai: 0.46, gnd: '#445240', em: 0.0, mist: 0.32 },
+    { h: 11.5, sky: '#5D9EE2', fog: '#B4D3EE', dens: 0.000085, sun: '#FFF9EC', si: 2.42, amb: '#A8CAEA', ai: 0.48, gnd: '#465442', em: 0.0, mist: 0.14 },
+    { h: 15.2, sky: '#70A8DF', fog: '#C4D7E8', dens: 0.00011, sun: '#FFEBC8', si: 2.30, amb: '#9ABBE0', ai: 0.45, gnd: '#44503F', em: 0.05, mist: 0.22 },
+    { h: 17.5, sky: '#D97F62', fog: '#DF987B', dens: 0.000175, sun: '#FF9A52', si: 2.32, amb: '#9A6F82', ai: 0.44, gnd: '#46373B', em: 0.72, mist: 0.48 },
+    { h: 18.25, sky: '#494774', fog: '#5A517B', dens: 0.00023, sun: '#E07B68', si: 0.90, amb: '#4D4B7A', ai: 0.38, gnd: '#2F2730', em: 1.28, mist: 0.56 },
+    { h: 20.0, sky: '#0B162C', fog: '#12223E', dens: 0.00025, sun: '#82A7DA', si: 0.56, amb: '#243A60', ai: 0.36, gnd: '#201B18', em: 1.56, mist: 0.52 },
+    { h: 23.0, sky: '#071022', fog: '#0D1930', dens: 0.00025, sun: '#6F93C7', si: 0.48, amb: '#192B4B', ai: 0.32, gnd: '#1A1716', em: 1.56, mist: 0.5 },
   ];
 
   const DEFAULT_CAMERA_PRESETS = [
@@ -284,6 +288,9 @@
         this.trafficStreamer.loadRoutes('./api/road-traffic-routes.json');
       }
       this._coreReady = true;
+      if (this.streamer) {
+        this.streamer._coreSettledHint = true;
+      }
       this.streamer.updateCameraLod(this.camera.position);
       if (this.realtime) this.realtime.markShadowDirty();
       if (this.minimapHud) this.minimapHud.update();
@@ -424,6 +431,7 @@
       this.sunLight.position.copy(this.target).add(this.sunOffsetVec);
 
       this.hemiLight.color.set(preset.ambient_hex);
+      this.hemiLight.groundColor.set(preset.ground_hex || '#3E4B3B');
       this.hemiLight.intensity = preset.ambient_intensity;
 
       const emVal = preset.emissive_scale != null ? preset.emissive_scale : 0.2;
@@ -490,6 +498,7 @@
       const fogCol = new THREE.Color(k0.fog).lerp(new THREE.Color(k1.fog), t);
       const sunCol = new THREE.Color(k0.sun).lerp(new THREE.Color(k1.sun), t);
       const ambCol = new THREE.Color(k0.amb).lerp(new THREE.Color(k1.amb), t);
+      const gndCol = new THREE.Color(k0.gnd || '#3E4B3B').lerp(new THREE.Color(k1.gnd || '#3E4B3B'), t);
 
       const dens = THREE.MathUtils.lerp(k0.dens, k1.dens, t);
       const sunInt = THREE.MathUtils.lerp(k0.si, k1.si, t);
@@ -522,6 +531,7 @@
       this.sunLight.color.copy(sunCol);
       this.sunLight.intensity = sunInt;
       this.hemiLight.color.copy(ambCol);
+      this.hemiLight.groundColor.copy(gndCol);
       this.hemiLight.intensity = ambInt;
 
       this.scene.background = skyCol;
@@ -758,7 +768,8 @@
         Math.abs(this.touchFly.y) > 0.04 ||
         this.touchFly.elev !== 0;
       const suDrag = Boolean(this.sketchup && typeof this.sketchup.isDragging === 'function' && this.sketchup.isDragging());
-      return Boolean(this.dragMode || suDrag || this.flightAnim || this.keys.size > 0 || hasTouch);
+      const suPinch = Boolean(this.sketchup && this.sketchup.activePointers && this.sketchup.activePointers.size >= 2);
+      return Boolean(this.dragMode || suDrag || suPinch || this.flightAnim || this.keys.size > 0 || hasTouch);
     }
 
     flyToPreset(preset) {
@@ -1076,6 +1087,13 @@
       dom.addEventListener('pointerdown', (e) => {
         if (this.sketchup && this.sketchup.isSketchupMode()) {
           this.sketchup.onPointerDown(e);
+          const suBusy = Boolean(
+            (typeof this.sketchup.isDragging === 'function' && this.sketchup.isDragging()) ||
+              (this.sketchup.activePointers && this.sketchup.activePointers.size >= 2)
+          );
+          if (suBusy && this.realtime && typeof this.realtime.notifyInteraction === 'function') {
+            this.realtime.notifyInteraction(true);
+          }
           return;
         }
         if (this.minimapHud && this.minimapHud.tourActive) {
@@ -1813,6 +1831,9 @@
       this._updatePivotIndicator(dt);
       this._updateCompassUi();
       const isDraggingNow = this.isPointerInteracting();
+      if (isDraggingNow && this.realtime && typeof this.realtime.notifyInteraction === 'function') {
+        this.realtime.notifyInteraction(true);
+      }
       const isRealtimeInteracting = Boolean(
         isDraggingNow || (this.realtime && this.realtime._isInteracting)
       );
@@ -1835,15 +1856,8 @@
         this._lodLastTime = now;
       }
 
-      if (this.realtime) {
-        this.realtime.renderFrame(elapsed, this.sunOffsetVec);
-      } else {
-        this.renderer.render(this.scene, this.camera);
-      }
-
-      this._fpsFrames++;
       const fpsWindowMs = now - this._fpsLastTime;
-      if (fpsWindowMs >= 650) {
+      if (fpsWindowMs >= 650 && this._fpsFrames > 0) {
         const fps = Math.max(1, Math.round((this._fpsFrames * 1000) / fpsWindowMs));
         if (this.realtime) {
           this.realtime.reportFpsSample(fps, fpsWindowMs / 1000.0);
@@ -1857,6 +1871,14 @@
         this._fpsFrames = 0;
         this._fpsLastTime = now;
       }
+
+      if (this.realtime) {
+        this.realtime.renderFrame(elapsed, this.sunOffsetVec);
+      } else {
+        this.renderer.render(this.scene, this.camera);
+      }
+
+      this._fpsFrames++;
     }
   }
 

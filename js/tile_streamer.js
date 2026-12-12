@@ -374,6 +374,9 @@
       Object.keys(this.layers).forEach((key) => {
         this.layers[key].name = `layer_${key}`;
         this.scene.add(this.layers[key]);
+        this.layers[key].updateMatrix();
+        this.layers[key].updateMatrixWorld(true);
+        this.layers[key].matrixAutoUpdate = false;
       });
 
       this.loadedUrls = new Set();
@@ -385,6 +388,14 @@
       this._lastRebuildCount = 0;
       this._interactionPaused = false;
       this._pendingPickableRebuild = false;
+      this._pendingCommits = [];
+      this._commitBudgetMs = 6.5;
+      this._maxCommitsPerFrame = 2;
+      this._totalCommittedNodes = 0;
+      this._lastCommitFlushAt = 0;
+      this._commitFallbackTimer = null;
+      this._coreSettledHint = false;
+      this._commitsSincePickable = 0;
       this.emissiveMaterials = [];
       this._currentEmissiveScale = 0.25;
       this.terrainMaterials = [];
@@ -550,6 +561,9 @@
             objName
           );
         const isActualWaterMesh = isWaterLayer && !isHardWaterStructure;
+        if (isActualWaterMesh) {
+          obj.userData = Object.assign(obj.userData || {}, { isDynamicWater: true });
+        }
         obj.castShadow = Boolean(allowCastShadow && !isActualWaterMesh);
         obj.receiveShadow = true;
         if (landmarkMeta) {
@@ -628,6 +642,22 @@
           obj.updateMatrix();
           obj.matrixAutoUpdate = false;
         }
+      });
+    }
+
+    _freezeStaticHierarchy(root) {
+      if (!root) return;
+      root.updateMatrix();
+      root.updateMatrixWorld(true);
+      root.traverse((obj) => {
+        if (!obj) return;
+        const ud = obj.userData || {};
+        if (obj.isSprite || ud.isDalatLabel || ud.isDynamicWater) {
+          obj.matrixAutoUpdate = true;
+          return;
+        }
+        obj.updateMatrix();
+        obj.matrixAutoUpdate = false;
       });
     }
 
@@ -794,8 +824,88 @@
             this.onStreamBatchSettled();
           }
         }
+        this.flushPendingCommits();
         this._drainStreamQueue();
       }
+    }
+
+    _scheduleCommitFallback() {
+      if (this._commitFallbackTimer || this._pendingCommits.length === 0) return;
+      this._commitFallbackTimer = setTimeout(() => {
+        this._commitFallbackTimer = null;
+        if (this._pendingCommits.length === 0) return;
+        if (!this._interactionPaused && performance.now() - this._lastCommitFlushAt >= 85) {
+          this.flushPendingCommits();
+        }
+        if (this._pendingCommits.length > 0) {
+          this._scheduleCommitFallback();
+        }
+      }, 90);
+    }
+
+    _enqueueCommitTask(priority, label, commitFn) {
+      if (typeof commitFn !== 'function') return;
+      this._pendingCommits.push({
+        priority: priority != null ? priority : 10,
+        label: label || '',
+        fn: commitFn,
+      });
+      this._pendingCommits.sort((a, b) => a.priority - b.priority);
+      this._scheduleCommitFallback();
+    }
+
+    flushPendingCommits(budgetOverrideMs, maxCommitsOverride) {
+      const forced = budgetOverrideMs != null || maxCommitsOverride != null;
+      if ((this._interactionPaused && !forced) || this._pendingCommits.length === 0) {
+        return 0;
+      }
+      const budgetMs =
+        budgetOverrideMs != null
+          ? budgetOverrideMs
+          : this._coreSettledHint
+          ? this._commitBudgetMs
+          : 12.0;
+      const maxCommits =
+        maxCommitsOverride != null
+          ? maxCommitsOverride
+          : this._coreSettledHint
+          ? this._maxCommitsPerFrame
+          : 4;
+      const t0 = performance.now();
+      let committed = 0;
+      while (this._pendingCommits.length > 0 && committed < maxCommits) {
+        if (committed >= 1 && performance.now() - t0 >= budgetMs) break;
+        const task = this._pendingCommits.shift();
+        if (task && typeof task.fn === 'function') {
+          try {
+            task.fn();
+          } catch (err) {
+            console.warn('[TileStreamer] Lỗi commit task:', task.label, err);
+          }
+          committed++;
+          this._totalCommittedNodes++;
+          this._commitsSincePickable++;
+        }
+      }
+      this._lastCommitFlushAt = performance.now();
+      if (
+        committed > 0 &&
+        (this._commitsSincePickable >= 8 ||
+          (this._pendingCommits.length === 0 &&
+            this._activeStreams === 0 &&
+            this._streamQueue.length === 0))
+      ) {
+        if (this._interactionPaused && !forced) {
+          this._pendingPickableRebuild = true;
+        } else {
+          this._commitsSincePickable = 0;
+          this.rebuildPickableList();
+          if (typeof this.onStreamBatchSettled === 'function') {
+            this.onStreamBatchSettled();
+          }
+        }
+      }
+      return committed;
     }
 
     _drainStreamQueue() {
@@ -1220,18 +1330,33 @@
           (gltf) => {
             const root = gltf.scene || (gltf.scenes && gltf.scenes[0]);
             if (root) {
-              if (isBackdrop) {
-                root.userData = root.userData || {};
-                root.userData.isBackdrop = true;
-              }
-              this.sanitizeLoadedObject(root, isWater, null, allowCastShadow, layerName === 'terrain');
-              this.layers[layerName].add(root);
-              if (tileId) {
-                const bucket = this._ensureTileGroupBucket(tileId);
-                if (bucket[layerName]) bucket[layerName].push(root);
-                const rec = this.tileRegistry.get(tileId);
-                if (rec) this._applyTileLodVisibility(tileId, rec.current_lod);
-              }
+              const commitPriority =
+                opts && opts.priority != null
+                  ? opts.priority
+                  : layerName === 'terrain'
+                  ? 1
+                  : layerName === 'water'
+                  ? 2
+                  : tileId === 'T_E00_N00'
+                  ? 4
+                  : 8;
+              this._enqueueCommitTask(commitPriority, url, () => {
+                if (isBackdrop) {
+                  root.userData = root.userData || {};
+                  root.userData.isBackdrop = true;
+                }
+                this.sanitizeLoadedObject(root, isWater, null, allowCastShadow, layerName === 'terrain');
+                this.layers[layerName].add(root);
+                this._freezeStaticHierarchy(root);
+                if (tileId) {
+                  const bucket = this._ensureTileGroupBucket(tileId);
+                  if (bucket[layerName]) bucket[layerName].push(root);
+                  const rec = this.tileRegistry.get(tileId);
+                  if (rec) this._applyTileLodVisibility(tileId, rec.current_lod);
+                }
+                resolve();
+              });
+              return;
             }
             resolve();
           },
@@ -1301,43 +1426,49 @@
                 }
               }
 
-              root.userData = root.userData || {};
-              root.userData.landmarkId = meta.id;
-              root.userData.landmarkMeta = Object.assign({}, meta, { isRealGlb: true });
-              this.sanitizeLoadedObject(root, false, root.userData.landmarkMeta);
+              const commitPriority = meta.is_french_villa ? 7 : 5;
+              this._enqueueCommitTask(commitPriority, url, () => {
+                root.userData = root.userData || {};
+                root.userData.landmarkId = meta.id;
+                root.userData.landmarkMeta = Object.assign({}, meta, { isRealGlb: true });
+                this.sanitizeLoadedObject(root, false, root.userData.landmarkMeta);
 
-              // Gắn nhãn tên 3D chỉ cho công trình biểu tượng đơn lẻ (không gắn lên 102 biệt thự hoặc cụm đa điểm rộng > 400m)
-              let cleanTitle = String(meta.name_vi || '')
-                .split('(')[0]
-                .replace(/\s*Ultra-LOD\d+\s*/gi, ' ')
-                .replace(/\s*LOD\d+\s*/gi, ' ')
-                .replace(/\s*\/\s*.*$/, '')
-                .replace(/\s+/g, ' ')
-                .trim();
-              if (cleanTitle.length > 30 && cleanTitle.includes('–')) {
-                cleanTitle = cleanTitle.split('–')[0].trim();
-              }
-              if (cleanTitle.length > 32) {
-                cleanTitle = `${cleanTitle.slice(0, 30).trim()}…`;
-              }
-              const isMultiSiteSpan = Math.max(size.x, size.z) > 400;
-              if (!meta.is_french_villa && !isMultiSiteSpan && cleanTitle && !cleanTitle.includes('_')) {
-                const topY = (box.max.y || 24) + 10;
-                const lx = isLocalOriginMesh ? 0 : center.x - root.position.x;
-                const lz = isLocalOriginMesh ? 0 : center.z - root.position.z;
-                const ly = Math.max(14, isLocalOriginMesh ? topY : topY - root.position.y);
-                const label = this._createLabelSprite(cleanTitle, lx, ly, lz);
-                root.add(label);
-              }
+                // Gắn nhãn tên 3D chỉ cho công trình biểu tượng đơn lẻ (không gắn lên 102 biệt thự hoặc cụm đa điểm rộng > 400m)
+                let cleanTitle = String(meta.name_vi || '')
+                  .split('(')[0]
+                  .replace(/\s*Ultra-LOD\d+\s*/gi, ' ')
+                  .replace(/\s*LOD\d+\s*/gi, ' ')
+                  .replace(/\s*\/\s*.*$/, '')
+                  .replace(/\s+/g, ' ')
+                  .trim();
+                if (cleanTitle.length > 30 && cleanTitle.includes('–')) {
+                  cleanTitle = cleanTitle.split('–')[0].trim();
+                }
+                if (cleanTitle.length > 32) {
+                  cleanTitle = `${cleanTitle.slice(0, 30).trim()}…`;
+                }
+                const isMultiSiteSpan = Math.max(size.x, size.z) > 400;
+                if (!meta.is_french_villa && !isMultiSiteSpan && cleanTitle && !cleanTitle.includes('_')) {
+                  const topY = (box.max.y || 24) + 10;
+                  const lx = isLocalOriginMesh ? 0 : center.x - root.position.x;
+                  const lz = isLocalOriginMesh ? 0 : center.z - root.position.z;
+                  const ly = Math.max(14, isLocalOriginMesh ? topY : topY - root.position.y);
+                  const label = this._createLabelSprite(cleanTitle, lx, ly, lz);
+                  root.add(label);
+                }
 
-              this.layers.landmarks.add(root);
-              const tid = meta.tile_id || this._inferRegionTileId(item);
-              if (tid) {
-                const bucket = this._ensureTileGroupBucket(tid);
-                bucket.landmarks.push(root);
-                const rec = this.tileRegistry.get(tid);
-                if (rec) this._applyTileLodVisibility(tid, rec.current_lod);
-              }
+                this.layers.landmarks.add(root);
+                this._freezeStaticHierarchy(root);
+                const tid = meta.tile_id || this._inferRegionTileId(item);
+                if (tid) {
+                  const bucket = this._ensureTileGroupBucket(tid);
+                  bucket.landmarks.push(root);
+                  const rec = this.tileRegistry.get(tid);
+                  if (rec) this._applyTileLodVisibility(tid, rec.current_lod);
+                }
+                resolve();
+              });
+              return;
             }
             resolve();
           },
@@ -1457,6 +1588,7 @@
       group.add(outerMesh);
 
       this.layers.terrain.add(group);
+      this._freezeStaticHierarchy(group);
     }
 
     _createTerrainPatch(sizeM, segs, centerX, centerY, isOuterSkirt) {
@@ -1889,16 +2021,23 @@
           });
 
           const bucket = tileId ? this._ensureTileGroupBucket(tileId) : null;
-          for (const { inst } of partMeshes) {
-            inst.instanceMatrix.needsUpdate = true;
-            if (inst.instanceColor) inst.instanceColor.needsUpdate = true;
-            this.layers.vegetation.add(inst);
-            if (bucket) bucket.vegetation.push(inst);
-          }
-          if (tileId) {
-            const rec = this.tileRegistry.get(tileId);
-            if (rec) this._applyTileLodVisibility(tileId, rec.current_lod);
-          }
+          const commitPriority = tileId === 'T_E00_N00' ? 6 : 9;
+          await new Promise((resolveCommit) => {
+            this._enqueueCommitTask(commitPriority, `veg:${tileId || 'global'}:${spKey}`, () => {
+              for (const { inst } of partMeshes) {
+                inst.instanceMatrix.needsUpdate = true;
+                if (inst.instanceColor) inst.instanceColor.needsUpdate = true;
+                this.layers.vegetation.add(inst);
+                this._freezeStaticHierarchy(inst);
+                if (bucket) bucket.vegetation.push(inst);
+              }
+              if (tileId) {
+                const rec = this.tileRegistry.get(tileId);
+                if (rec) this._applyTileLodVisibility(tileId, rec.current_lod);
+              }
+              resolveCommit();
+            });
+          });
         })
       );
 
@@ -1969,6 +2108,8 @@
       if (crowns.instanceColor) crowns.instanceColor.needsUpdate = true;
 
       this.layers.vegetation.add(trunks, crowns);
+      this._freezeStaticHierarchy(trunks);
+      this._freezeStaticHierarchy(crowns);
       if (tileId) {
         const bucket = this._ensureTileGroupBucket(tileId);
         bucket.vegetation.push(trunks, crowns);
@@ -2034,6 +2175,8 @@
       if (crowns.instanceColor) crowns.instanceColor.needsUpdate = true;
 
       this.layers.vegetation.add(trunks, crowns);
+      this._freezeStaticHierarchy(trunks);
+      this._freezeStaticHierarchy(crowns);
       if (tileId) {
         const bucket = this._ensureTileGroupBucket(tileId);
         bucket.vegetation.push(trunks, crowns);
@@ -2082,6 +2225,7 @@
       });
       bushes.instanceMatrix.needsUpdate = true;
       this.layers.vegetation.add(bushes);
+      this._freezeStaticHierarchy(bushes);
       if (tileId) {
         const bucket = this._ensureTileGroupBucket(tileId);
         bucket.vegetation.push(bushes);
@@ -2271,6 +2415,7 @@
       if (root.children.length > 0) {
         if (this.pbrLibrary) this.pbrLibrary.upgradeObjectHierarchy(root, false);
         this.layers.landmarks.add(root);
+        this._freezeStaticHierarchy(root);
       }
     }
 
@@ -2328,6 +2473,7 @@
       group.add(lamps);
 
       this.layers.roads.add(group);
+      this._freezeStaticHierarchy(group);
     }
 
     _buildExpansionGrid() {
@@ -2355,6 +2501,7 @@
         const lines = new THREE.LineSegments(geo, mat);
         lines.name = r.name;
         this.layers.grid.add(lines);
+        this._freezeStaticHierarchy(lines);
       });
     }
 
@@ -2435,6 +2582,7 @@
     }
 
     update(dt, elapsed, cameraPos) {
+      this.flushPendingCommits();
       if (this.labelSprites.length > 0 && cameraPos) {
         const compactScale = typeof window !== 'undefined' && window.innerWidth <= 640 ? 0.75 : 1.0;
         for (let i = 0; i < this.labelSprites.length; i++) {

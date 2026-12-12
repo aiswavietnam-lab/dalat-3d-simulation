@@ -4,7 +4,7 @@
   "dem_source": "ESA Copernicus GLO-30 DEM + Official OSM API v0.6 + Esri World Imagery",
   "static_build": true,
   "has_real_assets": true,
-  "total_glb_count": 802,
+  "total_glb_count": 815,
   "discovered_tile_ids": [
     "T_E00_N00",
     "T_E00_N01",
@@ -325,7 +325,7 @@
     "water_bodies": 56,
     "vegetation_models": 18,
     "vegetation_instances": 220,
-    "landmarks": 186,
+    "landmarks": 199,
     "lakeside_props": 30,
     "urban_props": 30,
     "roads_infrastructure": 33,
@@ -1939,7 +1939,7 @@
         "ext": ".json",
         "tile_id": "T_W01_N01",
         "url": "./assets/vegetation/instances_T_W01_N01.json",
-        "size_bytes": 185921
+        "size_bytes": 184840
       },
       {
         "id": "instances_T_W01_S01",
@@ -3275,7 +3275,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S10",
         "url": "./assets/vegetation/instances_T_W04_S10.json",
-        "size_bytes": 696452
+        "size_bytes": 562703
       },
       {
         "id": "instances_T_E09_S06",
@@ -3387,7 +3387,7 @@
         "ext": ".json",
         "tile_id": "T_W04_S11",
         "url": "./assets/vegetation/instances_T_W04_S11.json",
-        "size_bytes": 590079
+        "size_bytes": 498628
       },
       {
         "id": "instances_T_W08_S09",
@@ -3419,7 +3419,7 @@
         "ext": ".json",
         "tile_id": "T_W05_S11",
         "url": "./assets/vegetation/instances_T_W05_S11.json",
-        "size_bytes": 702021
+        "size_bytes": 579008
       },
       {
         "id": "instances_T_W11_S05",
@@ -3963,6 +3963,23 @@
         "is_french_villa": false
       },
       {
+        "id": "ultra_lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat",
+        "filename": "ultra_lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat.glb",
+        "size_bytes": 309432,
+        "gltf_position": [
+          2062.881,
+          -9.593,
+          892.671
+        ],
+        "rotation_y_rad": -3.036873,
+        "name_vi": "Chùa Bảo Quang (Bảo Quang Tự) Đà Lạt — 32B Khe Sanh, Phường 10",
+        "name_en": "Bao Quang Tu Pagoda Da Lat — Khe Sanh Pine Ridge Buddhist Sanctuary (Khe Sanh Street, Ward 10 - Xuan Huong Ward, Da Lat)",
+        "is_french_villa": false
+      },
+      {
         "id": "ultra_lm_20_dinh_langbiang",
         "filename": "ultra_lm_20_dinh_langbiang.glb",
         "ext": ".glb",
@@ -3977,6 +3994,40 @@
         "rotation_y_rad": -3.141593,
         "name_vi": "Đỉnh Radar 1.929m & Đài Vọng Cảnh Núi Langbiang Ultra-LOD0 (Vòm Cầu Radome, Tháp Vi Ba, Tượng K'Lang - H'Biang & Sàn Gỗ Săn Mây)",
         "name_en": "Langbiang Radar Peak Observatory (1929m MSL) Ultra-LOD0 Masterpiece",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat",
+        "filename": "ultra_lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_W01_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat.glb",
+        "size_bytes": 268884,
+        "gltf_position": [
+          -1487.614,
+          -3.986,
+          135.698
+        ],
+        "rotation_y_rad": -2.897247,
+        "name_vi": "Tu viện Tu hội ICM (Nhập Thể – Tận Hiến – Truyền Giáo) Đà Lạt",
+        "name_en": "ICM Priory & Chapel Da Lat — Institute of the Incarnation, Consecration and Mission (Minh Giao - Ngo Thi Nham Axis, Ward 4, Diocese of Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat",
+        "filename": "ultra_lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_S01",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat.glb",
+        "size_bytes": 309700,
+        "gltf_position": [
+          1910.406,
+          -54.699,
+          1070.782
+        ],
+        "rotation_y_rad": -3.054326,
+        "name_vi": "Tịnh xá Ngọc Hiếu Đà Lạt — Đồi thông Khe Sanh, Phường 10",
+        "name_en": "Tinh Xa Ngoc Hieu Mendicant Buddhist Sanctuary Da Lat (Established 1973 by Most Venerable Thich Giac Duc, Khe Sanh Street, Ward 10, Da Lat)",
         "is_french_villa": false
       },
       {
@@ -4556,6 +4607,76 @@
         "description_vi": "Ẩn mình giữa rừng thông thôn Krăng Gọ 2 (huyện Đơn Dương), Nhà thờ Ka Đơn do KTS Nguyễn Tuấn Dũng và Vũ Thị Thu Hương thiết kế (hoàn thành năm 2014, Giải Nhì Kiến trúc Thánh Quốc tế 2016 tại Pavia, Ý) hòa quyện với văn hóa bản địa người Chu Ru qua mái ngói đỏ trải thấp, hệ rèm lam gỗ thông xen kính và sân đá mở không cổng rào."
       },
       {
+        "id": "ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach",
+        "filename": "ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach.glb",
+        "ext": ".glb",
+        "tile_id": "T_W01_N01",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach.glb",
+        "size_bytes": 68612,
+        "gltf_position": [
+          -1531.178,
+          21.74,
+          -1010.892
+        ],
+        "rotation_y_rad": -2.827433,
+        "name_vi": "Bệnh viện Đa khoa Tỉnh Lâm Đồng & Khu Điều dưỡng Đồi Phạm Ngọc Thạch (1930–nay, 01 Phạm Ngọc Thạch, Phường 6)",
+        "name_en": "Lam Dong Provincial General Hospital & 1930 Heritage Medical Wings (01 Pham Ngoc Thach)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort",
+        "filename": "ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_S03",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort.glb",
+        "size_bytes": 43196,
+        "gltf_position": [
+          -300.485,
+          -80.794,
+          5445.638
+        ],
+        "rotation_y_rad": -3.228859,
+        "name_vi": "Khu Nghỉ dưỡng Cổ Điển Châu Âu Swiss-Belresort & Sân Golf 18 Lỗ SAM Tuyền Lâm (Phân khu 7&8 Hồ Tuyền Lâm, Phường 3)",
+        "name_en": "Swiss-Belresort Tuyen Lam Anglo-Normand Chateau & SAM Tuyen Lam 18-Hole Golf Club",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong",
+        "filename": "ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong.glb",
+        "ext": ".glb",
+        "tile_id": "T_W01_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong.glb",
+        "size_bytes": 46360,
+        "gltf_position": [
+          -2010.386,
+          19.871,
+          213.622
+        ],
+        "rotation_y_rad": -2.879793,
+        "name_vi": "Trường Phổ thông Dân tộc Nội trú THCS & THPT Tỉnh Lâm Đồng (Số 02 Huyền Trân Công Chúa, Phường 4 / Cam Ly)",
+        "name_en": "Lam Dong Provincial Ethnic Boarding High School Campus (02 Huyen Tran Cong Chua, Ward 4 / Cam Ly)",
+        "is_french_villa": false
+      },
+      {
+        "id": "lm_119_tiem_ca_phe_binh_minh_oi_hoang_hoa_tham_GEOM_FIXED",
+        "filename": "lm_119_tiem_ca_phe_binh_minh_oi_hoang_hoa_tham_GEOM_FIXED.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_S01",
+        "url": "./assets/landmarks/lm_119_tiem_ca_phe_binh_minh_oi_hoang_hoa_tham_GEOM_FIXED.glb",
+        "size_bytes": 379260,
+        "gltf_position": [
+          2531.198,
+          -88.436,
+          1293.421
+        ],
+        "rotation_y_rad": -2.530727,
+        "name_vi": "Tổ Hợp Săn Mây & Tiệm Cà Phê Bình Minh Ơi — Nhà Gỗ Cổ Điển & Sân Khấu Acoustic Đồi Thông (89 Hoàng Hoa Thám – Phường 10)",
+        "name_en": "Binh Minh Oi Cloud-Hunting & Acoustic Cafe — Vintage Timber Chalet, Dawn Watchtower (15.0m), Open-Air Acoustic Stage & Daisy Garden (Ward 10)",
+        "is_french_villa": false,
+        "architectural_style": "Vintage Dalat Pine-Timber Chalets, Dawn Cloud-Hunting Watchtower (15.0m), Hillside Wooden Acoustic Stage & White Daisy Terraces",
+        "description_vi": "Nằm trên đỉnh đồi số 89 đường Hoàng Hoa Thám (Phường 10), Tiệm cà phê Bình Minh Ơi là điểm săn mây đón bình minh từ 4h30 sáng và thưởng thức nhạc Acoustic nổi tiếng bậc nhất Đà Lạt với những nếp nhà gỗ thông mộc mạc, tháp vọng bình minh cao 15,0m, sân khấu gỗ ngoài trời và vườn cúc họa mi nở trắng triền đồi."
+      },
+      {
         "id": "fv_bt_05_dinh_nguyen_huu_hao_nam_phuong_palace",
         "filename": "fv_bt_05_dinh_nguyen_huu_hao_nam_phuong_palace.glb",
         "ext": ".glb",
@@ -4950,6 +5071,42 @@
         "name_en": "Villa No. 12 Chi Lang — La Cerise Pine-Hillside Basque-Normandy French Villa (Ward 9, Dalat)",
         "is_french_villa": true,
         "architectural_style": "Basque-Normandy Wide-Eave Roof & Stone Loggia Hillside Villa"
+      },
+      {
+        "id": "fv_dd3_06_dong_da_52_normandy_727m2_turret_villa_GEOM_FIXED",
+        "filename": "fv_dd3_06_dong_da_52_normandy_727m2_turret_villa_GEOM_FIXED.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_S01",
+        "url": "./assets/french_villas/fv_dd3_06_dong_da_52_normandy_727m2_turret_villa_GEOM_FIXED.glb",
+        "size_bytes": 1006156,
+        "gltf_position": [
+          -275.0,
+          22.379,
+          1645.002
+        ],
+        "rotation_y_rad": -2.303835,
+        "name_vi": "Dinh Thự Pháp Cổ Số 52 Đống Đa — Khuôn Viên Sân Vườn 727m²–800m² Tháp Tròn Normandy (Phường 3)",
+        "name_en": "Villa No. 52 Dong Da — 727m2-800m2 Normandy Conical-Turret & Colombage Hillside Villa (Ward 3, Dalat)",
+        "is_french_villa": true,
+        "architectural_style": "Normandy Conical-Turret & Colombage Pine Hillside Villa"
+      },
+      {
+        "id": "fv_dd3_07_dong_da_78_osaka_brittany_1200m2_pine_estate_GEOM_FIXED",
+        "filename": "fv_dd3_07_dong_da_78_osaka_brittany_1200m2_pine_estate_GEOM_FIXED.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_S01",
+        "url": "./assets/french_villas/fv_dd3_07_dong_da_78_osaka_brittany_1200m2_pine_estate_GEOM_FIXED.glb",
+        "size_bytes": 1004824,
+        "gltf_position": [
+          -365.004,
+          40.226,
+          1749.998
+        ],
+        "rotation_y_rad": -2.408554,
+        "name_vi": "Đại Biệt Thự Pháp Đá Chẻ Số 78 Đống Đa — Khu Nghỉ Dưỡng Osaka Đồi Thông Khuôn Viên 1.200m² Kiến Trúc Bretagne (Phường 3)",
+        "name_en": "Estate No. 78 Dong Da — 1200m2 Osaka Pine Ridge Brittany Split-Slate & Granite Estate (Ward 3, Dalat)",
+        "is_french_villa": true,
+        "architectural_style": "Brittany Twin-Gable Split-Slate & Granite Arched Pine Estate"
       },
       {
         "id": "fv_hb_01_khu_hoa_binh_central_arcade_shophouses",
@@ -6372,6 +6529,78 @@
         "name_en": "Hong Ngoc (Ruby) Heritage French Villa & Japanese Garden — Tran Le Xuan Palace Complex (02B Yet Kieu)",
         "is_french_villa": true,
         "architectural_style": "Normandy Conical-Turret & Rose-Tinted Stucco Heritage Villa"
+      },
+      {
+        "id": "fv_ysn10e_08_yersin_18_normandy_178m2_lake_villa_GEOM_FIXED",
+        "filename": "fv_ysn10e_08_yersin_18_normandy_178m2_lake_villa_GEOM_FIXED.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_N00",
+        "url": "./assets/french_villas/fv_ysn10e_08_yersin_18_normandy_178m2_lake_villa_GEOM_FIXED.glb",
+        "size_bytes": 1006156,
+        "gltf_position": [
+          1045.0,
+          26.512,
+          -354.998
+        ],
+        "rotation_y_rad": -2.164208,
+        "name_vi": "Biệt Thự Pháp Cổ Số 18 Yersin — Gần Hồ Xuân Hương Khuôn Viên 178,43m² (10,67m x 16,72m) Kiến Trúc Normandy (Phường 10)",
+        "name_en": "Villa No. 18 Yersin — 178.43m2 (10.67m x 16.72m) Normandy Fish-Scale Clay Tile Garden Villa (Ward 10, Dalat)",
+        "is_french_villa": true,
+        "architectural_style": "Normandy Fish-Scale Clay Tile & Lucarne Dormer Hillside Villa"
+      },
+      {
+        "id": "fv_ysn9e_09_yersin_34_savoy_292m2_14m_frontage_chalet_GEOM_FIXED",
+        "filename": "fv_ysn9e_09_yersin_34_savoy_292m2_14m_frontage_chalet_GEOM_FIXED.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_N00",
+        "url": "./assets/french_villas/fv_ysn9e_09_yersin_34_savoy_292m2_14m_frontage_chalet_GEOM_FIXED.glb",
+        "size_bytes": 1005780,
+        "gltf_position": [
+          1159.999,
+          26.483,
+          -340.003
+        ],
+        "rotation_y_rad": -2.268928,
+        "name_vi": "Biệt Thự Pháp Cổ Số 34 Yersin — Mặt Tiền Ngang 14m Khuôn Viên 292m²–300m² Kiến Trúc Savoy – Bretagne (Phường 9)",
+        "name_en": "Villa No. 34 Yersin — 292m2 (14m Frontage) Savoy Split-Stone & Timber Highland Chalet (Ward 9, Dalat)",
+        "is_french_villa": true,
+        "architectural_style": "Savoy Split-Stone Plinth & Timber Highland Chalet"
+      },
+      {
+        "id": "fv_ysn9e_10_yersin_68_grand_mansard_742m2_garden_estate_GEOM_FIXED",
+        "filename": "fv_ysn9e_10_yersin_68_grand_mansard_742m2_garden_estate_GEOM_FIXED.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_N00",
+        "url": "./assets/french_villas/fv_ysn9e_10_yersin_68_grand_mansard_742m2_garden_estate_GEOM_FIXED.glb",
+        "size_bytes": 1006028,
+        "gltf_position": [
+          1255.002,
+          17.8,
+          -329.995
+        ],
+        "rotation_y_rad": -2.373648,
+        "name_vi": "Đại Biệt Phủ Pháp Cổ Số 68 Yersin — Sân Vườn Mặt Tiền 16,8m Khuôn Viên 742,3m² Mái Mansard (Phường 9)",
+        "name_en": "Grand Estate No. 68 Yersin — 742.3m2 (16.8m x 44m) Yersin Boulevard French Neo-Classical Mansard Manor (Ward 9)",
+        "is_french_villa": true,
+        "architectural_style": "Monumental French Neo-Classical Mansard Slate & Arched Colonnade Manor"
+      },
+      {
+        "id": "fv_ysn_09_yersin_26k_savoy_313m2_chalet_GEOM_FIXED",
+        "filename": "fv_ysn_09_yersin_26k_savoy_313m2_chalet_GEOM_FIXED.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_N00",
+        "url": "./assets/french_villas/fv_ysn_09_yersin_26k_savoy_313m2_chalet_GEOM_FIXED.glb",
+        "size_bytes": 1005560,
+        "gltf_position": [
+          1339.996,
+          13.159,
+          -319.999
+        ],
+        "rotation_y_rad": -2.059489,
+        "name_vi": "Biệt Thự Pháp Cổ Số 26K Yersin — Khuôn Viên Sân Vườn KQH Yersin 313m² Kiến Trúc Savoy – Bretagne (Phường 9)",
+        "name_en": "Villa No. 26K Yersin — 313m2 Yersin Heritage Quarter Savoy Split-Stone & Timber Chalet (Ward 9, Dalat)",
+        "is_french_villa": true,
+        "architectural_style": "Savoy Split-Stone Plinth & Timber Highland Chalet"
       },
       {
         "id": "tc_02_cap_treo_doi_robin_truc_lam",

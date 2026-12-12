@@ -77,21 +77,28 @@
 
       THREE.ShaderChunk.fog_fragment = [
         '#ifdef USE_FOG',
+        '  float lakeMistBand = 0.0;',
         '  #ifdef FOG_EXP2',
-        '    float baseFog = 1.0 - exp( - fogDensity * fogDensity * fogDepth * fogDepth );',
-        '    float mistLayer = smoothstep(48.0, -4.0, vDalatFogWorldPos.y);',
-        '    float distRamp = smoothstep(140.0, 1450.0, fogDepth);',
-        '    float valleyExtra = mistLayer * distRamp * uDalatMistStrength * min(1.0, fogDensity * 5200.0);',
-        '    float fogFactor = clamp(max(baseFog, baseFog + valleyExtra * (1.0 - baseFog)), 0.0, 1.0);',
-        '    float horizonFade = smoothstep(9500.0, 26000.0, fogDepth) * step(0.00001, fogDensity);',
+        '    float effectiveDepth = max(0.0, fogDepth - 55.0);',
+        '    float baseFog = 1.0 - exp( - fogDensity * fogDensity * effectiveDepth * effectiveDepth );',
+        '    float nearClear = smoothstep(75.0, 290.0, fogDepth);',
+        '    baseFog *= mix(0.28, 1.0, nearClear);',
+        '    lakeMistBand = smoothstep(28.0, -10.0, vDalatFogWorldPos.y);',
+        '    float ridgeMistBand = smoothstep(118.0, 18.0, vDalatFogWorldPos.y) * (1.0 - smoothstep(12.0, -6.0, vDalatFogWorldPos.y) * 0.35);',
+        '    float distRamp = smoothstep(190.0, 1650.0, fogDepth);',
+        '    float valleyExtra = (lakeMistBand * 0.72 + ridgeMistBand * 0.42) * distRamp * uDalatMistStrength * min(1.0, fogDensity * 5400.0);',
+        '    float fogFactor = clamp(baseFog + valleyExtra * (1.0 - baseFog * 0.78), 0.0, 1.0);',
+        '    float horizonFade = smoothstep(10500.0, 27500.0, fogDepth) * step(0.00001, fogDensity);',
         '    fogFactor = mix(fogFactor, 1.0, horizonFade);',
         '  #else',
         '    float fogFactor = smoothstep( fogNear, fogFar, fogDepth );',
         '  #endif',
         '  vec3 fogViewDir = normalize(vDalatFogWorldPos - cameraPosition);',
         '  float sunAlign = max(dot(fogViewDir, normalize(uDalatFogSunDir)), 0.0);',
-        '  float mieMix = pow(sunAlign, 5.0) * 0.28 * smoothstep(220.0, 3200.0, fogDepth);',
-        '  vec3 effectiveFogCol = mix(fogColor, uDalatFogSunColor, clamp(mieMix, 0.0, 0.42));',
+        '  float mieMix = pow(sunAlign, 4.5) * 0.32 * smoothstep(240.0, 3200.0, fogDepth);',
+        '  vec3 coolMistTint = fogColor * vec3(0.95, 0.99, 1.04);',
+        '  vec3 layeredFogCol = mix(fogColor, coolMistTint, lakeMistBand * 0.38);',
+        '  vec3 effectiveFogCol = mix(layeredFogCol, uDalatFogSunColor, clamp(mieMix, 0.0, 0.46));',
         '  gl_FragColor.rgb = mix( gl_FragColor.rgb, effectiveFogCol, fogFactor );',
         '#endif',
       ].join('\n');
@@ -173,19 +180,19 @@
       ground: '#344B3A',
       sunGlow: '#FFE6BE',
       skyTint: '#FFF6EB',
-      skyExposure: 1.02,
+      skyExposure: 1.05,
       cloudColor: '#FFF4E6',
       cloudOpacity: 0.24,
-      horizonHazeFactor: 0.44,
+      horizonHazeFactor: 0.48,
       starIntensity: 0.0,
-      exposure: 1.00,
-      bloomThreshold: 0.78,
-      sunShaftStrength: 0.22,
+      exposure: 1.04,
+      bloomThreshold: 0.76,
+      sunShaftStrength: 0.24,
       waterNightGlow: 0.08,
       waterReflectColor: '#FFE8C2',
-      gradeTint: '#F4F9FF',
-      gradeContrast: 1.08,
-      gradeSaturation: 1.10,
+      gradeTint: '#F6FAFF',
+      gradeContrast: 1.05,
+      gradeSaturation: 1.05,
     },
     highland_noon: {
       skyId: 'day',
@@ -194,19 +201,19 @@
       ground: '#3B5A3A',
       sunGlow: '#FFFDF4',
       skyTint: '#F5FAFF',
-      skyExposure: 1.02,
+      skyExposure: 1.03,
       cloudColor: '#FFFFFF',
       cloudOpacity: 0.16,
-      horizonHazeFactor: 0.44,
+      horizonHazeFactor: 0.40,
       starIntensity: 0.0,
-      exposure: 0.98,
-      bloomThreshold: 0.82,
-      sunShaftStrength: 0.12,
+      exposure: 1.00,
+      bloomThreshold: 0.80,
+      sunShaftStrength: 0.14,
       waterNightGlow: 0.0,
       waterReflectColor: '#FFFFFF',
-      gradeTint: '#FFFDF8',
-      gradeContrast: 1.09,
-      gradeSaturation: 1.11,
+      gradeTint: '#FFFDF9',
+      gradeContrast: 1.06,
+      gradeSaturation: 1.06,
     },
     sunset_lake: {
       skyId: 'sunset',
@@ -215,19 +222,19 @@
       ground: '#3E2E37',
       sunGlow: '#FFA057',
       skyTint: '#FFE3CC',
-      skyExposure: 1.03,
+      skyExposure: 1.04,
       cloudColor: '#FFC694',
       cloudOpacity: 0.24,
-      horizonHazeFactor: 0.58,
+      horizonHazeFactor: 0.54,
       starIntensity: 0.14,
-      exposure: 1.05,
-      bloomThreshold: 0.65,
-      sunShaftStrength: 0.3,
-      waterNightGlow: 0.42,
-      waterReflectColor: '#FFB870',
-      gradeTint: '#FFEAD6',
-      gradeContrast: 1.10,
-      gradeSaturation: 1.14,
+      exposure: 1.07,
+      bloomThreshold: 0.62,
+      sunShaftStrength: 0.32,
+      waterNightGlow: 0.45,
+      waterReflectColor: '#FFBA75',
+      gradeTint: '#FFECD9',
+      gradeContrast: 1.06,
+      gradeSaturation: 1.08,
     },
     mountain_night: {
       skyId: 'night',
@@ -236,19 +243,19 @@
       ground: '#091220',
       sunGlow: '#8FB2E4',
       skyTint: '#9AB8E6',
-      skyExposure: 0.68,
+      skyExposure: 0.74,
       cloudColor: '#374D75',
       cloudOpacity: 0.08,
-      horizonHazeFactor: 0.68,
+      horizonHazeFactor: 0.60,
       starIntensity: 0.95,
-      exposure: 1.18,
-      bloomThreshold: 0.45,
-      sunShaftStrength: 0.08,
+      exposure: 1.22,
+      bloomThreshold: 0.44,
+      sunShaftStrength: 0.10,
       waterNightGlow: 1.0,
-      waterReflectColor: '#FFC266',
-      gradeTint: '#DCE8FF',
-      gradeContrast: 1.11,
-      gradeSaturation: 1.12,
+      waterReflectColor: '#FFC66E',
+      gradeTint: '#E2ECFF',
+      gradeContrast: 1.07,
+      gradeSaturation: 1.04,
     },
   };
 
@@ -425,6 +432,7 @@
     'uniform sampler2D tDiffuse;',
     'uniform float uThreshold;',
     'uniform vec2 uTexelSize;',
+    'uniform vec2 uSceneUvScale;',
     'varying vec2 vUv;',
     'float dlLuma(vec3 c) { return dot(c, vec3(0.2126, 0.7152, 0.0722)); }',
     'vec3 karisSample(vec2 uv) {',
@@ -432,10 +440,13 @@
     '  return c / (1.0 + dlLuma(c) * 0.35);',
     '}',
     'void main() {',
-    '  vec3 c0 = karisSample(vUv + vec2(-0.5, -0.5) * uTexelSize);',
-    '  vec3 c1 = karisSample(vUv + vec2( 0.5, -0.5) * uTexelSize);',
-    '  vec3 c2 = karisSample(vUv + vec2(-0.5,  0.5) * uTexelSize);',
-    '  vec3 c3 = karisSample(vUv + vec2( 0.5,  0.5) * uTexelSize);',
+    '  vec2 uvMin = uTexelSize * 0.5;',
+    '  vec2 uvMax = max(uvMin, uSceneUvScale - uTexelSize * 0.5);',
+    '  vec2 baseUv = clamp(vUv * uSceneUvScale, uvMin, uvMax);',
+    '  vec3 c0 = karisSample(clamp(baseUv + vec2(-0.5, -0.5) * uTexelSize, uvMin, uvMax));',
+    '  vec3 c1 = karisSample(clamp(baseUv + vec2( 0.5, -0.5) * uTexelSize, uvMin, uvMax));',
+    '  vec3 c2 = karisSample(clamp(baseUv + vec2(-0.5,  0.5) * uTexelSize, uvMin, uvMax));',
+    '  vec3 c3 = karisSample(clamp(baseUv + vec2( 0.5,  0.5) * uTexelSize, uvMin, uvMax));',
     '  vec3 col = 0.25 * (c0 + c1 + c2 + c3);',
     '  float lum = dlLuma(col);',
     '  float warmth = max(0.0, (col.r * 0.7 + col.g * 0.3) - col.b * 0.95);',
@@ -490,6 +501,7 @@
     'uniform sampler2D tBloom;',
     'uniform sampler2D tDepth;',
     'uniform vec2 uInvScreenSize;',
+    'uniform vec2 uSceneUvScale;',
     'uniform vec2 uCamNearFar;',
     'uniform float uFxaaEnabled;',
     'uniform float uSsaoStrength;',
@@ -510,7 +522,7 @@
     '  return (2.0 * n * f) / max(0.001, f + n - z * (f - n));',
     '}',
     '',
-    'float dlSampleSsao(vec2 uv, vec2 rcp) {',
+    'float dlSampleSsao(vec2 uv, vec2 rcp, vec2 uvMin, vec2 uvMax) {',
     '  float rawZ = texture2D(tDepth, uv).r;',
     '  if (rawZ >= 0.9999) return 1.0;',
     '  float cDepth = dlLinearDepth(uv);',
@@ -527,7 +539,7 @@
     '    float fi = float(i);',
     '    float r = sqrt((fi + 0.5) / 12.0) * radPx;',
     '    float a = ang0 + fi * 2.3999632;',
-    '    vec2 suv = clamp(uv + vec2(cos(a), sin(a)) * r * rcp, vec2(0.002), vec2(0.998));',
+    '    vec2 suv = clamp(uv + vec2(cos(a), sin(a)) * r * rcp, uvMin, uvMax);',
     '    float sDepth = dlLinearDepth(suv);',
     '    float diff = cDepth - sDepth;',
     '    float rangeCheck = smoothstep(0.0, 1.0, maxRange / max(abs(diff), 0.001));',
@@ -541,13 +553,13 @@
     '  return dot(rgb, vec3(0.299, 0.587, 0.114));',
     '}',
     '',
-    'vec3 sampleFxaa(sampler2D tex, vec2 uv, vec2 rcp) {',
-    '  vec3 rgbM = texture2D(tex, uv).rgb;',
+    'vec3 sampleFxaa(sampler2D tex, vec2 uv, vec2 rcp, vec2 uvMin, vec2 uvMax) {',
+    '  vec3 rgbM = texture2D(tex, clamp(uv, uvMin, uvMax)).rgb;',
     '  if (uFxaaEnabled < 0.5) return rgbM;',
-    '  vec3 rgbNW = texture2D(tex, uv + vec2(-1.0, -1.0) * rcp).rgb;',
-    '  vec3 rgbNE = texture2D(tex, uv + vec2( 1.0, -1.0) * rcp).rgb;',
-    '  vec3 rgbSW = texture2D(tex, uv + vec2(-1.0,  1.0) * rcp).rgb;',
-    '  vec3 rgbSE = texture2D(tex, uv + vec2( 1.0,  1.0) * rcp).rgb;',
+    '  vec3 rgbNW = texture2D(tex, clamp(uv + vec2(-1.0, -1.0) * rcp, uvMin, uvMax)).rgb;',
+    '  vec3 rgbNE = texture2D(tex, clamp(uv + vec2( 1.0, -1.0) * rcp, uvMin, uvMax)).rgb;',
+    '  vec3 rgbSW = texture2D(tex, clamp(uv + vec2(-1.0,  1.0) * rcp, uvMin, uvMax)).rgb;',
+    '  vec3 rgbSE = texture2D(tex, clamp(uv + vec2( 1.0,  1.0) * rcp, uvMin, uvMax)).rgb;',
     '  float lumaNW = fxaaLuma(rgbNW);',
     '  float lumaNE = fxaaLuma(rgbNE);',
     '  float lumaSW = fxaaLuma(rgbSW);',
@@ -563,17 +575,20 @@
     '  float dirReduce = max((lumaNW + lumaNE + lumaSW + lumaSE) * 0.03125, 1.0 / 128.0);',
     '  float rcpDirMin = 1.0 / (min(abs(dir.x), abs(dir.y)) + dirReduce);',
     '  dir = clamp(dir * rcpDirMin, vec2(-6.0), vec2(6.0)) * rcp;',
-    '  vec3 rgbA = 0.5 * (texture2D(tex, uv + dir * (1.0 / 3.0 - 0.5)).rgb + texture2D(tex, uv + dir * (2.0 / 3.0 - 0.5)).rgb);',
-    '  vec3 rgbB = rgbA * 0.5 + 0.25 * (texture2D(tex, uv + dir * -0.5).rgb + texture2D(tex, uv + dir * 0.5).rgb);',
+    '  vec3 rgbA = 0.5 * (texture2D(tex, clamp(uv + dir * (1.0 / 3.0 - 0.5), uvMin, uvMax)).rgb + texture2D(tex, clamp(uv + dir * (2.0 / 3.0 - 0.5), uvMin, uvMax)).rgb);',
+    '  vec3 rgbB = rgbA * 0.5 + 0.25 * (texture2D(tex, clamp(uv + dir * -0.5, uvMin, uvMax)).rgb + texture2D(tex, clamp(uv + dir * 0.5, uvMin, uvMax)).rgb);',
     '  float lumaB = fxaaLuma(rgbB);',
     '  if (lumaB < lumaMin || lumaB > lumaMax) return rgbA;',
     '  return rgbB;',
     '}',
     '',
     'void main() {',
-    '  vec3 col = sampleFxaa(tScene, vUv, uInvScreenSize);',
+    '  vec2 uvMin = uInvScreenSize * 0.5;',
+    '  vec2 uvMax = max(uvMin, uSceneUvScale - uInvScreenSize * 0.5);',
+    '  vec2 sceneUv = clamp(vUv * uSceneUvScale, uvMin, uvMax);',
+    '  vec3 col = sampleFxaa(tScene, sceneUv, uInvScreenSize, uvMin, uvMax);',
     '  if (uSsaoStrength > 0.005) {',
-    '    col *= dlSampleSsao(vUv, uInvScreenSize);',
+    '    col *= dlSampleSsao(sceneUv, uInvScreenSize, uvMin, uvMax);',
     '  }',
     '  if (uBloomStrength > 0.001) {',
     '    vec3 bloom = texture2D(tBloom, vUv).rgb;',
@@ -588,11 +603,19 @@
     '    col += uSunGlowColor * radialGlow * uSunVisible * (vec3(1.0) - clamp(col, 0.0, 1.0) * 0.3);',
     '  }',
     '',
-    '  // Filmic Color Grading nhẹ theo khí hậu Đà Lạt',
+    '  // Shadow-preserving Filmic Color Grading & bảo toàn chi tiết xanh rừng thông Đà Lạt',
     '  col *= uGradeTint;',
     '  float lumG = dot(col, vec3(0.2126, 0.7152, 0.0722));',
-    '  col = mix(vec3(lumG), col, uGradeSaturation);',
-    '  col = (col - 0.5) * uGradeContrast + 0.5;',
+    '  float greenExcess = clamp((col.g - max(col.r, col.b)) * 3.2, 0.0, 1.0);',
+    '  float darkFoliageMask = (1.0 - smoothstep(0.08, 0.42, lumG)) * greenExcess;',
+    '  float effectiveSat = mix(uGradeSaturation, min(uGradeSaturation, 1.01), darkFoliageMask * 0.72);',
+    '  col = mix(vec3(lumG), col, effectiveSat);',
+    '  float shadowLift = (1.0 - smoothstep(0.0, 0.24, lumG));',
+    '  col += shadowLift * vec3(0.012, 0.014, 0.012);',
+    '  vec3 cClamp = clamp(col, 0.0, 1.0);',
+    '  vec3 sCurve = cClamp * cClamp * (3.0 - 2.0 * cClamp);',
+    '  float curveMix = clamp((uGradeContrast - 1.0) * 1.45, 0.0, 0.22);',
+    '  col = mix(col, sCurve, curveMix * smoothstep(0.06, 0.32, lumG));',
     '',
     '  vec2 centered = vUv - 0.5;',
     '  float vig = 1.0 - dot(centered, centered) * 0.14;',
@@ -623,11 +646,14 @@
       const nativeDpr = Math.min(window.devicePixelRatio || 1, 2.0);
       this.currentDpr = Math.min(nativeDpr, QUALITY_PRESETS.balanced.maxDpr);
       this._settledDpr = this.currentDpr;
-      this._interactiveScale = 0.72;
+      this._interactiveScale = 0.78;
+      this._activeRenderScale = 1.0;
       this._isInteracting = false;
       this._lastInteractionAt = 0;
-      this._settleDelayMs = 240;
+      this._settleDelayMs = 180;
       this._shadowPendingSettle = false;
+      this._shadowUpdateCount = 0;
+      this._lastShadowUpdateAt = 0;
       this.currentFps = 60;
       this._highFpsStreakSec = 0;
       this._lowFpsCooldownSec = 0;
@@ -872,6 +898,7 @@
           tDiffuse: { value: null },
           uThreshold: { value: 0.76 },
           uTexelSize: { value: new THREE.Vector2(1 / 512, 1 / 512) },
+          uSceneUvScale: { value: new THREE.Vector2(1.0, 1.0) },
         },
         vertexShader: POST_QUAD_VERTEX,
         fragmentShader: BLOOM_PREFILTER_FRAGMENT,
@@ -915,6 +942,7 @@
           tBloom: { value: null },
           tDepth: { value: this._fallbackDepthTex },
           uInvScreenSize: { value: new THREE.Vector2(1 / 1440, 1 / 900) },
+          uSceneUvScale: { value: new THREE.Vector2(1.0, 1.0) },
           uCamNearFar: { value: new THREE.Vector2(1.0, 45000.0) },
           uFxaaEnabled: { value: 1.0 },
           uSsaoStrength: { value: 0.28 },
@@ -937,8 +965,9 @@
 
     _allocateRenderTargets() {
       this._rtAllocCount = (this._rtAllocCount || 0) + 1;
-      const w = Math.max(4, Math.floor(window.innerWidth * this.currentDpr));
-      const h = Math.max(4, Math.floor(window.innerHeight * this.currentDpr));
+      const allocDpr = this._settledDpr || this.currentDpr || 1.0;
+      const w = Math.max(4, Math.floor(window.innerWidth * allocDpr));
+      const h = Math.max(4, Math.floor(window.innerHeight * allocDpr));
 
       if (this._sceneRT) {
         if (this._sceneRT.depthTexture) this._sceneRT.depthTexture.dispose();
@@ -999,7 +1028,9 @@
       }
 
       this._prefilterMat.uniforms.uTexelSize.value.set(1.0 / w, 1.0 / h);
+      this._prefilterMat.uniforms.uSceneUvScale.value.set(1.0, 1.0);
       this._compositeMat.uniforms.uInvScreenSize.value.set(1.0 / w, 1.0 / h);
+      this._compositeMat.uniforms.uSceneUvScale.value.set(1.0, 1.0);
       this._compositeMat.uniforms.uAspect.value = window.innerWidth / Math.max(1, window.innerHeight);
     }
 
@@ -1014,13 +1045,18 @@
       if (mat.userData && mat.userData.dalatRealtimeWater) return;
       mat.userData = mat.userData || {};
       mat.userData.dalatRealtimeWater = true;
-      mat.roughness = 0.14;
-      mat.metalness = 0.32;
-      mat.envMapIntensity = 1.25;
+      mat.roughness = 0.10;
+      mat.metalness = 0.24;
+      mat.envMapIntensity = 1.45;
+      if (mat.opacity === undefined || mat.opacity >= 0.99) {
+        mat.transparent = true;
+        mat.depthWrite = true;
+        mat.opacity = 0.92;
+      }
 
       const shared = this.waterSharedUniforms;
       mat.customProgramCacheKey = function () {
-        return 'dalat_realtime_water_v6';
+        return 'dalat_realtime_water_v7';
       };
 
       mat.onBeforeCompile = function (shader) {
@@ -1077,34 +1113,45 @@
               'float wCamDist = length(wToCam);',
               'vec3 wViewDir = wToCam / max(wCamDist, 0.001);',
               'vec2 wCoord = vDalatWaterWorldPos.xz;',
-              'float distAtten = smoothstep(140.0, 1450.0, wCamDist);',
-              'vec2 uvA = wCoord * 0.022 + vec2(uWaterTime * 0.014, uWaterTime * 0.009);',
+              'float distAtten = smoothstep(140.0, 1550.0, wCamDist);',
+              'float closeAtten = 1.0 - smoothstep(25.0, 260.0, wCamDist);',
+              'vec2 uvA = wCoord * 0.019 + vec2(uWaterTime * 0.013, uWaterTime * 0.008);',
               'vec3 nmA = texture2D(uWaterNormalMap, uvA).xyz * 2.0 - 1.0;',
               'vec2 rotCoord = vec2(wCoord.x * 0.78 - wCoord.y * 0.62, wCoord.x * 0.62 + wCoord.y * 0.78);',
-              'vec2 uvB = rotCoord * 0.057 + nmA.xy * 0.14 - vec2(uWaterTime * 0.011, uWaterTime * 0.017);',
+              'vec2 uvB = rotCoord * 0.054 + nmA.xy * 0.13 - vec2(uWaterTime * 0.010, uWaterTime * 0.016);',
               'vec3 nmB = texture2D(uWaterNormalMap, uvB).xyz * 2.0 - 1.0;',
-              'float ripAmp = mix(0.28, 0.06, distAtten) * clamp(uWaterQuality, 0.45, 1.35);',
-              'vec3 wNormal = normalize(vec3((nmA.x + nmB.x * 0.65) * ripAmp, 1.0, (nmA.y + nmB.y * 0.65) * ripAmp));',
-              'float fresnelBase = clamp(1.0 - max(dot(wNormal, wViewDir), 0.0), 0.0001, 1.0);',
-              'float fresnel = 0.03 + 0.97 * pow(fresnelBase, 3.8);',
-              'vec3 shallowCol = mix(gl_FragColor.rgb * 0.65, vec3(0.045, 0.175, 0.210), 0.58);',
-              'vec3 deepCol = vec3(0.015, 0.075, 0.115);',
-              'vec3 bodyWaterCol = mix(deepCol, shallowCol, clamp(max(dot(wNormal, wViewDir), 0.0), 0.0, 1.0));',
-              'vec3 skyReflCol = mix(uWaterSkyColor * 0.88, vec3(0.18, 0.34, 0.46), 0.22);',
-              'gl_FragColor.rgb = mix(bodyWaterCol, skyReflCol, clamp(0.16 + fresnel * 0.78, 0.0, 0.82));',
-              'vec3 halfVec = normalize(normalize(uWaterSunDir) + wViewDir);',
+              'vec2 uvC = wCoord * 0.145 - nmB.xy * 0.10 + vec2(uWaterTime * 0.018, -uWaterTime * 0.012);',
+              'vec3 nmC = texture2D(uWaterNormalMap, uvC).xyz * 2.0 - 1.0;',
+              'float ripAmp = mix(0.24, 0.055, distAtten) * clamp(uWaterQuality, 0.45, 1.35);',
+              'vec2 nmSum = nmA.xy + nmB.xy * 0.62 + nmC.xy * (0.34 * closeAtten);',
+              'vec3 wNormal = normalize(vec3(nmSum.x * ripAmp, 1.0, nmSum.y * ripAmp));',
+              'float wNdotV = clamp(dot(wNormal, wViewDir), 0.0001, 1.0);',
+              'float fresnelBase = clamp(1.0 - wNdotV, 0.0001, 1.0);',
+              'float fresnel = 0.04 + 0.96 * pow(fresnelBase, 4.2);',
+              'vec3 sDirW = normalize(uWaterSunDir);',
+              'float sunElev = clamp(sDirW.y * 1.4, 0.0, 1.0);',
+              'vec3 shallowCol = mix(gl_FragColor.rgb * 0.70, vec3(0.060, 0.235, 0.255), 0.64);',
+              'vec3 deepCol = vec3(0.018, 0.095, 0.135);',
+              'vec3 sunSubsurface = vec3(0.030, 0.155, 0.150) * (0.28 + 0.72 * pow(clamp(dot(-wViewDir, sDirW), 0.0, 1.0), 2.5)) * sunElev;',
+              'vec3 bodyWaterCol = mix(deepCol, shallowCol, wNdotV) + sunSubsurface;',
+              'vec3 skyHorizon = mix(uWaterSkyColor * 0.92, vec3(0.22, 0.40, 0.52), 0.18);',
+              'vec3 pineShoreRefl = mix(vec3(0.045, 0.095, 0.072), skyHorizon, 0.55);',
+              'vec3 reflCol = mix(skyHorizon, pineShoreRefl, smoothstep(0.08, 0.55, fresnelBase) * (1.0 - clamp(uWaterNightGlow, 0.0, 1.0) * 0.45));',
+              'gl_FragColor.rgb = mix(bodyWaterCol, reflCol, clamp(0.14 + fresnel * 0.84, 0.0, 0.90));',
+              'vec3 halfVec = normalize(sDirW + wViewDir);',
               'float specDot = max(dot(wNormal, halfVec), 0.0001);',
-              'float specPow = mix(190.0, 36.0, distAtten);',
-              'float specAmp = mix(1.55, 0.48, distAtten);',
-              'float specGlint = pow(specDot, specPow) * specAmp * clamp(uWaterQuality, 0.4, 1.35);',
-              'gl_FragColor.rgb += uWaterSunColor * specGlint;',
+              'float tightGlint = pow(specDot, mix(360.0, 72.0, distAtten)) * mix(1.85, 0.62, distAtten);',
+              'float softSheen = pow(specDot, mix(42.0, 14.0, distAtten)) * mix(0.26, 0.12, distAtten);',
+              'gl_FragColor.rgb += uWaterSunColor * (tightGlint + softSheen) * clamp(uWaterQuality, 0.4, 1.35);',
               'if (uWaterNightGlow > 0.01) {',
-              '  float orgSparkle = clamp((nmA.x * nmB.y + 0.35) * 1.45, 0.0, 1.0);',
-              '  float ripPath = pow(max(0.0, 0.5 + 0.5 * (nmA.y - nmB.x)), 2.0);',
-              '  float nightFade = (1.0 - smoothstep(450.0, 2600.0, wCamDist));',
-              '  float nightMask = uWaterNightGlow * (0.34 + 0.66 * fresnelBase) * nightFade;',
-              '  gl_FragColor.rgb += uWaterReflectColor * (0.06 + 0.25 * orgSparkle * ripPath) * nightMask;',
+              '  float orgSparkle = clamp((nmA.x * nmB.y + nmC.x * 0.4 + 0.35) * 1.45, 0.0, 1.0);',
+              '  float ripPath = pow(max(0.0, 0.5 + 0.5 * (nmA.y - nmB.x)), 2.2);',
+              '  float shoreBand = smoothstep(0.04, 0.42, fresnelBase);',
+              '  float nightFade = (1.0 - smoothstep(480.0, 2800.0, wCamDist));',
+              '  float nightMask = uWaterNightGlow * (0.30 + 0.70 * shoreBand) * nightFade;',
+              '  gl_FragColor.rgb += uWaterReflectColor * (0.08 + 0.30 * orgSparkle * ripPath) * nightMask;',
               '}',
+              'gl_FragColor.a = clamp(mix(0.84, 0.98, fresnel), 0.84, 0.98);',
               '#include <tonemapping_fragment>',
             ].join('\n')
           );
@@ -1486,9 +1533,12 @@
 
       const nativeDpr = Math.min(window.devicePixelRatio || 1, 2.0);
       this._settledDpr = Math.max(cfg.minDpr, Math.min(nativeDpr, cfg.maxDpr));
+      this._activeRenderScale = this._isInteracting ? this._getInteractiveRenderScale() : 1.0;
       const targetDpr = this._isInteracting ? this._getInteractiveDpr() : this._settledDpr;
-      this.currentDpr = targetDpr;
-      this._applyPixelRatio(targetDpr);
+      this._applyPixelRatio(this._settledDpr, true);
+      if (this._isInteracting) {
+        this.currentDpr = targetDpr;
+      }
 
       this.waterSharedUniforms.uWaterQuality.value = cfg.waterQuality;
       this._compositeMat.uniforms.uBloomStrength.value = this.bloomEnabled ? cfg.bloomStrength : 0.0;
@@ -1499,22 +1549,47 @@
       if (this.engine.streamer && typeof this.engine.streamer.setQualityProfile === 'function') {
         this.engine.streamer.setQualityProfile(cfg);
       }
-      this.markShadowDirty();
+      this.markShadowDirty(true);
     }
 
     _getInteractiveDpr() {
       if (!this.autoFps) return this._settledDpr;
-      if (this.qualityId === 'fast') return Math.min(this._settledDpr, 0.90);
-      return Math.max(0.75, Math.min(1.05, this._settledDpr * this._interactiveScale));
+      if (this.qualityId === 'fast') return Math.min(this._settledDpr, 0.85);
+      return Math.max(0.68, Math.min(1.25, this._settledDpr * this._interactiveScale));
+    }
+
+    _getInteractiveRenderScale() {
+      if (!this.autoFps) return 1.0;
+      const interactiveDpr = this._getInteractiveDpr();
+      const baseDpr = Math.max(0.25, this._settledDpr || 1.0);
+      return Math.max(0.62, Math.min(0.95, interactiveDpr / baseDpr));
     }
 
     notifyInteraction(activeDragging = false) {
       this._lastInteractionAt = performance.now();
+      const prevInteracting = this._isInteracting;
       if (!this._isInteracting) {
         this._isInteracting = true;
         if (typeof document !== 'undefined' && document.body) {
           document.body.classList.add('is-interacting');
         }
+      }
+      if (this.autoFps) {
+        this._activeRenderScale = this._getInteractiveRenderScale();
+        const targetDpr = Math.round(this._getInteractiveDpr() * 100) / 100;
+        const dprChanged = Math.abs(this.currentDpr - targetDpr) >= 0.01;
+        this.currentDpr = targetDpr;
+        const usePost = Boolean((this.bloomEnabled || this.qualityId !== 'fast') && this._sceneRT);
+        if (!usePost && dprChanged) {
+          this.renderer.setPixelRatio(targetDpr);
+          this.renderer.setSize(window.innerWidth, window.innerHeight);
+        }
+        if ((!prevInteracting || dprChanged) && this.engine && typeof this.engine._syncRealtimeUi === 'function') {
+          this.engine._syncRealtimeUi();
+        }
+      } else if (!prevInteracting) {
+        this._activeRenderScale = 1.0;
+        this.currentDpr = this._settledDpr;
       }
       return Boolean(activeDragging);
     }
@@ -1522,23 +1597,56 @@
     _exitInteractionState() {
       if (!this._isInteracting) return;
       this._isInteracting = false;
+      this._activeRenderScale = 1.0;
+      this.currentDpr = this._settledDpr;
       if (typeof document !== 'undefined' && document.body) {
         document.body.classList.remove('is-interacting');
       }
+      if (this._sceneRT) {
+        this._sceneRT.viewport.set(0, 0, this._sceneRT.width, this._sceneRT.height);
+        this._sceneRT.scissor.set(0, 0, this._sceneRT.width, this._sceneRT.height);
+        this._sceneRT.scissorTest = false;
+      }
+      if (this._prefilterMat && this._prefilterMat.uniforms && this._prefilterMat.uniforms.uSceneUvScale) {
+        this._prefilterMat.uniforms.uSceneUvScale.value.set(1.0, 1.0);
+      }
+      if (this._compositeMat && this._compositeMat.uniforms && this._compositeMat.uniforms.uSceneUvScale) {
+        this._compositeMat.uniforms.uSceneUvScale.value.set(1.0, 1.0);
+      }
+      if (Math.abs(this.renderer.getPixelRatio() - this._settledDpr) >= 0.02) {
+        this.renderer.setPixelRatio(this._settledDpr);
+        this.renderer.setSize(window.innerWidth, window.innerHeight);
+      }
       if (this._shadowPendingSettle) {
-        this.markShadowDirty();
+        this.markShadowDirty(true);
+      }
+      if (this.engine && typeof this.engine._syncRealtimeUi === 'function') {
+        this.engine._syncRealtimeUi();
       }
     }
 
     setForceSettled() {
       this._isInteracting = false;
+      this._activeRenderScale = 1.0;
+      this.currentDpr = this._settledDpr;
       if (typeof document !== 'undefined' && document.body) {
         document.body.classList.remove('is-interacting');
       }
-      if (Math.abs(this.currentDpr - this._settledDpr) >= 0.02) {
+      if (this._sceneRT) {
+        this._sceneRT.viewport.set(0, 0, this._sceneRT.width, this._sceneRT.height);
+        this._sceneRT.scissor.set(0, 0, this._sceneRT.width, this._sceneRT.height);
+        this._sceneRT.scissorTest = false;
+      }
+      if (this._prefilterMat && this._prefilterMat.uniforms && this._prefilterMat.uniforms.uSceneUvScale) {
+        this._prefilterMat.uniforms.uSceneUvScale.value.set(1.0, 1.0);
+      }
+      if (this._compositeMat && this._compositeMat.uniforms && this._compositeMat.uniforms.uSceneUvScale) {
+        this._compositeMat.uniforms.uSceneUvScale.value.set(1.0, 1.0);
+      }
+      if (Math.abs(this.renderer.getPixelRatio() - this._settledDpr) >= 0.02) {
         this._applyPixelRatio(this._settledDpr, true);
       }
-      this.markShadowDirty();
+      this.markShadowDirty(true);
       if (this.engine && typeof this.engine._syncRealtimeUi === 'function') {
         this.engine._syncRealtimeUi();
       }
@@ -1550,8 +1658,23 @@
         const cfg = QUALITY_PRESETS[this.qualityId] || QUALITY_PRESETS.balanced;
         const nativeDpr = Math.min(window.devicePixelRatio || 1, 2.0);
         this._settledDpr = Math.max(cfg.minDpr, Math.min(nativeDpr, cfg.maxDpr));
+        this._activeRenderScale = 1.0;
         this.currentDpr = this._settledDpr;
+        if (this._sceneRT) {
+          this._sceneRT.viewport.set(0, 0, this._sceneRT.width, this._sceneRT.height);
+          this._sceneRT.scissor.set(0, 0, this._sceneRT.width, this._sceneRT.height);
+          this._sceneRT.scissorTest = false;
+        }
+        if (this._prefilterMat && this._prefilterMat.uniforms && this._prefilterMat.uniforms.uSceneUvScale) {
+          this._prefilterMat.uniforms.uSceneUvScale.value.set(1.0, 1.0);
+        }
+        if (this._compositeMat && this._compositeMat.uniforms && this._compositeMat.uniforms.uSceneUvScale) {
+          this._compositeMat.uniforms.uSceneUvScale.value.set(1.0, 1.0);
+        }
         this._applyPixelRatio(this.currentDpr);
+      } else if (this._isInteracting) {
+        this._activeRenderScale = this._getInteractiveRenderScale();
+        this.currentDpr = Math.round(this._getInteractiveDpr() * 100) / 100;
       }
     }
 
@@ -1566,7 +1689,7 @@
       this.shadowsEnabled = Boolean(enabled);
       const cfg = QUALITY_PRESETS[this.qualityId] || QUALITY_PRESETS.balanced;
       this._configureShadows(cfg);
-      this.markShadowDirty();
+      this.markShadowDirty(true);
     }
 
     _configureShadows(cfg) {
@@ -1596,7 +1719,11 @@
       this.renderer.shadowMap.needsUpdate = enable;
     }
 
-    markShadowDirty() {
+    markShadowDirty(forceImmediate = false) {
+      if (this._isInteracting && !forceImmediate) {
+        this._shadowPendingSettle = true;
+        return;
+      }
       this._shadowDirty = true;
       this._shadowPendingSettle = false;
       if (this.renderer.shadowMap.enabled) {
@@ -1649,7 +1776,7 @@
         const nextDpr = Math.max(cfg.minDpr, this._settledDpr - step);
         if (Math.abs(nextDpr - this._settledDpr) >= 0.05) {
           this._settledDpr = nextDpr;
-          this._applyPixelRatio(nextDpr);
+          this._applyPixelRatio(nextDpr, true);
           this._lowFpsCooldownSec = 1.6;
           this._highFpsStreakSec = 0;
         }
@@ -1659,7 +1786,7 @@
           const nextDpr = Math.min(nativeMax, this._settledDpr + 0.2);
           if (Math.abs(nextDpr - this._settledDpr) >= 0.05) {
             this._settledDpr = nextDpr;
-            this._applyPixelRatio(nextDpr);
+            this._applyPixelRatio(nextDpr, true);
           }
           this._highFpsStreakSec = 0;
         }
@@ -1716,10 +1843,14 @@
         (snappedZ - this._lastShadowFocus.z) * (snappedZ - this._lastShadowFocus.z) +
         (snappedY - this._lastShadowFocus.y) * (snappedY - this._lastShadowFocus.y);
 
-      const farJump = movedSq > (halfSpan * 0.45) * (halfSpan * 0.45);
+      const farJump = movedSq > 2500 * 2500;
       const frustumChanged = Math.abs(sun.shadow.camera.right - halfSpan) > 28.0;
 
-      if (this._isInteracting && !this._shadowDirty && !farJump) {
+      if (
+        this._isInteracting &&
+        !this._shadowDirty &&
+        (!farJump || performance.now() - (this._lastShadowUpdateAt || 0) < 1000)
+      ) {
         if (movedSq > 0.25 || frustumChanged) {
           this._shadowPendingSettle = true;
         }
@@ -1748,6 +1879,8 @@
         }
 
         this.renderer.shadowMap.needsUpdate = true;
+        this._shadowUpdateCount = (this._shadowUpdateCount || 0) + 1;
+        this._lastShadowUpdateAt = performance.now();
         this._shadowDirty = false;
         this._shadowPendingSettle = false;
       }
@@ -1782,6 +1915,7 @@
       }
 
       const usePost = Boolean((this.bloomEnabled || this.qualityId !== 'fast') && this._sceneRT);
+      const scale = this._isInteracting ? (this._activeRenderScale || 1.0) : 1.0;
       if (!usePost) {
         this.renderer.setRenderTarget(null);
         this.renderer.render(this.scene, this.camera);
@@ -1790,7 +1924,23 @@
         return;
       }
 
-      // 1. Vẽ cảnh 3D vào _sceneRT (MSAA 4x + HDR HalfFloat + sRGBEncoding => 0ms shader recompile)
+      // 1. Vẽ cảnh 3D vào _sceneRT (MSAA 4x + HDR HalfFloat + sRGBEncoding => 0ms shader recompile, zero-realloc scaling)
+      const rw = Math.max(4, this._sceneRT.width);
+      const rh = Math.max(4, this._sceneRT.height);
+      const sw = scale < 0.995 ? Math.max(4, Math.floor(rw * scale)) : rw;
+      const sh = scale < 0.995 ? Math.max(4, Math.floor(rh * scale)) : rh;
+      this._sceneRT.viewport.set(0, 0, sw, sh);
+      this._sceneRT.scissor.set(0, 0, sw, sh);
+      this._sceneRT.scissorTest = sw < rw || sh < rh;
+      const uvScaleX = sw / rw;
+      const uvScaleY = sh / rh;
+      if (this._prefilterMat && this._prefilterMat.uniforms && this._prefilterMat.uniforms.uSceneUvScale) {
+        this._prefilterMat.uniforms.uSceneUvScale.value.set(uvScaleX, uvScaleY);
+      }
+      if (this._compositeMat && this._compositeMat.uniforms && this._compositeMat.uniforms.uSceneUvScale) {
+        this._compositeMat.uniforms.uSceneUvScale.value.set(uvScaleX, uvScaleY);
+      }
+
       this.renderer.setRenderTarget(this._sceneRT);
       this.renderer.clear();
       this.renderer.render(this.scene, this.camera);

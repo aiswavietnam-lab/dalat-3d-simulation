@@ -5879,6 +5879,136 @@
       "architect": "ThS.KTS Nguyễn Tuấn Dũng & ThS.KTS Vũ Thị Thu Hương (Giải Frate Sole 2011 & Giải Nhì Quốc tế 2016)",
       "year_completed": "2014",
       "description_vi": "Ẩn mình giữa rừng thông thôn Krăng Gọ 2 (huyện Đơn Dương), Nhà thờ Ka Đơn do KTS Nguyễn Tuấn Dũng và Vũ Thị Thu Hương thiết kế (hoàn thành năm 2014, Giải Nhì Kiến trúc Thánh Quốc tế 2016 tại Pavia, Ý) hòa quyện với văn hóa bản địa người Chu Ru qua mái ngói đỏ trải thấp, hệ rèm lam gỗ thông xen kính và sân đá mở không cổng rào."
+    },
+    {
+      "rank": 119,
+      "id": "lm_119_tiem_ca_phe_binh_minh_oi_hoang_hoa_tham",
+      "name_vi": "Tổ Hợp Săn Mây & Tiệm Cà Phê Bình Minh Ơi — Nhà Gỗ Cổ Điển & Sân Khấu Acoustic Đồi Thông (89 Hoàng Hoa Thám – Phường 10)",
+      "name_en": "Binh Minh Oi Cloud-Hunting & Acoustic Cafe — Vintage Timber Chalet, Dawn Watchtower (15.0m), Open-Air Acoustic Stage & Daisy Garden (Ward 10)",
+      "wave": 31,
+      "tier": 1,
+      "ring": 0,
+      "status": "built",
+      "built": true,
+      "lat": 11.9288,
+      "lon": 108.4685,
+      "elev_msl_m": 1389.564,
+      "x_m": 2531.198,
+      "y_m": -1293.421,
+      "z_local_m": -88.436,
+      "gltf_position": [
+        2531.198,
+        -88.436,
+        1293.421
+      ],
+      "tile_id": "T_E01_S01",
+      "heading_deg": 145.0,
+      "rotation_y_rad": -2.530727,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "pivot_local_gltf": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "foundation_skirt_m": -3.5,
+      "bbox_y_range_m": [
+        -3.5,
+        15.0
+      ],
+      "footprint_m": {
+        "length": 92.0,
+        "width": 80.0,
+        "max_height": 15.0
+      },
+      "exclusion_polygon_wgs84": [
+        [
+          108.4690711,
+          11.9286868
+        ],
+        [
+          108.4684134,
+          11.9282362
+        ],
+        [
+          108.4683075,
+          11.9282545
+        ],
+        [
+          108.4679102,
+          11.9288096
+        ],
+        [
+          108.4679289,
+          11.9289132
+        ],
+        [
+          108.4685866,
+          11.9293638
+        ],
+        [
+          108.4686925,
+          11.9293455
+        ],
+        [
+          108.4690898,
+          11.9287904
+        ],
+        [
+          108.4690711,
+          11.9286868
+        ]
+      ],
+      "glb_path": "02_ASSETS_3D/landmarks/lm_119_tiem_ca_phe_binh_minh_oi_hoang_hoa_tham_GEOM_FIXED.glb",
+      "sha256": "02a60239c4885d4a067d021e07fbfef0fe20875023320adebe00218971e3bf5b",
+      "size_bytes": 610316,
+      "triangles": 14948,
+      "nodes": 33,
+      "materials": 58,
+      "emissive_materials": 6,
+      "no_khr_transmission": true,
+      "camera_preset": {
+        "eye_gltf": [
+          2611.71,
+          73.0,
+          1345.706
+        ],
+        "target_gltf": [
+          2531.198,
+          53.0,
+          1293.421
+        ],
+        "local_offset_gltf": [
+          80.512,
+          26.0,
+          52.285
+        ],
+        "fov_deg": 45.0,
+        "distance_m": 98.06
+      },
+      "architectural_style": "Vintage Dalat Pine-Timber Chalets, Dawn Cloud-Hunting Watchtower (15.0m), Hillside Wooden Acoustic Stage & White Daisy Terraces",
+      "architect": "Tổ hợp Săn mây & Đêm nhạc Acoustic Tiệm Cà Phê Bình Minh Ơi (Số 89 Đường Hoàng Hoa Thám, Phường 10, TP. Đà Lạt)",
+      "year_completed": "2022",
+      "description_vi": "Nằm trên đỉnh đồi số 89 đường Hoàng Hoa Thám (Phường 10), Tiệm cà phê Bình Minh Ơi là điểm săn mây đón bình minh từ 4h30 sáng và thưởng thức nhạc Acoustic nổi tiếng bậc nhất Đà Lạt với những nếp nhà gỗ thông mộc mạc, tháp vọng bình minh cao 15,0m, sân khấu gỗ ngoài trời và vườn cúc họa mi nở trắng triền đồi.",
+      "gltf_position_yup": [
+        2531.198,
+        47.0,
+        1293.421
+      ],
+      "rot_rad": -2.530727,
+      "road_overlap_pct": 0.0,
+      "water_overlap_pct": 0.0,
+      "min_road_clearance_m": 8.59,
+      "dem_source": "ESA_Copernicus_GLO30_DEM_1479p5m",
+      "phase2_micro_detail_0_15m": true,
+      "phase2_batch": "W159_BATCH102_RING0_RING1_R5_ZENITH_POLISH_88OF181_SUB100LEFT",
+      "phase2_r2_deep_polish": true,
+      "phase2_r3_hyper_polish": true,
+      "phase2_r4_supreme_polish": true,
+      "phase2_r5_zenith_polish": true
     }
   ],
   "current_wave": "T4_AUTO_W14_HOABINH_LINHPHONG_DOICU_KADON_4_LANDMARKS"

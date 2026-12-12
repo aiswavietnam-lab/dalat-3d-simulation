@@ -634,6 +634,10 @@ def compute_shadowed_paths(folder_cache: dict, pbr_buildings_scope: str = "core2
         "water_ho_dai_hoc.glb",
         "water_ho_nha_may_nuoc.glb",
     }
+    try:
+        _, _replaced_slot4_ids = load_all_placement_manifests()
+    except Exception:
+        _replaced_slot4_ids = set()
     for sub, fid in fid_by_sub.items():
         if not fid or fid not in folder_cache:
             continue
@@ -644,12 +648,21 @@ def compute_shadowed_paths(folder_cache: dict, pbr_buildings_scope: str = "core2
             if not fn_norm.lower().endswith(".glb"):
                 continue
             base = fn_norm.rsplit("/", 1)[-1]
+            stem = pathlib.Path(base).stem
+            base_lm_id = re.sub(r"_GEOM_FIXED$", "", stem)
+            is_shadowed_lm = False
+            if sub_norm == "landmarks" and base.startswith("lm_"):
+                if not stem.endswith("_GEOM_FIXED"):
+                    is_shadowed_lm = True
+                elif stem in _replaced_slot4_ids or base_lm_id in _replaced_slot4_ids:
+                    is_shadowed_lm = True
             if (
                 sub_norm == "transport_infra"
                 or sub_norm == "infrastructure_buildings"
                 or sub_norm == "sourced_library/landmarks"
                 or rel_sub.startswith("sourced_library/landmarks/")
-                or (sub_norm == "landmarks" and base.startswith("lm_"))
+                or is_shadowed_lm
+                or (sub_norm == "french_villas" and base == "fv_ch_01_crazy_house_banyan_giraffe_organic_lod0.glb")
                 or (sub_norm == "osm_true_roads_hydro" and not base.startswith("osm_real_roads_"))
                 or (sub_norm == "tourism_complexes" and not base.startswith("tc_02"))
                 or (sub_norm == "water_bodies" and base in _water_ring0_legacy)
@@ -664,6 +677,13 @@ def prune_shadowed_local_files(shadowed_paths: set[str]) -> int:
     removed = 0
     for rel in sorted(shadowed_paths):
         p = ROOT / rel
+        if rel.startswith(("assets/building_tiles/buildings_", "assets/urban_wards_tiles/urban_wards_")):
+            m_b = TILE_ID_REGEX.search(p.name)
+            if m_b:
+                osm_dir_chk = ASSETS / "osm_true_buildings"
+                has_local_pbr = bool(osm_dir_chk.exists() and list(osm_dir_chk.glob(f"*{m_b.group(1)}*.glb")))
+                if not has_local_pbr:
+                    continue
         if p.exists() and p.is_file():
             p.unlink()
             removed += 1
@@ -1269,12 +1289,13 @@ def rebuild_world_index():
     quarantined_origin = 0
     for it in raw_landmarks:
         lm_id = it["id"]
-        if lm_id in seen_lm_ids or lm_id in superseded_tourism_ids:
+        base_lm_id = re.sub(r"_GEOM_FIXED$", "", lm_id)
+        if lm_id in seen_lm_ids or base_lm_id in seen_lm_ids or lm_id in superseded_tourism_ids:
             continue
         # Skip old Slot-4 landmark when replaced by Ultra-LOD0 hero landmark!
-        if lm_id in replaced_slot4_ids and not it["url"].startswith("./assets/hero_landmarks_ultra/"):
+        if (lm_id in replaced_slot4_ids or base_lm_id in replaced_slot4_ids) and not it["url"].startswith("./assets/hero_landmarks_ultra/"):
             continue
-        meta = manifest_catalog.get(lm_id)
+        meta = manifest_catalog.get(lm_id) or manifest_catalog.get(base_lm_id)
         p = ROOT / urllib.parse.unquote(it["url"].lstrip("./"))
         bb = read_glb_bbox_center(p)
         is_local_pivot = bb is not None and _math.hypot(bb[0], bb[2]) < 160.0 and max(bb[3], bb[4]) < 450.0
@@ -1305,6 +1326,7 @@ def rebuild_world_index():
             it["tile_id"] = it.get("tile_id") or xy_to_tile_id(bb[0], -bb[2])
 
         seen_lm_ids.add(lm_id)
+        seen_lm_ids.add(base_lm_id)
         landmarks_glb.append(it)
 
     if quarantined_origin:
@@ -1565,7 +1587,9 @@ def main():
                 is_same_local_mount = True
                 sig = old_sig
         new_state[rel_path] = sig
-        if args.init_baseline and local_file.exists():
+        if args.init_baseline:
+            if not local_file.exists():
+                new_state.pop(rel_path, None)
             continue
         if rel_path.startswith("assets/terrain_tiles/") and rel_path.endswith(".glb"):
             m_leg_t = TILE_ID_REGEX.search(rel_path)

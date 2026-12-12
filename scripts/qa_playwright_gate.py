@@ -236,21 +236,105 @@ def run_visual_qa(
     shot_results: list[dict[str, Any]] = []
     captured_for_sheet: list[tuple[str, pathlib.Path]] = []
 
+    is_windows = os.name == "nt"
+    raf_init_script = """
+    (() => {
+      const origRAF = window.requestAnimationFrame.bind(window);
+      window.__QA_PAUSE_RAF = true;
+      window.__QA_PAUSED_CBS = [];
+      window.requestAnimationFrame = function (cb) {
+        if (window.__QA_PAUSE_RAF) {
+          window.__QA_PAUSED_CBS.push(cb);
+          return 0;
+        }
+        return origRAF(cb);
+      };
+      window.__QA_SET_PAUSED = function (paused) {
+        window.__QA_PAUSE_RAF = Boolean(paused);
+        if (!paused && window.__QA_PAUSED_CBS.length > 0) {
+          const q = window.__QA_PAUSED_CBS.splice(0, window.__QA_PAUSED_CBS.length);
+          for (const fn of q) origRAF(fn);
+        }
+      };
+      window.__QA_STEP_AND_FINISH = function (syncGpu = true) {
+        return new Promise((resolve) => {
+          const runBatch = () => {
+            window.__QA_PAUSE_RAF = true;
+            const cbs = window.__QA_PAUSED_CBS.splice(0, window.__QA_PAUSED_CBS.length);
+            const eng = window.dalatEngine;
+            const gl = eng && eng.renderer ? eng.renderer.getContext() : null;
+            const t0 = performance.now();
+            for (const fn of cbs) {
+              try { fn(t0); } catch (e) { console.error(e); }
+            }
+            const tCpuEnd = performance.now();
+            if (gl && syncGpu) {
+              gl.flush();
+              gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4));
+            }
+            const tGpuEnd = performance.now();
+            resolve({
+              cbs_run: cbs.length,
+              cpu_submit_ms: Math.round((tCpuEnd - t0) * 10) / 10,
+              total_frame_ms: Math.round((tGpuEnd - t0) * 10) / 10,
+            });
+          };
+          if (window.__QA_PAUSED_CBS.length > 0) {
+            origRAF(runBatch);
+          } else {
+            window.__QA_PAUSE_RAF = false;
+            origRAF(() => {
+              window.__QA_PAUSE_RAF = true;
+              setTimeout(() => {
+                if (window.__QA_PAUSED_CBS.length > 0) {
+                  origRAF(runBatch);
+                } else {
+                  const eng = window.dalatEngine;
+                  const gl = eng && eng.renderer ? eng.renderer.getContext() : null;
+                  const t0 = performance.now();
+                  if (gl && syncGpu) {
+                    gl.flush();
+                    gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4));
+                  }
+                  const t1 = performance.now();
+                  resolve({ cbs_run: 0, cpu_submit_ms: 0, total_frame_ms: Math.round((t1 - t0) * 10) / 10 });
+                }
+              }, 0);
+            });
+          }
+        });
+      };
+    })();
+    """
+
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch(
-                executable_path=CHROME_PATH,
-                headless=True,
-                args=[
-                    "--headless=new",
-                    "--use-angle=d3d11",
-                    "--enable-webgl",
-                    "--ignore-gpu-blocklist",
-                    "--no-sandbox",
-                    "--disable-gpu-sandbox",
-                    "--window-position=-32000,-32000",
-                ],
-            )
+            if is_windows:
+                browser = p.chromium.launch(
+                    executable_path=CHROME_PATH,
+                    headless=True,
+                    args=[
+                        "--headless=new",
+                        "--use-angle=d3d11",
+                        "--enable-webgl",
+                        "--ignore-gpu-blocklist",
+                        "--no-sandbox",
+                        "--disable-gpu-sandbox",
+                        "--window-position=-32000,-32000",
+                    ],
+                )
+            else:
+                browser = p.chromium.launch(
+                    headless=True,
+                    args=[
+                        "--use-gl=angle",
+                        "--use-angle=swiftshader",
+                        "--enable-webgl",
+                        "--ignore-gpu-blocklist",
+                        "--no-sandbox",
+                        "--disable-gpu-sandbox",
+                    ],
+                )
             try:
                 # Nhóm shot theo kích thước viewport để tái sử dụng context hiệu quả
                 by_vp: dict[tuple[int, int], list[dict[str, Any]]] = {}
@@ -260,12 +344,22 @@ def run_visual_qa(
 
                 for (vw, vh), vp_shots in by_vp.items():
                     is_mobile = vw <= 480
-                    context = browser.new_context(
-                        viewport={"width": vw, "height": vh},
-                        device_scale_factor=2 if is_mobile else 1,
-                        is_mobile=is_mobile,
-                        has_touch=is_mobile,
-                    )
+                    if is_windows:
+                        context = browser.new_context(
+                            viewport={"width": vw, "height": vh},
+                            device_scale_factor=2 if is_mobile else 1,
+                            is_mobile=is_mobile,
+                            has_touch=is_mobile,
+                        )
+                    else:
+                        context = browser.new_context(
+                            viewport={"width": vw, "height": vh},
+                            device_scale_factor=2 if is_mobile else 1,
+                            is_mobile=is_mobile,
+                            has_touch=is_mobile,
+                            service_workers="block",
+                        )
+                        context.add_init_script(raf_init_script)
                     page = context.new_page()
 
                     def on_pageerror(err):
@@ -286,25 +380,30 @@ def run_visual_qa(
                     page.on("response", on_response)
 
                     t_nav = time.time()
-                    page.goto(base_url, wait_until="domcontentloaded", timeout=30000)
+                    page.goto(base_url, wait_until="domcontentloaded", timeout=60000 if not is_windows else 30000)
                     page.wait_for_function(
                         "() => Boolean(window.dalatEngine && window.dalatEngine._coreReady)",
-                        timeout=45000,
+                        polling="raf" if is_windows else 400,
+                        timeout=120000 if not is_windows else 45000,
                     )
                     core_ready_ms = round((time.time() - t_nav) * 1000.0, 1)
 
-                    # Chờ stream queue của RING_0 ổn định tối đa 25s
+                    # Chờ stream queue của RING_0 ổn định
                     page.wait_for_function(
                         """() => {
                             const s = window.dalatEngine && window.dalatEngine.streamer;
                             if (!s) return false;
+                            if (typeof s.flushPendingCommits === 'function') s.flushPendingCommits(Infinity, 999);
                             const active = s._activeStreams || 0;
                             const q = (s._streamQueue && s._streamQueue.length) || 0;
-                            return active === 0 && q === 0;
+                            const pc = (s._pendingCommits && s._pendingCommits.length) || 0;
+                            return active === 0 && q === 0 && pc === 0;
                         }""",
-                        timeout=25000,
+                        polling="raf" if is_windows else 300,
+                        timeout=60000 if not is_windows else 25000,
                     )
-                    page.wait_for_timeout(1200)
+                    if is_windows:
+                        page.wait_for_timeout(1200)
 
                     for s in vp_shots:
                         shot_id = s["id"]
@@ -350,7 +449,10 @@ def run_visual_qa(
                                 }
                                 eng.flightAnim = null;
                                 if (eng.streamer) eng.streamer.updateCameraLod(eng.camera.position);
-                                if (eng.realtime) eng.realtime.markShadowDirty();
+                                if (eng.realtime) {
+                                    if (typeof eng.realtime.setForceSettled === 'function') eng.realtime.setForceSettled();
+                                    eng.realtime.markShadowDirty(true);
+                                }
                                 const panel = document.getElementById('control-panel');
                                 if (panel) {
                                     panel.classList.toggle('collapsed', Boolean(cfg.hide_panel));
@@ -374,50 +476,82 @@ def run_visual_qa(
                                 """() => {
                                     const s = window.dalatEngine && window.dalatEngine.streamer;
                                     if (!s) return true;
-                                    return (s._activeStreams || 0) === 0 && ((s._streamQueue && s._streamQueue.length) || 0) === 0;
+                                    if (typeof s.flushPendingCommits === 'function') s.flushPendingCommits(Infinity, 999);
+                                    return (s._activeStreams || 0) === 0 && ((s._streamQueue && s._streamQueue.length) || 0) === 0 && ((s._pendingCommits && s._pendingCommits.length) || 0) === 0;
                                 }""",
-                                timeout=22000,
+                                polling="raf" if is_windows else 300,
+                                timeout=60000 if not is_windows else 22000,
                             )
                         except Exception:
                             pass
-                        page.wait_for_timeout(1400)
-
-                        # Đo FPS thực tế trong ~900ms & thông số GPU
-                        metrics = page.evaluate(
-                            """() => new Promise((resolve) => {
-                                const eng = window.dalatEngine;
-                                const info = eng && eng.renderer ? eng.renderer.info : null;
-                                const gl = eng && eng.renderer ? eng.renderer.getContext() : null;
-                                let frames = 0;
-                                const t0 = performance.now();
-                                function step() {
-                                    frames++;
-                                    const dt = performance.now() - t0;
-                                    if (dt >= 900) {
-                                        const fps = Math.round((frames * 1000) / dt);
-                                        const glErr = gl ? gl.getError() : 0;
-                                        const rt = eng && eng.realtime ? eng.realtime : null;
-                                        const calls = rt && rt._lastSceneCalls ? rt._lastSceneCalls : (info ? info.render.calls : -1);
-                                        const tris = rt && rt._lastSceneTriangles ? rt._lastSceneTriangles : (info ? info.render.triangles : -1);
-                                        resolve({
-                                            fps_measured: fps,
-                                            fps_hud: rt ? rt.currentFps : fps,
-                                            dpr: rt ? rt.currentDpr : (window.devicePixelRatio || 1),
-                                            draw_calls: calls,
-                                            triangles: tris,
-                                            textures: info ? info.memory.textures : -1,
-                                            geometries: info ? info.memory.geometries : -1,
-                                            gl_error: glErr,
-                                        });
-                                    } else {
-                                        requestAnimationFrame(step);
+                        if is_windows:
+                            page.wait_for_timeout(1400)
+                            # Đo FPS thực tế trong ~900ms & thông số GPU
+                            metrics = page.evaluate(
+                                """() => new Promise((resolve) => {
+                                    const eng = window.dalatEngine;
+                                    const info = eng && eng.renderer ? eng.renderer.info : null;
+                                    const gl = eng && eng.renderer ? eng.renderer.getContext() : null;
+                                    let frames = 0;
+                                    const t0 = performance.now();
+                                    function step() {
+                                        frames++;
+                                        const dt = performance.now() - t0;
+                                        if (dt >= 900) {
+                                            const fps = Math.round((frames * 1000) / dt);
+                                            const glErr = gl ? gl.getError() : 0;
+                                            const rt = eng && eng.realtime ? eng.realtime : null;
+                                            const calls = rt && rt._lastSceneCalls ? rt._lastSceneCalls : (info ? info.render.calls : -1);
+                                            const tris = rt && rt._lastSceneTriangles ? rt._lastSceneTriangles : (info ? info.render.triangles : -1);
+                                            resolve({
+                                                fps_measured: fps,
+                                                fps_hud: rt ? rt.currentFps : fps,
+                                                dpr: rt ? rt.currentDpr : (window.devicePixelRatio || 1),
+                                                draw_calls: calls,
+                                                triangles: tris,
+                                                textures: info ? info.memory.textures : -1,
+                                                geometries: info ? info.memory.geometries : -1,
+                                                gl_error: glErr,
+                                            });
+                                        } else {
+                                            requestAnimationFrame(step);
+                                        }
                                     }
-                                }
-                                requestAnimationFrame(step);
-                            })"""
-                        )
+                                    requestAnimationFrame(step);
+                                })"""
+                            )
+                            png_bytes = page.screenshot(type="png")
+                        else:
+                            page.evaluate("() => window.__QA_SET_PAUSED(true)")
+                            _ = page.evaluate("() => window.__QA_STEP_AND_FINISH(true)")
+                            f1 = page.evaluate("() => window.__QA_STEP_AND_FINISH(true)")
+                            metrics = page.evaluate(
+                                """(f1) => {
+                                    const eng = window.dalatEngine;
+                                    const info = eng && eng.renderer ? eng.renderer.info : null;
+                                    const gl = eng && eng.renderer ? eng.renderer.getContext() : null;
+                                    const rt = eng && eng.realtime ? eng.realtime : null;
+                                    const calls = rt && rt._lastSceneCalls ? rt._lastSceneCalls : (info ? info.render.calls : -1);
+                                    const tris = rt && rt._lastSceneTriangles ? rt._lastSceneTriangles : (info ? info.render.triangles : -1);
+                                    const totalMs = Math.max(1.0, Number(f1 && f1.total_frame_ms) || 1000.0);
+                                    const fps = Math.round((1000.0 / totalMs) * 100) / 100;
+                                    return {
+                                        fps_measured: fps,
+                                        cpu_submit_ms: Math.round((Number(f1 && f1.cpu_submit_ms) || 0) * 10) / 10,
+                                        avg_frame_ms: Math.round(totalMs * 10) / 10,
+                                        fps_hud: rt ? rt.currentFps : fps,
+                                        dpr: rt ? rt.currentDpr : (window.devicePixelRatio || 1),
+                                        draw_calls: calls,
+                                        triangles: tris,
+                                        textures: info ? info.memory.textures : -1,
+                                        geometries: info ? info.memory.geometries : -1,
+                                        gl_error: gl ? gl.getError() : 0,
+                                    };
+                                }""",
+                                f1,
+                            )
+                            png_bytes = page.screenshot(type="png", timeout=30000)
 
-                        png_bytes = page.screenshot(type="png")
                         im = Image.open(io.BytesIO(png_bytes)).convert("RGB")
                         out_jpg = out_dir / f"{shot_id}.jpg"
                         save_jpg_444(im, out_jpg, quality=95)

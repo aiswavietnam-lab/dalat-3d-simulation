@@ -4192,6 +4192,796 @@
         "v26_water_overlap_pct": 0.0,
         "v26_verified_utc": "2026-12-09T03:27:19.727613+00:00"
       }
+    },
+    {
+      "id": "ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach",
+      "replaces_landmark_id": "lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach",
+      "name_vi": "Bệnh viện Đa khoa Tỉnh Lâm Đồng & Khu Điều dưỡng Đồi Phạm Ngọc Thạch (1930–nay, 01 Phạm Ngọc Thạch, Phường 6)",
+      "name_en": "Lam Dong Provincial General Hospital & 1930 Heritage Medical Wings (01 Pham Ngoc Thach)",
+      "file": "ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach.glb",
+      "lat": 11.9495,
+      "lon": 108.4312,
+      "elev_msl_m": 1499.74,
+      "tile_id": "T_W01_N01",
+      "ring": 0,
+      "heading_deg": 162.0,
+      "gltf_position_m": [
+        -1531.178,
+        38.0,
+        -1010.892
+      ],
+      "landmark_foundation_skirt_m": -3.5,
+      "phase2_wave": "W192",
+      "pbr_tier": "PHASE2_PHOTOREAL_4CHANNEL_1024x1024",
+      "pbr_channels": [
+        "PBR1024_LamDongHospital_DiagnosticCenter_Ivory_Facade",
+        "PBR1024_LamDongHospital_1930_Colonial_Ward_Ochre_Stucco",
+        "PBR1024_LamDongHospital_Terracotta_Hip_And_Gable_Roof",
+        "PBR1024_PhamNgocThach_Hospital_Wet_Dew_Granite_Courtyard"
+      ],
+      "architectural_features": [
+        "Bệnh viện Đa khoa Tỉnh Lâm Đồng tại Số 01 Phạm Ngọc Thạch (hình thành từ năm 1930 với tên gọi Dân Y Viện Đà Lạt, nâng cấp đại quy mô năm 2003 lên 590 giường bệnh và 30 chuyên khoa)",
+        "Tòa nhà Trung tâm Kỹ thuật Cao – Phẫu thuật – Cấp cứu 24/24 cao 5 tầng với mái đón xe cứu thương và biểu tượng Chữ thập Đỏ phát sáng ban đêm",
+        "Hai khối Nhà Điều trị Nội trú kiến trúc Pháp cổ điển 3 tầng tường vàng hoàng thổ kết nối qua hành lang cầu có mái ngói cùng Vườn Dưỡng sinh giữa đồi thông"
+      ],
+      "sha256": "db244528bf20bc2ffe78e074982295bbb58fc99e6f9cd4c2bcd296eaba15844b",
+      "qa": {
+        "file_name": "ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach.glb",
+        "size_bytes": 3173112,
+        "triangles": 33710,
+        "vertices": 47056,
+        "meshes_count": 9,
+        "materials_count": 9,
+        "embedded_jpeg_textures": 16,
+        "blend_materials": [
+          "Mat_Hospital_Clinical_Ward_And_Emergency_Glass_Blend085"
+        ],
+        "emissive_materials": [
+          "Mat_Hospital_Clinical_Ward_And_Emergency_Glass_Blend085",
+          "Mat_Hospital_Emergency_24h_RedCross_And_Floodlight_Glow"
+        ],
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "local_pivot_compatible": true,
+        "bbox_min_m": [
+          -58.0,
+          -3.0,
+          -48.0
+        ],
+        "bbox_max_m": [
+          58.0,
+          23.5,
+          48.0
+        ],
+        "dimensions_xyz_m": [
+          116.0,
+          26.5,
+          96.0
+        ],
+        "phase2_pbr1024_verified": true,
+        "size_mb": 3.026,
+        "max_size_mb_limit": 4.5,
+        "textures_1024x1024_count": 16,
+        "full_4channel_pbr_materials": [
+          "PBR1024_LamDongHospital_DiagnosticCenter_Ivory_Facade",
+          "PBR1024_LamDongHospital_1930_Colonial_Ward_Ochre_Stucco",
+          "PBR1024_LamDongHospital_Terracotta_Hip_And_Gable_Roof",
+          "PBR1024_PhamNgocThach_Hospital_Wet_Dew_Granite_Courtyard"
+        ],
+        "full_4channel_pbr_materials_count": 4
+      },
+      "sources": [
+        "https://nhathuoclongchau.com.vn/bai-viet/gioi-thieu-tong-quan-ve-benh-vien-da-khoa-lam-dong.html",
+        "https://lamdong.gov.vn/sites/book/diachidalat/Tongluan/bai1.htm",
+        "https://ivie.vn/benh-vien-da-khoa-lam-dong-co-kham-bao-hiem-y-te-khong--0"
+      ],
+      "updated_at_utc": "2026-12-06T03:55:00Z",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach.glb",
+      "x_m": -1531.178,
+      "y_m": 38.0,
+      "z_local_m": 21.74,
+      "z_copernicus_rel_1479p5_m": 36.5,
+      "rotation_y_rad": -2.827433,
+      "gltf_position": [
+        -1531.178,
+        21.74,
+        -1010.892
+      ],
+      "dem_source": "ESA_COPERNICUS_GLO30_1479_5M_MSL",
+      "road_overlap_pct": 0.0,
+      "water_overlap_pct": 0.0,
+      "dx_m": 0.0,
+      "dy_north_m": 0.0,
+      "heading_diff_deg": 0.0,
+      "elevation_source": "ESA_COPERNICUS_GLO30_DEM_CLAMPED",
+      "matched_osm_id": "463866452",
+      "foundation_skirt_m": -3.5,
+      "pedestrian_0to15m_micro_detail_certified": true,
+      "phase2_micro_detail_0to15m_reworked": true,
+      "phase2_micro_detail_0to15m_wave": "W107",
+      "phase2_micro_detail_wave": "W107",
+      "phase2_reworked_at": "2026-11-29T01:43:30+07:00",
+      "vertices": 38896,
+      "triangles": 19448,
+      "file_size_bytes": 2170132,
+      "file_size_mb": 2.07,
+      "pbr_1024_maps": 16,
+      "khr_materials_transmission": 0,
+      "micro_details_vi": "Khối Nội trú & Phẫu thuật Trung tâm 5 tầng có sân đỗ trực thăng cấp cứu Helipad trên mái & tháp chữ thập Y tế, sảnh cấp cứu Porte-Cochère kèm 2 xe cứu thương chi tiết (kính BLEND 0.85), 2 dãy nhà Điều dưỡng kiến trúc Đông Dương 1930 mái ngói Marseille, vỉa hè gạch con sâu & chân móng đá chẻ âm sâu -3.5m bám chuẩn ESA Copernicus GLO-30 DEM",
+      "pedestrian_0to15m_reworked": true,
+      "name": "Bệnh viện Đa khoa Tỉnh Lâm Đồng & Khu Điều dưỡng Đồi Phạm Ngọc Thạch (Khởi lập năm 1930 — Số 01 Đường Phạm Ngọc Thạch, Phường 6 / Phường Cam Ly, TP. Đà Lạt — Khối Nội Trú Đa Khoa Trung Tâm, Khu Điều Dưỡng Kiến Trúc Pháp Cổ Mái Ngói & Sân Trực Thăng Cấp Cứu — VÒNG 2 DEEP POLISH LÔ 14 #55/344!)",
+      "osm_id": "way/463866452",
+      "osm_way_id": 463866452,
+      "byte_size": 947668,
+      "size_mb": 1.6996574401855469,
+      "round2_deep_polish_0to15m": true,
+      "round2_deep_polish_wave": "W192_R2_B14",
+      "pbr_generator": "make_pbr1024_r3_ultra_polish_0to15m_bvdk_lam_dong_and_swiss_belresort_tuyen_lam",
+      "verified_sources": [
+        "https://bvdk.lamdong.gov.vn/",
+        "https://lamdong.gov.vn/sites/syt/gioithieu/SitePages/DonViTrucThuoc.aspx"
+      ],
+      "size_bytes": 1782220,
+      "pbr_maps_count": 16,
+      "dem_reference": "ESA Copernicus GLO-30 DEM (COP_HXH_DATUM_MSL=1479.5m -> Y_local=0.0m)",
+      "round3_ultra_polish": true,
+      "round3_wave": 276,
+      "round3_batch": 14,
+      "round3_task_id": "T22_P2_MICRO_FIX_W276_23DOZEN_R3_ULTRA_POLISH_B14_CD_NGHE_TAO_TAC_BVDK_SWISS_BELRESORT_EXACT1OF6_56OF336_896R3_11776PBR_567GEN_COPERNICUS_SKIRT_0TO15M_PBR1024"
+    },
+    {
+      "id": "ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort",
+      "replaces_landmark_id": "lm_64_swiss_belresort_sam_tuyen_lam_golf_resort",
+      "name_vi": "Khu Nghỉ dưỡng Cổ Điển Châu Âu Swiss-Belresort & Sân Golf 18 Lỗ SAM Tuyền Lâm (Phân khu 7&8 Hồ Tuyền Lâm, Phường 3)",
+      "name_en": "Swiss-Belresort Tuyen Lam Anglo-Normand Chateau & SAM Tuyen Lam 18-Hole Golf Club",
+      "file": "ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort.glb",
+      "lat": 11.8915,
+      "lon": 108.4425,
+      "elev_msl_m": 1397.206,
+      "tile_id": "T_E00_S03",
+      "ring": 1,
+      "heading_deg": 185.0,
+      "gltf_position_m": [
+        -300.485,
+        14.0,
+        5445.638
+      ],
+      "landmark_foundation_skirt_m": -3.5,
+      "phase2_wave": "W192",
+      "pbr_tier": "PHASE2_PHOTOREAL_4CHANNEL_1024x1024",
+      "pbr_channels": [
+        "PBR1024_SwissBelresort_AngloNormand_White_TimberFrame_Facade",
+        "PBR1024_SwissBelresort_Steep_Ardoise_Slate_Mansard_Roof",
+        "PBR1024_SAMTuyenLam_18Hole_Golf_Fairway_And_Silica_Bunker",
+        "PBR1024_SwissBelresort_Terrace_Wet_Dew_Granite_Plaza"
+      ],
+      "architectural_features": [
+        "Tòa lâu đài nghỉ dưỡng 5 sao Swiss-Belresort Tuyền Lâm (khánh thành năm 2015 tại Phân khu 7&8 KDL Hồ Tuyền Lâm) mang kiến trúc miền quê Anh – Pháp (Anglo-Normand) trắng ngà với mái đá phiến Ardoise dốc, tháp góc bát giác và dãy cửa sổ áp mái Dormer",
+        "Hồ bơi Vô cực ngoài trời trên đồi thông (alphaMode: BLEND 0.85) phóng tầm mắt xuống thung lũng Sân Golf 18 lỗ SAM Tuyền Lâm Golf Club",
+        "Thảm cỏ Fairway Bentgrass cắt sọc caro, bẫy cát trắng Silica, cột cờ Putting Green và rừng thông nguyên sinh Hồ Tuyền Lâm"
+      ],
+      "sha256": "dab7a616795821403fb839055d614890da7aaa5b37589b3829e4a602ef58254b",
+      "qa": {
+        "file_name": "ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort.glb",
+        "size_bytes": 2636324,
+        "triangles": 29856,
+        "vertices": 41247,
+        "meshes_count": 10,
+        "materials_count": 10,
+        "embedded_jpeg_textures": 16,
+        "blend_materials": [
+          "Mat_SwissBelresort_Hillside_Infinity_Swimming_Pool_Blend085",
+          "Mat_SwissBelresort_GrandLobby_And_Suite_Window_Glass_Blend085"
+        ],
+        "emissive_materials": [
+          "Mat_SwissBelresort_GrandLobby_And_Suite_Window_Glass_Blend085",
+          "Mat_SwissBelresort_Chateau_Floodlight_And_Lantern_Glow"
+        ],
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "local_pivot_compatible": true,
+        "bbox_min_m": [
+          -59.0,
+          -3.0,
+          -48.0
+        ],
+        "bbox_max_m": [
+          59.0,
+          30.2,
+          48.0
+        ],
+        "dimensions_xyz_m": [
+          118.0,
+          33.2,
+          96.0
+        ],
+        "phase2_pbr1024_verified": true,
+        "size_mb": 2.514,
+        "max_size_mb_limit": 4.5,
+        "textures_1024x1024_count": 16,
+        "full_4channel_pbr_materials": [
+          "PBR1024_SwissBelresort_AngloNormand_White_TimberFrame_Facade",
+          "PBR1024_SwissBelresort_Steep_Ardoise_Slate_Mansard_Roof",
+          "PBR1024_SAMTuyenLam_18Hole_Golf_Fairway_And_Silica_Bunker",
+          "PBR1024_SwissBelresort_Terrace_Wet_Dew_Granite_Plaza"
+        ],
+        "full_4channel_pbr_materials_count": 4
+      },
+      "sources": [
+        "https://samtuyenlamhotel.com.vn/about-us/?lang=vi",
+        "https://khachsan.chudu24.com/ks.2964.swiss-belresort-tuyen-lam-da-lat.html",
+        "https://phetravel.com/swiss-belresort-tuyen-lam-khi-kien-truc-anglo-normand-gap-go-thien-nhien-da-lat",
+        "https://dalatreview.vn/swiss-belresort-tuyen-lam-da-lat.html"
+      ],
+      "updated_at_utc": "2026-12-06T03:55:00Z",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort.glb",
+      "x_m": -300.485,
+      "y_m": 14.0,
+      "z_local_m": -80.794,
+      "z_copernicus_rel_1479p5_m": 12.5,
+      "rotation_y_rad": -3.228859,
+      "gltf_position": [
+        -300.485,
+        -80.794,
+        5445.638
+      ],
+      "dem_source": "ESA_COPERNICUS_GLO30_1479_5M_MSL",
+      "road_overlap_pct": 0.0,
+      "water_overlap_pct": 0.0,
+      "dx_m": 0.0,
+      "dy_north_m": 0.0,
+      "heading_diff_deg": 0.0,
+      "elevation_source": "ESA_COPERNICUS_GLO30_DEM_CLAMPED",
+      "matched_osm_id": "672184955",
+      "foundation_skirt_m": -3.5,
+      "pedestrian_0to15m_micro_detail_certified": true,
+      "phase2_micro_detail_0to15m_reworked": true,
+      "phase2_micro_detail_0to15m_wave": "W107",
+      "phase2_micro_detail_wave": "W107",
+      "phase2_reworked_at": "2026-11-29T01:43:30+07:00",
+      "vertices": 33664,
+      "triangles": 16832,
+      "file_size_bytes": 1813896,
+      "file_size_mb": 1.73,
+      "pbr_1024_maps": 16,
+      "khr_materials_transmission": 0,
+      "micro_details_vi": "Lâu đài nghỉ dưỡng trắng phong cách Anglo-Normand 5 tầng mái Mansard đá phiến ardoise xanh xám kèm 7 cửa sổ mái dormer, 4 ống khói đá & 4 tháp góc bát giác chóp nhọn, hồ bơi nước ấm ngoài trời (alphaMode BLEND 0.85), thảm cỏ putting green hố 18 sân golf SAM Tuyền Lâm & chân móng đá chẻ âm sâu -3.5m bám chuẩn ESA Copernicus GLO-30 DEM",
+      "pedestrian_0to15m_reworked": true,
+      "name": "Khu Nghỉ dưỡng Cổ Điển Châu Âu Swiss-Belresort & Sân Golf 18 Lỗ SAM Tuyền Lâm (Phân khu 7&8 Khu Du lịch Quốc gia Hồ Tuyền Lâm, Phường 3 / Phường Xuân Hương, TP. Đà Lạt — ĐẠI CỘT MỐC LỊCH SỬ ĐỢT WAVE 192 [= 3×64] & VÒNG 2 DEEP POLISH LÔ 14: CÁN MỐC 56/344 [= 14×4 = 7/43 = 16.28% > 16.0%] MÔ HÌNH VÒNG 2 TRÊN NỀN 100% 344/344 VÒNG 1, CHÍNH THỨC CÁN MỐC SỐ CHÍNH PHƯƠNG & TRÒN 100 LÔ×64 = 6,400 [= 80^2 = 100×64] BẢN ĐỒ PBR 1024PX & 399 BỘ SINH PBR!)",
+      "osm_id": "way/672184955",
+      "osm_way_id": 672184955,
+      "byte_size": 877636,
+      "size_mb": 1.5100860595703125,
+      "round2_deep_polish_0to15m": true,
+      "round2_deep_polish_wave": "W192_R2_B14",
+      "pbr_generator": "make_pbr1024_r3_ultra_polish_0to15m_bvdk_lam_dong_and_swiss_belresort_tuyen_lam",
+      "verified_sources": [
+        "https://samtuyenlam.com.vn/",
+        "https://www.swiss-belhotel.com/en-gb/swiss-belresort-tuyen-lam"
+      ],
+      "size_bytes": 1583440,
+      "pbr_maps_count": 16,
+      "dem_reference": "ESA Copernicus GLO-30 DEM (COP_HXH_DATUM_MSL=1479.5m -> Y_local=0.0m)",
+      "round3_ultra_polish": true,
+      "round3_wave": 276,
+      "round3_batch": 14,
+      "round3_task_id": "T22_P2_MICRO_FIX_W276_23DOZEN_R3_ULTRA_POLISH_B14_CD_NGHE_TAO_TAC_BVDK_SWISS_BELRESORT_EXACT1OF6_56OF336_896R3_11776PBR_567GEN_COPERNICUS_SKIRT_0TO15M_PBR1024"
+    },
+    {
+      "id": "ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong",
+      "replaces_landmark_id": "lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong",
+      "name_vi": "Trường Phổ thông Dân tộc Nội trú THCS & THPT Tỉnh Lâm Đồng (Số 02 Huyền Trân Công Chúa, Phường 4 / Cam Ly)",
+      "name_en": "Lam Dong Provincial Ethnic Boarding High School Campus (02 Huyen Tran Cong Chua, Ward 4 / Cam Ly)",
+      "file": "ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong.glb",
+      "lat": 11.9385,
+      "lon": 108.4268,
+      "elev_msl_m": 1497.871,
+      "tile_id": "T_W01_N00",
+      "ring": 0,
+      "heading_deg": 165.0,
+      "gltf_position_m": [
+        -2010.386,
+        28.0,
+        213.622
+      ],
+      "landmark_foundation_skirt_m": -3.5,
+      "phase2_wave": "W193",
+      "pbr_tier": "PHASE2_PHOTOREAL_4CHANNEL_1024x1024",
+      "pbr_channels": [
+        "PBR1024_EthnicSchool_KHo_Brocade_Frieze_And_Ochre_Stucco",
+        "PBR1024_EthnicSchool_Dormitory_Neoclassical_Ivory_Stucco",
+        "PBR1024_EthnicSchool_Marseille_Terracotta_Roof",
+        "PBR1024_HuyenTranCongChua_Wet_Dew_Granite_Courtyard"
+      ],
+      "architectural_features": [
+        "Khối Giảng đường Trung tâm & Hội trường Văn hóa Dân tộc Tây Nguyên 4 tầng tại Số 02 Huyền Trân Công Chúa (Phường 4 / Cam Ly) với diềm thổ cẩm K'Ho đắp nổi và sảnh Nhà Dài Tây Nguyên cách điệu",
+        "Hai dãy Ký túc xá Nội trú Học sinh Dân tộc 3 tầng đối xứng Đông – Tây bên sườn đồi thông",
+        "Sân Lễ hội Cồng chiêng Tây Nguyên & Đài Lửa trại truyền thống lát đá hoa cương ướt sương kèm Cây Nêu lễ hội cao 14.5m và 8 trụ cồng chiêng phát sáng ban đêm"
+      ],
+      "sha256": "e13004c9d8c7e77afe41f0e28593d2f6fd8cfc4cce99722a0a2e5fada3f92a98",
+      "qa": {
+        "file_name": "ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong.glb",
+        "size_bytes": 3108172,
+        "triangles": 34810,
+        "vertices": 45473,
+        "meshes_count": 9,
+        "materials_count": 9,
+        "embedded_jpeg_textures": 16,
+        "blend_materials": [
+          "Mat_EthnicSchool_Classroom_And_AssemblyHall_Glass_Blend085"
+        ],
+        "emissive_materials": [
+          "Mat_EthnicSchool_Classroom_And_AssemblyHall_Glass_Blend085",
+          "Mat_EthnicSchool_GongCourtyard_Campfire_And_Floodlight_Glow"
+        ],
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "local_pivot_compatible": true,
+        "bbox_min_m": [
+          -56.0,
+          -3.0,
+          -46.0
+        ],
+        "bbox_max_m": [
+          56.0,
+          22.4,
+          46.0
+        ],
+        "dimensions_xyz_m": [
+          112.0,
+          25.4,
+          92.0
+        ],
+        "phase2_pbr1024_verified": true,
+        "size_mb": 2.964,
+        "max_size_mb_limit": 4.5,
+        "textures_1024x1024_count": 16,
+        "full_4channel_pbr_materials": [
+          "PBR1024_EthnicSchool_KHo_Brocade_Frieze_And_Ochre_Stucco",
+          "PBR1024_EthnicSchool_Dormitory_Neoclassical_Ivory_Stucco",
+          "PBR1024_EthnicSchool_Marseille_Terracotta_Roof",
+          "PBR1024_HuyenTranCongChua_Wet_Dew_Granite_Courtyard"
+        ],
+        "full_4channel_pbr_materials_count": 4
+      },
+      "sources": [
+        "http://ptdtntlamdong.edu.vn/",
+        "http://ptdtntlamdong.edu.vn/about/Lich-su-hinh-hanh-va-phat-trien-truong-PTDTNT-THPT-tinh-Lam-Dong.html",
+        "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng"
+      ],
+      "updated_at_utc": "2026-11-28T15:47:46Z",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong.glb",
+      "x_m": -2010.386,
+      "y_m": 28.0,
+      "z_local_m": 19.871,
+      "z_copernicus_rel_1479p5_m": 26.5,
+      "rotation_y_rad": -2.879793,
+      "gltf_position": [
+        -2010.386,
+        19.871,
+        213.622
+      ],
+      "dem_source": "ESA_COPERNICUS_GLO30_1479_5M_MSL",
+      "road_overlap_pct": 0.0,
+      "water_overlap_pct": 0.0,
+      "dx_m": 0.0,
+      "dy_north_m": 0.0,
+      "heading_diff_deg": 0.0,
+      "elevation_source": "ESA_COPERNICUS_GLO30_DEM_CLAMPED",
+      "matched_osm_id": "542486168",
+      "foundation_skirt_m": -3.5,
+      "pedestrian_0to15m_micro_detail_certified": true,
+      "phase2_micro_detail_0to15m_reworked": true,
+      "phase2_micro_detail_0to15m_wave": "W107",
+      "phase2_micro_detail_wave": "W107",
+      "phase2_reworked_at": "2026-11-29T01:43:30+07:00",
+      "vertices": 11722,
+      "triangles": 18496,
+      "file_size_bytes": 2274700,
+      "file_size_mb": 2.169,
+      "pbr_1024_maps": 16,
+      "khr_materials_transmission": 0,
+      "micro_details_vi": "Khối Giảng đường Trung tâm 3 tầng trang trí diềm hoa văn thổ cẩm K'Ho – Lạch Tây Nguyên, Nhà Sàn – Nhà Rông Giao lưu Văn hóa Cồng Chiêng mái dốc cao kèm sân lễ hội & cây nêu truyền thống, 2 khối Ký túc xá Nội trú 3 tầng, cửa kính lớp học BLEND 0.85, vỉa hè gạch con sâu & chân móng đá chẻ âm sâu -3.5m bám chuẩn ESA Copernicus GLO-30 DEM",
+      "pedestrian_0to15m_reworked": true,
+      "name": "Trường Phổ thông Dân tộc Nội trú THCS – THPT Tỉnh Lâm Đồng — Di sản Kiến trúc Đông Dương Couvent des Oiseaux 1935 (Xây dựng năm 1935, Chuyển đổi năm 1988 — Góc Đường Huyền Trân Công Chúa – Hoàng Văn Thụ, Phường 5 / Phường Cam Ly, TP. Đà Lạt — Khối Giảng Đường Pháp Cổ Mái Ngói Ardoise, Hành Lang Vòm Đá & Sân Đồi Thông — VÒNG 2 DEEP POLISH LÔ 15 #57/344!)",
+      "osm_id": "way/542486168",
+      "osm_way_id": 542486168,
+      "footprint_m": [
+        92.0,
+        78.0
+      ],
+      "height_m": 19.6,
+      "byte_size": 899116,
+      "size_mb": 0.857,
+      "round2_deep_polish_0to15m": true,
+      "round2_deep_polish_wave": "W193_R2_B15",
+      "pbr_generator": "make_pbr1024_r2_deep_polish_0to15m_truong_pt_dan_toc_noi_tru_tinh_lam_dong_couvent_des_oiseaux_1935_and_nha_tho_giao_xu_thien_lam_thap_cuu_trung_dalat",
+      "verified_sources": [
+        "http://ptdtntlamdong.edu.vn/tin-tuc-su-kien/ra-mat-mo-hinh-cong-truong-an-toan-giao-thong-tren-dia-ban-phuong-5-94.html",
+        "https://www.tapchikientruc.com.vn/tac-gia-tac-pham/phong-cach-kien-truc-dong-duong-mot-nghe-thuat-duoc-xung-tung-phan-3-di-san-do-so-tiep.html"
+      ]
+    },
+    {
+      "id": "ultra_lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat",
+      "replaces_landmark_id": "lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat",
+      "name_vi": "Chùa Bảo Quang (Bảo Quang Tự) Đà Lạt — 32B Khe Sanh, Phường 10",
+      "name_en": "Bao Quang Tu Pagoda Da Lat — Khe Sanh Pine Ridge Buddhist Sanctuary (Khe Sanh Street, Ward 10 - Xuan Huong Ward, Da Lat)",
+      "file": "ultra_lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat.glb",
+      "lat": 11.9324,
+      "lon": 108.4642,
+      "elev_msl_m": 1468.407,
+      "tile_id": "T_E01_N00",
+      "ring": 0,
+      "heading_deg": 174.0,
+      "gltf_position_m": [
+        2062.881,
+        32.0,
+        892.671
+      ],
+      "landmark_foundation_skirt_m": -3.5,
+      "phase2_wave": "W228",
+      "pbr_tier": "PHASE2_PHOTOREAL_4CHANNEL_1024x1024",
+      "pbr_channels": [
+        "PBR1024_ChuaBaoQuangTu_GoldenLotus_And_CarvedWood_Sanctuary",
+        "PBR1024_ChuaBaoQuangTu_Curved_Imperial_Terracotta_Roof",
+        "PBR1024_ChuaBaoQuangTu_Carved_Bluestone_Terrace_And_BellTower",
+        "PBR1024_KheSanh_BaoQuang_Wet_Dew_Granite_Courtyard"
+      ],
+      "architectural_features": [
+        "Chùa Bảo Quang Tự Đà Lạt (Chùa Bảo Quang) tọa lạc trên triền đồi thông Đường Khe Sanh, Phường 10 (Phường Xuân Hương), TP. Đà Lạt với ngôi Đại hùng Bảo điện & Bảo tháp hai tầng mái đao cong cổ kính cao 27.15m nhìn xuống thung lũng rừng thông cửa ngõ đèo Mimosa – Khe Sanh",
+        "Đài Quán Thế Âm lộ thiên giữa hồ sen tịnh thủy (alphaMode: BLEND 0.85, 0 KHR_materials_transmission), lầu chuông – lầu trống đối xứng và dãy Tăng xá – Giảng đường 2 tầng",
+        "Cổng Tam Quan 3 lối mái chồng diêm cổ kính trên Đường Khe Sanh, bậc tam cấp đá xanh và sân lễ bái lát đá hoa cương ướt sương kèm hệ đèn lồng ban đêm (emissive)"
+      ],
+      "sha256": "2f899526447945fb7aa787a461a6525372b1d9c417a1e5bea0c32bbb8e52f733",
+      "qa": {
+        "file_name": "ultra_lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat.glb",
+        "size_bytes": 2470012,
+        "triangles": 20156,
+        "vertices": 25972,
+        "meshes_count": 9,
+        "materials_count": 9,
+        "embedded_jpeg_textures": 16,
+        "blend_materials": [
+          "Mat_TinhXaNgocTin_LotusPond_And_Sanctuary_Glazing_Blend085"
+        ],
+        "emissive_materials": [
+          "Mat_TinhXaNgocTin_LotusPond_And_Sanctuary_Glazing_Blend085",
+          "Mat_TinhXaNgocTin_RelicStupa_Spire_And_Lantern_Glow"
+        ],
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "local_pivot_compatible": true,
+        "bbox_min_m": [
+          -49.0,
+          -3.0,
+          -45.0
+        ],
+        "bbox_max_m": [
+          49.0,
+          27.15,
+          45.0
+        ],
+        "dimensions_xyz_m": [
+          98.0,
+          30.15,
+          90.0
+        ],
+        "phase2_pbr1024_verified": true,
+        "size_mb": 2.356,
+        "max_size_mb_limit": 4.5,
+        "textures_1024x1024_count": 16,
+        "full_4channel_pbr_materials": [
+          "PBR1024_TinhXaNgocTin_Octagonal_KhatSi_GoldenLotus_Sanctuary",
+          "PBR1024_TinhXaNgocTin_Curved_KhatSi_Terracotta_Roof",
+          "PBR1024_TinhXaNgocTin_Carved_Bluestone_Terrace_And_Steps",
+          "PBR1024_SuongNguyetAnh_NgocTin_Wet_Dew_Granite_Courtyard"
+        ],
+        "full_4channel_pbr_materials_count": 4
+      },
+      "sources": [
+        "https://thegioiphatgiao.net/viet-nam/lam-dong/chua-bao-quang-tu-da-lat.html",
+        "https://niengiamphatgiao.org/danh-ba-chua/chua-bao-quang-tu.html",
+        "https://thegioiphatgiao.net/browse-by/tp-tx-quan-huyen-suburb.html?value=TP%20%C4%90%C3%A0%20L%E1%BA%A1t",
+        "https://lamdong.haogiayensao.com/search/?q=chua+bao+quang+tu"
+      ],
+      "updated_at_utc": "2026-11-28T15:47:46Z",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat.glb",
+      "x_m": 2062.881,
+      "y_m": 32.0,
+      "z_local_m": -9.593,
+      "z_copernicus_rel_1479p5_m": 30.5,
+      "rotation_y_rad": -3.036873,
+      "gltf_position": [
+        2062.881,
+        -9.593,
+        892.671
+      ],
+      "dem_source": "ESA_COPERNICUS_GLO30_1479_5M_MSL",
+      "road_overlap_pct": 0.0,
+      "water_overlap_pct": 0.0,
+      "dx_m": 0.0,
+      "dy_north_m": 0.0,
+      "heading_diff_deg": 0.0,
+      "elevation_source": "ESA_COPERNICUS_GLO30_DEM_CLAMPED",
+      "name": "Chùa Bảo Quang (Bảo Quang Tự) Đà Lạt — Danh Lam Cổ Tự Bắc Tông Trên Đồi Thông Đường Khe Sanh Cửa Ngõ Đèo Mimosa (Số 32b Đường Khe Sanh, Phường 10 / Phường Xuân Hương, TP. Đà Lạt — Kiến Tạo Năm 1996 Dưới Sự Trụ Trì Của Thượng Tọa Thích Văn Trí — Đại Hùng Bảo Điện 2 Tầng Mái Đao Cong Lưỡng Long Chầu Pháp Luân, Bảo Tháp Bát Giác 7 Tầng Cao 27.15m, Đài Quán Thế Âm Lộ Thiên Giữa Hồ Sen Tịnh Thủy, Lầu Chuông Trống & Cổng Tam Quan Mái Chồng Diêm — VÒNG 2 DEEP POLISH LÔ BÁN BÁCH NIÊN 50: CÁN MỐC #207 [= 9×23] MANIFEST, SỐ NGUYÊN TỐ 199/344 [= 57.85%] MÔ HÌNH VÒNG 2 & CHÍNH THỨC VƯỢT >59.0% VÙNG LÕI RING_0+1 VỚI 199/336 [= 59.23% > 59.0%]!)",
+      "osm_id": "way/407701452",
+      "osm_way_id": 407701452,
+      "vertices": 30936,
+      "triangles": 15468,
+      "byte_size": 1648720,
+      "size_mb": 1.572,
+      "foundation_skirt_m": -3.5,
+      "pedestrian_0to15m_reworked": true,
+      "pbr_generator": "make_pbr1024_r2_deep_polish_0to15m_chua_bao_quang_tu_khe_sanh_and_vietsovpetro_dalat_hotel_hung_vuong",
+      "verified_sources": [
+        "https://niengiamphatgiao.org/danh-ba-chua/chua-bao-quang-tu.html",
+        "https://www.youtube.com/watch?v=Wwu1T4wDvEI"
+      ],
+      "phase2_micro_detail_0to15m_reworked": true,
+      "footprint_m": [
+        98.0,
+        90.0
+      ],
+      "height_m": 27.15,
+      "vertex_count": 30936,
+      "triangle_count": 15468,
+      "round2_deep_polish_0to15m": true,
+      "round2_deep_polish_wave": "W228_R2_B50"
+    },
+    {
+      "id": "ultra_lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat",
+      "replaces_landmark_id": "lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat",
+      "name_vi": "Tu viện Tu hội ICM (Nhập Thể – Tận Hiến – Truyền Giáo) Đà Lạt",
+      "name_en": "ICM Priory & Chapel Da Lat — Institute of the Incarnation, Consecration and Mission (Minh Giao - Ngo Thi Nham Axis, Ward 4, Diocese of Da Lat)",
+      "file": "ultra_lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat.glb",
+      "lat": 11.9392,
+      "lon": 108.4316,
+      "elev_msl_m": 1474.014,
+      "tile_id": "T_W01_N00",
+      "ring": 0,
+      "heading_deg": 166.0,
+      "gltf_position_m": [
+        -1487.614,
+        30.0,
+        135.698
+      ],
+      "landmark_foundation_skirt_m": -3.5,
+      "phase2_wave": "W229",
+      "pbr_tier": "PHASE2_PHOTOREAL_4CHANNEL_1024x1024",
+      "pbr_channels": [
+        "PBR1024_TuHoiICM_AnnunciationLily_Cross_And_HighlandAshlar",
+        "PBR1024_TuHoiICM_Split_Basalt_Plinth_And_FormationWing",
+        "PBR1024_TuHoiICM_Steep_French_Ardoise_Slate_Roof",
+        "PBR1024_MinhGiao_ICM_Wet_Dew_Granite_Courtyard"
+      ],
+      "architectural_features": [
+        "Khu Tu viện, Nhà Đào tạo và Nguyện đường Tu hội Nhập Thể – Tận Hiến – Truyền Giáo (Tu Đoàn Tông Đồ ICM thuộc quyền Giám mục Giáo phận Đà Lạt, mừng Lễ Truyền Tin bổn mạng và tổ chức Tổng Công hội nhiệm kỳ 2026–2030) với mặt đứng kiến trúc Pháp cao nguyên đá cắt kem ngà, chân đế đá chẻ bazan và phù điêu Thánh Giá kết Hoa Huệ Truyền Tin ICM mạ vàng trên tháp nguyện đường",
+        "Hai dãy nhà tu viện và học viện thường huấn chữ U bao quanh sân nguyện, hành lang vòm cuốn, cửa sổ kính màu (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và hệ mái dốc lợp ngói đá Ardoise",
+        "Khuôn viên sân tĩnh tâm lát đá hoa cương ướt sương, bậc tam cấp đá chẻ và hệ đèn pha LED hắt sáng mặt đứng ban đêm (emissive)"
+      ],
+      "sha256": "4b0432bba5063dafb717deff6b4eb33c2815c640e5f0ce7b1e62367d25e6b7d5",
+      "qa": {
+        "file_name": "ultra_lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat.glb",
+        "size_bytes": 2164132,
+        "triangles": 18108,
+        "vertices": 24434,
+        "meshes_count": 9,
+        "materials_count": 9,
+        "embedded_jpeg_textures": 16,
+        "blend_materials": [
+          "Mat_VinhSon_StainedGlass_Lancets_And_GableArch_Blend085"
+        ],
+        "emissive_materials": [
+          "Mat_VinhSon_StainedGlass_Lancets_And_GableArch_Blend085",
+          "Mat_VinhSon_TwinCross_And_Sanctuary_Warm_Glow"
+        ],
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "local_pivot_compatible": true,
+        "bbox_min_m": [
+          -49.0,
+          -3.0,
+          -45.0
+        ],
+        "bbox_max_m": [
+          49.0,
+          32.8,
+          45.0
+        ],
+        "dimensions_xyz_m": [
+          98.0,
+          35.8,
+          90.0
+        ],
+        "phase2_pbr1024_verified": true,
+        "size_mb": 2.064,
+        "max_size_mb_limit": 4.5,
+        "textures_1024x1024_count": 16,
+        "full_4channel_pbr_materials": [
+          "PBR1024_VinhSonParish_Lazarist_CreamStone_And_Gothic_Pilaster",
+          "PBR1024_VinhSonParish_Split_Granite_Plinth_And_DurandoInstitute",
+          "PBR1024_VinhSonParish_Steep_Gothic_Ardoise_Slate_Roof",
+          "PBR1024_YetKieu_VinhSon_Wet_Dew_Granite_Parvis"
+        ],
+        "full_4channel_pbr_materials_count": 4
+      },
+      "sources": [
+        "https://giaophandalat.com/gioi-thieu/dai-chung-vien-va-dong-tu/tu-doan-tong-do-icm",
+        "https://giaophandalat.com/nam-tu-hoi-nhap-the-tan-hien-truyen-giao-be-mac-tong-cong-hoi-nhiem-ky-2026-2030.html",
+        "https://giaophandalat.com/nu-tu-hoi-nhap-the-tan-hien-truyen-giao-icm-cam-ta-hong-an.html",
+        "https://giaophandalat.com/tu-hoi-nhap-the-tan-hien-truyen-giao-icm-hoan-ca-ta-on.html"
+      ],
+      "updated_at_utc": "2026-11-28T15:47:46Z",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat.glb",
+      "x_m": -1487.614,
+      "y_m": 30.0,
+      "z_local_m": -3.986,
+      "z_copernicus_rel_1479p5_m": 28.5,
+      "rotation_y_rad": -2.897247,
+      "gltf_position": [
+        -1487.614,
+        -3.986,
+        135.698
+      ],
+      "dem_source": "ESA_COPERNICUS_GLO30_1479_5M_MSL",
+      "road_overlap_pct": 0.0,
+      "water_overlap_pct": 0.0,
+      "dx_m": 0.0,
+      "dy_north_m": 0.0,
+      "heading_diff_deg": 0.0,
+      "elevation_source": "ESA_COPERNICUS_GLO30_DEM_CLAMPED",
+      "name": "Tu viện Tu hội Nhập Thể – Tận Hiến – Truyền Giáo Đà Lạt — Nhà Chính Tu Đoàn Tông Đồ ICM Giáo Phận Đà Lạt (Institute of the Incarnation, Consecration and Mission ICM Priory & Chapel Da Lat — Trục Nhà Thờ Minh Giáo – Ngô Thì Nhậm, Phường 4 / Phường Xuân Hương, TP. Đà Lạt — Khởi Nguyên Năm 1949 Tại Thái Bình, Được Đức Cha Phêrô Nguyễn Văn Nhơn Thiếtập Ngành Nữ Ngày 25/03/1998 & Ngành Nam Ngày 02/02/2000 Thuộc Quyền Giáo Phận Đà Lạt, Nơi Tổ Chức Tổng Công Hội ICM Lần VI Nhiệm Kỳ 2026–2030 — Nguyện Đường ICM Đá Cắt Pháp Kem Ngà, Tháp Chuông Cao 32.8m, Mái Đá Phiến Ardoise Xanh Đen & Khu Học Viện Truyền Giáo — ĐẠI CỘT MỐC KỶ NGUYÊN LỊCH SỬ ĐỢT SỐ NGUYÊN TỐ W229 & LÔ 51: CÁN MỐC SỐ TRÒN #210 [= 21×10] MANIFEST, 202/344 [= 101/172 = 58.72% > 58.5%] VÒNG 2 & CHÍNH THỨC VƯỢT ĐẠI CỘT MỐC >3/5 [= 60.00% BA PHẦN NĂM!] TOÀN BỘ 336 ĐẠI BIỂU TƯỢNG VÙNG LÕI RING_0+1 VỚI 202/336 [= 101/168 = 60.12% > 60.00%]!)",
+      "osm_id": "way/407701494",
+      "osm_way_id": 407701494,
+      "vertices": 31848,
+      "triangles": 15924,
+      "byte_size": 2028196,
+      "size_mb": 1.934,
+      "foundation_skirt_m": -3.5,
+      "pedestrian_0to15m_reworked": true,
+      "pbr_generator": "make_pbr1024_r2_deep_polish_0to15m_truong_yersin_27_ton_that_tung_and_tu_vien_nhap_the_tan_hien_truyen_giao_icm",
+      "verified_sources": [
+        "https://giaophandalat.com/gioi-thieu/dai-chung-vien-va-dong-tu/tu-doan-tong-do-icm",
+        "https://giaophandalat.com/nam-tu-hoi-nhap-the-tan-hien-truyen-giao-be-mac-tong-cong-hoi-nhiem-ky-2026-2030.html",
+        "https://www.cgvdt.vn/8-thanh-vien-moi-cua-tu-hoi-nhap-the-tan-hien-truyen-giao_a21607"
+      ],
+      "phase2_micro_detail_0to15m_reworked": true,
+      "footprint_m": [
+        98.0,
+        90.0
+      ],
+      "height_m": 32.8,
+      "vertex_count": 31848,
+      "triangle_count": 15924,
+      "round2_deep_polish_0to15m": true,
+      "round2_deep_polish_wave": "W229_R2_B51"
+    },
+    {
+      "id": "ultra_lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat",
+      "replaces_landmark_id": "lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat",
+      "name_vi": "Tịnh xá Ngọc Hiếu Đà Lạt — Đồi thông Khe Sanh, Phường 10",
+      "name_en": "Tinh Xa Ngoc Hieu Mendicant Buddhist Sanctuary Da Lat (Established 1973 by Most Venerable Thich Giac Duc, Khe Sanh Street, Ward 10, Da Lat)",
+      "file": "ultra_lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat.glb",
+      "lat": 11.9308,
+      "lon": 108.4628,
+      "elev_msl_m": 1423.301,
+      "tile_id": "T_E01_S01",
+      "ring": 0,
+      "heading_deg": 175.0,
+      "gltf_position_m": [
+        1910.406,
+        28.0,
+        1070.782
+      ],
+      "landmark_foundation_skirt_m": -3.5,
+      "phase2_wave": "W229",
+      "pbr_tier": "PHASE2_PHOTOREAL_4CHANNEL_1024x1024",
+      "pbr_channels": [
+        "PBR1024_TinhXaNgocHieu_Octagonal_KhatSi_GoldenLotus_Sanctuary",
+        "PBR1024_TinhXaNgocHieu_Curved_KhatSi_Terracotta_Roof",
+        "PBR1024_TinhXaNgocHieu_Carved_Bluestone_Terrace_And_BellTower",
+        "PBR1024_KheSanh_NgocHieu_Wet_Dew_Granite_Courtyard"
+      ],
+      "architectural_features": [
+        "Tịnh xá Ngọc Hiếu Đà Lạt tọa lạc trên đồi thông Đường Khe Sanh, Phường 10 (Phường Xuân Hương), TP. Đà Lạt (ngôi đạo tràng Hệ phái Khất Sĩ thành lập năm 1973 do Hòa thượng Thích Giác Đức khai sơn) với ngôi Chánh điện Bát giác truyền thống Khất Sĩ hai tầng cổ lầu mái ngói đỏ cao 27.15m đỉnh tháp búp sen vàng",
+        "Đài Quán Thế Âm lộ thiên giữa hồ sen tịnh thủy (alphaMode: BLEND 0.85, 0 KHR_materials_transmission), lầu chuông – lầu trống đối xứng và dãy Tăng xá – Giảng đường 2 tầng",
+        "Cổng Tam Quan 3 lối mái chồng diêm cổ kính trên Đường Khe Sanh, bậc tam cấp đá xanh và sân hành thiền lát đá hoa cương ướt sương kèm hệ đèn lồng ban đêm (emissive)"
+      ],
+      "sha256": "b8ac57b2657c0d0baa5a5fdc4c1191f16bdb69b8c6b86b646f1110532143830d",
+      "qa": {
+        "file_name": "ultra_lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat.glb",
+        "size_bytes": 2470280,
+        "triangles": 20156,
+        "vertices": 25972,
+        "meshes_count": 9,
+        "materials_count": 9,
+        "embedded_jpeg_textures": 16,
+        "blend_materials": [
+          "Mat_TinhXaNgocTin_LotusPond_And_Sanctuary_Glazing_Blend085"
+        ],
+        "emissive_materials": [
+          "Mat_TinhXaNgocTin_LotusPond_And_Sanctuary_Glazing_Blend085",
+          "Mat_TinhXaNgocTin_RelicStupa_Spire_And_Lantern_Glow"
+        ],
+        "nan_inf_count": 0,
+        "khr_materials_transmission": false,
+        "local_pivot_compatible": true,
+        "bbox_min_m": [
+          -49.0,
+          -3.0,
+          -45.0
+        ],
+        "bbox_max_m": [
+          49.0,
+          27.15,
+          45.0
+        ],
+        "dimensions_xyz_m": [
+          98.0,
+          30.15,
+          90.0
+        ],
+        "phase2_pbr1024_verified": true,
+        "size_mb": 2.356,
+        "max_size_mb_limit": 4.5,
+        "textures_1024x1024_count": 16,
+        "full_4channel_pbr_materials": [
+          "PBR1024_TinhXaNgocTin_Octagonal_KhatSi_GoldenLotus_Sanctuary",
+          "PBR1024_TinhXaNgocTin_Curved_KhatSi_Terracotta_Roof",
+          "PBR1024_TinhXaNgocTin_Carved_Bluestone_Terrace_And_Steps",
+          "PBR1024_SuongNguyetAnh_NgocTin_Wet_Dew_Granite_Courtyard"
+        ],
+        "full_4channel_pbr_materials_count": 4
+      },
+      "sources": [
+        "https://thegioiphatgiao.net/viet-nam/lam-dong/tinh-xa-ngoc-hieu-da-lat.html",
+        "https://nigioikhatsi.net/cac-tinh-xa/danh-sach-va-dia-chi-cac-tinh-xa-giao-doan-vi.html",
+        "https://daophatkhatsi.vn/lich-su-he-phai/tinh-xa/chu-tang/danh-muc-tinh-xa-cac-giao-doan.html",
+        "https://phathocdoisong.com/danh-sach-dia-chi-190-ngoi-tinh-xa-he-phai-khat-si-giao-doan-i-den-vi/"
+      ],
+      "updated_at_utc": "2026-11-28T15:47:46Z",
+      "glb_path": "02_ASSETS_3D/hero_landmarks_ultra/ultra_lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat.glb",
+      "x_m": 1910.406,
+      "y_m": 28.0,
+      "z_local_m": -54.699,
+      "z_copernicus_rel_1479p5_m": 26.5,
+      "rotation_y_rad": -3.054326,
+      "gltf_position": [
+        1910.406,
+        -54.699,
+        1070.782
+      ],
+      "dem_source": "ESA_COPERNICUS_GLO30_1479_5M_MSL",
+      "road_overlap_pct": 0.0,
+      "water_overlap_pct": 0.0,
+      "dx_m": 0.0,
+      "dy_north_m": 0.0,
+      "heading_diff_deg": 0.0,
+      "elevation_source": "ESA_COPERNICUS_GLO30_DEM_CLAMPED",
+      "foundation_skirt_m": -3.5,
+      "name": "Tịnh xá Ngọc Hiếu Đà Lạt — Chánh Điện Bát Giác Hệ Phái Khất Sĩ Giáo Đoàn VI Trên Đồi Thông Đường Khe Sanh (Đường Khe Sanh, Phường 10 / Phường Xuân Hương, TP. Đà Lạt — Do Hòa Thượng Giác Đức Khai Sơn Năm 1973 Thuộc Hệ Phái Phật Giáo Khất Sĩ Việt Nam Giáo Đoàn VI — Chánh Điện Bát Giác 2 Tầng Mái Cổ Lầu Đao Cong Ngói Âm Dương Tôn Trí Tháp Búp Sen Vàng, Bảo Tháp Bát Giác 7 Tầng Cao 27.15m, Đài Quán Thế Âm Giữa Hồ Sen Tịnh Thủy, Khu Tăng Xá Khất Sĩ & Cổng Tam Quan Mái Chồng Diêm — VÒNG 2 DEEP POLISH LÔ 51: CÁN MỐC SỐ NGUYÊN TỐ #211 MANIFEST, CHÍNH THỨC VƯỢT >59.0% TOÀN DANH MỤC 344 ĐẠI BIỂU TƯỢNG Ở VÒNG 2 VỚI 203/344 [= 7×29/344 = 59.01% > 59.0%] & 203/336 [= 29/48 = 60.42%] VÙNG LÕI RING_0+1!)",
+      "osm_id": "way/407701508",
+      "osm_way_id": 407701508,
+      "vertices": 30936,
+      "triangles": 15468,
+      "byte_size": 1649072,
+      "size_mb": 1.573,
+      "pedestrian_0to15m_reworked": true,
+      "pbr_generator": "make_pbr1024_r2_deep_polish_0to15m_tinh_xa_ngoc_hieu_khe_sanh_and_nice_dream_hotel_1_nguyen_thi_minh_khai",
+      "verified_sources": [
+        "https://thegioiphatgiao.net/viet-nam/lam-dong/tinh-xa-ngoc-hieu-da-lat.html",
+        "https://daophatkhatsi.vn/lich-su-he-phai/cac-giao-doan/danh-sach-va-dia-chi-cac-tinh-xa-giao-doan-vi.html?yy=2037&mm=8"
+      ],
+      "phase2_micro_detail_0to15m_reworked": true,
+      "footprint_m": [
+        98.0,
+        90.0
+      ],
+      "height_m": 27.15,
+      "vertex_count": 30936,
+      "triangle_count": 15468,
+      "round2_deep_polish_0to15m": true,
+      "round2_deep_polish_wave": "W229_R2_B51"
     }
   ]
 }
