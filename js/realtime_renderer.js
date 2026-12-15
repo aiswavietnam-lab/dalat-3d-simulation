@@ -88,14 +88,14 @@
         '    float distRamp = smoothstep(190.0, 1650.0, fogDepth);',
         '    float valleyExtra = (lakeMistBand * 0.72 + ridgeMistBand * 0.42) * distRamp * uDalatMistStrength * min(1.0, fogDensity * 5400.0);',
         '    float fogFactor = clamp(baseFog + valleyExtra * (1.0 - baseFog * 0.78), 0.0, 1.0);',
-        '    float horizonFade = smoothstep(10500.0, 27500.0, fogDepth) * step(0.00001, fogDensity);',
+        '    float horizonFade = smoothstep(7800.0, 24500.0, fogDepth) * step(0.00001, fogDensity);',
         '    fogFactor = mix(fogFactor, 1.0, horizonFade);',
         '  #else',
         '    float fogFactor = smoothstep( fogNear, fogFar, fogDepth );',
         '  #endif',
         '  vec3 fogViewDir = normalize(vDalatFogWorldPos - cameraPosition);',
         '  float sunAlign = max(dot(fogViewDir, normalize(uDalatFogSunDir)), 0.0);',
-        '  float mieMix = pow(sunAlign, 4.5) * 0.32 * smoothstep(240.0, 3200.0, fogDepth);',
+        '  float mieMix = pow(sunAlign, 4.2) * 0.28 * smoothstep(240.0, 3200.0, fogDepth);',
         '  vec3 coolMistTint = fogColor * vec3(0.95, 0.99, 1.04);',
         '  vec3 layeredFogCol = mix(fogColor, coolMistTint, lakeMistBand * 0.38);',
         '  vec3 effectiveFogCol = mix(layeredFogCol, uDalatFogSunColor, clamp(mieMix, 0.0, 0.46));',
@@ -407,14 +407,16 @@
     '    }',
     '  }',
     '',
-    '  // 6. Dải sương mù thung lũng cao nguyên — tán xạ ấm hướng nắng, liền mạch tuyệt đối với FogExp2',
+    '  // 6. Dải sương mù thung lũng cao nguyên — tán xạ ấm hướng nắng, liền mạch tuyệt đối với đồi xa RING_2/3 & FogExp2',
     '  float fb = clamp(uFogBlend, 0.0, 1.0);',
-    '  float horizonMist = exp(-max(y, 0.0) * mix(28.0, 12.2, fb)) * fb * uHorizonHazeFactor;',
+    '  float baseMist = exp(-max(y, 0.0) * mix(26.0, 10.5, fb)) * fb * clamp(uHorizonHazeFactor * 1.35, 0.42, 0.98);',
+    '  float horizonSeamAnchor = smoothstep(0.085, -0.015, y) * mix(0.45, 0.98, clamp(fb * 1.25, 0.0, 1.0)) * step(0.02, fb);',
+    '  float horizonMist = max(baseMist, horizonSeamAnchor);',
     '  if (y < 0.0) {',
-    '    horizonMist = max(horizonMist, smoothstep(0.0, -0.05, y) * 0.92);',
+    '    horizonMist = max(horizonMist, smoothstep(0.0, -0.05, y) * 0.96);',
     '  }',
-    '  vec3 valleyMistCol = mix(uFogColor, uSunGlowColor, pow(cosTheta, 4.0) * 0.26 * clamp(aboveHorizon, 0.0, 1.0));',
-    '  skyCol = mix(skyCol, valleyMistCol, clamp(horizonMist, 0.0, 0.95));',
+    '  vec3 valleyMistCol = mix(uFogColor, uSunGlowColor, pow(cosTheta, 4.2) * 0.28 * clamp(aboveHorizon, 0.0, 1.0));',
+    '  skyCol = mix(skyCol, valleyMistCol, clamp(horizonMist, 0.0, 0.98));',
     '',
     '  gl_FragColor = vec4(clamp(skyCol, 0.0, 1.0), 1.0);',
     '}',
@@ -1035,7 +1037,9 @@
     }
 
     /**
-     * Nâng cấp vật liệu mặt nước (cả GLB thực tế lẫn Fallback) sang sóng GPU + Fresnel + lấp lánh nắng
+     * Nâng cấp vật liệu mặt nước (cả GLB thực tế lẫn Fallback) sang V7:
+     * gợn sóng 3 lớp xoay góc phi trục, suy giảm pháp tuyến theo khoảng cách chống moiré,
+     * Fresnel khí hậu & sắc độ xanh ngọc/xanh lục trầm tự nhiên
      */
     enhanceWaterMaterial(mat) {
       if (!mat) return;
@@ -1045,9 +1049,15 @@
       if (mat.userData && mat.userData.dalatRealtimeWater) return;
       mat.userData = mat.userData || {};
       mat.userData.dalatRealtimeWater = true;
-      mat.roughness = 0.10;
-      mat.metalness = 0.24;
-      mat.envMapIntensity = 1.45;
+      mat.roughness = 0.12;
+      mat.metalness = 0.22;
+      mat.envMapIntensity = 1.25;
+      // Triệt tiêu normalMap thẳng trục ở pass chuẩn để ngăn sọc moiré nền trước khi tính 3 lớp sóng V7
+      if (mat.normalScale) {
+        mat.normalScale.set(0.0, 0.0);
+      } else {
+        mat.normalScale = new THREE.Vector2(0.0, 0.0);
+      }
       if (mat.opacity === undefined || mat.opacity >= 0.99) {
         mat.transparent = true;
         mat.depthWrite = true;
@@ -1113,45 +1123,54 @@
               'float wCamDist = length(wToCam);',
               'vec3 wViewDir = wToCam / max(wCamDist, 0.001);',
               'vec2 wCoord = vDalatWaterWorldPos.xz;',
-              'float distAtten = smoothstep(140.0, 1550.0, wCamDist);',
-              'float closeAtten = 1.0 - smoothstep(25.0, 260.0, wCamDist);',
-              'vec2 uvA = wCoord * 0.019 + vec2(uWaterTime * 0.013, uWaterTime * 0.008);',
+              'float nearRipMask = 1.0 - smoothstep(180.0, 450.0, wCamDist);',
+              'float midRipMask = 1.0 - smoothstep(140.0, 380.0, wCamDist);',
+              'float closeAtten = 1.0 - smoothstep(35.0, 210.0, wCamDist);',
+              'float farSmooth = smoothstep(180.0, 900.0, wCamDist);',
+              'vec2 rotCoordA = vec2(wCoord.x * 0.9336 + wCoord.y * 0.3584, -wCoord.x * 0.3584 + wCoord.y * 0.9336);',
+              'vec2 uvA = rotCoordA * 0.0213 + vec2(uWaterTime * 0.011, uWaterTime * 0.007);',
               'vec3 nmA = texture2D(uWaterNormalMap, uvA).xyz * 2.0 - 1.0;',
-              'vec2 rotCoord = vec2(wCoord.x * 0.78 - wCoord.y * 0.62, wCoord.x * 0.62 + wCoord.y * 0.78);',
-              'vec2 uvB = rotCoord * 0.054 + nmA.xy * 0.13 - vec2(uWaterTime * 0.010, uWaterTime * 0.016);',
+              'vec2 rotCoordB = vec2(wCoord.x * 0.7986 - wCoord.y * 0.6018, wCoord.x * 0.6018 + wCoord.y * 0.7986);',
+              'vec2 uvB = rotCoordB * 0.0471 + nmA.xy * (0.11 * midRipMask) - vec2(uWaterTime * 0.009, uWaterTime * 0.014);',
               'vec3 nmB = texture2D(uWaterNormalMap, uvB).xyz * 2.0 - 1.0;',
-              'vec2 uvC = wCoord * 0.145 - nmB.xy * 0.10 + vec2(uWaterTime * 0.018, -uWaterTime * 0.012);',
+              'vec2 rotCoordC = vec2(wCoord.x * 0.3746 - wCoord.y * 0.9272, wCoord.x * 0.9272 + wCoord.y * 0.3746);',
+              'vec2 uvC = rotCoordC * 0.1193 - nmB.xy * (0.08 * closeAtten) + vec2(uWaterTime * 0.016, -uWaterTime * 0.011);',
               'vec3 nmC = texture2D(uWaterNormalMap, uvC).xyz * 2.0 - 1.0;',
-              'float ripAmp = mix(0.24, 0.055, distAtten) * clamp(uWaterQuality, 0.45, 1.35);',
-              'vec2 nmSum = nmA.xy + nmB.xy * 0.62 + nmC.xy * (0.34 * closeAtten);',
+              'float qualClamp = clamp(uWaterQuality, 0.45, 1.35);',
+              'float ripAmp = mix(0.006, 0.195, nearRipMask) * qualClamp;',
+              'vec2 nmSum = nmA.xy * (0.65 + 0.35 * nearRipMask) + nmB.xy * (0.62 * midRipMask) + nmC.xy * (0.36 * closeAtten);',
               'vec3 wNormal = normalize(vec3(nmSum.x * ripAmp, 1.0, nmSum.y * ripAmp));',
               'float wNdotV = clamp(dot(wNormal, wViewDir), 0.0001, 1.0);',
               'float fresnelBase = clamp(1.0 - wNdotV, 0.0001, 1.0);',
-              'float fresnel = 0.04 + 0.96 * pow(fresnelBase, 4.2);',
+              'float fresnel = 0.032 + 0.89 * pow(fresnelBase, 4.4);',
               'vec3 sDirW = normalize(uWaterSunDir);',
               'float sunElev = clamp(sDirW.y * 1.4, 0.0, 1.0);',
-              'vec3 shallowCol = mix(gl_FragColor.rgb * 0.70, vec3(0.060, 0.235, 0.255), 0.64);',
-              'vec3 deepCol = vec3(0.018, 0.095, 0.135);',
-              'vec3 sunSubsurface = vec3(0.030, 0.155, 0.150) * (0.28 + 0.72 * pow(clamp(dot(-wViewDir, sDirW), 0.0, 1.0), 2.5)) * sunElev;',
+              'float nightMix = clamp(uWaterNightGlow, 0.0, 1.0);',
+              'vec3 jadeShallow = vec3(0.052, 0.228, 0.218) * mix(1.0, 0.32, nightMix);',
+              'vec3 shallowCol = mix(gl_FragColor.rgb * 0.62, jadeShallow, 0.66);',
+              'vec3 deepCol = vec3(0.015, 0.088, 0.098) * mix(1.0, 0.34, nightMix);',
+              'vec3 sunSubsurface = vec3(0.026, 0.145, 0.132) * (0.24 + 0.76 * pow(clamp(dot(-wViewDir, sDirW), 0.0, 1.0), 2.5)) * sunElev * (1.0 - nightMix * 0.85);',
               'vec3 bodyWaterCol = mix(deepCol, shallowCol, wNdotV) + sunSubsurface;',
-              'vec3 skyHorizon = mix(uWaterSkyColor * 0.92, vec3(0.22, 0.40, 0.52), 0.18);',
-              'vec3 pineShoreRefl = mix(vec3(0.045, 0.095, 0.072), skyHorizon, 0.55);',
-              'vec3 reflCol = mix(skyHorizon, pineShoreRefl, smoothstep(0.08, 0.55, fresnelBase) * (1.0 - clamp(uWaterNightGlow, 0.0, 1.0) * 0.45));',
-              'gl_FragColor.rgb = mix(bodyWaterCol, reflCol, clamp(0.14 + fresnel * 0.84, 0.0, 0.90));',
+              'vec3 skyHorizon = mix(uWaterSkyColor * 0.90, vec3(0.18, 0.36, 0.46) * mix(1.0, 0.30, nightMix), 0.16);',
+              'vec3 pineShoreRefl = mix(vec3(0.038, 0.085, 0.064) * mix(1.0, 0.28, nightMix), skyHorizon, 0.56);',
+              'vec3 reflCol = mix(skyHorizon, pineShoreRefl, smoothstep(0.08, 0.55, fresnelBase) * (1.0 - nightMix * 0.48));',
+              'gl_FragColor.rgb = mix(bodyWaterCol, reflCol, clamp(0.12 + fresnel * 0.82, 0.0, 0.89));',
               'vec3 halfVec = normalize(sDirW + wViewDir);',
               'float specDot = max(dot(wNormal, halfVec), 0.0001);',
-              'float tightGlint = pow(specDot, mix(360.0, 72.0, distAtten)) * mix(1.85, 0.62, distAtten);',
-              'float softSheen = pow(specDot, mix(42.0, 14.0, distAtten)) * mix(0.26, 0.12, distAtten);',
+              'float duskSoft = mix(0.56, 1.0, smoothstep(0.12, 0.65, sunElev)) * (1.0 - nightMix * 0.65);',
+              'float tightGlint = pow(specDot, mix(340.0, 96.0, farSmooth)) * mix(1.05, 0.26, farSmooth) * duskSoft;',
+              'float softSheen = pow(specDot, mix(48.0, 18.0, farSmooth)) * mix(0.15, 0.06, farSmooth) * duskSoft;',
               'gl_FragColor.rgb += uWaterSunColor * (tightGlint + softSheen) * clamp(uWaterQuality, 0.4, 1.35);',
               'if (uWaterNightGlow > 0.01) {',
-              '  float orgSparkle = clamp((nmA.x * nmB.y + nmC.x * 0.4 + 0.35) * 1.45, 0.0, 1.0);',
+              '  float orgSparkle = clamp((nmA.x * nmB.y + nmC.x * 0.4 + 0.35) * 1.35, 0.0, 1.0);',
               '  float ripPath = pow(max(0.0, 0.5 + 0.5 * (nmA.y - nmB.x)), 2.2);',
               '  float shoreBand = smoothstep(0.04, 0.42, fresnelBase);',
-              '  float nightFade = (1.0 - smoothstep(480.0, 2800.0, wCamDist));',
-              '  float nightMask = uWaterNightGlow * (0.30 + 0.70 * shoreBand) * nightFade;',
-              '  gl_FragColor.rgb += uWaterReflectColor * (0.08 + 0.30 * orgSparkle * ripPath) * nightMask;',
+              '  float nightFade = 1.0 - smoothstep(320.0, 2200.0, wCamDist);',
+              '  float nightMask = uWaterNightGlow * (0.28 + 0.72 * shoreBand) * nightFade;',
+              '  float sparkleGate = mix(0.18, 1.0, nearRipMask);',
+              '  gl_FragColor.rgb += uWaterReflectColor * (0.06 + 0.24 * orgSparkle * ripPath * sparkleGate) * nightMask;',
               '}',
-              'gl_FragColor.a = clamp(mix(0.84, 0.98, fresnel), 0.84, 0.98);',
+              'gl_FragColor.a = clamp(mix(0.85, 0.98, fresnel), 0.85, 0.98);',
               '#include <tonemapping_fragment>',
             ].join('\n')
           );

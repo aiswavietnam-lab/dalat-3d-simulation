@@ -1,3 +1,35 @@
+# DALAT 3D SIMULATION v2.8 — Đồng Bộ 32 Hero Trung Tâm, Đại Tu UI Desktop/Mobile, Đồ Họa Water V7 & Sửa Dứt Điểm Hình Học 3D (2026-12-15)
+
+## Nâng cấp nổi bật trong v2.8
+
+### 1. Đồng bộ dữ liệu mới & mở rộng lên 90 công trình Hero Landmark (`scripts/sync_curated_heroes_v28.py`)
+- Kế thừa nền `v2.7` (`f50ac98`: 13 GLB sửa hình học từ Drive, tối ưu DPR/bóng đổ khi tương tác và frame-budgeted commits).
+- Lọc & đồng bộ chọn lọc **32 công trình Hero Landmark khu trung tâm & vùng lõi Đà Lạt** từ Drive vào `assets/hero_landmarks_ultra/` (`+18.975 MB`, nâng `hero_landmarks_manifest.json` từ `58 -> 90` mục: Tháp Viễn thông Trần Phú, Trung tâm Hành chính Tỉnh Lâm Đồng, Công viên Yersin, KS Mường Thanh Holiday, Hotel Colline, Saigon Dalat, MerPerle, Saphir, Tòa Giám Mục, Tu viện Mến Thánh Giá, Tu viện Dòng Thánh Phaolô, Viện Nghiên Cứu Hạt Nhân, THPT Chuyên Thăng Long, THPT Bùi Thị Xuân, Chùa Tâm Ấn, Học viện Don Bosco, v.v.).
+- Áp dụng đầy đủ cổng kiểm tra: khoảng cách `>= 35m` chống chồng công trình, mặt hồ (`<= 1%`), lòng đường OSM (`<= 12%`), khóa cao độ Copernicus GLO-30 DEM (`skirt <= -3.5m`), rút gọn `name_vi <= 24` ký tự tránh cắt chữ trên nhãn 3D.
+
+### 2. Đại tu dựng hình 3D & vật liệu PBR (`scripts/fix_v27_villas_and_heroes_v28.py`, `scripts/rebuild_waterfalls_natural_v28.py`, `scripts/fix_hxh_robin_samten_v28.py`, `scripts/fix_round2_qa_issues_v28.py`)
+- **6 Biệt thự Pháp & 4 công trình `v2.7`**: Phân tách 5 vật liệu PBR chuẩn (`granite_foundation_and_stairs`, `stucco_facade_and_dormers` 6 tông màu, mái Marseille, lan can sắt mỹ thuật, cửa gỗ kính) và sinh `TEXCOORD_0` chuẩn mét `2.8m` cho `fv_dd3_06`, `fv_dd3_07`, `fv_ysn10e_08`, `fv_ysn9e_09` (dịch `28m` giảm lấn đường `21.9% -> 0.88%`), `fv_ysn9e_10`, `fv_ysn_09`, cùng `ultra_lm_63/64/65` và `lm_119`.
+- **Đại tu 4 Thác nước (`cliff_thac_{cam_ly,datanla,prenn,voi}`)**: Thay thế hoàn toàn các khối đá tròn lặp đều bằng hệ vách đá bazan/granit góc cạnh sắc nét (`flat-shaded`) xếp tầng giật cấp, khe tối sâu, rêu bám hốc đá, dòng nước đa nhánh chảy tầng bậc và thu gọn vũng hồ chân thác `Plunge_Emerald_Pool` sắc xanh lục-ngọc trầm tự nhiên.
+- **Hồ Xuân Hương, Đồi Robin, Tháp Bưu Điện & Samten Hills**: Dọn `5,696` tam giác quả cầu mờ `node_water_lantern_glow_blend` trên `ul_w5_02`, hạ toàn bộ thuyền vịt `ul_w2_03` sát mặt hồ; bổ sung tường kè đá kéo sâu `-6.5m` bám sườn dốc Đồi Robin (`tc_02`); tách `192` tam giác mái khối nhà Bưu điện sang slate xám khỏi sọc đỏ-trắng tháp ăng-ten (`ultra_lm_43`); bổ sung `NORMAL 11/11`, dịu màu bệ đế và kè đá cỏ xanh cho Samten Hills (`ultra_lm_48`).
+
+### 3. Nâng cấp Giao diện (UI/UX) Desktop & Mobile (`index.html`, `css/style.css`, `js/atlas_hud.js`, `js/minimap_hud.js`, `sw.js`)
+- **Desktop (`1280×720` – `1920×1080`)**: Thu gọn `.hud-brand` cao `58 px`, nới `#mode-badge` hiển thị trọn `"GLB thực tế (847 tệp)"`, tối ưu `.top-quick-bar` với `overlap = 0 px`, ẩn khối tiện ích Mobile `#mobile-sheet-quick` khỏi Desktop, bổ sung nút thu gọn Radar Minimap (`M`), thanh tọa độ đáy gọn kèm popover hướng dẫn `?` và thanh cuộn mảnh 6px.
+- **Mobile (`375×812` & `390×844`)**: Header thu thành 1 dòng `44 px`, ẩn mặc định Radar Minimap, gom đáy màn hình còn đúng 1 dock ngang `52 px` gồm 5 nút chạm `>= 44×44 px` (`Sương mù`, `Đồ họa`, `Tìm`, `Bay`, `Điều khiển`), đưa các tùy chọn phụ vào đầu Bottom Sheet, `scrollWidth == innerWidth`.
+- Nâng bộ đệm `index.html` lên `?v=20261215a` và `sw.js` lên `dalat-3d-assets-v28`.
+
+### 4. Nâng cấp Đồ họa Realtime WebGL (`js/realtime_renderer.js`, `js/pbr_material_library.js`, `js/traffic_streamer.js`, `js/tile_streamer.js`, `js/ultra_hd_satellite.js`, `js/dalat_world_engine.js`)
+- **Mặt nước V7 khử Moiré**: Kết hợp 3 lớp sóng xoay góc phi trục (`-21° / +37° / +68°`, bước sóng phi bội) cùng suy giảm nhiễu pháp tuyến theo khoảng cách (`180–450m`), giúp mặt Hồ Xuân Hương phẳng mịn ánh gương từ góc cao mà vẫn sống động ven bờ.
+- **Cân bằng tán cây ban đêm & chân trời**: Điều tiết `applyFoliageNightBalance` hạ độ rực tím/hồng và `envMapIntensity` tán Phượng tím / Mai anh đào vào ban đêm để hòa hợp ánh đèn phố 2700K; mượt hóa `horizonFade` (`7800–24500m`) với vòm trời và tối ưu `anisotropy`, giữ Zero-Realloc `_rtAllocCount`.
+
+### 5. Chỉ số Ngân sách & Kiểm định Kép Playwright GPU D3D11 (v2.8)
+- **Ngân sách & Chỉ mục**: Tổng `assets/` **`1.5171 GB`** (`1,553.52 MB <= 1.54 GB`), `1,283` tệp, **`930` GLB** (`0` lỗi `validate_glb_file`, lớn nhất `8.989 MB`), `api/world-index.json` **`847` GLB** (`0` URL hỏng), `api/atlas-places.json` **`498` địa danh**.
+- **`qa_v28_full_audit.py`**: **PASS** (`ui_passed: true` trên `1440×900`, `1280×720`, `375×812`, `390×844`; `14/14` góc 3D đạt **`60 FPS`**, `_rtAllocCount` delta `0`, `0` lỗi JS/Console/HTTP/GL).
+- **`qa_v25_gfx_modelfix_ux_audit.py`**: **PASS** (`10/10` góc **`60 FPS`**, `11/11` UX checks, `0` lỗi).
+- **`qa_streetscape_balcony_v24_audit.py`**: **PASS** (`12/12` góc **`20–60 FPS`**, `0` lỗi).
+- **`golden_suite_12views_audit.py`**: **PASS** (`16/16` góc **`38–61 FPS`** + Atlas UI `Ctrl+K`, Cinema, Mobile Bottom Sheet, `0` lỗi).
+
+---
+
 # DALAT 3D SIMULATION v2.6 — Chuẩn Hóa Vị Trí 1:1 Theo Ảnh Vệ Tinh Google Z18/Z19 & OSM (2026-12-09)
 
 ## Nâng cấp nổi bật trong v2.6

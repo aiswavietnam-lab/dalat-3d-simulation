@@ -73,13 +73,13 @@
       this.renderer = engine.renderer;
       this.enabled = true;
 
-      this.maxAnisotropy = Math.min(
+      this.hwMaxAnisotropy =
         (this.renderer &&
           this.renderer.capabilities &&
           this.renderer.capabilities.getMaxAnisotropy()) ||
-          4,
-        16
-      );
+        4;
+      this.maxAnisotropy = Math.min(this.hwMaxAnisotropy, 8);
+      this.detailAnisotropy = Math.min(this.hwMaxAnisotropy, 4);
 
       this.canvas = document.createElement('canvas');
       this.canvas.width = CANVAS_PX;
@@ -167,7 +167,7 @@
               tex.wrapS = THREE.RepeatWrapping;
               tex.wrapT = THREE.RepeatWrapping;
               tex.encoding = job.isSrgb ? THREE.sRGBEncoding : THREE.LinearEncoding;
-              tex.anisotropy = this.maxAnisotropy;
+              tex.anisotropy = job.isSrgb ? this.maxAnisotropy : this.detailAnisotropy;
               tex.needsUpdate = true;
               this.sharedUniforms[job.key].value = tex;
               this._terrainPbrLoaded++;
@@ -192,15 +192,19 @@
     }
 
     /**
-     * Nâng cấp vật liệu địa hình (GLB nền vệ tinh) với Anisotropic 16x + Shader trộn chi tiết Z19/Z20
+     * Nâng cấp vật liệu địa hình (GLB nền vệ tinh) với Anisotropic tối ưu + Shader trộn chi tiết Z19/Z20
      */
     enhanceTerrainMaterial(mat) {
       if (!mat) return;
       if (mat.map) {
-        mat.map.anisotropy = this.maxAnisotropy;
-        mat.map.minFilter = THREE.LinearMipmapLinearFilter;
-        mat.map.magFilter = THREE.LinearFilter;
-        mat.map.needsUpdate = true;
+        mat.map.userData = mat.map.userData || {};
+        if (!mat.map.userData._dalatSatAnisoApplied) {
+          mat.map.anisotropy = this.maxAnisotropy;
+          mat.map.minFilter = THREE.LinearMipmapLinearFilter;
+          mat.map.magFilter = THREE.LinearFilter;
+          mat.map.userData._dalatSatAnisoApplied = true;
+          mat.map.needsUpdate = true;
+        }
       }
       if (typeof mat.roughness === 'number') mat.roughness = 0.88;
       if (typeof mat.metalness === 'number') mat.metalness = 0.0;

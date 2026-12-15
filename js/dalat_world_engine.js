@@ -452,6 +452,13 @@
       }
 
       this.solarHour = CLIMATE_DEFAULT_HOURS[preset.id] != null ? CLIMATE_DEFAULT_HOURS[preset.id] : 6.25;
+      const nightFactor = this._computeNightFactor(this.solarHour, preset);
+      if (this.pbrLibrary && typeof this.pbrLibrary.applyFoliageNightBalance === 'function') {
+        this.pbrLibrary.applyFoliageNightBalance(nightFactor);
+      }
+      if (this.trafficStreamer && typeof this.trafficStreamer.applyNightBalance === 'function') {
+        this.trafficStreamer.applyNightBalance(nightFactor);
+      }
       this._syncSolarUi(this.solarHour);
 
       document.querySelectorAll('#climate-grid .preset-btn').forEach((btn) => {
@@ -462,6 +469,18 @@
         this.sketchup._savedSceneBackground = skyColor.clone();
         this.sketchup.setFaceStyle('hidden_line');
       }
+    }
+
+    _computeNightFactor(hourFloat, preset) {
+      if (preset && preset.id === 'mountain_night') return 1.0;
+      const h = Number(hourFloat);
+      if (Number.isFinite(h)) {
+        if (h >= 17.8) return THREE.MathUtils.clamp((h - 17.8) / 1.8, 0.0, 1.0);
+        if (h <= 5.8) return THREE.MathUtils.clamp((5.8 - h) / 0.8, 0.0, 1.0);
+        return 0.0;
+      }
+      const em = preset && preset.emissive_scale != null ? preset.emissive_scale : 0.0;
+      return THREE.MathUtils.clamp((em - 0.5) / 0.9, 0.0, 1.0);
     }
 
     _syncSolarUi(hourFloat) {
@@ -543,6 +562,13 @@
       this.streamer.applyEmissiveScale(emVal);
       if (this.trafficStreamer && typeof this.trafficStreamer.applyEmissiveScale === 'function') {
         this.trafficStreamer.applyEmissiveScale(emVal);
+      }
+      const nightFactor = this._computeNightFactor(h, null);
+      if (this.pbrLibrary && typeof this.pbrLibrary.applyFoliageNightBalance === 'function') {
+        this.pbrLibrary.applyFoliageNightBalance(nightFactor);
+      }
+      if (this.trafficStreamer && typeof this.trafficStreamer.applyNightBalance === 'function') {
+        this.trafficStreamer.applyNightBalance(nightFactor);
       }
 
       const dynPreset = {

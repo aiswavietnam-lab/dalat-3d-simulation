@@ -109,6 +109,8 @@
       this._bindPanelTabs();
       this._bindCinemaMode();
       this._bindCaptureButton();
+      this._bindHelpPopover();
+      this._bindMobileQuickSheet();
       this._bindMobileSheetGrabbers();
       this._bindGlobalShortcuts();
 
@@ -751,8 +753,137 @@
 
       if (next) {
         if (this.isSearchModalOpen()) this.closeSearchModal();
+        if (this.isHelpPopoverOpen()) this.toggleHelpPopover(false);
         this.showToast('Chế độ Cinema: Nhấn H hoặc Esc để hiện lại HUD', 2400);
       }
+    }
+
+    isHelpPopoverOpen() {
+      const pop = document.getElementById('quick-help-popover');
+      return Boolean(pop && !pop.classList.contains('hidden'));
+    }
+
+    toggleHelpPopover(forceState) {
+      const pop = document.getElementById('quick-help-popover');
+      const btn = document.getElementById('quick-help-btn');
+      if (!pop) return false;
+      const next = typeof forceState === 'boolean' ? forceState : pop.classList.contains('hidden');
+      pop.classList.toggle('hidden', !next);
+      if (btn) {
+        btn.classList.toggle('is-active', next);
+        btn.setAttribute('aria-expanded', String(next));
+      }
+      return next;
+    }
+
+    _bindHelpPopover() {
+      const btn = document.getElementById('quick-help-btn');
+      const closeBtn = document.getElementById('quick-help-close-btn');
+      const pop = document.getElementById('quick-help-popover');
+      if (btn) {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          this.toggleHelpPopover();
+        });
+      }
+      if (closeBtn) {
+        closeBtn.addEventListener('click', () => {
+          this.toggleHelpPopover(false);
+        });
+      }
+      document.addEventListener('click', (e) => {
+        if (!this.isHelpPopoverOpen() || !pop) return;
+        if (pop.contains(e.target) || (btn && btn.contains(e.target))) return;
+        this.toggleHelpPopover(false);
+      });
+    }
+
+    toggleMinimap() {
+      const mm = this.engine && this.engine.minimapHud;
+      if (mm && typeof mm.toggleCollapse === 'function') {
+        const isCollapsed = mm.toggleCollapse();
+        this.showToast(
+          isCollapsed ? 'Radar LOD: Đã thu gọn (Phím M)' : 'Radar LOD: Đang mở rộng (Phím M)',
+          1800
+        );
+        return isCollapsed;
+      }
+      const panel = document.getElementById('minimap-panel');
+      if (panel) {
+        const isCollapsed = panel.classList.toggle('is-collapsed');
+        document.body.classList.toggle('minimap-collapsed', isCollapsed);
+        return isCollapsed;
+      }
+      return false;
+    }
+
+    _syncMobileSheetMeta() {
+      if (window.innerWidth > 768) return;
+      const modeSrc = document.getElementById('mode-badge');
+      const tileSrc = document.getElementById('gps-tile');
+      const latSrc = document.getElementById('gps-lat');
+      const lonSrc = document.getElementById('gps-lon');
+      const elevSrc = document.getElementById('gps-elev');
+
+      const modeOut = document.getElementById('mobile-meta-mode');
+      const tileOut = document.getElementById('mobile-meta-tile');
+      const coordsOut = document.getElementById('mobile-meta-coords');
+      if (modeOut && modeSrc) modeOut.textContent = modeSrc.textContent;
+      if (tileOut && tileSrc) tileOut.textContent = tileSrc.textContent;
+      if (coordsOut && latSrc && lonSrc && elevSrc) {
+        coordsOut.textContent = `${latSrc.textContent} • ${lonSrc.textContent} • ${elevSrc.textContent}`;
+      }
+
+      const navBtn = document.getElementById('mobile-navmode-btn');
+      const navLabel = document.getElementById('quick-nav-mode-label');
+      const navSrcBtn = document.getElementById('quick-nav-mode-btn');
+      if (navBtn && navLabel) {
+        const lblSpan = navBtn.querySelector('span');
+        if (lblSpan) lblSpan.textContent = navLabel.textContent;
+        if (navSrcBtn) navBtn.classList.toggle('active', navSrcBtn.classList.contains('is-active'));
+      }
+
+      const walkBtn = document.getElementById('mobile-walk-btn');
+      const walkSrcBtn = document.getElementById('quick-walk-btn');
+      if (walkBtn && walkSrcBtn) {
+        walkBtn.classList.toggle('active', walkSrcBtn.classList.contains('is-active'));
+      }
+    }
+
+    _bindMobileQuickSheet() {
+      const bindForward = (mobileId, targetId, closeSheetAfter = false) => {
+        const el = document.getElementById(mobileId);
+        if (!el) return;
+        el.addEventListener('click', () => {
+          const target = document.getElementById(targetId);
+          if (target) target.click();
+          if (closeSheetAfter) {
+            const panel = document.getElementById('control-panel');
+            if (panel) panel.classList.add('collapsed');
+            document.body.classList.remove('mobile-drawer-open');
+          }
+          setTimeout(() => this._syncMobileSheetMeta(), 30);
+        });
+      };
+
+      bindForward('mobile-navmode-btn', 'quick-nav-mode-btn', false);
+      bindForward('mobile-walk-btn', 'quick-walk-btn', true);
+      bindForward('mobile-capture-btn', 'capture-4k-btn', true);
+      bindForward('mobile-cinema-btn', 'cinema-mode-btn', true);
+
+      const toggleBtn = document.getElementById('toggle-panel-btn');
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+          setTimeout(() => this._syncMobileSheetMeta(), 30);
+        });
+      }
+
+      setInterval(() => {
+        const panel = document.getElementById('control-panel');
+        if (panel && !panel.classList.contains('collapsed') && window.innerWidth <= 768) {
+          this._syncMobileSheetMeta();
+        }
+      }, 800);
     }
 
     _bindCinemaMode() {
@@ -1034,15 +1165,35 @@
             return;
           }
 
-          // Escape thoát chế độ Cinema nếu đang bật
-          if (e.code === 'Escape' && this.isCinemaMode()) {
-            e.preventDefault();
-            this.setCinemaMode(false);
-            return;
+          // Escape thoát chế độ Cinema hoặc đóng popover trợ giúp nhanh nếu đang mở
+          if (e.code === 'Escape') {
+            if (this.isHelpPopoverOpen()) {
+              e.preventDefault();
+              this.toggleHelpPopover(false);
+              return;
+            }
+            if (this.isCinemaMode()) {
+              e.preventDefault();
+              this.setCinemaMode(false);
+              return;
+            }
           }
 
           // Không kích hoạt phím đơn khi đang gõ trong input/textarea/select
           if (isTypingTarget(e.target)) return;
+
+          // Phím '?' bật/tắt hướng dẫn phím tắt nhanh
+          if (
+            (e.key === '?' || (e.code === 'Slash' && e.shiftKey)) &&
+            !ctrlOrMeta &&
+            !e.altKey &&
+            !e.repeat
+          ) {
+            e.preventDefault();
+            e.stopPropagation();
+            this.toggleHelpPopover();
+            return;
+          }
 
           // Phím '/' mở nhanh tìm kiếm Architectural Atlas
           if (
@@ -1055,6 +1206,19 @@
             e.preventDefault();
             e.stopPropagation();
             this.openSearchModal();
+            return;
+          }
+
+          // Phím 'M' thu gọn/mở rộng Radar Minimap
+          if (
+            e.code === 'KeyM' &&
+            !ctrlOrMeta &&
+            !e.altKey &&
+            !e.shiftKey &&
+            !e.repeat
+          ) {
+            e.preventDefault();
+            this.toggleMinimap();
             return;
           }
 

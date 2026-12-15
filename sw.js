@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dalat-3d-assets-v27';
+const CACHE_NAME = 'dalat-3d-assets-v28';
 const MAX_ENTRIES = 400;
 
 self.addEventListener('install', event => {

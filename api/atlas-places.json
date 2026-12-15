@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "project": "DALAT_3D_SIMULATION",
   "task_id": "W5_T3_DATA_ATLAS_SEARCH_INDEX",
-  "generated_at_local": "2026-12-09T10:49:27.916682+07:00",
+  "generated_at_local": "2026-12-15T22:28:37.817955+07:00",
   "coordinate_origin": {
     "name": "Tam_Ho_Xuan_Huong_Da_Lat",
     "lat": 11.940419,
@@ -10,10 +10,10 @@
     "elev_msl_m": 1478.0,
     "axes_gltf": "+X=East, +Y=Up (elev_msl - 1478.0), +Z=South"
   },
-  "total_places": 454,
+  "total_places": 498,
   "counts_by_category": {
-    "landmark": 59,
-    "villa": 101,
+    "landmark": 97,
+    "villa": 107,
     "water": 57,
     "tour": 15,
     "district": 222
@@ -566,6 +566,69 @@
       ]
     },
     {
+      "id": "ultra_lm_102_nha_tho_tin_lanh_da_lat_nguyen_van_troi",
+      "name_vi": "Nhà thờ Tin Lành Đà Lạt",
+      "name_en": "Da Lat Evangelical Church & Twin-Gable Sanctuary (1926/2012, 72 Nguyen Van Troi Street, Ward 1, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1499.8,
+      "description_vi": "Nhà thờ Tin Lành Đà Lạt tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "nhà thờ tin lành đà lạt | nha tho tin lanh da lat | da lat evangelical church & twin-gable sanctuary (1926/2012, 72 nguyen van troi street, ward 1, da lat) | t_e00_n00",
+      "camera_pos": [
+        -1076.62,
+        66.76,
+        -359.3
+      ],
+      "target_pos": [
+        -986.62,
+        25.76,
+        -454.3
+      ]
+    },
+    {
+      "id": "ultra_lm_105_truong_tieu_hoc_doan_thi_diem_nam_ky_khoi_nghia_dalat",
+      "name_vi": "Tiểu học Đoàn Thị Điểm",
+      "name_en": "Doan Thi Diem Primary School Campus (Est. 1937, 02 Nam Ky Khoi Nghia Street, Ward 1, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1490.9,
+      "description_vi": "Tiểu học Đoàn Thị Điểm tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "tiểu học đoàn thị điểm | tieu hoc doan thi diem | doan thi diem primary school campus (est. 1937, 02 nam ky khoi nghia street, ward 1, da lat) | t_e00_n00",
+      "camera_pos": [
+        -993.28,
+        57.92,
+        -214.58
+      ],
+      "target_pos": [
+        -903.28,
+        16.92,
+        -309.58
+      ]
+    },
+    {
+      "id": "ultra_lm_108_muong_thanh_holiday_dalat_hotel_phan_boi_chau",
+      "name_vi": "KS Mường Thanh Holiday",
+      "name_en": "Muong Thanh Holiday Dalat 4-Star Heritage Hotel (42 Phan Boi Chau Street, Ward 1/2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1495.2,
+      "description_vi": "KS Mường Thanh Holiday tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks mường thanh holiday | ks muong thanh holiday | muong thanh holiday dalat 4-star heritage hotel (42 phan boi chau street, ward 1/2, da lat) | t_e00_n00",
+      "camera_pos": [
+        -684.54,
+        62.2,
+        -281.37
+      ],
+      "target_pos": [
+        -594.54,
+        21.2,
+        -376.37
+      ]
+    },
+    {
       "id": "ultra_lm_10_domaine_de_marie",
       "name_vi": "Nhà thờ Domaine de Marie (Nhà thờ Mai Anh) Ultra-LOD0 (Mái Dốc Nhà Rông Tây Nguyên, Tường Vôi Hồng Normandie, Cửa Sổ Hoa Hồng & Tu Viện Vinh Sơn)",
       "name_en": "Domaine de Marie Rose-Pink Rong-Roof Chapel & Convent Ultra-LOD0 Masterpiece",
@@ -584,6 +647,27 @@
         -1648.14,
         62.1,
         -1033.7
+      ]
+    },
+    {
+      "id": "ultra_lm_117_truong_tieu_hoc_phan_nhu_thach_quang_trung_dalat",
+      "name_vi": "Tiểu học Phan Như Thạch",
+      "name_en": "Me Linh Primary School Campus (29 Ba Trieu Street, Ward 3/4, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1488.2,
+      "description_vi": "Tiểu học Phan Như Thạch tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "tiểu học phan như thạch | tieu hoc phan nhu thach | me linh primary school campus (29 ba trieu street, ward 3/4, da lat) | t_e00_n00",
+      "camera_pos": [
+        -502.85,
+        55.24,
+        -90.4
+      ],
+      "target_pos": [
+        -412.85,
+        14.24,
+        -185.4
       ]
     },
     {
@@ -608,6 +692,48 @@
       ]
     },
     {
+      "id": "ultra_lm_120_hotel_colline_phan_boi_chau_dalat",
+      "name_vi": "Hôtel Colline Đà Lạt",
+      "name_en": "Golf Valley Hotel - Nesta Valley Dalat 4-Star Landmark Hotel (94 Bui Thi Xuan Street, Ward 2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1487.5,
+      "description_vi": "Hôtel Colline Đà Lạt tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "hôtel colline đà lạt | hotel colline da lat | golf valley hotel - nesta valley dalat 4-star landmark hotel (94 bui thi xuan street, ward 2, da lat) | t_e00_n00",
+      "camera_pos": [
+        -1028.2,
+        54.47,
+        -200.4
+      ],
+      "target_pos": [
+        -938.2,
+        13.47,
+        -295.4
+      ]
+    },
+    {
+      "id": "ultra_lm_128_kings_hotel_dalat_bui_thi_xuan_phuong_2",
+      "name_vi": "KS Kings Hotel Đà Lạt",
+      "name_en": "Golf Valley Hotel - Nesta Valley Dalat 4-Star Landmark Hotel (94 Bui Thi Xuan Street, Ward 2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1492.7,
+      "description_vi": "KS Kings Hotel Đà Lạt tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks kings hotel đà lạt | ks kings hotel da lat | golf valley hotel - nesta valley dalat 4-star landmark hotel (94 bui thi xuan street, ward 2, da lat) | t_e00_n00",
+      "camera_pos": [
+        -276.5,
+        59.74,
+        -429.2
+      ],
+      "target_pos": [
+        -186.5,
+        18.74,
+        -524.2
+      ]
+    },
+    {
       "id": "ultra_lm_12_dalat_palace_heritage",
       "name_vi": "Khách sạn Lịch sử Dalat Palace Heritage 1922 / Langbian Palace Ultra-LOD0 (Kiến Trúc Belle Époque & Mái Mansard Đá Ardoise)",
       "name_en": "Dalat Palace Heritage Hotel 1922 (Langbian Palace) Ultra-LOD0 Masterpiece",
@@ -626,6 +752,27 @@
         -531.79,
         51.89,
         321.03
+      ]
+    },
+    {
+      "id": "ultra_lm_136_iris_dalat_hotel_phan_nhu_thach_phuong_1",
+      "name_vi": "KS Iris Dalat Hotel",
+      "name_en": "Golf Valley Hotel - Nesta Valley Dalat 4-Star Landmark Hotel (94 Bui Thi Xuan Street, Ward 2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1497.9,
+      "description_vi": "KS Iris Dalat Hotel tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks iris dalat hotel | golf valley hotel - nesta valley dalat 4-star landmark hotel (94 bui thi xuan street, ward 2, da lat) | t_e00_n00",
+      "camera_pos": [
+        -718.4,
+        64.94,
+        -247.6
+      ],
+      "target_pos": [
+        -628.4,
+        23.95,
+        -342.6
       ]
     },
     {
@@ -650,6 +797,27 @@
       ]
     },
     {
+      "id": "ultra_lm_148_khach_san_rum_vang_ii_le_dai_hanh_phuong_3_dalat",
+      "name_vi": "KS Rùm Vàng II",
+      "name_en": "Rum Vang II Hotel Dalat (Central Xuan Huong Lake & Con Ga Cathedral View Landmark Hotel, 24 Le Dai Hanh Street, Ward 3, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1475.7,
+      "description_vi": "KS Rùm Vàng II tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks rùm vàng ii | ks rum vang ii | rum vang ii hotel dalat (central xuan huong lake & con ga cathedral view landmark hotel, 24 le dai hanh street, ward 3, da lat) | t_e00_n00",
+      "camera_pos": [
+        -849.02,
+        42.73,
+        230.7
+      ],
+      "target_pos": [
+        -759.02,
+        1.73,
+        135.7
+      ]
+    },
+    {
       "id": "ultra_lm_14_vuon_hoa_tp",
       "name_vi": "Vườn Hoa Thành Phố Đà Lạt Ultra-LOD0 (Cổng Vòm Kết Hoa 3 Nhịp, Đài Phun Nước 24 Vòi & Cụm 4 Nhà Kính Hoa Lan)",
       "name_en": "Da Lat City Botanical Flower Park (1966/1985) Ultra-LOD0 Masterpiece",
@@ -668,6 +836,195 @@
         495.0,
         10.96,
         -1170.0
+      ]
+    },
+    {
+      "id": "ultra_lm_156_sandals_flora_hotel_nguyen_thi_minh_khai_dalat",
+      "name_vi": "KS Sandals Flora",
+      "name_en": "Sandals Flora Hotel Dalat (Botanical Boutique Hotel at Da Lat Night Market, 18 Nguyen Thi Minh Khai Street, Ward 1, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1483.4,
+      "description_vi": "KS Sandals Flora tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks sandals flora | sandals flora hotel dalat (botanical boutique hotel at da lat night market, 18 nguyen thi minh khai street, ward 1, da lat) | t_e00_n00",
+      "camera_pos": [
+        -999.28,
+        50.41,
+        -103.26
+      ],
+      "target_pos": [
+        -909.28,
+        9.41,
+        -198.26
+      ]
+    },
+    {
+      "id": "ultra_lm_160_ttc_hotel_golf_3_nguyen_thi_minh_khai_dalat",
+      "name_vi": "KS TTC Hotel Đà Lạt",
+      "name_en": "TTC Hotel - Da Lat / Golf 3 Hotel (4-Star Landmark Hotel at Da Lat Central Market, 04 Nguyen Thi Minh Khai Street, Ward 1, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1482.1,
+      "description_vi": "KS TTC Hotel Đà Lạt tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks ttc hotel đà lạt | ks ttc hotel da lat | ttc hotel - da lat / golf 3 hotel (4-star landmark hotel at da lat central market, 04 nguyen thi minh khai street, ward 1, da lat) | t_e00_n00",
+      "camera_pos": [
+        -935.04,
+        49.08,
+        -36.47
+      ],
+      "target_pos": [
+        -845.04,
+        8.08,
+        -131.47
+      ]
+    },
+    {
+      "id": "ultra_lm_164_marigold_hotel_dalat_bui_thi_xuan_phuong_2",
+      "name_vi": "KS Marigold Đà Lạt",
+      "name_en": "Marigold Hotel Dalat (4-Star Landmark Hotel on Bui Thi Xuan Street, 83 Bui Thi Xuan, Ward 2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1500.0,
+      "description_vi": "KS Marigold Đà Lạt tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks marigold đà lạt | ks marigold da lat | marigold hotel dalat (4-star landmark hotel on bui thi xuan street, 83 bui thi xuan, ward 2, da lat) | t_e00_n00",
+      "camera_pos": [
+        -684.54,
+        66.98,
+        -548.54
+      ],
+      "target_pos": [
+        -594.54,
+        25.98,
+        -643.54
+      ]
+    },
+    {
+      "id": "ultra_lm_174_tu_vien_dong_thanh_phaolo_thanh_chartres_tran_phu_dalat",
+      "name_vi": "Tu viện Thánh Phaolô",
+      "name_en": "Sisters of Saint Paul of Chartres Provincial Convent & Chapel Da Lat (Soeurs de Saint-Paul de Chartres - SPC, 20 Tran Phu Street, Ward 3, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1492.5,
+      "description_vi": "Tu viện Thánh Phaolô tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "tu viện thánh phaolô | tu vien thanh phaolo | sisters of saint paul of chartres provincial convent & chapel da lat (soeurs de saint-paul de chartres - spc, 20 tran phu street, ward 3, da lat) | t_e00_n00",
+      "camera_pos": [
+        -858.8,
+        59.52,
+        642.58
+      ],
+      "target_pos": [
+        -768.8,
+        18.52,
+        547.58
+      ]
+    },
+    {
+      "id": "ultra_lm_180_sandals_lily_hotel_tang_bat_ho_phuong_1_dalat",
+      "name_vi": "KS Sandals Lily",
+      "name_en": "Sandals Lily Hotel Dalat — DoiDep 4-Star Contemporary Neoclassical Hotel (12 Tang Bat Ho Street, Ward 1 - Hoa Binh Center, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1484.2,
+      "description_vi": "KS Sandals Lily tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks sandals lily | sandals lily hotel dalat — doidep 4-star contemporary neoclassical hotel (12 tang bat ho street, ward 1 - hoa binh center, da lat) | t_e00_n00",
+      "camera_pos": [
+        -1005.28,
+        51.16,
+        -170.05
+      ],
+      "target_pos": [
+        -915.28,
+        10.16,
+        -265.05
+      ]
+    },
+    {
+      "id": "ultra_lm_190_tu_vien_hoi_dong_men_thanh_gia_tran_quoc_toan_dalat",
+      "name_vi": "Tu viện Mến Thánh Giá",
+      "name_en": "Lovers of the Holy Cross of Da Lat Convent & Chapel Campus (Amantes de la Croix de Da Lat, 09 Tran Quoc Toan Street, Xuan Huong Lakefront, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1493.0,
+      "description_vi": "Tu viện Mến Thánh Giá tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "tu viện mến thánh giá | tu vien men thanh gia | lovers of the holy cross of da lat convent & chapel campus (amantes de la croix de da lat, 09 tran quoc toan street, xuan huong lakefront, da lat) | t_e00_n00",
+      "camera_pos": [
+        -367.59,
+        60.05,
+        -320.33
+      ],
+      "target_pos": [
+        -277.59,
+        19.05,
+        -415.33
+      ]
+    },
+    {
+      "id": "ultra_lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat",
+      "name_vi": "Chùa Bảo Quang (Bảo Quang Tự) Đà Lạt — 32B Khe Sanh, Phường 10",
+      "name_en": "Bao Quang Tu Pagoda Da Lat — Khe Sanh Pine Ridge Buddhist Sanctuary (Khe Sanh Street, Ward 10 - Xuan Huong Ward, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E01_N00",
+      "ring": 0,
+      "elev_msl_m": 1468.4,
+      "description_vi": "Chùa Bảo Quang (Bảo Quang Tự) Đà Lạt — 32B Khe Sanh, Phường 10 tại ô T_E01_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "chùa bảo quang (bảo quang tự) đà lạt — 32b khe sanh, phường 10 | chua bao quang (bao quang tu) da lat — 32b khe sanh, phuong 10 | bao quang tu pagoda da lat — khe sanh pine ridge buddhist sanctuary (khe sanh street, ward 10 - xuan huong ward, da lat) | t_e01_n00",
+      "camera_pos": [
+        1972.88,
+        35.41,
+        987.67
+      ],
+      "target_pos": [
+        2062.88,
+        -5.59,
+        892.67
+      ]
+    },
+    {
+      "id": "ultra_lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat",
+      "name_vi": "Tu viện Tu hội ICM (Nhập Thể – Tận Hiến – Truyền Giáo) Đà Lạt",
+      "name_en": "ICM Priory & Chapel Da Lat — Institute of the Incarnation, Consecration and Mission (Minh Giao - Ngo Thi Nham Axis, Ward 4, Diocese of Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_W01_N00",
+      "ring": 0,
+      "elev_msl_m": 1474.0,
+      "description_vi": "Tu viện Tu hội ICM (Nhập Thể – Tận Hiến – Truyền Giáo) Đà Lạt tại ô T_W01_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "tu viện tu hội icm (nhập thể – tận hiến – truyền giáo) đà lạt | tu vien tu hoi icm (nhap the – tan hien – truyen giao) da lat | icm priory & chapel da lat — institute of the incarnation, consecration and mission (minh giao - ngo thi nham axis, ward 4, diocese of da lat) | t_w01_n00",
+      "camera_pos": [
+        -1577.61,
+        41.01,
+        230.7
+      ],
+      "target_pos": [
+        -1487.61,
+        0.01,
+        135.7
+      ]
+    },
+    {
+      "id": "ultra_lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat",
+      "name_vi": "Tịnh xá Ngọc Hiếu Đà Lạt — Đồi thông Khe Sanh, Phường 10",
+      "name_en": "Tinh Xa Ngoc Hieu Mendicant Buddhist Sanctuary Da Lat (Established 1973 by Most Venerable Thich Giac Duc, Khe Sanh Street, Ward 10, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E01_S01",
+      "ring": 0,
+      "elev_msl_m": 1423.3,
+      "description_vi": "Tịnh xá Ngọc Hiếu Đà Lạt — Đồi thông Khe Sanh, Phường 10 tại ô T_E01_S01, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "tịnh xá ngọc hiếu đà lạt — đồi thông khe sanh, phường 10 | tinh xa ngoc hieu da lat — doi thong khe sanh, phuong 10 | tinh xa ngoc hieu mendicant buddhist sanctuary da lat (established 1973 by most venerable thich giac duc, khe sanh street, ward 10, da lat) | t_e01_s01",
+      "camera_pos": [
+        1820.41,
+        -9.7,
+        1165.78
+      ],
+      "target_pos": [
+        1910.41,
+        -50.7,
+        1070.78
       ]
     },
     {
@@ -861,14 +1218,14 @@
     },
     {
       "id": "ultra_lm_38_giao_hoang_hoc_vien",
-      "name_vi": "Giáo hoàng Học viện Thánh Piô X Đà Lạt — Di Sản Kiến Trúc Đại Học Triết Học & Thần Học Dòng Tên (Pontificium Collegium Pii X Dalat — Societas Jesu SJ, Thành Lập Ngày 13/09/1958 & Xây Dựng Năm 1961–1963 Theo Đồ Án KTS Tô Công Văn Trên Khuôn Viên Đồi Thông 8 Hecta Đường Phù Đổng Thiên Vương – Đinh Tiên Hoàng, Phường 8 / Phường Lâm Viên, TP. Đà Lạt — Khu Nguyện Đường & Học Viện Kiến Trúc Hiện Đại Cao Nguyên Phối Đá Cắt Pháp Kem Ngà, Hệ Lam Chắn Nắng Brise-Soleil, Tháp Chuông Cao 32.3m Gắn Huy Hiệu Mặt Trời Tỏa Sáng IHS Dòng Tên & Thư Viện 50,000 Đầu Sách — VÒNG 2 DEEP POLISH LÔ SỐ CHÍNH PHƯƠNG 49: CÁN MỐC #202 [= 2×101] MANIFEST, 194/344 [= 97/172 = 56.40%] MÔ HÌNH VÒNG 2 & CHÍNH THỨC VƯỢT >57.5% VÙNG LÕI RING_0+1 VỚI 194/336 [= 57.74% > 57.5%]!)",
+      "name_vi": "Giáo hoàng Học viện Thánh Piô X Đà Lạt",
       "name_en": "Pontifical College of St. Pius X Da Lat — Historic Jesuit Theological & Philosophical Institute (Societas Jesu - SJ, Established 1958, Ward 8, Da Lat)",
       "category": "landmark",
       "tile_id": "T_E00_N00",
       "ring": 0,
       "elev_msl_m": 1508.2,
       "description_vi": "Tọa lạc uy nghi trên Đồi Thánh Tâm (đường Phù Đổng Thiên Vương), Giáo hoàng Học viện Thánh Piô X Đà Lạt do KTS Tô Công Văn thiết kế (1957–1959) là biểu tượng tiêu biểu của kiến trúc Hiện đại miền Nam thế kỷ XX với hệ lam đứng chắn nắng bê tông nhịp nhàng và tháp chuông cao vút giữa đồi thông. (Mid-Century Vietnamese Modernist Religious-Academic & Brise-Soleil Architecture (1957-1959), KTS Tô Công Văn (khởi công 1957, khánh thành 1959), 1959).",
-      "search_key": "giáo hoàng học viện thánh piô x đà lạt — di sản kiến trúc đại học triết học & thần học dòng tên (pontificium collegium pii x dalat — societas jesu sj, thành lập ngày 13/09/1958 & xây dựng năm 1961–1963 theo đồ án kts tô công văn trên khuôn viên đồi thông 8 hecta đường phù đổng thiên vương – đinh tiên hoàng, phường 8 / phường lâm viên, tp. đà lạt — khu nguyện đường & học viện kiến trúc hiện đại cao nguyên phối đá cắt pháp kem ngà, hệ lam chắn nắng brise-soleil, tháp chuông cao 32.3m gắn huy hiệu mặt trời tỏa sáng ihs dòng tên & thư viện 50,000 đầu sách — vòng 2 deep polish lô số chính phương 49: cán mốc #202 [= 2×101] manifest, 194/344 [= 97/172 = 56.40%] mô hình vòng 2 & chính thức vượt >57.5% vùng lõi ring_0+1 với 194/336 [= 57.74% > 57.5%]!) | giao hoang hoc vien thanh pio x da lat — di san kien truc dai hoc triet hoc & than hoc dong ten (pontificium collegium pii x dalat — societas jesu sj, thanh lap ngay 13/09/1958 & xay dung nam 1961–1963 theo do an kts to cong van tren khuon vien doi thong 8 hecta duong phu dong thien vuong – dinh tien hoang, phuong 8 / phuong lam vien, tp. da lat — khu nguyen duong & hoc vien kien truc hien dai cao nguyen phoi da cat phap kem nga, he lam chan nang brise-soleil, thap chuong cao 32.3m gan huy hieu mat troi toa sang ihs dong ten & thu vien 50,000 dau sach — vong 2 deep polish lo so chinh phuong 49: can moc #202 [= 2×101] manifest, 194/344 [= 97/172 = 56.40%] mo hinh vong 2 & chinh thuc vuot >57.5% vung loi ring_0+1 voi 194/336 [= 57.74% > 57.5%]!) | pontifical college of st. pius x da lat — historic jesuit theological & philosophical institute (societas jesu - sj, established 1958, ward 8, da lat) | t_e00_n00 | giao hoang hoc vien | lm_38_giao_hoang_hoc_vien | mid-century vietnamese modernist religious-academic & brise-soleil architecture (1957-1959)",
+      "search_key": "giáo hoàng học viện thánh piô x đà lạt | giao hoang hoc vien thanh pio x da lat | pontifical college of st. pius x da lat — historic jesuit theological & philosophical institute (societas jesu - sj, established 1958, ward 8, da lat) | t_e00_n00 | giao hoang hoc vien | lm_38_giao_hoang_hoc_vien | mid-century vietnamese modernist religious-academic & brise-soleil architecture (1957-1959)",
       "camera_pos": [
         -299.19,
         58.18,
@@ -944,6 +1301,27 @@
       ]
     },
     {
+      "id": "ultra_lm_43_thap_vien_thong_buu_dien_dalat",
+      "name_vi": "Tháp Viễn thông Trần Phú",
+      "name_en": "Dalat 90m Eiffel Telecommunication Tower & VNPT Central Post Office (06-08 Tran Phu)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1496.3,
+      "description_vi": "Tháp Viễn thông Trần Phú tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "tháp viễn thông trần phú | thap vien thong tran phu | dalat 90m eiffel telecommunication tower & vnpt central post office (06-08 tran phu) | t_e00_n00",
+      "camera_pos": [
+        -801.94,
+        63.26,
+        455.98
+      ],
+      "target_pos": [
+        -711.94,
+        22.26,
+        360.98
+      ]
+    },
+    {
       "id": "ultra_lm_44_hoc_vien_luc_quan_dalat",
       "name_vi": "Học viện Lục quân Đà Lạt & Vũ đình trường Duyệt binh (02B Lữ Gia, Phường 9)",
       "name_en": "Da Lat Army Academy & Ceremonial Parade Ground (02B Lu Gia, Ward 9)",
@@ -983,6 +1361,27 @@
         2822.0,
         20.05,
         -1724.0
+      ]
+    },
+    {
+      "id": "ultra_lm_47_nha_thieu_nhi_lam_dong_khan_dai_trang",
+      "name_vi": "Nhà Thiếu Nhi Lâm Đồng",
+      "name_en": "Lam Dong Provincial Youth Activity Center & White Curved Amphitheater (13 Dinh Tien Hoang)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1481.6,
+      "description_vi": "Nhà Thiếu Nhi Lâm Đồng tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "nhà thiếu nhi lâm đồng | nha thieu nhi lam dong | lam dong provincial youth activity center & white curved amphitheater (13 dinh tien hoang) | t_e00_n00",
+      "camera_pos": [
+        -466.72,
+        48.63,
+        -548.54
+      ],
+      "target_pos": [
+        -376.72,
+        7.63,
+        -643.54
       ]
     },
     {
@@ -1049,6 +1448,237 @@
       ]
     },
     {
+      "id": "ultra_lm_52_cong_vien_tuong_dai_yersin_bo_ho_xuan_huong",
+      "name_vi": "Công viên Yersin",
+      "name_en": "Dr. Alexandre Yersin Monument & Lakeside Park by Xuan Huong Lake",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1501.4,
+      "description_vi": "Công viên Yersin tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "công viên yersin | cong vien yersin | dr. alexandre yersin monument & lakeside park by xuan huong lake | t_e00_n00",
+      "camera_pos": [
+        301.65,
+        68.43,
+        -103.26
+      ],
+      "target_pos": [
+        391.65,
+        27.43,
+        -198.26
+      ]
+    },
+    {
+      "id": "ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach",
+      "name_vi": "Bệnh viện Đa khoa Tỉnh Lâm Đồng & Khu Điều dưỡng Đồi Phạm Ngọc Thạch (1930–nay, 01 Phạm Ngọc Thạch, Phường 6)",
+      "name_en": "Lam Dong Provincial General Hospital & 1930 Heritage Medical Wings (01 Pham Ngoc Thach)",
+      "category": "landmark",
+      "tile_id": "T_W01_N01",
+      "ring": 0,
+      "elev_msl_m": 1499.7,
+      "description_vi": "Bệnh viện Đa khoa Tỉnh Lâm Đồng & Khu Điều dưỡng Đồi Phạm Ngọc Thạch (1930–nay, 01 Phạm Ngọc Thạch, Phường 6) tại ô T_W01_N01, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "bệnh viện đa khoa tỉnh lâm đồng & khu điều dưỡng đồi phạm ngọc thạch (1930–nay, 01 phạm ngọc thạch, phường 6) | benh vien da khoa tinh lam dong & khu dieu duong doi pham ngoc thach (1930–nay, 01 pham ngoc thach, phuong 6) | lam dong provincial general hospital & 1930 heritage medical wings (01 pham ngoc thach) | t_w01_n01",
+      "camera_pos": [
+        -1621.18,
+        66.74,
+        -915.89
+      ],
+      "target_pos": [
+        -1531.18,
+        25.74,
+        -1010.89
+      ]
+    },
+    {
+      "id": "ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong",
+      "name_vi": "Trường Phổ thông Dân tộc Nội trú THCS & THPT Tỉnh Lâm Đồng (Số 02 Huyền Trân Công Chúa, Phường 4 / Cam Ly)",
+      "name_en": "Lam Dong Provincial Ethnic Boarding High School Campus (02 Huyen Tran Cong Chua, Ward 4 / Cam Ly)",
+      "category": "landmark",
+      "tile_id": "T_W01_N00",
+      "ring": 0,
+      "elev_msl_m": 1497.9,
+      "description_vi": "Trường Phổ thông Dân tộc Nội trú THCS & THPT Tỉnh Lâm Đồng (Số 02 Huyền Trân Công Chúa, Phường 4 / Cam Ly) tại ô T_W01_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "trường phổ thông dân tộc nội trú thcs & thpt tỉnh lâm đồng (số 02 huyền trân công chúa, phường 4 / cam ly) | truong pho thong dan toc noi tru thcs & thpt tinh lam dong (so 02 huyen tran cong chua, phuong 4 / cam ly) | lam dong provincial ethnic boarding high school campus (02 huyen tran cong chua, ward 4 / cam ly) | t_w01_n00",
+      "camera_pos": [
+        -2100.39,
+        64.87,
+        308.62
+      ],
+      "target_pos": [
+        -2010.39,
+        23.87,
+        213.62
+      ]
+    },
+    {
+      "id": "ultra_lm_69_truong_thpt_bui_thi_xuan_1952_dalat",
+      "name_vi": "THPT Bùi Thị Xuân",
+      "name_en": "Bui Thi Xuan Historic High School Campus (1952, 242 Bui Thi Xuan, Ward 2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1486.8,
+      "description_vi": "THPT Bùi Thị Xuân tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "thpt bùi thị xuân | thpt bui thi xuan | bui thi xuan historic high school campus (1952, 242 bui thi xuan, ward 2, da lat) | t_e00_n00",
+      "camera_pos": [
+        -390.49,
+        53.79,
+        -615.33
+      ],
+      "target_pos": [
+        -300.49,
+        12.79,
+        -710.33
+      ]
+    },
+    {
+      "id": "ultra_lm_73_truong_thpt_chuyen_thang_long_tran_phu",
+      "name_vi": "THPT Chuyên Thăng Long",
+      "name_en": "Thang Long Specialized High School Campus (10 Tran Phu, Ward 3, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1470.9,
+      "description_vi": "THPT Chuyên Thăng Long tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "thpt chuyên thăng long | thpt chuyen thang long | thang long specialized high school campus (10 tran phu, ward 3, da lat) | t_e00_n00",
+      "camera_pos": [
+        -684.54,
+        37.86,
+        642.58
+      ],
+      "target_pos": [
+        -594.54,
+        -3.14,
+        547.58
+      ]
+    },
+    {
+      "id": "ultra_lm_75_chua_tam_an_bao_thap_vang_dinh_tien_hoang",
+      "name_vi": "Chùa Tâm Ấn",
+      "name_en": "Tam An Golden Stupa Buddhist Pagoda (1974, 01 Dinh Tien Hoang Street, Ward 2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1492.8,
+      "description_vi": "Chùa Tâm Ấn tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "chùa tâm ấn | chua tam an | tam an golden stupa buddhist pagoda (1974, 01 dinh tien hoang street, ward 2, da lat) | t_e00_n00",
+      "camera_pos": [
+        -706.33,
+        59.78,
+        -214.58
+      ],
+      "target_pos": [
+        -616.33,
+        18.78,
+        -309.58
+      ]
+    },
+    {
+      "id": "ultra_lm_81_truong_thcs_quang_trung_nha_chung_dalat",
+      "name_vi": "THCS Quang Trung",
+      "name_en": "Quang Trung Secondary School Campus (02-08 Nha Chung Street, Ward 3, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1490.5,
+      "description_vi": "THCS Quang Trung tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "thcs quang trung | quang trung secondary school campus (02-08 nha chung street, ward 3, da lat) | t_e00_n00",
+      "camera_pos": [
+        -1011.28,
+        57.47,
+        564.66
+      ],
+      "target_pos": [
+        -921.28,
+        16.47,
+        469.66
+      ]
+    },
+    {
+      "id": "ultra_lm_82_nha_tho_hoc_vien_don_bosco_bui_thi_xuan_dalat",
+      "name_vi": "Học viện Don Bosco",
+      "name_en": "Salesian Don Bosco Church & Theological Institute (04-36 Bui Thi Xuan Street, Ward 2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1496.3,
+      "description_vi": "Học viện Don Bosco tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "học viện don bosco | hoc vien don bosco | salesian don bosco church & theological institute (04-36 bui thi xuan street, ward 2, da lat) | t_e00_n00",
+      "camera_pos": [
+        -357.81,
+        63.26,
+        -548.54
+      ],
+      "target_pos": [
+        -267.81,
+        22.26,
+        -643.54
+      ]
+    },
+    {
+      "id": "ultra_lm_85_truong_thcs_thpt_tay_son_nha_chung_dalat",
+      "name_vi": "THCS & THPT Tây Sơn",
+      "name_en": "Tay Son Secondary & High School Campus (01 Nha Chung Street, Ward 3, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1490.8,
+      "description_vi": "THCS & THPT Tây Sơn tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "thcs & thpt tây sơn | thcs & thpt tay son | tay son secondary & high school campus (01 nha chung street, ward 3, da lat) | t_e00_n00",
+      "camera_pos": [
+        -947.77,
+        57.8,
+        485.14
+      ],
+      "target_pos": [
+        -857.77,
+        16.8,
+        390.14
+      ]
+    },
+    {
+      "id": "ultra_lm_98_toa_giam_muc_giao_phan_dalat_nguyen_thai_hoc",
+      "name_vi": "Tòa Giám mục Đà Lạt",
+      "name_en": "Da Lat Diocese Bishopric Palace & Pastoral Center (09 Nguyen Thai Hoc Street, Ward 1, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1481.0,
+      "description_vi": "Tòa Giám mục Đà Lạt tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "tòa giám mục đà lạt | toa giam muc da lat | da lat diocese bishopric palace & pastoral center (09 nguyen thai hoc street, ward 1, da lat) | t_e00_n00",
+      "camera_pos": [
+        -423.16,
+        47.98,
+        257.23
+      ],
+      "target_pos": [
+        -333.16,
+        6.98,
+        162.23
+      ]
+    },
+    {
+      "id": "ultra_lm_99_chua_tu_thuyen_co_loa_phuong_2_dalat",
+      "name_vi": "Chùa Từ Thuyền",
+      "name_en": "Tu Thuyen Buddhist Pagoda & Relic Sanctuary (61 Co Loa Street, Ward 2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E00_N00",
+      "ring": 0,
+      "elev_msl_m": 1494.9,
+      "description_vi": "Chùa Từ Thuyền tại ô T_E00_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "chùa từ thuyền | chua tu thuyen | tu thuyen buddhist pagoda & relic sanctuary (61 co loa street, ward 2, da lat) | t_e00_n00",
+      "camera_pos": [
+        -575.63,
+        61.87,
+        -615.33
+      ],
+      "target_pos": [
+        -485.63,
+        20.87,
+        -710.33
+      ]
+    },
+    {
       "id": "suoi_vang_dankia_ankroet",
       "name_vi": "Hồ Suối Vàng – Dankia & Đồi Cỏ Hồng (T_W02_N03)",
       "name_en": "Lake Stream Vang - Dankia & Pink Grass Hill (T_W02_N03)",
@@ -1088,6 +1718,69 @@
         -165.0,
         87.03,
         1894.35
+      ]
+    },
+    {
+      "id": "ultra_lm_116_merperle_dalat_hotel_hung_vuong_phuong_10",
+      "name_vi": "KS MerPerle Dalat",
+      "name_en": "Golf Valley Hotel - Nesta Valley Dalat 4-Star Landmark Hotel (94 Bui Thi Xuan Street, Ward 2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E01_N00",
+      "ring": 1,
+      "elev_msl_m": 1501.4,
+      "description_vi": "KS MerPerle Dalat tại ô T_E01_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks merperle dalat | golf valley hotel - nesta valley dalat 4-star landmark hotel (94 bui thi xuan street, ward 2, da lat) | t_e01_n00",
+      "camera_pos": [
+        1495.42,
+        68.43,
+        -120.64
+      ],
+      "target_pos": [
+        1585.42,
+        27.43,
+        -215.64
+      ]
+    },
+    {
+      "id": "ultra_lm_132_saigon_dalat_hotel_hoang_van_thu_ba_thang_hai",
+      "name_vi": "KS Sài Gòn – Đà Lạt",
+      "name_en": "Golf Valley Hotel - Nesta Valley Dalat 4-Star Landmark Hotel (94 Bui Thi Xuan Street, Ward 2, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_W01_N00",
+      "ring": 1,
+      "elev_msl_m": 1475.4,
+      "description_vi": "KS Sài Gòn – Đà Lạt tại ô T_W01_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks sài gòn – đà lạt | ks sai gon – da lat | golf valley hotel - nesta valley dalat 4-star landmark hotel (94 bui thi xuan street, ward 2, da lat) | t_w01_n00",
+      "camera_pos": [
+        -1235.2,
+        42.41,
+        310.4
+      ],
+      "target_pos": [
+        -1145.2,
+        1.41,
+        215.4
+      ]
+    },
+    {
+      "id": "ultra_lm_152_la_sapinette_hotel_phan_chu_trinh_phuong_9_dalat",
+      "name_vi": "KS La Sapinette",
+      "name_en": "La Sapinette Hotel Dalat (4-Star 83-Room French Art Nouveau Landmark Hotel, 01 Phan Chu Trinh Street, Ward 9, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E01_N00",
+      "ring": 1,
+      "elev_msl_m": 1517.5,
+      "description_vi": "KS La Sapinette tại ô T_E01_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks la sapinette | la sapinette hotel dalat (4-star 83-room french art nouveau landmark hotel, 01 phan chu trinh street, ward 9, da lat) | t_e01_n00",
+      "camera_pos": [
+        1350.98,
+        84.46,
+        -615.33
+      ],
+      "target_pos": [
+        1440.98,
+        43.46,
+        -710.33
       ]
     },
     {
@@ -1238,6 +1931,27 @@
       ]
     },
     {
+      "id": "ultra_lm_41_vien_nghien_cuu_hat_nhan_dalat",
+      "name_vi": "Viện Nghiên cứu Hạt nhân",
+      "name_en": "Dalat Nuclear Research Institute & TRIGA Mark II Reactor (1963, Architect Ngo Viet Thu)",
+      "category": "landmark",
+      "tile_id": "T_E00_N01",
+      "ring": 1,
+      "elev_msl_m": 1481.5,
+      "description_vi": "Viện Nghiên cứu Hạt nhân tại ô T_E00_N01, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "viện nghiên cứu hạt nhân | vien nghien cuu hat nhan | dalat nuclear research institute & triga mark ii reactor (1963, architect ngo viet thu) | t_e00_n01",
+      "camera_pos": [
+        250.25,
+        48.52,
+        -1451.82
+      ],
+      "target_pos": [
+        340.25,
+        7.52,
+        -1546.82
+      ]
+    },
+    {
       "id": "ultra_lm_42_nha_tho_thanh_mau",
       "name_vi": "Nhà thờ Giáo xứ Thánh Mẫu Đà Lạt (1964, Số 89/117 Đường Thánh Mẫu, Phường 7)",
       "name_en": "Thanh Mau Parish Church (1964, 89/117 Thanh Mau Street, Ward 7, Da Lat)",
@@ -1256,6 +1970,27 @@
         -968.0,
         74.93,
         -3675.0
+      ]
+    },
+    {
+      "id": "ultra_lm_45_trung_tam_hanh_chinh_tinh_lam_dong",
+      "name_vi": "TT Hành chính Lâm Đồng",
+      "name_en": "Lam Dong Provincial Administrative Center & Tran Phu Hill Plaza (36 Tran Phu)",
+      "category": "landmark",
+      "tile_id": "T_W01_N00",
+      "ring": 1,
+      "elev_msl_m": 1495.2,
+      "description_vi": "TT Hành chính Lâm Đồng tại ô T_W01_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "tt hành chính lâm đồng | tt hanh chinh lam dong | lam dong provincial administrative center & tran phu hill plaza (36 tran phu) | t_w01_n00",
+      "camera_pos": [
+        -1577.61,
+        62.22,
+        497.87
+      ],
+      "target_pos": [
+        -1487.61,
+        21.22,
+        402.87
       ]
     },
     {
@@ -1298,6 +2033,69 @@
         -1406.5,
         94.16,
         -2112.9
+      ]
+    },
+    {
+      "id": "ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort",
+      "name_vi": "Khu Nghỉ dưỡng Cổ Điển Châu Âu Swiss-Belresort & Sân Golf 18 Lỗ SAM Tuyền Lâm (Phân khu 7&8 Hồ Tuyền Lâm, Phường 3)",
+      "name_en": "Swiss-Belresort Tuyen Lam Anglo-Normand Chateau & SAM Tuyen Lam 18-Hole Golf Club",
+      "category": "landmark",
+      "tile_id": "T_E00_S03",
+      "ring": 1,
+      "elev_msl_m": 1397.2,
+      "description_vi": "Khu Nghỉ dưỡng Cổ Điển Châu Âu Swiss-Belresort & Sân Golf 18 Lỗ SAM Tuyền Lâm (Phân khu 7&8 Hồ Tuyền Lâm, Phường 3) tại ô T_E00_S03, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "khu nghỉ dưỡng cổ điển châu âu swiss-belresort & sân golf 18 lỗ sam tuyền lâm (phân khu 7&8 hồ tuyền lâm, phường 3) | khu nghi duong co dien chau au swiss-belresort & san golf 18 lo sam tuyen lam (phan khu 7&8 ho tuyen lam, phuong 3) | swiss-belresort tuyen lam anglo-normand chateau & sam tuyen lam 18-hole golf club | t_e00_s03",
+      "camera_pos": [
+        -390.49,
+        -32.51,
+        5540.64
+      ],
+      "target_pos": [
+        -300.49,
+        -76.79,
+        5445.64
+      ]
+    },
+    {
+      "id": "ultra_lm_77_truong_thpt_tran_phu_tran_quy_cap_dalat",
+      "name_vi": "THPT Trần Phú",
+      "name_en": "Tran Phu High School Campus (2001, 20 Hung Vuong Street, Ward 10, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_E01_N00",
+      "ring": 1,
+      "elev_msl_m": 1503.1,
+      "description_vi": "THPT Trần Phú tại ô T_E01_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "thpt trần phú | thpt tran phu | tran phu high school campus (2001, 20 hung vuong street, ward 10, da lat) | t_e01_n00",
+      "camera_pos": [
+        1325.42,
+        70.1,
+        -58.73
+      ],
+      "target_pos": [
+        1415.42,
+        29.1,
+        -153.73
+      ]
+    },
+    {
+      "id": "ultra_lm_96_saphir_dalat_hotel_french_castle_phan_nhu_thach",
+      "name_vi": "KS Saphir Dalat",
+      "name_en": "Saphir Dalat Hotel Vintage French Gothic Castle Landmark (22-24 Phan Nhu Thach Street, Ward 1, Da Lat)",
+      "category": "landmark",
+      "tile_id": "T_W01_N00",
+      "ring": 1,
+      "elev_msl_m": 1502.8,
+      "description_vi": "KS Saphir Dalat tại ô T_W01_N00, công trình biểu tượng Ultra-LOD0 Đà Lạt.",
+      "search_key": "ks saphir dalat | saphir dalat hotel vintage french gothic castle landmark (22-24 phan nhu thach street, ward 1, da lat) | t_w01_n00",
+      "camera_pos": [
+        -1229.1,
+        69.77,
+        -103.26
+      ],
+      "target_pos": [
+        -1139.1,
+        28.77,
+        -198.26
       ]
     },
     {
@@ -7895,6 +8693,48 @@
       ]
     },
     {
+      "id": "fv_dd3_06_dong_da_52_normandy_727m2_turret_villa",
+      "name_vi": "Dinh Thự Pháp Cổ Số 52 Đống Đa — Khuôn Viên Sân Vườn 727m²–800m² Tháp Tròn Normandy (Phường 3)",
+      "name_en": "Villa No. 52 Dong Da — 727m2-800m2 Normandy Conical-Turret & Colombage Hillside Villa (Ward 3, Dalat)",
+      "category": "villa",
+      "tile_id": "T_E00_S01",
+      "ring": 0,
+      "elev_msl_m": 1500.4,
+      "description_vi": "Biệt thự Pháp cổ tại 52 Đống Đa (Dinh Thự Pháp Normandy Tháp Tròn Sân Vườn Khuôn Viên 727m²–800m² — Phường 3), phong cách Normandy Conical-Turret & Colombage Pine Hillside Villa, mái fish scale clay, xây dựng khoảng năm 1941 (ô T_E00_S01, cao độ 1500.4m MSL).",
+      "search_key": "dinh thự pháp cổ số 52 đống đa — khuôn viên sân vườn 727m²–800m² tháp tròn normandy (phường 3) | dinh thu phap co so 52 dong da — khuon vien san vuon 727m²–800m² thap tron normandy (phuong 3) | villa no. 52 dong da — 727m2-800m2 normandy conical-turret & colombage hillside villa (ward 3, dalat) | t_e00_s01 | 52 đống đa (dinh thự pháp normandy tháp tròn sân vườn khuôn viên 727m²–800m² — phường 3) | 52 dong da (dinh thu phap normandy thap tron san vuon khuon vien 727m²–800m² — phuong 3) | normandy conical-turret & colombage pine hillside villa | biet thu phap",
+      "camera_pos": [
+        -232.76,
+        43.99,
+        1682.43
+      ],
+      "target_pos": [
+        -275.0,
+        29.5,
+        1645.0
+      ]
+    },
+    {
+      "id": "fv_dd3_07_dong_da_78_osaka_brittany_1200m2_pine_estate",
+      "name_vi": "Đại Biệt Thự Pháp Đá Chẻ Số 78 Đống Đa — Khu Nghỉ Dưỡng Osaka Đồi Thông Khuôn Viên 1.200m² Kiến Trúc Bretagne (Phường 3)",
+      "name_en": "Estate No. 78 Dong Da — 1200m2 Osaka Pine Ridge Brittany Split-Slate & Granite Estate (Ward 3, Dalat)",
+      "category": "villa",
+      "tile_id": "T_E00_S01",
+      "ring": 0,
+      "elev_msl_m": 1518.2,
+      "description_vi": "Biệt thự Pháp cổ tại 78 Đống Đa (Đại Biệt Thự Pháp Đá Chẻ Bretagne Khu Nghỉ Dưỡng Osaka Đồi Thông Khuôn Viên 1.168m²–1.200m² — Phường 3), phong cách Brittany Twin-Gable Split-Slate & Granite Arched Pine Estate, mái brittany slate, xây dựng khoảng năm 1939 (ô T_E00_S01, cao độ 1518.2m MSL).",
+      "search_key": "đại biệt thự pháp đá chẻ số 78 đống đa — khu nghỉ dưỡng osaka đồi thông khuôn viên 1.200m² kiến trúc bretagne (phường 3) | dai biet thu phap da che so 78 dong da — khu nghi duong osaka doi thong khuon vien 1.200m² kien truc bretagne (phuong 3) | estate no. 78 dong da — 1200m2 osaka pine ridge brittany split-slate & granite estate (ward 3, dalat) | t_e00_s01 | 78 đống đa (đại biệt thự pháp đá chẻ bretagne khu nghỉ dưỡng osaka đồi thông khuôn viên 1.168m²–1.200m² — phường 3) | 78 dong da (dai biet thu phap da che bretagne khu nghi duong osaka doi thong khuon vien 1.168m²–1.200m² — phuong 3) | brittany twin-gable split-slate & granite arched pine estate | biet thu phap",
+      "camera_pos": [
+        -325.57,
+        62.86,
+        1790.24
+      ],
+      "target_pos": [
+        -365.0,
+        42.23,
+        1750.0
+      ]
+    },
+    {
       "id": "fv_hb_01_khu_hoa_binh_central_arcade_shophouses",
       "name_vi": "Dãy Phố Pháp Vòm Cuốn & Mái Đá Chẻ Mansard Trung Tâm Khu Hòa Bình (Số 01–09 Khu Hòa Bình, Phường 1)",
       "name_en": "Khu Hoa Binh Central French Colonial Commercial Arcade & Mansard Shophouse Row (01-09 Khu Hoa Binh)",
@@ -9488,6 +10328,90 @@
         -1519.18,
         1.75,
         -138.12
+      ]
+    },
+    {
+      "id": "fv_ysn10e_08_yersin_18_normandy_178m2_lake_villa",
+      "name_vi": "Biệt Thự Pháp Cổ Số 18 Yersin — Gần Hồ Xuân Hương Khuôn Viên 178,43m² (10,67m x 16,72m) Kiến Trúc Normandy (Phường 10)",
+      "name_en": "Villa No. 18 Yersin — 178.43m2 (10.67m x 16.72m) Normandy Fish-Scale Clay Tile Garden Villa (Ward 10, Dalat)",
+      "category": "villa",
+      "tile_id": "T_E01_N00",
+      "ring": 0,
+      "elev_msl_m": 1504.5,
+      "description_vi": "Biệt thự Pháp cổ tại 18 Yersin (Biệt Thự Pháp Cổ Normandy Sân Vườn Gần Hồ Xuân Hương Khuôn Viên 178,43m² (10,67m x 16,72m) — Phường 10), phong cách Normandy Fish-Scale Clay Tile & Lucarne Dormer Hillside Villa, mái fish scale clay, xây dựng khoảng năm 1938 (ô T_E01_N00, cao độ 1504.5m MSL).",
+      "search_key": "biệt thự pháp cổ số 18 yersin — gần hồ xuân hương khuôn viên 178,43m² (10,67m x 16,72m) kiến trúc normandy (phường 10) | biet thu phap co so 18 yersin — gan ho xuan huong khuon vien 178,43m² (10,67m x 16,72m) kien truc normandy (phuong 10) | villa no. 18 yersin — 178.43m2 (10.67m x 16.72m) normandy fish-scale clay tile garden villa (ward 10, dalat) | t_e01_n00 | 18 yersin (biệt thự pháp cổ normandy sân vườn gần hồ xuân hương khuôn viên 178,43m² (10,67m x 16,72m) — phường 10) | 18 yersin (biet thu phap co normandy san vuon gan ho xuan huong khuon vien 178,43m² (10,67m x 16,72m) — phuong 10) | normandy fish-scale clay tile & lucarne dormer hillside villa | biet thu phap",
+      "camera_pos": [
+        1090.5,
+        63.45,
+        -321.75
+      ],
+      "target_pos": [
+        1045.0,
+        50.95,
+        -355.0
+      ]
+    },
+    {
+      "id": "fv_ysn9e_09_yersin_34_savoy_292m2_14m_frontage_chalet",
+      "name_vi": "Biệt Thự Pháp Cổ Số 34 Yersin — Mặt Tiền Ngang 14m Khuôn Viên 292m²–300m² Kiến Trúc Savoy – Bretagne (Phường 9)",
+      "name_en": "Villa No. 34 Yersin — 292m2 (14m Frontage) Savoy Split-Stone & Timber Highland Chalet (Ward 9, Dalat)",
+      "category": "villa",
+      "tile_id": "T_E01_N00",
+      "ring": 0,
+      "elev_msl_m": 1506.3,
+      "description_vi": "Biệt thự Pháp cổ tại 34 Yersin (Biệt Thự Pháp Cổ Savoy – Bretagne Mặt Tiền Ngang 14m Khuôn Viên 292m²–300m² — Phường 9), phong cách Savoy Split-Stone Plinth & Timber Highland Chalet, mái brittany slate, xây dựng khoảng năm 1939 (ô T_E01_N00, cao độ 1506.3m MSL).",
+      "search_key": "biệt thự pháp cổ số 34 yersin — mặt tiền ngang 14m khuôn viên 292m²–300m² kiến trúc savoy – bretagne (phường 9) | biet thu phap co so 34 yersin — mat tien ngang 14m khuon vien 292m²–300m² kien truc savoy – bretagne (phuong 9) | villa no. 34 yersin — 292m2 (14m frontage) savoy split-stone & timber highland chalet (ward 9, dalat) | t_e01_n00 | 34 yersin (biệt thự pháp cổ savoy – bretagne mặt tiền ngang 14m khuôn viên 292m²–300m² — phường 9) | 34 yersin (biet thu phap co savoy – bretagne mat tien ngang 14m khuon vien 292m²–300m² — phuong 9) | savoy split-stone plinth & timber highland chalet | biet thu phap",
+      "camera_pos": [
+        1189.11,
+        63.98,
+        -327.82
+      ],
+      "target_pos": [
+        1146.0,
+        51.48,
+        -364.25
+      ]
+    },
+    {
+      "id": "fv_ysn9e_10_yersin_68_grand_mansard_742m2_garden_estate",
+      "name_vi": "Đại Biệt Phủ Pháp Cổ Số 68 Yersin — Sân Vườn Mặt Tiền 16,8m Khuôn Viên 742,3m² Mái Mansard (Phường 9)",
+      "name_en": "Grand Estate No. 68 Yersin — 742.3m2 (16.8m x 44m) Yersin Boulevard French Neo-Classical Mansard Manor (Ward 9)",
+      "category": "villa",
+      "tile_id": "T_E01_N00",
+      "ring": 0,
+      "elev_msl_m": 1495.8,
+      "description_vi": "Biệt thự Pháp cổ tại 68 Yersin (Đại Biệt Phủ Pháp Mansard Sân Vườn Mặt Tiền 16,8m Khuôn Viên 421m²–742,3m² — Phường 9), phong cách Monumental French Neo-Classical Mansard Slate & Arched Colonnade Manor, mái mansard slate, xây dựng khoảng năm 1939 (ô T_E01_N00, cao độ 1495.8m MSL).",
+      "search_key": "đại biệt phủ pháp cổ số 68 yersin — sân vườn mặt tiền 16,8m khuôn viên 742,3m² mái mansard (phường 9) | dai biet phu phap co so 68 yersin — san vuon mat tien 16,8m khuon vien 742,3m² mai mansard (phuong 9) | grand estate no. 68 yersin — 742.3m2 (16.8m x 44m) yersin boulevard french neo-classical mansard manor (ward 9) | t_e01_n00 | 68 yersin (đại biệt phủ pháp mansard sân vườn mặt tiền 16,8m khuôn viên 421m²–742,3m² — phường 9) | 68 yersin (dai biet phu phap mansard san vuon mat tien 16,8m khuon vien 421m²–742,3m² — phuong 9) | monumental french neo-classical mansard slate & arched colonnade manor | biet thu phap",
+      "camera_pos": [
+        1295.4,
+        60.73,
+        -290.67
+      ],
+      "target_pos": [
+        1255.0,
+        48.23,
+        -330.0
+      ]
+    },
+    {
+      "id": "fv_ysn_09_yersin_26k_savoy_313m2_chalet",
+      "name_vi": "Biệt Thự Pháp Cổ Số 26K Yersin — Khuôn Viên Sân Vườn KQH Yersin 313m² Kiến Trúc Savoy – Bretagne (Phường 9)",
+      "name_en": "Villa No. 26K Yersin — 313m2 Yersin Heritage Quarter Savoy Split-Stone & Timber Chalet (Ward 9, Dalat)",
+      "category": "villa",
+      "tile_id": "T_E01_N00",
+      "ring": 0,
+      "elev_msl_m": 1491.2,
+      "description_vi": "Biệt thự Pháp cổ tại 26K Yersin (Biệt Thự Pháp Savoy – Bretagne Sân Vườn KQH Yersin Khuôn Viên 313m² — Phường 9), phong cách Savoy Split-Stone Plinth & Timber Highland Chalet, mái brittany slate, xây dựng khoảng năm 1940 (ô T_E01_N00, cao độ 1491.2m MSL).",
+      "search_key": "biệt thự pháp cổ số 26k yersin — khuôn viên sân vườn kqh yersin 313m² kiến trúc savoy – bretagne (phường 9) | biet thu phap co so 26k yersin — khuon vien san vuon kqh yersin 313m² kien truc savoy – bretagne (phuong 9) | villa no. 26k yersin — 313m2 yersin heritage quarter savoy split-stone & timber chalet (ward 9, dalat) | t_e01_n00 | 26k yersin (biệt thự pháp savoy – bretagne sân vườn kqh yersin khuôn viên 313m² — phường 9) | 26k yersin (biet thu phap savoy – bretagne san vuon kqh yersin khuon vien 313m² — phuong 9) | savoy split-stone plinth & timber highland chalet | biet thu phap",
+      "camera_pos": [
+        1387.55,
+        59.19,
+        -290.16
+      ],
+      "target_pos": [
+        1340.0,
+        46.69,
+        -320.0
       ]
     },
     {

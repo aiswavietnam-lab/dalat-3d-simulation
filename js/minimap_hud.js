@@ -256,6 +256,7 @@
       this.ctx = this.canvas ? this.canvas.getContext('2d') : null;
       this.rangeRadiusM = 3400.0; // Mặc định hiển thị RING_0 + viền RING_1 (6.8km x 6.8km)
       this.activeRingMode = 0; // 0 -> RING_0 (6.8km), 1 -> RING_1 (14.5km), 2 -> RING_2 (30km)
+      this.collapsed = window.innerWidth <= 768;
 
       // Trạng thái Tour bay tự động
       this.tourActive = false;
@@ -267,11 +268,63 @@
       this.selectedLandmarkId = null;
 
       this._bindMinimapEvents();
+      this._syncCollapseState();
       this._bindPopupEvents();
       this._bindTourEvents();
     }
 
+    isCollapsed() {
+      return Boolean(this.collapsed);
+    }
+
+    _syncCollapseState() {
+      const panel = document.getElementById('minimap-panel');
+      const btn = document.getElementById('minimap-collapse-btn');
+      if (panel) {
+        panel.classList.toggle('is-collapsed', this.collapsed);
+      }
+      document.body.classList.toggle('minimap-collapsed', this.collapsed);
+      if (btn) {
+        btn.setAttribute('aria-expanded', String(!this.collapsed));
+        btn.setAttribute(
+          'aria-label',
+          this.collapsed ? 'Mở rộng Radar Minimap' : 'Thu gọn Radar Minimap'
+        );
+        btn.title = this.collapsed
+          ? 'Mở rộng Radar LOD (Phím M)'
+          : 'Thu gọn Radar LOD (Phím M)';
+      }
+    }
+
+    toggleCollapse(forceState) {
+      const next = typeof forceState === 'boolean' ? forceState : !this.collapsed;
+      if (next === this.collapsed) return this.collapsed;
+      this.collapsed = next;
+      this._syncCollapseState();
+      if (!this.collapsed) {
+        this.update();
+      }
+      return this.collapsed;
+    }
+
     _bindMinimapEvents() {
+      const collapseBtn = document.getElementById('minimap-collapse-btn');
+      if (collapseBtn) {
+        collapseBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          this.toggleCollapse();
+        });
+      }
+
+      const minimapPanel = document.getElementById('minimap-panel');
+      if (minimapPanel) {
+        minimapPanel.addEventListener('click', (e) => {
+          if (this.collapsed && !e.target.closest('#minimap-collapse-btn')) {
+            this.toggleCollapse(false);
+          }
+        });
+      }
+
       // Nút đổi tầm bao quát Radar (RING_0 / RING_1 / RING_2)
       document.querySelectorAll('[data-minimap-ring]').forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -538,7 +591,7 @@
      * ======================================================================== */
 
     update() {
-      if (!this.ctx || !this.canvas) return;
+      if (this.collapsed || !this.ctx || !this.canvas) return;
       const ctx = this.ctx;
       const W = this.canvas.width;
       const H = this.canvas.height;

@@ -38,22 +38,22 @@
       },
       "bbox_gltf_m": {
         "min": [
-          259.624,
-          -125.257,
+          290.96,
+          -129.326,
           3920.989
         ],
         "max": [
-          734.656,
+          677.967,
           -54.54,
-          4399.631
+          4352.842
         ]
       },
-      "size_bytes": 1287492,
-      "sha256": "832b3a30c1eb4e1feba35923b00b7724f7331850713dc8f573085197afeebe52",
+      "size_bytes": 1764356,
+      "sha256": "9882811a40fb7af76de4222fb30480b100379f087043eefedba78e5ec4c75463",
       "nodes": 10,
       "materials": 10,
       "embedded_textures": 7,
-      "triangles": 20405,
+      "triangles": 22576,
       "has_forbidden_transmission": false
     },
     {
@@ -82,22 +82,22 @@
       },
       "bbox_gltf_m": {
         "min": [
-          1112.825,
-          -317.827,
-          6639.902
+          1136.613,
+          -312.581,
+          6679.29
         ],
         "max": [
-          1489.608,
-          -200.321,
-          7160.637
+          1474.737,
+          -206.595,
+          7096.307
         ]
       },
-      "size_bytes": 752316,
-      "sha256": "9926ffb5bcb36bd436dcf52ff4a2447bb48dc12080928477674a1ad1ac1a8086",
+      "size_bytes": 1199624,
+      "sha256": "919ca98efc54e4073637821fdd0b2fc6397f0b1198aab2df3ed7fbcd119d1897",
       "nodes": 9,
       "materials": 9,
       "embedded_textures": 7,
-      "triangles": 8214,
+      "triangles": 11266,
       "has_forbidden_transmission": false
     },
     {
@@ -112,19 +112,19 @@
       "water_alignment_ref": "02_ASSETS_3D/water_bodies/water_thac_cam_ly_phuong_5.glb",
       "bbox_gltf_m": {
         "min": [
-          -3267.93,
-          12.94,
-          -953.445
+          -3268.276,
+          12.592,
+          -948.1
         ],
         "max": [
-          -3192.085,
-          25.88,
-          -878.746
+          -3186.399,
+          26.74,
+          -875.7
         ]
       },
-      "size_bytes": 295392,
-      "sha256": "6af91693b41fbef9eefe2726f92b5c506dd0b58382273c78417ea8ddafd2179b",
-      "triangles": 4488,
+      "size_bytes": 679728,
+      "sha256": "534f40d7edad2240ce101d536537cbed9b0929de435ff012a6d84ff528a16f5a",
+      "triangles": 7212,
       "has_forbidden_transmission": false
     },
     {
@@ -140,18 +140,18 @@
       "bbox_gltf_m": {
         "min": [
           -12196.7,
-          -574.798,
-          12853.688
+          -560.2,
+          12845.918
         ],
         "max": [
-          -12112.748,
-          -533.464,
-          12932.078
+          -12103.0,
+          -530.746,
+          12930.603
         ]
       },
-      "size_bytes": 294356,
-      "sha256": "0d6ac395ba541245486da4d1f707bd53c500de5e3f89061f667d32a825eefcb6",
-      "triangles": 4484,
+      "size_bytes": 383584,
+      "sha256": "652e6c936937ded71b971b248aa7743953169ef46ac95ad49d84c483e46abe3a",
+      "triangles": 4270,
       "has_forbidden_transmission": false
     }
   ]

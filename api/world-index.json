@@ -4,7 +4,7 @@
   "dem_source": "ESA Copernicus GLO-30 DEM + Official OSM API v0.6 + Esri World Imagery",
   "static_build": true,
   "has_real_assets": true,
-  "total_glb_count": 815,
+  "total_glb_count": 847,
   "discovered_tile_ids": [
     "T_E00_N00",
     "T_E00_N01",
@@ -325,7 +325,7 @@
     "water_bodies": 56,
     "vegetation_models": 18,
     "vegetation_instances": 220,
-    "landmarks": 199,
+    "landmarks": 231,
     "lakeside_props": 30,
     "urban_props": 30,
     "roads_infrastructure": 33,
@@ -1567,7 +1567,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/water_bodies/water_thac_cam_ly_phuong_5.glb",
-        "size_bytes": 70076
+        "size_bytes": 70048
       },
       {
         "id": "water_thac_cay_cau_phu_hoi",
@@ -1615,7 +1615,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/water_bodies/water_thac_datanla.glb",
-        "size_bytes": 67732
+        "size_bytes": 67704
       },
       {
         "id": "water_thac_gougah_duc_trong",
@@ -1687,7 +1687,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S03",
         "url": "./assets/water_bodies/water_thac_prenn.glb",
-        "size_bytes": 61100
+        "size_bytes": 61072
       },
       {
         "id": "water_thac_voi_lam_ha",
@@ -1695,7 +1695,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_S06",
         "url": "./assets/water_bodies/water_thac_voi_lam_ha.glb",
-        "size_bytes": 63788
+        "size_bytes": 63760
       },
       {
         "id": "cliff_thac_cam_ly_heritage_gorge",
@@ -1703,7 +1703,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/natural_wonders_pbr/cliff_thac_cam_ly_heritage_gorge.glb",
-        "size_bytes": 735860
+        "size_bytes": 679728
       },
       {
         "id": "cliff_thac_datanla_alpine_coaster",
@@ -1711,7 +1711,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/natural_wonders_pbr/cliff_thac_datanla_alpine_coaster.glb",
-        "size_bytes": 1856460
+        "size_bytes": 1764356
       },
       {
         "id": "cliff_thac_prenn_curtain_grotto",
@@ -1719,7 +1719,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S03",
         "url": "./assets/natural_wonders_pbr/cliff_thac_prenn_curtain_grotto.glb",
-        "size_bytes": 752316
+        "size_bytes": 1199624
       },
       {
         "id": "cliff_thac_voi_lieng_rowoa_canyon",
@@ -1727,7 +1727,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_S06",
         "url": "./assets/natural_wonders_pbr/cliff_thac_voi_lieng_rowoa_canyon.glb",
-        "size_bytes": 294356
+        "size_bytes": 383584
       }
     ],
     "vegetation_models": [
@@ -3793,6 +3793,57 @@
         "is_french_villa": false
       },
       {
+        "id": "ultra_lm_102_nha_tho_tin_lanh_da_lat_nguyen_van_troi",
+        "filename": "ultra_lm_102_nha_tho_tin_lanh_da_lat_nguyen_van_troi.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_102_nha_tho_tin_lanh_da_lat_nguyen_van_troi.glb",
+        "size_bytes": 244992,
+        "gltf_position": [
+          -986.624,
+          21.759,
+          -454.295
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "Nhà thờ Tin Lành Đà Lạt",
+        "name_en": "Da Lat Evangelical Church & Twin-Gable Sanctuary (1926/2012, 72 Nguyen Van Troi Street, Ward 1, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_105_truong_tieu_hoc_doan_thi_diem_nam_ky_khoi_nghia_dalat",
+        "filename": "ultra_lm_105_truong_tieu_hoc_doan_thi_diem_nam_ky_khoi_nghia_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_105_truong_tieu_hoc_doan_thi_diem_nam_ky_khoi_nghia_dalat.glb",
+        "size_bytes": 46228,
+        "gltf_position": [
+          -903.277,
+          12.918,
+          -309.58
+        ],
+        "rotation_y_rad": -3.054326,
+        "name_vi": "Tiểu học Đoàn Thị Điểm",
+        "name_en": "Doan Thi Diem Primary School Campus (Est. 1937, 02 Nam Ky Khoi Nghia Street, Ward 1, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_108_muong_thanh_holiday_dalat_hotel_phan_boi_chau",
+        "filename": "ultra_lm_108_muong_thanh_holiday_dalat_hotel_phan_boi_chau.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_108_muong_thanh_holiday_dalat_hotel_phan_boi_chau.glb",
+        "size_bytes": 124744,
+        "gltf_position": [
+          -594.545,
+          17.195,
+          -376.371
+        ],
+        "rotation_y_rad": -3.106686,
+        "name_vi": "KS Mường Thanh Holiday",
+        "name_en": "Muong Thanh Holiday Dalat 4-Star Heritage Hotel (42 Phan Boi Chau Street, Ward 1/2, Da Lat)",
+        "is_french_villa": false
+      },
+      {
         "id": "ultra_lm_10_domaine_de_marie",
         "filename": "ultra_lm_10_domaine_de_marie.glb",
         "ext": ".glb",
@@ -3807,6 +3858,40 @@
         "rotation_y_rad": -1.082104,
         "name_vi": "Nhà thờ Domaine de Marie (Nhà thờ Mai Anh) Ultra-LOD0 (Mái Dốc Nhà Rông Tây Nguyên, Tường Vôi Hồng Normandie, Cửa Sổ Hoa Hồng & Tu Viện Vinh Sơn)",
         "name_en": "Domaine de Marie Rose-Pink Rong-Roof Chapel & Convent Ultra-LOD0 Masterpiece",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_116_merperle_dalat_hotel_hung_vuong_phuong_10",
+        "filename": "ultra_lm_116_merperle_dalat_hotel_hung_vuong_phuong_10.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_116_merperle_dalat_hotel_hung_vuong_phuong_10.glb",
+        "size_bytes": 93036,
+        "gltf_position": [
+          1585.42,
+          23.431,
+          -215.64
+        ],
+        "rotation_y_rad": -2.984513,
+        "name_vi": "KS MerPerle Dalat",
+        "name_en": "Golf Valley Hotel - Nesta Valley Dalat 4-Star Landmark Hotel (94 Bui Thi Xuan Street, Ward 2, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_117_truong_tieu_hoc_phan_nhu_thach_quang_trung_dalat",
+        "filename": "ultra_lm_117_truong_tieu_hoc_phan_nhu_thach_quang_trung_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_117_truong_tieu_hoc_phan_nhu_thach_quang_trung_dalat.glb",
+        "size_bytes": 67996,
+        "gltf_position": [
+          -412.85,
+          10.245,
+          -185.4
+        ],
+        "rotation_y_rad": -3.036873,
+        "name_vi": "Tiểu học Phan Như Thạch",
+        "name_en": "Me Linh Primary School Campus (29 Ba Trieu Street, Ward 3/4, Da Lat)",
         "is_french_villa": false
       },
       {
@@ -3827,6 +3912,40 @@
         "is_french_villa": false
       },
       {
+        "id": "ultra_lm_120_hotel_colline_phan_boi_chau_dalat",
+        "filename": "ultra_lm_120_hotel_colline_phan_boi_chau_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_120_hotel_colline_phan_boi_chau_dalat.glb",
+        "size_bytes": 136968,
+        "gltf_position": [
+          -938.2,
+          9.471,
+          -295.4
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "Hôtel Colline Đà Lạt",
+        "name_en": "Golf Valley Hotel - Nesta Valley Dalat 4-Star Landmark Hotel (94 Bui Thi Xuan Street, Ward 2, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_128_kings_hotel_dalat_bui_thi_xuan_phuong_2",
+        "filename": "ultra_lm_128_kings_hotel_dalat_bui_thi_xuan_phuong_2.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_128_kings_hotel_dalat_bui_thi_xuan_phuong_2.glb",
+        "size_bytes": 51048,
+        "gltf_position": [
+          -186.5,
+          14.737,
+          -524.2
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "KS Kings Hotel Đà Lạt",
+        "name_en": "Golf Valley Hotel - Nesta Valley Dalat 4-Star Landmark Hotel (94 Bui Thi Xuan Street, Ward 2, Da Lat)",
+        "is_french_villa": false
+      },
+      {
         "id": "ultra_lm_12_dalat_palace_heritage",
         "filename": "ultra_lm_12_dalat_palace_heritage.glb",
         "ext": ".glb",
@@ -3841,6 +3960,40 @@
         "rotation_y_rad": -0.383972,
         "name_vi": "Khách sạn Lịch sử Dalat Palace Heritage 1922 / Langbian Palace Ultra-LOD0 (Kiến Trúc Belle Époque & Mái Mansard Đá Ardoise)",
         "name_en": "Dalat Palace Heritage Hotel 1922 (Langbian Palace) Ultra-LOD0 Masterpiece",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_132_saigon_dalat_hotel_hoang_van_thu_ba_thang_hai",
+        "filename": "ultra_lm_132_saigon_dalat_hotel_hoang_van_thu_ba_thang_hai.glb",
+        "ext": ".glb",
+        "tile_id": "T_W01_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_132_saigon_dalat_hotel_hoang_van_thu_ba_thang_hai.glb",
+        "size_bytes": 90488,
+        "gltf_position": [
+          -1145.2,
+          -2.594,
+          215.4
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "KS Sài Gòn – Đà Lạt",
+        "name_en": "Golf Valley Hotel - Nesta Valley Dalat 4-Star Landmark Hotel (94 Bui Thi Xuan Street, Ward 2, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_136_iris_dalat_hotel_phan_nhu_thach_phuong_1",
+        "filename": "ultra_lm_136_iris_dalat_hotel_phan_nhu_thach_phuong_1.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_136_iris_dalat_hotel_phan_nhu_thach_phuong_1.glb",
+        "size_bytes": 71908,
+        "gltf_position": [
+          -628.4,
+          19.945,
+          -342.6
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "KS Iris Dalat Hotel",
+        "name_en": "Golf Valley Hotel - Nesta Valley Dalat 4-Star Landmark Hotel (94 Bui Thi Xuan Street, Ward 2, Da Lat)",
         "is_french_villa": false
       },
       {
@@ -3861,6 +4014,23 @@
         "is_french_villa": false
       },
       {
+        "id": "ultra_lm_148_khach_san_rum_vang_ii_le_dai_hanh_phuong_3_dalat",
+        "filename": "ultra_lm_148_khach_san_rum_vang_ii_le_dai_hanh_phuong_3_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_148_khach_san_rum_vang_ii_le_dai_hanh_phuong_3_dalat.glb",
+        "size_bytes": 76680,
+        "gltf_position": [
+          -759.02,
+          -2.275,
+          135.698
+        ],
+        "rotation_y_rad": -3.106686,
+        "name_vi": "KS Rùm Vàng II",
+        "name_en": "Rum Vang II Hotel Dalat (Central Xuan Huong Lake & Con Ga Cathedral View Landmark Hotel, 24 Le Dai Hanh Street, Ward 3, Da Lat)",
+        "is_french_villa": false
+      },
+      {
         "id": "ultra_lm_14_vuon_hoa_tp",
         "filename": "ultra_lm_14_vuon_hoa_tp.glb",
         "ext": ".glb",
@@ -3875,6 +4045,40 @@
         "rotation_y_rad": -3.490659,
         "name_vi": "Vườn Hoa Thành Phố Đà Lạt Ultra-LOD0 (Cổng Vòm Kết Hoa 3 Nhịp, Đài Phun Nước 24 Vòi & Cụm 4 Nhà Kính Hoa Lan)",
         "name_en": "Da Lat City Botanical Flower Park (1966/1985) Ultra-LOD0 Masterpiece",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_152_la_sapinette_hotel_phan_chu_trinh_phuong_9_dalat",
+        "filename": "ultra_lm_152_la_sapinette_hotel_phan_chu_trinh_phuong_9_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_152_la_sapinette_hotel_phan_chu_trinh_phuong_9_dalat.glb",
+        "size_bytes": 118304,
+        "gltf_position": [
+          1440.98,
+          39.459,
+          -710.33
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "KS La Sapinette",
+        "name_en": "La Sapinette Hotel Dalat (4-Star 83-Room French Art Nouveau Landmark Hotel, 01 Phan Chu Trinh Street, Ward 9, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_156_sandals_flora_hotel_nguyen_thi_minh_khai_dalat",
+        "filename": "ultra_lm_156_sandals_flora_hotel_nguyen_thi_minh_khai_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_156_sandals_flora_hotel_nguyen_thi_minh_khai_dalat.glb",
+        "size_bytes": 2386676,
+        "gltf_position": [
+          -909.277,
+          5.412,
+          -198.26
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "KS Sandals Flora",
+        "name_en": "Sandals Flora Hotel Dalat (Botanical Boutique Hotel at Da Lat Night Market, 18 Nguyen Thi Minh Khai Street, Ward 1, Da Lat)",
         "is_french_villa": false
       },
       {
@@ -3895,6 +4099,40 @@
         "is_french_villa": false
       },
       {
+        "id": "ultra_lm_160_ttc_hotel_golf_3_nguyen_thi_minh_khai_dalat",
+        "filename": "ultra_lm_160_ttc_hotel_golf_3_nguyen_thi_minh_khai_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_160_ttc_hotel_golf_3_nguyen_thi_minh_khai_dalat.glb",
+        "size_bytes": 2383712,
+        "gltf_position": [
+          -845.04,
+          4.084,
+          -131.468
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "KS TTC Hotel Đà Lạt",
+        "name_en": "TTC Hotel - Da Lat / Golf 3 Hotel (4-Star Landmark Hotel at Da Lat Central Market, 04 Nguyen Thi Minh Khai Street, Ward 1, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_164_marigold_hotel_dalat_bui_thi_xuan_phuong_2",
+        "filename": "ultra_lm_164_marigold_hotel_dalat_bui_thi_xuan_phuong_2.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_164_marigold_hotel_dalat_bui_thi_xuan_phuong_2.glb",
+        "size_bytes": 2383056,
+        "gltf_position": [
+          -594.545,
+          21.977,
+          -643.538
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "KS Marigold Đà Lạt",
+        "name_en": "Marigold Hotel Dalat (4-Star Landmark Hotel on Bui Thi Xuan Street, 83 Bui Thi Xuan, Ward 2, Da Lat)",
+        "is_french_villa": false
+      },
+      {
         "id": "ultra_lm_16_chua_linh_phuoc",
         "filename": "ultra_lm_16_chua_linh_phuoc.glb",
         "ext": ".glb",
@@ -3909,6 +4147,23 @@
         "rotation_y_rad": -3.141593,
         "name_vi": "Chùa Linh Phước (Chùa Ve Chai Trại Mát) Ultra-LOD0 (Bảo Tháp 7 Tầng 37m, Đại Hồng Chung 8.500kg, Rồng Khảm Sành 49m & Tượng Quán Thế Âm 600.000 Hoa Bất Tử)",
         "name_en": "Linh Phuoc Ceramic Mosaic Pagoda Ultra-LOD0 Masterpiece",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_174_tu_vien_dong_thanh_phaolo_thanh_chartres_tran_phu_dalat",
+        "filename": "ultra_lm_174_tu_vien_dong_thanh_phaolo_thanh_chartres_tran_phu_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_174_tu_vien_dong_thanh_phaolo_thanh_chartres_tran_phu_dalat.glb",
+        "size_bytes": 250096,
+        "gltf_position": [
+          -768.802,
+          14.519,
+          547.581
+        ],
+        "rotation_y_rad": -3.001966,
+        "name_vi": "Tu viện Thánh Phaolô",
+        "name_en": "Sisters of Saint Paul of Chartres Provincial Convent & Chapel Da Lat (Soeurs de Saint-Paul de Chartres - SPC, 20 Tran Phu Street, Ward 3, Da Lat)",
         "is_french_villa": false
       },
       {
@@ -3929,6 +4184,23 @@
         "is_french_villa": false
       },
       {
+        "id": "ultra_lm_180_sandals_lily_hotel_tang_bat_ho_phuong_1_dalat",
+        "filename": "ultra_lm_180_sandals_lily_hotel_tang_bat_ho_phuong_1_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_180_sandals_lily_hotel_tang_bat_ho_phuong_1_dalat.glb",
+        "size_bytes": 2385328,
+        "gltf_position": [
+          -915.277,
+          6.161,
+          -265.052
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "KS Sandals Lily",
+        "name_en": "Sandals Lily Hotel Dalat — DoiDep 4-Star Contemporary Neoclassical Hotel (12 Tang Bat Ho Street, Ward 1 - Hoa Binh Center, Da Lat)",
+        "is_french_villa": false
+      },
+      {
         "id": "ultra_lm_18_phan_vien_sinh_hoc",
         "filename": "ultra_lm_18_phan_vien_sinh_hoc.glb",
         "ext": ".glb",
@@ -3943,6 +4215,23 @@
         "rotation_y_rad": -1.134464,
         "name_vi": "Phân viện Sinh học Tây Nguyên (Bảo tàng Sinh học Đồi Tùng Lâm 1950) Ultra-LOD0 (Lâu Đài Đá Chẻ Gothic Pháp 4 Tầng 115 Phòng)",
         "name_en": "Tay Nguyen Institute of Scientific Research (1950 Gothic Stone Monastery) Ultra-LOD0 Masterpiece",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_190_tu_vien_hoi_dong_men_thanh_gia_tran_quoc_toan_dalat",
+        "filename": "ultra_lm_190_tu_vien_hoi_dong_men_thanh_gia_tran_quoc_toan_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_190_tu_vien_hoi_dong_men_thanh_gia_tran_quoc_toan_dalat.glb",
+        "size_bytes": 244640,
+        "gltf_position": [
+          -277.594,
+          15.046,
+          -415.333
+        ],
+        "rotation_y_rad": -3.001966,
+        "name_vi": "Tu viện Mến Thánh Giá",
+        "name_en": "Lovers of the Holy Cross of Da Lat Convent & Chapel Campus (Amantes de la Croix de Da Lat, 09 Tran Quoc Toan Street, Xuan Huong Lakefront, Da Lat)",
         "is_french_villa": false
       },
       {
@@ -4334,7 +4623,7 @@
           -951.9
         ],
         "rotation_y_rad": -2.879793,
-        "name_vi": "Giáo hoàng Học viện Thánh Piô X Đà Lạt — Di Sản Kiến Trúc Đại Học Triết Học & Thần Học Dòng Tên (Pontificium Collegium Pii X Dalat — Societas Jesu SJ, Thành Lập Ngày 13/09/1958 & Xây Dựng Năm 1961–1963 Theo Đồ Án KTS Tô Công Văn Trên Khuôn Viên Đồi Thông 8 Hecta Đường Phù Đổng Thiên Vương – Đinh Tiên Hoàng, Phường 8 / Phường Lâm Viên, TP. Đà Lạt — Khu Nguyện Đường & Học Viện Kiến Trúc Hiện Đại Cao Nguyên Phối Đá Cắt Pháp Kem Ngà, Hệ Lam Chắn Nắng Brise-Soleil, Tháp Chuông Cao 32.3m Gắn Huy Hiệu Mặt Trời Tỏa Sáng IHS Dòng Tên & Thư Viện 50,000 Đầu Sách — VÒNG 2 DEEP POLISH LÔ SỐ CHÍNH PHƯƠNG 49: CÁN MỐC #202 [= 2×101] MANIFEST, 194/344 [= 97/172 = 56.40%] MÔ HÌNH VÒNG 2 & CHÍNH THỨC VƯỢT >57.5% VÙNG LÕI RING_0+1 VỚI 194/336 [= 57.74% > 57.5%]!)",
+        "name_vi": "Giáo hoàng Học viện Thánh Piô X Đà Lạt",
         "name_en": "Pontifical College of St. Pius X Da Lat — Historic Jesuit Theological & Philosophical Institute (Societas Jesu - SJ, Established 1958, Ward 8, Da Lat)",
         "is_french_villa": false,
         "architectural_style": "Mid-Century Vietnamese Modernist Religious-Academic & Brise-Soleil Architecture (1957-1959)",
@@ -4398,6 +4687,23 @@
         "description_vi": "Trải dài dưới tán thông cổ thụ dọc đại lộ di sản Trần Hưng Đạo, Làng Biệt thự Pháp cổ Cadasa (số 14–16–18 Trần Hưng Đạo) quy tụ những tuyệt tác kiến trúc biệt thự miền Bắc nước Pháp thập niên 1920–1930 với khung gỗ colombage vùng Normandy, mái lệch Basque, lò sưởi ống khói đá chẻ và vườn hoa hồng cổ điển."
       },
       {
+        "id": "ultra_lm_41_vien_nghien_cuu_hat_nhan_dalat",
+        "filename": "ultra_lm_41_vien_nghien_cuu_hat_nhan_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N01",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_41_vien_nghien_cuu_hat_nhan_dalat.glb",
+        "size_bytes": 1568432,
+        "gltf_position": [
+          340.252,
+          3.52,
+          -1546.822
+        ],
+        "rotation_y_rad": -3.752458,
+        "name_vi": "Viện Nghiên cứu Hạt nhân",
+        "name_en": "Dalat Nuclear Research Institute & TRIGA Mark II Reactor (1963, Architect Ngo Viet Thu)",
+        "is_french_villa": false
+      },
+      {
         "id": "ultra_lm_42_nha_tho_thanh_mau",
         "filename": "ultra_lm_42_nha_tho_thanh_mau.glb",
         "ext": ".glb",
@@ -4434,6 +4740,23 @@
         "is_french_villa": false,
         "architectural_style": "Traditional Vietnamese Imperial Sắc Tứ Pagoda & Ceramic Mosaic Dragon Architecture (1931-1938)",
         "description_vi": "Được Hòa thượng Thích Nhân Thứ khai sơn năm 1931 tại số 133 Hai Bà Trưng và được vua Bảo Đại ban biển 'Sắc tứ Linh Quang Tự' năm 1938, Chùa Linh Quang là ngôi tổ đình Phật giáo đầu tiên đặt nền móng tại Đà Lạt với nghệ thuật khảm sành sứ tứ linh tinh xảo, bảo tháp 3 tầng và tượng Quán Thế Âm cưỡi voi trắng."
+      },
+      {
+        "id": "ultra_lm_43_thap_vien_thong_buu_dien_dalat",
+        "filename": "ultra_lm_43_thap_vien_thong_buu_dien_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_43_thap_vien_thong_buu_dien_dalat.glb",
+        "size_bytes": 1451044,
+        "gltf_position": [
+          -711.941,
+          18.261,
+          360.984
+        ],
+        "rotation_y_rad": -2.96706,
+        "name_vi": "Tháp Viễn thông Trần Phú",
+        "name_en": "Dalat 90m Eiffel Telecommunication Tower & VNPT Central Post Office (06-08 Tran Phu)",
+        "is_french_villa": false
       },
       {
         "id": "ultra_lm_44_hoc_vien_luc_quan_dalat",
@@ -4474,6 +4797,23 @@
         "description_vi": "Nằm yên bình trên sườn đồi thông Chi Lăng (số 7 Ngô Văn Sở, Phường 9) trên trục đường dẫn về Hồ Than Thở, Nhà thờ Giáo xứ Chi Lăng gây ấn tượng với tháp chuông chóp nhọn cao 21m, mặt đứng đá chẻ Đà Lạt kết hợp tường vàng kem ấm áp và hàng thông cổ thụ bao quanh."
       },
       {
+        "id": "ultra_lm_45_trung_tam_hanh_chinh_tinh_lam_dong",
+        "filename": "ultra_lm_45_trung_tam_hanh_chinh_tinh_lam_dong.glb",
+        "ext": ".glb",
+        "tile_id": "T_W01_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_45_trung_tam_hanh_chinh_tinh_lam_dong.glb",
+        "size_bytes": 1646468,
+        "gltf_position": [
+          -1487.614,
+          17.219,
+          402.865
+        ],
+        "rotation_y_rad": -2.879793,
+        "name_vi": "TT Hành chính Lâm Đồng",
+        "name_en": "Lam Dong Provincial Administrative Center & Tran Phu Hill Plaza (36 Tran Phu)",
+        "is_french_villa": false
+      },
+      {
         "id": "ultra_lm_46_ho_than_tho_doi_thong_hai_mo",
         "filename": "ultra_lm_46_ho_than_tho_doi_thong_hai_mo.glb",
         "ext": ".glb",
@@ -4491,6 +4831,23 @@
         "is_french_villa": false,
         "architectural_style": "Romantic Pine-Hill Memorial Pavilion, Lakeside Gazebo & Biofresh Glasshouse Landscape Architecture",
         "description_vi": "Cách trung tâm Đà Lạt khoảng 6 km về phía Đông Bắc cuối đường Hồ Xuân Hương, Khu du lịch Hồ Than Thở và Đồi Thông Hai Mộ là thắng cảnh thơ mộng gắn liền với rừng thông rì rào bên mặt hồ tĩnh lặng, khu mộ đôi tưởng niệm chuyện tình 1956, nhà thủy tạ và vườn dâu Biofresh."
+      },
+      {
+        "id": "ultra_lm_47_nha_thieu_nhi_lam_dong_khan_dai_trang",
+        "filename": "ultra_lm_47_nha_thieu_nhi_lam_dong_khan_dai_trang.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_47_nha_thieu_nhi_lam_dong_khan_dai_trang.glb",
+        "size_bytes": 1452716,
+        "gltf_position": [
+          -376.723,
+          3.626,
+          -643.538
+        ],
+        "rotation_y_rad": -2.443461,
+        "name_vi": "Nhà Thiếu Nhi Lâm Đồng",
+        "name_en": "Lam Dong Provincial Youth Activity Center & White Curved Amphitheater (13 Dinh Tien Hoang)",
+        "is_french_villa": false
       },
       {
         "id": "ultra_lm_47_san_van_dong_da_lat",
@@ -4517,7 +4874,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_S14",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_48_samten_hills_kinh_luan_dran.glb",
-        "size_bytes": 66240,
+        "size_bytes": 116244,
         "gltf_position": [
           -2322.0,
           -328.268,
@@ -4588,6 +4945,23 @@
         "description_vi": "Được quy hoạch từ năm 1922 và xây dựng hoàn chỉnh vào thập niên 1930 dưới thời Vua Bảo Đại tại số 2 Phù Đổng Thiên Vương, Sân Golf Đồi Cù (Dalat Palace Golf Club) là sân golf đầu tiên của Việt Nam với tòa Clubhouse cổ điển Pháp nhìn ra thảm cỏ Bentgrass xanh mướt và mặt nước Hồ Xuân Hương."
       },
       {
+        "id": "ultra_lm_52_cong_vien_tuong_dai_yersin_bo_ho_xuan_huong",
+        "filename": "ultra_lm_52_cong_vien_tuong_dai_yersin_bo_ho_xuan_huong.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_52_cong_vien_tuong_dai_yersin_bo_ho_xuan_huong.glb",
+        "size_bytes": 1342904,
+        "gltf_position": [
+          391.654,
+          23.432,
+          -198.26
+        ],
+        "rotation_y_rad": -3.403392,
+        "name_vi": "Công viên Yersin",
+        "name_en": "Dr. Alexandre Yersin Monument & Lakeside Park by Xuan Huong Lake",
+        "is_french_villa": false
+      },
+      {
         "id": "ultra_lm_52_nha_tho_ka_don_don_duong",
         "filename": "ultra_lm_52_nha_tho_ka_don_don_duong.glb",
         "ext": ".glb",
@@ -4612,7 +4986,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach.glb",
-        "size_bytes": 68612,
+        "size_bytes": 86696,
         "gltf_position": [
           -1531.178,
           21.74,
@@ -4629,7 +5003,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S03",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort.glb",
-        "size_bytes": 43196,
+        "size_bytes": 54508,
         "gltf_position": [
           -300.485,
           -80.794,
@@ -4646,7 +5020,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong.glb",
-        "size_bytes": 46360,
+        "size_bytes": 58488,
         "gltf_position": [
           -2010.386,
           19.871,
@@ -4658,12 +5032,182 @@
         "is_french_villa": false
       },
       {
+        "id": "ultra_lm_69_truong_thpt_bui_thi_xuan_1952_dalat",
+        "filename": "ultra_lm_69_truong_thpt_bui_thi_xuan_1952_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_69_truong_thpt_bui_thi_xuan_1952_dalat.glb",
+        "size_bytes": 77364,
+        "gltf_position": [
+          -300.485,
+          8.788,
+          -710.33
+        ],
+        "rotation_y_rad": -3.001966,
+        "name_vi": "THPT Bùi Thị Xuân",
+        "name_en": "Bui Thi Xuan Historic High School Campus (1952, 242 Bui Thi Xuan, Ward 2, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_73_truong_thpt_chuyen_thang_long_tran_phu",
+        "filename": "ultra_lm_73_truong_thpt_chuyen_thang_long_tran_phu.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_73_truong_thpt_chuyen_thang_long_tran_phu.glb",
+        "size_bytes": 79208,
+        "gltf_position": [
+          -594.545,
+          -7.137,
+          547.581
+        ],
+        "rotation_y_rad": -2.879793,
+        "name_vi": "THPT Chuyên Thăng Long",
+        "name_en": "Thang Long Specialized High School Campus (10 Tran Phu, Ward 3, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_75_chua_tam_an_bao_thap_vang_dinh_tien_hoang",
+        "filename": "ultra_lm_75_chua_tam_an_bao_thap_vang_dinh_tien_hoang.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_75_chua_tam_an_bao_thap_vang_dinh_tien_hoang.glb",
+        "size_bytes": 276932,
+        "gltf_position": [
+          -616.327,
+          14.777,
+          -309.58
+        ],
+        "rotation_y_rad": -1.954769,
+        "name_vi": "Chùa Tâm Ấn",
+        "name_en": "Tam An Golden Stupa Buddhist Pagoda (1974, 01 Dinh Tien Hoang Street, Ward 2, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_77_truong_thpt_tran_phu_tran_quy_cap_dalat",
+        "filename": "ultra_lm_77_truong_thpt_tran_phu_tran_quy_cap_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E01_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_77_truong_thpt_tran_phu_tran_quy_cap_dalat.glb",
+        "size_bytes": 77364,
+        "gltf_position": [
+          1415.416,
+          25.104,
+          -153.732
+        ],
+        "rotation_y_rad": -3.036873,
+        "name_vi": "THPT Trần Phú",
+        "name_en": "Tran Phu High School Campus (2001, 20 Hung Vuong Street, Ward 10, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_81_truong_thcs_quang_trung_nha_chung_dalat",
+        "filename": "ultra_lm_81_truong_thcs_quang_trung_nha_chung_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_81_truong_thcs_quang_trung_nha_chung_dalat.glb",
+        "size_bytes": 58496,
+        "gltf_position": [
+          -921.277,
+          12.467,
+          469.657
+        ],
+        "rotation_y_rad": -2.932153,
+        "name_vi": "THCS Quang Trung",
+        "name_en": "Quang Trung Secondary School Campus (02-08 Nha Chung Street, Ward 3, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_82_nha_tho_hoc_vien_don_bosco_bui_thi_xuan_dalat",
+        "filename": "ultra_lm_82_nha_tho_hoc_vien_don_bosco_bui_thi_xuan_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_82_nha_tho_hoc_vien_don_bosco_bui_thi_xuan_dalat.glb",
+        "size_bytes": 259616,
+        "gltf_position": [
+          -267.812,
+          18.263,
+          -643.538
+        ],
+        "rotation_y_rad": -3.071779,
+        "name_vi": "Học viện Don Bosco",
+        "name_en": "Salesian Don Bosco Church & Theological Institute (04-36 Bui Thi Xuan Street, Ward 2, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_85_truong_thcs_thpt_tay_son_nha_chung_dalat",
+        "filename": "ultra_lm_85_truong_thcs_thpt_tay_son_nha_chung_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_85_truong_thcs_thpt_tay_son_nha_chung_dalat.glb",
+        "size_bytes": 53616,
+        "gltf_position": [
+          -857.768,
+          12.798,
+          390.137
+        ],
+        "rotation_y_rad": -3.001966,
+        "name_vi": "THCS & THPT Tây Sơn",
+        "name_en": "Tay Son Secondary & High School Campus (01 Nha Chung Street, Ward 3, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_96_saphir_dalat_hotel_french_castle_phan_nhu_thach",
+        "filename": "ultra_lm_96_saphir_dalat_hotel_french_castle_phan_nhu_thach.glb",
+        "ext": ".glb",
+        "tile_id": "T_W01_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_96_saphir_dalat_hotel_french_castle_phan_nhu_thach.glb",
+        "size_bytes": 69504,
+        "gltf_position": [
+          -1139.099,
+          24.768,
+          -198.26
+        ],
+        "rotation_y_rad": -3.054326,
+        "name_vi": "KS Saphir Dalat",
+        "name_en": "Saphir Dalat Hotel Vintage French Gothic Castle Landmark (22-24 Phan Nhu Thach Street, Ward 1, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_98_toa_giam_muc_giao_phan_dalat_nguyen_thai_hoc",
+        "filename": "ultra_lm_98_toa_giam_muc_giao_phan_dalat_nguyen_thai_hoc.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_98_toa_giam_muc_giao_phan_dalat_nguyen_thai_hoc.glb",
+        "size_bytes": 36740,
+        "gltf_position": [
+          -333.158,
+          2.98,
+          162.226
+        ],
+        "rotation_y_rad": -3.054326,
+        "name_vi": "Tòa Giám mục Đà Lạt",
+        "name_en": "Da Lat Diocese Bishopric Palace & Pastoral Center (09 Nguyen Thai Hoc Street, Ward 1, Da Lat)",
+        "is_french_villa": false
+      },
+      {
+        "id": "ultra_lm_99_chua_tu_thuyen_co_loa_phuong_2_dalat",
+        "filename": "ultra_lm_99_chua_tu_thuyen_co_loa_phuong_2_dalat.glb",
+        "ext": ".glb",
+        "tile_id": "T_E00_N00",
+        "url": "./assets/hero_landmarks_ultra/ultra_lm_99_chua_tu_thuyen_co_loa_phuong_2_dalat.glb",
+        "size_bytes": 291224,
+        "gltf_position": [
+          -485.634,
+          16.868,
+          -710.33
+        ],
+        "rotation_y_rad": -2.86234,
+        "name_vi": "Chùa Từ Thuyền",
+        "name_en": "Tu Thuyen Buddhist Pagoda & Relic Sanctuary (61 Co Loa Street, Ward 2, Da Lat)",
+        "is_french_villa": false
+      },
+      {
         "id": "lm_119_tiem_ca_phe_binh_minh_oi_hoang_hoa_tham_GEOM_FIXED",
         "filename": "lm_119_tiem_ca_phe_binh_minh_oi_hoang_hoa_tham_GEOM_FIXED.glb",
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/landmarks/lm_119_tiem_ca_phe_binh_minh_oi_hoang_hoa_tham_GEOM_FIXED.glb",
-        "size_bytes": 379260,
+        "size_bytes": 480928,
         "gltf_position": [
           2531.198,
           -88.436,
@@ -5078,7 +5622,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/french_villas/fv_dd3_06_dong_da_52_normandy_727m2_turret_villa_GEOM_FIXED.glb",
-        "size_bytes": 1006156,
+        "size_bytes": 894916,
         "gltf_position": [
           -275.0,
           22.379,
@@ -5096,7 +5640,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/french_villas/fv_dd3_07_dong_da_78_osaka_brittany_1200m2_pine_estate_GEOM_FIXED.glb",
-        "size_bytes": 1004824,
+        "size_bytes": 892296,
         "gltf_position": [
           -365.004,
           40.226,
@@ -6536,7 +7080,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ysn10e_08_yersin_18_normandy_178m2_lake_villa_GEOM_FIXED.glb",
-        "size_bytes": 1006156,
+        "size_bytes": 894912,
         "gltf_position": [
           1045.0,
           26.512,
@@ -6554,11 +7098,11 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ysn9e_09_yersin_34_savoy_292m2_14m_frontage_chalet_GEOM_FIXED.glb",
-        "size_bytes": 1005780,
+        "size_bytes": 895428,
         "gltf_position": [
-          1159.999,
-          26.483,
-          -340.003
+          1145.999,
+          28.312,
+          -364.252
         ],
         "rotation_y_rad": -2.268928,
         "name_vi": "Biệt Thự Pháp Cổ Số 34 Yersin — Mặt Tiền Ngang 14m Khuôn Viên 292m²–300m² Kiến Trúc Savoy – Bretagne (Phường 9)",
@@ -6572,7 +7116,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ysn9e_10_yersin_68_grand_mansard_742m2_garden_estate_GEOM_FIXED.glb",
-        "size_bytes": 1006028,
+        "size_bytes": 894004,
         "gltf_position": [
           1255.002,
           17.8,
@@ -6590,7 +7134,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ysn_09_yersin_26k_savoy_313m2_chalet_GEOM_FIXED.glb",
-        "size_bytes": 1005560,
+        "size_bytes": 895684,
         "gltf_position": [
           1339.996,
           13.159,
@@ -6608,7 +7152,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/tourism_complexes/tc_02_cap_treo_doi_robin_truc_lam.glb",
-        "size_bytes": 1821012,
+        "size_bytes": 1147812,
         "gltf_position": [
           -165.0,
           77.034,
@@ -7328,7 +7872,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/urban_life_props/ul_w5_02_ho_xuan_huong_floating_floral_islands_and_musical_sculptures.glb",
-        "size_bytes": 5757260,
+        "size_bytes": 5203300,
         "layer_target": "landmarks"
       },
       {
@@ -7346,7 +7890,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/urban_life_props/ul_w2_03_hxh_swan_boats_and_tuyen_lam_wooden_fleet.glb",
-        "size_bytes": 2090512,
+        "size_bytes": 2628848,
         "layer_target": "landmarks"
       },
       {

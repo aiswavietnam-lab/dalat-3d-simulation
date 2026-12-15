@@ -1906,9 +1906,15 @@
               const srcMat = Array.isArray(obj.material) ? obj.material[0] : obj.material;
               let mat = srcMat ? srcMat.clone() : new THREE.MeshStandardMaterial({ color: 0x2d5a34 });
               const matNameL = String(mat.name || '').toLowerCase();
+              const isBlossomSpecies = /mai_anh_dao|phuong_tim|jacaranda|cam_tu_cau|hydrangea|da_quy/i.test(
+                String(url || '')
+              );
               const isCanopy =
                 mat.alphaTest > 0 ||
                 /needle|blossom|foliage|alpha|leaf|leaves|flower|petal/.test(matNameL);
+              if (isCanopy && isBlossomSpecies) {
+                mat.userData = Object.assign(mat.userData || {}, { _isBlossomFoliage: true });
+              }
               if (this.pbrLibrary) {
                 mat = this.pbrLibrary.upgradeMaterial(mat, false).material;
               }
@@ -1928,7 +1934,7 @@
                 });
               }
               if (isCanopy && this.pbrLibrary && typeof this.pbrLibrary.applyFoliageWindShader === 'function') {
-                this.pbrLibrary.applyFoliageWindShader(mat, customDepth);
+                this.pbrLibrary.applyFoliageWindShader(mat, customDepth, { isBlossom: isBlossomSpecies });
               }
               parts.push({ geometry: geo, material: mat, isCanopy, customDepth });
             });
@@ -2131,6 +2137,7 @@
         color: new THREE.Color(0xf498b8).convertSRGBToLinear(),
         roughness: 0.74,
       });
+      crownMat.userData = { _isBlossomFoliage: true };
 
       if (this.pbrLibrary) {
         trunkMat = this.pbrLibrary.upgradeMaterial(trunkMat, false).material;
@@ -2195,6 +2202,7 @@
         color: 0xf59e0b,
         roughness: 0.76,
       });
+      bushMat.userData = { _isBlossomFoliage: true };
 
       if (this.pbrLibrary) {
         bushGeo.deleteAttribute('uv');

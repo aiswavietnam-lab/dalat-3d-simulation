@@ -30,6 +30,7 @@ body {
   margin: 0;
   padding: 0;
   width: 100%;
+  max-width: 100vw;
   height: 100%;
   overflow: hidden;
   background: #0b162c;
@@ -37,6 +38,14 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   user-select: none;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid rgba(56, 189, 248, 0.88);
+  outline-offset: 2px;
 }
 
 .hidden {
@@ -95,11 +104,11 @@ body.is-interacting .atlas-modal-backdrop {
 /* Header thương hiệu góc trên trái */
 .hud-brand {
   position: fixed;
-  top: 16px;
+  top: 14px;
   left: 16px;
-  padding: 12px 16px;
+  padding: 7px 11px;
   z-index: 20;
-  max-width: 440px;
+  max-width: min(500px, calc(100vw - 32px));
   contain: layout style paint;
   transition: opacity 0.28s ease, transform 0.28s ease;
 }
@@ -107,12 +116,12 @@ body.is-interacting .atlas-modal-backdrop {
 .brand-row {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .brand-dot {
-  width: 11px;
-  height: 11px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
   background: radial-gradient(circle at 35% 35%, #6ee7b7, #10b981);
   box-shadow: 0 0 12px rgba(52, 211, 153, 0.8);
@@ -121,32 +130,39 @@ body.is-interacting .atlas-modal-backdrop {
 
 .hud-brand h1 {
   margin: 0;
-  font-size: 15px;
+  font-size: 13.5px;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.055em;
+  line-height: 1.25;
   color: #ffffff;
+  white-space: nowrap;
+}
+
+.brand-title-short {
+  display: none;
 }
 
 .brand-sub {
-  margin: 2px 0 0;
-  font-size: 11px;
-  color: var(--text-secondary);
+  display: none;
 }
 
 .status-chips {
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 9px;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
 }
 
 .chip {
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 600;
-  padding: 3px 9px;
+  padding: 2px 7px;
   border-radius: 999px;
   border: 1px solid transparent;
   letter-spacing: 0.02em;
+  line-height: 1.35;
+  white-space: nowrap;
 }
 
 .chip-amber {
@@ -245,7 +261,7 @@ body.is-interacting .atlas-modal-backdrop {
 /* Thanh thao tác nhanh Sương mù / Chất lượng Render / Bảng điều khiển góc trên phải */
 .top-quick-bar {
   position: fixed;
-  top: 16px;
+  top: 14px;
   right: 16px;
   z-index: 30;
   display: flex;
@@ -254,13 +270,21 @@ body.is-interacting .atlas-modal-backdrop {
   transition: opacity 0.28s ease, transform 0.28s ease;
 }
 
+.mobile-dock-label {
+  display: none;
+}
+
+.mobile-only-section {
+  display: none;
+}
+
 .quick-pill-btn,
 .toggle-panel-btn {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 8px 11px;
-  font-size: 12px;
+  gap: 5px;
+  padding: 7px 10px;
+  font-size: 11.5px;
   font-weight: 600;
   color: var(--text-primary);
   background: var(--glass-bg);
@@ -277,18 +301,19 @@ body.is-interacting .atlas-modal-backdrop {
 .quick-pill-btn:hover,
 .toggle-panel-btn:hover {
   background: var(--glass-bg-hover);
+  border-color: rgba(186, 220, 238, 0.42);
   transform: translateY(-1px);
 }
 
 .quick-pill-btn.is-active {
-  background: rgba(14, 42, 62, 0.86);
-  border-color: rgba(56, 189, 248, 0.62);
+  background: rgba(14, 42, 62, 0.88);
+  border-color: rgba(56, 189, 248, 0.68);
   color: #e0f2fe;
 }
 
 .quick-pill-btn.is-off {
-  background: rgba(30, 41, 59, 0.78);
-  border-color: rgba(251, 191, 36, 0.45);
+  background: rgba(30, 41, 59, 0.82);
+  border-color: rgba(251, 191, 36, 0.48);
   color: #fde68a;
 }
 
@@ -296,6 +321,7 @@ body.is-interacting .atlas-modal-backdrop {
   width: 8px;
   height: 8px;
   border-radius: 50%;
+  flex-shrink: 0;
   background: #38bdf8;
   box-shadow: 0 0 8px rgba(56, 189, 248, 0.85);
   transition: background 0.2s ease, box-shadow 0.2s ease;
@@ -309,9 +335,9 @@ body.is-interacting .atlas-modal-backdrop {
 /* Bảng điều khiển bên phải */
 .control-panel {
   position: fixed;
-  top: 62px;
+  top: 58px;
   right: 16px;
-  bottom: 92px;
+  bottom: 70px;
   width: 336px;
   padding: 14px;
   z-index: 20;
@@ -329,19 +355,57 @@ body.is-interacting .atlas-modal-backdrop {
   transform: translateX(24px);
 }
 
-.control-panel::-webkit-scrollbar {
-  width: 6px;
+.control-panel,
+.atlas-search-results,
+.camera-list,
+.landmark-popup,
+.su-table-wrap {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(186, 220, 238, 0.28) transparent;
 }
 
-.control-panel::-webkit-scrollbar-thumb {
-  background: rgba(186, 220, 238, 0.25);
-  border-radius: 3px;
+.control-panel::-webkit-scrollbar,
+.atlas-search-results::-webkit-scrollbar,
+.camera-list::-webkit-scrollbar,
+.landmark-popup::-webkit-scrollbar,
+.su-table-wrap::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.control-panel::-webkit-scrollbar-track,
+.atlas-search-results::-webkit-scrollbar-track,
+.camera-list::-webkit-scrollbar-track,
+.landmark-popup::-webkit-scrollbar-track,
+.su-table-wrap::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.control-panel::-webkit-scrollbar-thumb,
+.atlas-search-results::-webkit-scrollbar-thumb,
+.camera-list::-webkit-scrollbar-thumb,
+.landmark-popup::-webkit-scrollbar-thumb,
+.su-table-wrap::-webkit-scrollbar-thumb {
+  background: rgba(186, 220, 238, 0.28);
+  border-radius: 999px;
+}
+
+.control-panel::-webkit-scrollbar-thumb:hover,
+.atlas-search-results::-webkit-scrollbar-thumb:hover,
+.camera-list::-webkit-scrollbar-thumb:hover,
+.landmark-popup::-webkit-scrollbar-thumb:hover,
+.su-table-wrap::-webkit-scrollbar-thumb:hover {
+  background: rgba(186, 220, 238, 0.48);
 }
 
 .panel-section {
   display: flex;
   flex-direction: column;
   gap: 7px;
+}
+
+.panel-section.mobile-only-section {
+  display: none;
 }
 
 .section-title {
@@ -632,6 +696,16 @@ body.is-interacting .atlas-modal-backdrop {
   border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
+.panel-tech-meta {
+  margin: 4px 0 0;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+  text-align: center;
+  opacity: 0.78;
+}
+
 /* ============================================================================
  * BẢN ĐỒ RADAR MINIMAP (GÓC DƯỚI BÊN TRÁI)
  * ============================================================================ */
@@ -639,15 +713,15 @@ body.is-interacting .atlas-modal-backdrop {
 .minimap-panel {
   position: fixed;
   left: 16px;
-  bottom: 84px;
-  width: 234px;
-  padding: 10px;
+  bottom: 68px;
+  width: 210px;
+  padding: 9px 10px;
   z-index: 22;
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 6px;
   contain: layout style paint;
-  transition: opacity 0.28s ease, transform 0.28s ease;
+  transition: opacity 0.24s ease, transform 0.24s ease, border-radius 0.2s ease, padding 0.2s ease;
 }
 
 .minimap-header {
@@ -657,16 +731,68 @@ body.is-interacting .atlas-modal-backdrop {
   gap: 6px;
 }
 
+.minimap-header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
 .minimap-title {
   font-size: 10.5px;
   font-weight: 700;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--accent-sky);
+  white-space: nowrap;
 }
 
 .minimap-ring-tabs {
   display: flex;
   gap: 3px;
+}
+
+.minimap-collapse-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.minimap-collapse-btn:hover {
+  color: #ffffff;
+  background: rgba(56, 189, 248, 0.22);
+  border-color: rgba(56, 189, 248, 0.55);
+}
+
+.minimap-collapse-btn svg {
+  transition: transform 0.2s ease;
+}
+
+.minimap-panel.is-collapsed {
+  width: auto;
+  padding: 6px 10px;
+  border-radius: 999px;
+  gap: 0;
+  cursor: pointer;
+}
+
+.minimap-panel.is-collapsed .minimap-ring-tabs,
+.minimap-panel.is-collapsed #minimap-canvas,
+.minimap-panel.is-collapsed .minimap-legend,
+.minimap-panel.is-collapsed .minimap-stat {
+  display: none;
+}
+
+.minimap-panel.is-collapsed .minimap-collapse-btn svg {
+  transform: rotate(180deg);
 }
 
 .ring-tab {
@@ -688,8 +814,8 @@ body.is-interacting .atlas-modal-backdrop {
 }
 
 #minimap-canvas {
-  width: 212px;
-  height: 212px;
+  width: 188px;
+  height: 188px;
   border-radius: 10px;
   border: 1px solid rgba(56, 189, 248, 0.28);
   cursor: pointer;
@@ -723,7 +849,7 @@ body.is-interacting .atlas-modal-backdrop {
 
 .minimap-stat {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 9.5px;
   color: #a7f3d0;
   text-align: center;
   background: rgba(15, 23, 42, 0.55);
@@ -737,8 +863,8 @@ body.is-interacting .atlas-modal-backdrop {
 
 .landmark-popup {
   position: fixed;
-  left: 266px;
-  bottom: 84px;
+  left: 240px;
+  bottom: 68px;
   width: 368px;
   padding: 14px 16px;
   z-index: 25;
@@ -746,6 +872,12 @@ body.is-interacting .atlas-modal-backdrop {
   flex-direction: column;
   gap: 10px;
   border-color: rgba(52, 211, 153, 0.45);
+  transition: left 0.22s ease, bottom 0.22s ease;
+}
+
+body.minimap-collapsed .landmark-popup {
+  left: 16px;
+  bottom: 112px;
 }
 
 .popup-header {
@@ -830,45 +962,49 @@ body.is-interacting .atlas-modal-backdrop {
   justify-content: flex-end;
 }
 
-/* Thanh GPS dưới cùng */
+/* Thanh GPS pill gọn dưới đáy & Popover hướng dẫn phím tắt */
 .hud-bottom {
   position: fixed;
-  left: 16px;
-  right: 16px;
+  left: 50%;
+  transform: translateX(-50%);
   bottom: 14px;
-  padding: 10px 16px;
+  width: fit-content;
+  max-width: calc(100vw - 32px);
+  padding: 6px 12px;
+  border-radius: 999px;
   z-index: 20;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   transition: opacity 0.28s ease, transform 0.28s ease;
 }
 
 .gps-readout {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
 }
 
 .gps-cell {
   display: flex;
-  flex-direction: column;
-  gap: 1px;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 5px;
+  white-space: nowrap;
 }
 
 .gps-key {
-  font-size: 10px;
+  font-size: 9.5px;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   color: var(--text-secondary);
 }
 
 .gps-val {
   font-family: var(--font-mono);
-  font-size: 12.5px;
+  font-size: 11.5px;
   font-weight: 600;
   color: #ffffff;
 }
@@ -877,15 +1013,65 @@ body.is-interacting .atlas-modal-backdrop {
   color: var(--accent-pine);
 }
 
-.controls-hint {
+.quick-help-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: #bae6fd;
+  background: rgba(56, 189, 248, 0.16);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  cursor: pointer;
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+}
+
+.quick-help-btn:hover,
+.quick-help-btn.is-active {
+  color: #062536;
+  background: var(--accent-sky);
+  border-color: #bae6fd;
+}
+
+.quick-help-popover {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 58px;
+  width: min(460px, calc(100vw - 32px));
+  padding: 12px 14px;
+  z-index: 35;
   display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  font-size: 11px;
+  flex-direction: column;
+  gap: 8px;
+  border-color: rgba(56, 189, 248, 0.42);
+  animation: atlasModalPop 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.quick-help-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+  color: #ffffff;
+}
+
+.controls-hint-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11.5px;
+  line-height: 1.45;
   color: var(--text-secondary);
 }
 
-.controls-hint strong {
+.controls-hint-list strong {
   color: var(--text-primary);
 }
 
@@ -1248,9 +1434,84 @@ body.is-interacting .atlas-modal-backdrop {
   border-color: rgba(125, 211, 252, 0.9);
 }
 
-@media (max-width: 1280px) {
-  .atlas-hide-sm {
+/* Thẻ thông tin tọa độ & thao tác phụ trên Mobile Bottom Sheet */
+.mobile-gps-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 9px 10px;
+  border-radius: 11px;
+  background: rgba(8, 15, 28, 0.68);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.mobile-gps-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.mobile-gps-coords {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--text-secondary);
+  line-height: 1.35;
+}
+
+.mobile-quick-actions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+@media (max-width: 1540px) {
+  .top-quick-bar .kbd-tag {
     display: none;
+  }
+
+  .top-quick-bar {
+    gap: 5px;
+  }
+
+  .quick-pill-btn,
+  .toggle-panel-btn {
+    padding: 6px 9px;
+  }
+}
+
+@media (max-width: 1380px) {
+  .atlas-hide-sm,
+  .atlas-hide-md,
+  .gps-cell-local {
+    display: none;
+  }
+
+  .quick-pill-btn,
+  .toggle-panel-btn {
+    padding: 7px 8px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 1080px) and (min-width: 769px) {
+  #render-badge {
+    display: none;
+  }
+
+  .hud-brand {
+    padding: 7px 10px;
+  }
+
+  .top-quick-bar {
+    gap: 4px;
+  }
+
+  .quick-pill-btn,
+  .toggle-panel-btn {
+    padding: 6px 7px;
+    font-size: 10.5px;
   }
 }
 
@@ -1260,7 +1521,8 @@ body.is-interacting .atlas-modal-backdrop {
   }
 
   .atlas-hide-xs,
-  .atlas-hide-sm {
+  .atlas-hide-sm,
+  .atlas-hide-md {
     display: none;
   }
 
@@ -1282,85 +1544,17 @@ body.is-interacting .atlas-modal-backdrop {
     background: rgba(186, 220, 238, 0.38);
   }
 
-  .hud-brand {
-    top: max(10px, env(safe-area-inset-top));
-    left: 10px;
-    right: 10px;
-    max-width: none;
-    padding: 8px 12px;
-    border-radius: 14px;
-  }
-
-  .hud-brand h1 {
-    font-size: 13.5px;
-    letter-spacing: 0.04em;
-  }
-
-  .brand-sub {
-    display: none;
-  }
-
-  .status-chips {
-    margin-top: 6px;
-    gap: 5px;
-  }
-
-  .chip {
-    font-size: 10px;
-    padding: 2px 7px;
-  }
-
-  .tour-banner {
-    top: calc(74px + env(safe-area-inset-top));
-    left: 10px;
-    right: 10px;
-    width: auto;
-    transform: none;
-    padding: 9px 12px;
-    border-radius: 13px;
-  }
-
   .minimap-panel {
     display: none;
-  }
-
-  .top-quick-bar {
-    top: auto;
-    left: 10px;
-    right: 10px;
-    bottom: calc(10px + env(safe-area-inset-bottom));
-    gap: 5px;
-    justify-content: space-between;
-  }
-
-  .quick-pill-btn,
-  .toggle-panel-btn {
-    flex: 1 1 0;
-    justify-content: center;
-    padding: 8px 6px;
-    min-height: 40px;
-    font-size: 11px;
-    border-radius: 12px;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  #open-atlas-search-btn,
-  #capture-4k-btn,
-  #cinema-mode-btn {
-    flex: 0 0 auto;
-    min-width: 40px;
-    padding: 8px 10px;
   }
 
   .control-panel {
     top: auto;
     left: 8px;
     right: 8px;
-    bottom: calc(58px + env(safe-area-inset-bottom));
+    bottom: calc(64px + env(safe-area-inset-bottom));
     width: auto;
-    max-height: 52vh;
+    max-height: 56vh;
     padding: 10px 14px 14px;
     border-radius: 22px 22px 14px 14px;
     z-index: 28;
@@ -1386,9 +1580,9 @@ body.is-interacting .atlas-modal-backdrop {
   .landmark-popup {
     left: 8px;
     right: 8px;
-    bottom: calc(58px + env(safe-area-inset-bottom));
+    bottom: calc(64px + env(safe-area-inset-bottom));
     width: auto;
-    max-height: 50vh;
+    max-height: 52vh;
     padding: 10px 14px 14px;
     border-radius: 22px 22px 14px 14px;
     overflow-y: auto;
@@ -1404,52 +1598,13 @@ body.is-interacting .atlas-modal-backdrop {
 
   .mobile-touch-pad {
     z-index: 31;
-    bottom: calc(64px + env(safe-area-inset-bottom));
+    bottom: calc(68px + env(safe-area-inset-bottom));
   }
 
   body:has(#dalat-mobile-pad:not(.hidden)) .control-panel,
   body:has(#dalat-mobile-pad:not(.hidden)) .landmark-popup {
-    bottom: calc(184px + env(safe-area-inset-bottom));
-    max-height: 36vh;
-  }
-
-  .hud-bottom {
-    left: 10px;
-    right: 10px;
-    bottom: calc(56px + env(safe-area-inset-bottom));
-    padding: 6px 10px;
-    border-radius: 11px;
-    gap: 6px;
-    z-index: 19;
-  }
-
-  body.mobile-drawer-open .hud-bottom {
-    opacity: 0;
-    pointer-events: none;
-  }
-
-  .gps-readout {
-    width: 100%;
-    justify-content: space-between;
-    gap: 8px;
-  }
-
-  .gps-cell {
-    flex-direction: row;
-    align-items: center;
-    gap: 5px;
-  }
-
-  .gps-key {
-    font-size: 9px;
-  }
-
-  .gps-val {
-    font-size: 10.5px;
-  }
-
-  .controls-hint {
-    display: none;
+    bottom: calc(190px + env(safe-area-inset-bottom));
+    max-height: 38vh;
   }
 
   .atlas-modal-overlay {
@@ -1466,55 +1621,160 @@ body.is-interacting .atlas-modal-backdrop {
   }
 }
 
-@media (max-width: 640px) {
-  #render-badge {
+@media (max-width: 768px) {
+  .hud-brand {
+    top: max(8px, env(safe-area-inset-top));
+    left: 10px;
+    right: 60px;
+    max-width: none;
+    height: 44px;
+    max-height: 52px;
+    padding: 6px 10px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .brand-row {
+    min-width: 0;
+    gap: 7px;
+  }
+
+  .hud-brand h1 {
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .brand-title-full {
     display: none;
   }
 
-  .gps-cell:nth-child(3),
-  .gps-cell:nth-child(4) {
+  .brand-title-short {
+    display: inline;
+  }
+
+  .status-chips {
+    margin-top: 0;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+
+  #mode-badge,
+  #render-badge,
+  #tile-count-badge {
     display: none;
   }
 
+  #fps-badge {
+    font-size: 10.5px;
+    padding: 2px 8px;
+  }
+
+  .tour-banner {
+    top: calc(60px + env(safe-area-inset-top));
+    left: 10px;
+    right: 10px;
+    width: auto;
+    transform: none;
+    padding: 8px 12px;
+    border-radius: 13px;
+  }
+
+  .hud-bottom,
+  .quick-help-popover {
+    display: none !important;
+  }
+
+  /* Duy nhất 1 thanh Dock ngang ở cạnh dưới Mobile (<= 60px cả safe-area) */
   .top-quick-bar {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 5px;
+    top: auto;
+    left: 8px;
+    right: 8px;
+    bottom: max(6px, env(safe-area-inset-bottom));
+    height: 52px;
+    max-height: 54px;
+    padding: 4px;
+    gap: 4px;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    border-radius: 16px;
+    background: rgba(10, 19, 31, 0.88);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-soft);
   }
 
-  .quick-pill-btn,
-  .toggle-panel-btn {
-    flex: 0 1 auto;
-    min-height: 36px;
-    padding: 7px 10px;
-    font-size: 11px;
-  }
-
-  #open-atlas-search-btn,
+  #quick-nav-mode-btn,
+  #quick-walk-btn,
   #capture-4k-btn,
   #cinema-mode-btn {
-    min-width: 38px;
-    padding: 7px 9px;
+    display: none;
   }
 
-  .hud-bottom {
-    bottom: calc(98px + env(safe-area-inset-bottom));
+  #quick-fog-label,
+  #quick-quality-label {
+    display: none;
   }
 
-  .control-panel,
-  .landmark-popup {
-    bottom: calc(96px + env(safe-area-inset-bottom));
-    max-height: 48vh;
+  .mobile-dock-label {
+    display: inline;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.1;
+    white-space: nowrap;
   }
 
-  .mobile-touch-pad {
-    bottom: calc(140px + env(safe-area-inset-bottom));
+  .top-quick-bar .quick-pill-btn,
+  .top-quick-bar .toggle-panel-btn {
+    flex: 1 1 0;
+    min-width: 44px;
+    min-height: 44px;
+    height: 44px;
+    padding: 4px 2px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    font-size: 10px;
+    border-radius: 11px;
+    background: transparent;
+    border-color: transparent;
+    box-shadow: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
-  body:has(#dalat-mobile-pad:not(.hidden)) .control-panel,
-  body:has(#dalat-mobile-pad:not(.hidden)) .landmark-popup {
-    bottom: calc(260px + env(safe-area-inset-bottom));
-    max-height: 32vh;
+  .top-quick-bar .quick-pill-btn:hover,
+  .top-quick-bar .toggle-panel-btn:hover {
+    transform: none;
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .top-quick-bar .quick-pill-btn.is-active {
+    background: rgba(56, 189, 248, 0.2);
+    border-color: rgba(56, 189, 248, 0.55);
+    color: #e0f2fe;
+  }
+
+  .top-quick-bar .quick-pill-btn.is-off {
+    background: rgba(251, 191, 36, 0.14);
+    border-color: rgba(251, 191, 36, 0.44);
+    color: #fde68a;
+  }
+
+  .panel-section.mobile-only-section {
+    display: flex;
+  }
+
+  .exit-cinema-pill {
+    top: max(10px, env(safe-area-inset-top));
+    right: 10px;
   }
 }
 
@@ -1975,9 +2235,9 @@ body.su-dialogs-hidden .su-vcb-bar {
 #viewport-container[data-su-tool="paint"] { cursor: crosshair; }
 #viewport-container[data-su-tool="eraser"] { cursor: cell; }
 
-@media (max-width: 900px) {
+@media (max-width: 768px) {
   .su-toolbar {
-    top: calc(74px + env(safe-area-inset-top));
+    top: calc(60px + env(safe-area-inset-top));
     left: 10px;
     right: 10px;
     max-width: none;
@@ -2180,15 +2440,6 @@ body.su-dialogs-hidden .su-vcb-bar {
   padding-right: 4px;
 }
 
-.atlas-search-results::-webkit-scrollbar {
-  width: 6px;
-}
-
-.atlas-search-results::-webkit-scrollbar-thumb {
-  background: rgba(186, 220, 238, 0.25);
-  border-radius: 3px;
-}
-
 .atlas-result-item {
   width: 100%;
   display: flex;
@@ -2312,6 +2563,7 @@ body.cinema-mode .hud-brand,
 body.cinema-mode .control-panel,
 body.cinema-mode .minimap-panel,
 body.cinema-mode .hud-bottom,
+body.cinema-mode .quick-help-popover,
 body.cinema-mode .top-quick-bar,
 body.cinema-mode .compass-widget,
 body.cinema-mode .tour-banner,
@@ -2365,11 +2617,11 @@ body.cinema-mode #exit-cinema-btn.hidden {
 /* La bàn Bắc–Nam v2.5 */
 .compass-widget {
   position: fixed;
-  top: 152px;
+  top: 84px;
   left: 16px;
   z-index: 25;
-  width: 44px;
-  height: 44px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
   display: inline-flex;
   align-items: center;
@@ -2377,7 +2629,11 @@ body.cinema-mode #exit-cinema-btn.hidden {
   padding: 0;
   cursor: pointer;
   border: 1px solid rgba(186, 220, 238, 0.34);
-  transition: transform 0.16s ease, border-color 0.16s ease, opacity 0.28s ease;
+  transition: transform 0.16s ease, border-color 0.16s ease, opacity 0.28s ease, top 0.2s ease;
+}
+
+body.su-mode-active .compass-widget {
+  top: 196px;
 }
 
 .compass-widget:hover {
@@ -2431,12 +2687,17 @@ body.cinema-mode #exit-cinema-btn.hidden {
   border-top: 10px solid #cbd5e1;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 768px) {
   .compass-widget {
-    top: calc(82px + env(safe-area-inset-top));
-    left: 10px;
-    width: 38px;
-    height: 38px;
+    top: max(8px, env(safe-area-inset-top));
+    right: 10px;
+    left: auto;
+    width: 44px;
+    height: 44px;
+  }
+
+  body.su-mode-active .compass-widget {
+    top: max(8px, env(safe-area-inset-top));
   }
 
   .compass-needle {

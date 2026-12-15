@@ -6,19 +6,19 @@
   <meta name="description" content="Mô phỏng 3D thời gian thực TP. Đà Lạt với hiệu ứng ánh sáng PBR, mặt nước gợn sóng GPU, hậu kỳ Bloom, tự động giữ FPS mượt và chế độ bật/tắt sương mù linh hoạt." />
   <title>Đà Lạt 3D Simulation — Trình Xem Realtime Web 3D &amp; LOD Tile Streamer</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%2308111e'/%3E%3Cpath d='M14 4L22 18H6L14 4Z' fill='%2310b981'/%3E%3Cpath d='M6 21C9 19 19 23 22 21' stroke='%2338bdf8' stroke-width='2' fill='none'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="./css/style.css?v=20261212a" />
+  <link rel="stylesheet" href="./css/style.css?v=20261215a" />
 </head>
 <body>
   <div id="viewport-container" aria-label="Khung cảnh 3D Đà Lạt"></div>
 
   <!-- Thanh tiêu đề & trạng thái trên bên trái -->
-  <header class="hud-brand glass-panel">
+  <header class="hud-brand glass-panel" title="EPSG:32649 • Gốc Hồ Xuân Hương (1478m MSL) • Realtime PBR Engine">
     <div class="brand-row">
       <div class="brand-dot" aria-hidden="true"></div>
-      <div>
-        <h1>ĐÀ LẠT 3D SIMULATION</h1>
-        <p class="brand-sub">EPSG:32649 • Gốc Hồ Xuân Hương (1478m MSL) • Realtime PBR Engine</p>
-      </div>
+      <h1>
+        <span class="brand-title-full">ĐÀ LẠT 3D SIMULATION</span>
+        <span class="brand-title-short">ĐÀ LẠT 3D</span>
+      </h1>
     </div>
     <div class="status-chips">
       <span id="mode-badge" class="chip chip-amber">Đang khởi tạo...</span>
@@ -53,10 +53,12 @@
     <button id="quick-fog-btn" class="glass-btn quick-pill-btn is-active" type="button" title="Bật / Tắt sương mù Đà Lạt (Phím F)" aria-pressed="true">
       <span class="pill-dot"></span>
       <span id="quick-fog-label">Sương mù: BẬT</span>
+      <span class="mobile-dock-label">Sương mù</span>
     </button>
     <button id="quick-quality-btn" class="glass-btn quick-pill-btn" type="button" title="Chuyển nhanh chế độ đồ họa Realtime (Phím G)">
       <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3z"/></svg>
       <span id="quick-quality-label">Đồ họa: Cân bằng</span>
+      <span class="mobile-dock-label">Đồ họa</span>
     </button>
     <button id="quick-walk-btn" class="glass-btn quick-pill-btn" type="button" title="Bật / Tắt chế độ Dạo bộ đường phố +1.75m (Phím V)" aria-pressed="false">
       <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4.5" r="2"/><path d="M10 21l2-6 3 2v4M8 14l3-4 4 1 3 3"/></svg>
@@ -64,7 +66,8 @@
     </button>
     <button id="open-atlas-search-btn" class="glass-btn quick-pill-btn" type="button" title="Tìm nhanh 250+ địa danh Đà Lạt (Ctrl+K)">
       <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-      <span class="atlas-hide-xs">Tìm địa danh</span><kbd class="kbd-tag atlas-hide-sm">Ctrl+K</kbd>
+      <span class="atlas-hide-xs atlas-hide-md">Tìm địa danh</span><kbd class="kbd-tag atlas-hide-sm">Ctrl+K</kbd>
+      <span class="mobile-dock-label">Tìm</span>
     </button>
     <button id="capture-4k-btn" class="glass-btn quick-pill-btn" type="button" title="Xuất ảnh chụp 4K PNG (Phím P)">
       <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
@@ -105,6 +108,31 @@
       <button type="button" class="atlas-tab" data-atlas-tab="layers" role="tab" aria-selected="false">Lớp 3D</button>
       <button type="button" class="atlas-tab" data-atlas-tab="places" role="tab" aria-selected="false">Địa danh</button>
     </div>
+
+    <!-- Tóm tắt trạng thái, tọa độ GPS & tiện ích nhanh dành cho Mobile Bottom Sheet -->
+    <section id="mobile-sheet-quick" class="panel-section mobile-only-section" aria-label="Tọa độ và tiện ích nhanh trên điện thoại">
+      <div class="mobile-gps-card">
+        <div class="mobile-gps-top">
+          <span id="mobile-meta-mode" class="chip chip-amber">Đang khởi tạo...</span>
+          <span id="mobile-meta-tile" class="chip chip-emerald">T_E00_N00 (RING_0)</span>
+        </div>
+        <div id="mobile-meta-coords" class="mobile-gps-coords">11.940419°N, 108.445259°E • 1478.0 m MSL</div>
+      </div>
+      <div class="mobile-quick-actions-grid">
+        <button id="mobile-navmode-btn" class="preset-btn" type="button">
+          <span>Chế độ: Mặc định</span>
+        </button>
+        <button id="mobile-walk-btn" class="preset-btn" type="button">
+          <span>Dạo bộ (+1.75m)</span>
+        </button>
+        <button id="mobile-capture-btn" class="preset-btn" type="button">
+          <span>Chụp ảnh 4K</span>
+        </button>
+        <button id="mobile-cinema-btn" class="preset-btn" type="button">
+          <span>Chế độ Cinema</span>
+        </button>
+      </div>
+    </section>
 
     <section class="panel-section" data-atlas-section="places">
       <h2 class="section-title">Tour Tham Quan &amp; Trải Nghiệm</h2>
@@ -308,20 +336,26 @@
         <svg class="ui-svg-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><circle cx="12" cy="12" r="2"/></svg>
         <span>Về tâm Hồ Xuân Hương</span>
       </button>
+      <p class="panel-tech-meta">EPSG:32649 • Gốc Hồ Xuân Hương (1478m MSL) • Realtime PBR Engine</p>
     </section>
   </aside>
 
   <!-- Bản đồ Radar Minimap LOD & Lưới Tile (Góc dưới bên trái) -->
   <section id="minimap-panel" class="minimap-panel glass-panel" aria-label="Bản đồ Radar Minimap Đà Lạt">
     <div class="minimap-header">
-      <span class="minimap-title">RADAR TILE STREAMER</span>
-      <div class="minimap-ring-tabs">
-        <button type="button" class="ring-tab active" data-minimap-ring="0" title="Vùng lõi RING_0 (6×6km)">R0</button>
-        <button type="button" class="ring-tab" data-minimap-ring="1" title="Nội đô mở rộng RING_1 (14×14km)">R1</button>
-        <button type="button" class="ring-tab" data-minimap-ring="2" title="Vành đai RING_2 (30×30km)">R2</button>
+      <span class="minimap-title">Radar LOD</span>
+      <div class="minimap-header-actions">
+        <div class="minimap-ring-tabs">
+          <button type="button" class="ring-tab active" data-minimap-ring="0" title="Vùng lõi RING_0 (6×6km)">R0</button>
+          <button type="button" class="ring-tab" data-minimap-ring="1" title="Nội đô mở rộng RING_1 (14×14km)">R1</button>
+          <button type="button" class="ring-tab" data-minimap-ring="2" title="Vành đai RING_2 (30×30km)">R2</button>
+        </div>
+        <button id="minimap-collapse-btn" class="minimap-collapse-btn" type="button" title="Thu gọn / Mở rộng Radar Minimap (Phím M)" aria-label="Thu gọn Radar Minimap" aria-expanded="true">
+          <svg class="ui-svg-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
       </div>
     </div>
-    <canvas id="minimap-canvas" width="212" height="212" title="Click vào ô Tile bất kỳ trên Radar để bay tới"></canvas>
+    <canvas id="minimap-canvas" width="188" height="188" title="Click vào ô Tile bất kỳ trên Radar để bay tới"></canvas>
     <div class="minimap-legend">
       <span class="legend-item"><i class="dot-built"></i>Đã có 3D</span>
       <span class="legend-item"><i class="dot-lod"></i>LOD Active</span>
@@ -372,38 +406,50 @@
     </div>
   </article>
 
-  <!-- Thanh tọa độ GPS thời gian thực & Hướng dẫn thao tác chuẩn SketchUp -->
-  <footer class="hud-bottom glass-panel">
+  <!-- Thanh tọa độ GPS thời gian thực gọn dạng Pill & Nút hướng dẫn nhanh -->
+  <footer class="hud-bottom glass-panel" aria-label="Thanh tọa độ GPS và hướng dẫn nhanh">
     <div class="gps-readout">
-      <div class="gps-cell">
-        <span class="gps-key">Vĩ độ (Lat)</span>
+      <div id="hud-lat" class="gps-cell">
+        <span class="gps-key">Vĩ độ</span>
         <span id="gps-lat" class="gps-val">11.940419°</span>
       </div>
-      <div class="gps-cell">
-        <span class="gps-key">Kinh độ (Lon)</span>
+      <div id="hud-lon" class="gps-cell">
+        <span class="gps-key">Kinh độ</span>
         <span id="gps-lon" class="gps-val">108.445259°</span>
       </div>
-      <div class="gps-cell">
-        <span class="gps-key">Cao độ (MSL)</span>
+      <div id="hud-alt" class="gps-cell">
+        <span class="gps-key">Cao độ</span>
         <span id="gps-elev" class="gps-val">1478.0 m</span>
       </div>
-      <div class="gps-cell">
-        <span class="gps-key">Cục bộ (X, Y)</span>
+      <div class="gps-cell gps-cell-local">
+        <span class="gps-key">Cục bộ</span>
         <span id="gps-local" class="gps-val">0.0, 0.0 m</span>
       </div>
-      <div class="gps-cell">
+      <div id="hud-tile" class="gps-cell">
         <span class="gps-key">Mã Tile</span>
         <span id="gps-tile" class="gps-val gps-tile-highlight">T_E00_N00 (RING_0)</span>
       </div>
     </div>
-    <div id="controls-hint-bar" class="controls-hint">
+    <button id="quick-help-btn" class="quick-help-btn" type="button" title="Hướng dẫn thao tác &amp; phím tắt (Phím ?)" aria-label="Hướng dẫn phím tắt" aria-expanded="false" aria-controls="quick-help-popover">?</button>
+  </footer>
+
+  <!-- Thẻ Popover hướng dẫn thao tác & phím tắt -->
+  <div id="quick-help-popover" class="quick-help-popover glass-panel hidden" role="dialog" aria-label="Hướng dẫn thao tác và phím tắt">
+    <div class="quick-help-head">
+      <strong>Thao tác &amp; Phím tắt nhanh</strong>
+      <button id="quick-help-close-btn" class="popup-close-btn" type="button" title="Đóng (? / Esc)" aria-label="Đóng hướng dẫn">
+        <svg class="ui-svg-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div id="controls-hint-bar" class="controls-hint-list">
       <span><strong>Click công trình:</strong> Xem kiến trúc</span>
-      <span><strong>Double-Click:</strong> Bay tới</span>
+      <span><strong>Double-Click:</strong> Bay tới vị trí</span>
       <span><strong>Xoay / Pan / Zoom:</strong> Trái / Phải / Cuộn</span>
       <span><strong>Flycam:</strong> W A S D + Q E</span>
-      <span><strong>V / L / F / G:</strong> Dạo bộ / Nhãn / Sương mù / Đồ họa</span>
+      <span><strong>Phím tắt:</strong> V (Dạo bộ) • L (Nhãn) • F (Sương mù) • G (Đồ họa)</span>
+      <span><strong>Tiện ích:</strong> M (Radar) • H (Cinema) • P (Chụp 4K) • / hoặc Ctrl+K (Tìm) • ? (Trợ giúp)</span>
     </div>
-  </footer>
+  </div>
 
   <!-- Bộ HUD Dành Riêng Cho Chế Độ SketchUp (Ẩn khi ở chế độ Mặc định) -->
   <div id="su-toolbar" class="su-toolbar glass-panel hidden" role="toolbar" aria-label="Thanh công cụ SketchUp"></div>
@@ -500,15 +546,15 @@
   <!-- Three.js r128 + GLTFLoader + Shared PBR Material Pool + Realtime Renderer + Ultra-HD Satellite Z19/20 + LOD Tile Streamer + Minimap Radar & Tour -->
   <script src="./js/vendor/three.min.js"></script>
   <script src="./js/vendor/GLTFLoader.js"></script>
-  <script src="./js/pbr_material_library.js?v=20261212a"></script>
-  <script src="./js/realtime_renderer.js?v=20261212a"></script>
-  <script src="./js/ultra_hd_satellite.js?v=20261212a"></script>
-  <script src="./js/tile_streamer.js?v=20261212a"></script>
-  <script src="./js/traffic_streamer.js?v=20261212a"></script>
-  <script src="./js/minimap_hud.js?v=20261212a"></script>
-  <script src="./js/sketchup_controls.js?v=20261212a"></script>
-  <script src="./js/dalat_world_engine.js?v=20261212a"></script>
-  <script src="./js/atlas_hud.js?v=20261212a"></script>
+  <script src="./js/pbr_material_library.js?v=20261215a"></script>
+  <script src="./js/realtime_renderer.js?v=20261215a"></script>
+  <script src="./js/ultra_hd_satellite.js?v=20261215a"></script>
+  <script src="./js/tile_streamer.js?v=20261215a"></script>
+  <script src="./js/traffic_streamer.js?v=20261215a"></script>
+  <script src="./js/minimap_hud.js?v=20261215a"></script>
+  <script src="./js/sketchup_controls.js?v=20261215a"></script>
+  <script src="./js/dalat_world_engine.js?v=20261215a"></script>
+  <script src="./js/atlas_hud.js?v=20261215a"></script>
   <script>
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
       navigator.serviceWorker.register('./sw.js').catch(function () {});

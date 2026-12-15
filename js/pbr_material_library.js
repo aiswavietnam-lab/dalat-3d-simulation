@@ -428,14 +428,20 @@
       this.renderer = renderer;
       this.scene = scene;
       this.texLoader = new THREE.TextureLoader();
-      this.maxAnisotropy = Math.min(
-        (renderer && renderer.capabilities && renderer.capabilities.getMaxAnisotropy()) || 1,
-        16
-      );
+      this.hwMaxAnisotropy =
+        (renderer && renderer.capabilities && renderer.capabilities.getMaxAnisotropy()) || 1;
+      this.maxAnisotropy = Math.min(this.hwMaxAnisotropy, 8);
+      this.detailAnisotropy = Math.min(this.hwMaxAnisotropy, 4);
       this.textureCache = new Map();
       this.materialPool = new Map();
       this.sharedNamedMatPool = new Map();
       this.envCache = new Map();
+      this.foliageMaterials = new Set();
+      this._currentNightFactor = 0.0;
+      this._tmpFoliageHsl = { h: 0, s: 0, l: 0 };
+      this._tmpFoliageColor = new THREE.Color();
+      this._nightFoliageWarmTint = new THREE.Color(0x9a8874);
+      this._tmpNightTintScaled = new THREE.Color();
       this.pendingTextures = 0;
       this._texQueue = [];
       this._activeTexLoads = 0;
@@ -458,19 +464,133 @@
       this.windUniforms = {
         uWindTime: { value: 0.0 },
       };
+      this.foliageNightUniforms = {
+        uFoliageNightFactor: { value: 0.0 },
+      };
     }
 
     /**
-     * Tiêm hiệu ứng gió cao nguyên lay ngọn cây & tán xạ xuyên sáng ngược nắng trên GPU
+     * Đăng ký vật liệu tán cây để tự động cân bằng sắc độ & phản xạ môi trường ban đêm (không làm mất màu gốc)
      */
-    applyFoliageWindShader(mat, customDepthMat) {
-      if (!mat || (mat.userData && mat.userData._dalatWindBound)) return;
+    registerFoliageMaterial(mat, metaOpts = {}) {
+      if (!mat || !mat.isMaterial) return;
+      mat.userData = mat.userData || {};
+      if (!mat.userData._dalatFoliageRegistered) {
+        mat.userData._dalatFoliageRegistered = true;
+        if (mat.color) {
+          if (!mat.userData._baseColor) mat.userData._baseColor = mat.color.clone();
+          if (mat.userData._baseColorHex == null) mat.userData._baseColorHex = mat.color.getHex();
+        }
+        if (mat.userData._baseEnvMapIntensity == null) {
+          mat.userData._baseEnvMapIntensity =
+            mat.envMapIntensity != null ? mat.envMapIntensity : 0.5;
+        }
+        if (mat.userData._baseEmissiveIntensity == null) {
+          mat.userData._baseEmissiveIntensity =
+            mat.emissiveIntensity != null ? mat.emissiveIntensity : 0.0;
+        }
+      }
+
+      const mName = String(mat.name || '').toLowerCase();
+      const autoBlossom =
+        /blossom|flower|petal|mai_anh_dao|phuong_tim|jacaranda|cherry|hydrangea|bougainvillea|da_quy|cam_tu_cau/.test(
+          mName
+        );
+      if (metaOpts && metaOpts.isBlossom != null) {
+        mat.userData._isBlossomFoliage = Boolean(mat.userData._isBlossomFoliage || metaOpts.isBlossom || autoBlossom);
+      } else if (mat.userData._isBlossomFoliage == null) {
+        mat.userData._isBlossomFoliage = autoBlossom;
+      }
+
+      this.foliageMaterials.add(mat);
+      this._applyNightDampingToMaterial(mat, this._currentNightFactor || 0.0);
+    }
+
+    _applyNightDampingToMaterial(mat, nightFactor) {
+      if (!mat || !mat.userData || !mat.userData._dalatFoliageRegistered) return;
+      const baseColor = mat.userData._baseColor;
+      const baseEnv =
+        mat.userData._baseEnvMapIntensity != null ? mat.userData._baseEnvMapIntensity : 0.5;
+      const baseEm =
+        mat.userData._baseEmissiveIntensity != null ? mat.userData._baseEmissiveIntensity : 0.0;
+      const isBlossom = Boolean(mat.userData._isBlossomFoliage);
+
+      const nf = THREE.MathUtils.clamp(Number(nightFactor) || 0.0, 0.0, 1.0);
+      const dampT = nf > 0.3 ? THREE.MathUtils.smoothstep(nf, 0.3, 0.92) : 0.0;
+
+      if (dampT <= 0.001) {
+        if (mat.color && baseColor) {
+          mat.color.copy(baseColor);
+        }
+        mat.envMapIntensity = baseEnv;
+        if (baseEm > 0) {
+          mat.emissiveIntensity = baseEm;
+        }
+        return;
+      }
+
+      // Giảm phản xạ môi trường tán cây ~45-55% khi về đêm để chìm vào bóng đêm tự nhiên
+      mat.envMapIntensity = baseEnv * THREE.MathUtils.lerp(1.0, isBlossom ? 0.46 : 0.50, dampT);
+
+      if (mat.color && baseColor) {
+        const hsl = this._tmpFoliageHsl;
+        const tmpCol = this._tmpFoliageColor;
+        tmpCol.copy(baseColor);
+        tmpCol.getHSL(hsl);
+
+        if (isBlossom) {
+          const nextS = hsl.s * THREE.MathUtils.lerp(1.0, 0.54, dampT);
+          const nextL = hsl.l * THREE.MathUtils.lerp(1.0, 0.58, dampT);
+          tmpCol.setHSL(hsl.h, nextS, nextL);
+          this._tmpNightTintScaled
+            .copy(this._nightFoliageWarmTint)
+            .multiplyScalar(Math.max(0.28, nextL * 0.86));
+          tmpCol.lerp(this._tmpNightTintScaled, dampT * 0.24);
+        } else {
+          const nextS = hsl.s * THREE.MathUtils.lerp(1.0, 0.78, dampT);
+          const nextL = hsl.l * THREE.MathUtils.lerp(1.0, 0.72, dampT);
+          tmpCol.setHSL(hsl.h, nextS, nextL);
+        }
+        mat.color.copy(tmpCol);
+      }
+
+      if (baseEm > 0) {
+        mat.emissiveIntensity = baseEm * THREE.MathUtils.lerp(1.0, 0.35, dampT);
+      }
+    }
+
+    /**
+     * Điều tiết độ rực & độ sáng tán cây theo hệ số ban đêm (nightFactor: 0..1 hoặc emissiveScale)
+     */
+    applyFoliageNightBalance(nightFactorOrScale, isEmissiveScale = false) {
+      const raw = Number(nightFactorOrScale) || 0.0;
+      const nf = isEmissiveScale
+        ? THREE.MathUtils.clamp((raw - 0.35) / 1.05, 0.0, 1.0)
+        : THREE.MathUtils.clamp(raw, 0.0, 1.0);
+      this._currentNightFactor = nf;
+      if (this.foliageNightUniforms && this.foliageNightUniforms.uFoliageNightFactor) {
+        this.foliageNightUniforms.uFoliageNightFactor.value = nf;
+      }
+      for (const mat of this.foliageMaterials) {
+        this._applyNightDampingToMaterial(mat, nf);
+      }
+    }
+
+    /**
+     * Tiêm hiệu ứng gió cao nguyên lay ngọn cây, xuyên sáng ngược nắng & điều tiết sắc độ đêm trên GPU
+     */
+    applyFoliageWindShader(mat, customDepthMat, opts = {}) {
+      if (!mat) return;
+      this.registerFoliageMaterial(mat, opts);
+      if (mat.userData && mat.userData._dalatWindBound) return;
       mat.userData = mat.userData || {};
       mat.userData._dalatWindBound = true;
       const windShared = this.windUniforms;
+      const nightShared = this.foliageNightUniforms;
+      const isBlossom = Boolean(mat.userData && mat.userData._isBlossomFoliage);
 
       mat.customProgramCacheKey = function () {
-        return 'dalat_foliage_wind_v1';
+        return isBlossom ? 'dalat_foliage_wind_v2_blossom' : 'dalat_foliage_wind_v2_leaf';
       };
       mat.onBeforeCompile = function (shader) {
         const fu = global.__DALAT_FOG_UNIFORMS__;
@@ -480,6 +600,7 @@
           shader.uniforms.uDalatMistStrength = fu.uDalatMistStrength;
         }
         shader.uniforms.uWindTime = windShared.uWindTime;
+        shader.uniforms.uFoliageNightFactor = nightShared.uFoliageNightFactor;
         shader.vertexShader =
           'uniform float uWindTime;\n' +
           shader.vertexShader.replace(
@@ -500,19 +621,36 @@
             ].join('\n')
           );
 
-        shader.fragmentShader = shader.fragmentShader.replace(
-          '#include <tonemapping_fragment>',
-          [
-            '#ifdef USE_FOG',
-            '  vec3 dlLeafView = normalize(cameraPosition - vDalatFogWorldPos);',
-            '  vec3 dlLeafSun = normalize(uDalatFogSunDir);',
-            '  float dlTrans = pow(clamp(dot(-dlLeafView, dlLeafSun), 0.0, 1.0), 3.0);',
-            '  float dlUpMask = smoothstep(0.1, 0.8, dlLeafSun.y + 0.25);',
-            '  gl_FragColor.rgb += gl_FragColor.rgb * uDalatFogSunColor * dlTrans * dlUpMask * 0.42;',
-            '#endif',
+        const fragHeader =
+          (isBlossom ? '#define DALAT_BLOSSOM_FOLIAGE\n' : '') +
+          'uniform float uFoliageNightFactor;\n';
+        shader.fragmentShader =
+          fragHeader +
+          shader.fragmentShader.replace(
             '#include <tonemapping_fragment>',
-          ].join('\n')
-        );
+            [
+              'float dlDayTransMask = 1.0 - smoothstep(0.20, 0.65, uFoliageNightFactor);',
+              '#ifdef USE_FOG',
+              '  vec3 dlLeafView = normalize(cameraPosition - vDalatFogWorldPos);',
+              '  vec3 dlLeafSun = normalize(uDalatFogSunDir);',
+              '  float dlTrans = pow(clamp(dot(-dlLeafView, dlLeafSun), 0.0, 1.0), 3.0);',
+              '  float dlUpMask = smoothstep(0.1, 0.8, dlLeafSun.y + 0.25);',
+              '  gl_FragColor.rgb += gl_FragColor.rgb * uDalatFogSunColor * dlTrans * dlUpMask * dlDayTransMask * 0.42;',
+              '#endif',
+              'if (uFoliageNightFactor > 0.30) {',
+              '  float dlNightDamp = smoothstep(0.30, 0.92, uFoliageNightFactor);',
+              '  float dlLumN = dot(gl_FragColor.rgb, vec3(0.2126, 0.7152, 0.0722));',
+              '  #ifdef DALAT_BLOSSOM_FOLIAGE',
+              '    gl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(dlLumN) * vec3(1.04, 0.96, 0.88), dlNightDamp * 0.44);',
+              '    gl_FragColor.rgb *= mix(1.0, 0.78, dlNightDamp);',
+              '  #else',
+              '    gl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(dlLumN) * vec3(0.98, 1.00, 0.94), dlNightDamp * 0.24);',
+              '    gl_FragColor.rgb *= mix(1.0, 0.88, dlNightDamp);',
+              '  #endif',
+              '}',
+              '#include <tonemapping_fragment>',
+            ].join('\n')
+          );
       };
       mat.needsUpdate = true;
 
@@ -596,7 +734,7 @@
       const tex = new THREE.CanvasTexture(this._makeNeutralCanvas(kind));
       tex.wrapS = THREE.RepeatWrapping;
       tex.wrapT = THREE.RepeatWrapping;
-      tex.anisotropy = this.maxAnisotropy;
+      tex.anisotropy = isSrgb ? this.maxAnisotropy : this.detailAnisotropy;
       if (THREE.sRGBEncoding !== undefined) {
         tex.encoding = isSrgb ? THREE.sRGBEncoding : THREE.LinearEncoding;
       }
@@ -1002,12 +1140,17 @@
           return { material: this.sharedNamedMatPool.get(matName), tileScaleM: null };
         }
         if (mat.map) {
-          mat.map.anisotropy = this.maxAnisotropy;
-          mat.map.minFilter = THREE.LinearMipmapLinearFilter;
-          mat.map.magFilter = THREE.LinearFilter;
-          mat.map.needsUpdate = true;
+          mat.map.userData = mat.map.userData || {};
+          if (!mat.map.userData._dalatAnisoApplied) {
+            mat.map.anisotropy = this.maxAnisotropy;
+            mat.map.minFilter = THREE.LinearMipmapLinearFilter;
+            mat.map.magFilter = THREE.LinearFilter;
+            mat.map.userData._dalatAnisoApplied = true;
+            mat.map.needsUpdate = true;
+          }
         }
-        if (mat.normalMap) mat.normalMap.anisotropy = this.maxAnisotropy;
+        if (mat.normalMap) mat.normalMap.anisotropy = this.detailAnisotropy;
+        if (mat.roughnessMap) mat.roughnessMap.anisotropy = this.detailAnisotropy;
         const isSatTerrain = /terrainreal|esri_satellite|highland_backdrop|satellite/i.test(matName);
         if (isSatTerrain) {
           mat.roughness = 0.96;
@@ -1016,8 +1159,15 @@
         } else {
           mat.envMapIntensity = mat.envMapIntensity != null ? mat.envMapIntensity : 0.75;
         }
-        if (/foliage|canopy|pine|pinus|needle|alphamask|blossom|flower|petal|hydrangea|fern|willow|cypress|jacaranda|da_quy|tea_bush|leaf|leaves/i.test(matName)) {
-          this.applyFoliageWindShader(mat, null);
+        const isFoliageMat =
+          Boolean(mat.userData && mat.userData._isBlossomFoliage) ||
+          /foliage|canopy|pine|pinus|needle|alphamask|blossom|flower|petal|hydrangea|fern|willow|cypress|jacaranda|da_quy|tea_bush|leaf|leaves|phuong_tim|mai_anh_dao|cam_tu_cau|cherry/i.test(
+            matName
+          );
+        if (isFoliageMat) {
+          this.applyFoliageWindShader(mat, null, {
+            isBlossom: Boolean(mat.userData && mat.userData._isBlossomFoliage),
+          });
         }
         if (isSharedTileMat) {
           this.sharedNamedMatPool.set(matName, mat);
@@ -1107,6 +1257,11 @@
           : spec.metalness;
 
       const sideVal = spec.doubleSide ? THREE.DoubleSide : mat.side != null ? mat.side : THREE.FrontSide;
+      const isBlossomTag =
+        Boolean(mat.userData && mat.userData._isBlossomFoliage) ||
+        /blossom|flower|petal|mai_anh_dao|phuong_tim|jacaranda|cherry|hydrangea|bougainvillea|da_quy|cam_tu_cau/i.test(
+          String(mat.name || '')
+        );
       const poolKey = [
         archetypeKey,
         matColor.getHexString(),
@@ -1114,6 +1269,7 @@
         Math.round(metalVal * 25),
         sideVal,
         isWaterLayer ? 1 : 0,
+        isBlossomTag ? 'blossom' : 'std',
         hasEmissive ? `${mat.emissive.getHexString()}_${Math.round((mat.emissiveIntensity || 1) * 20)}` : 'noem',
       ].join('|');
 
@@ -1166,7 +1322,7 @@
       }
 
       if (archetypeKey === 'foliage_canopy') {
-        this.applyFoliageWindShader(pbrMat, null);
+        this.applyFoliageWindShader(pbrMat, null, { isBlossom: isBlossomTag });
       } else if (archetypeKey !== 'water_ripple' && !isFoam) {
         pbrMat.customProgramCacheKey = function () {
           return 'dalat_pbr_fog_v1';

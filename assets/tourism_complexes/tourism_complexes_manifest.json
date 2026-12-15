@@ -186,20 +186,20 @@
         1.0,
         1.0
       ],
-      "foundation_skirt_m": -4.5,
+      "foundation_skirt_m": -6.5,
       "pylon_skirt_m": -4.0,
       "cable_length_3d_m": 2348.35,
       "pylons_count": 12,
       "cabins_count": 24,
       "bbox_min_m": [
-        -1155.59,
-        -96.661,
-        1590.478
+        -33.5,
+        -6.5,
+        -28.844
       ],
       "bbox_max_m": [
-        -301.124,
-        43.647,
-        3839.624
+        33.0,
+        18.3,
+        26.733
       ],
       "footprint_m": {
         "width_x": 854.47,
@@ -230,9 +230,9 @@
       ],
       "glb_file": "tc_02_cap_treo_doi_robin_truc_lam.glb",
       "glb_path": "02_ASSETS_3D/tourism_complexes/tc_02_cap_treo_doi_robin_truc_lam.glb",
-      "sha256": "ccf71dc4b4668bf43d6ce5626f86863d8ede06ff1daf9d8e426df730b000fba9",
-      "size_bytes": 1243320,
-      "triangles": 14196,
+      "sha256": "3c7c799693847a8e78314aabb670debde4474b5ec568ac51b59bb28982f5f284",
+      "size_bytes": 1147812,
+      "triangles": 11536,
       "nodes": 19,
       "materials": 18,
       "embedded_textures": 2,

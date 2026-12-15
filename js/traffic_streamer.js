@@ -113,6 +113,13 @@
       this.vehicleHeadMats = [];
       this.vehicleTailMats = [];
       this.propsGroup = null;
+      this.streetTreeMaterials = new Set();
+      this._currentNightFactor = 0.0;
+      this._hasExplicitNightFactor = false;
+      this._tmpFoliageHsl = { h: 0, s: 0, l: 0 };
+      this._tmpFoliageCol = new THREE.Color();
+      this._nightFoliageWarmTint = new THREE.Color(0x9a8874);
+      this._tmpNightTintScaled = new THREE.Color();
       this._pendingEmissiveScale = 0.25;
       this._signalTimer = 0.0;
       this._signalMeshes = null;
@@ -137,6 +144,79 @@
       this.group.visible = this.enabled;
     }
 
+    _registerStreetFoliageMaterial(mat, isBlossom = false) {
+      if (!mat || !mat.isMaterial) return;
+      if (this.pbrLibrary && typeof this.pbrLibrary.registerFoliageMaterial === 'function') {
+        this.pbrLibrary.registerFoliageMaterial(mat, { isBlossom: Boolean(isBlossom) });
+        return;
+      }
+      mat.userData = mat.userData || {};
+      if (!mat.userData._dalatStreetFoliageRegistered) {
+        mat.userData._dalatStreetFoliageRegistered = true;
+        if (mat.color) {
+          if (!mat.userData._baseColor) mat.userData._baseColor = mat.color.clone();
+          if (mat.userData._baseColorHex == null) mat.userData._baseColorHex = mat.color.getHex();
+        }
+        if (mat.userData._baseEnvMapIntensity == null) {
+          mat.userData._baseEnvMapIntensity =
+            mat.envMapIntensity != null ? mat.envMapIntensity : 0.5;
+        }
+        mat.userData._isBlossomFoliage = Boolean(isBlossom);
+      }
+      this.streetTreeMaterials.add(mat);
+      this._applyStreetFoliageNightDamping(mat, this._currentNightFactor || 0.0);
+    }
+
+    _applyStreetFoliageNightDamping(mat, nightFactor) {
+      if (!mat || !mat.userData || !mat.userData._dalatStreetFoliageRegistered) return;
+      const baseColor = mat.userData._baseColor;
+      const baseEnv =
+        mat.userData._baseEnvMapIntensity != null ? mat.userData._baseEnvMapIntensity : 0.5;
+      const isBlossom = Boolean(mat.userData._isBlossomFoliage);
+      const nf = THREE.MathUtils.clamp(Number(nightFactor) || 0.0, 0.0, 1.0);
+      const dampT = nf > 0.3 ? THREE.MathUtils.smoothstep(nf, 0.3, 0.92) : 0.0;
+
+      if (dampT <= 0.001) {
+        if (mat.color && baseColor) mat.color.copy(baseColor);
+        mat.envMapIntensity = baseEnv;
+        return;
+      }
+
+      mat.envMapIntensity = baseEnv * THREE.MathUtils.lerp(1.0, isBlossom ? 0.46 : 0.50, dampT);
+      if (mat.color && baseColor) {
+        const hsl = this._tmpFoliageHsl;
+        const tmpCol = this._tmpFoliageCol;
+        tmpCol.copy(baseColor);
+        tmpCol.getHSL(hsl);
+        if (isBlossom) {
+          const nextS = hsl.s * THREE.MathUtils.lerp(1.0, 0.54, dampT);
+          const nextL = hsl.l * THREE.MathUtils.lerp(1.0, 0.55, dampT);
+          tmpCol.setHSL(hsl.h, nextS, nextL);
+          this._tmpNightTintScaled
+            .copy(this._nightFoliageWarmTint)
+            .multiplyScalar(Math.max(0.26, nextL * 0.85));
+          tmpCol.lerp(this._tmpNightTintScaled, dampT * 0.25);
+        } else {
+          const nextS = hsl.s * THREE.MathUtils.lerp(1.0, 0.78, dampT);
+          const nextL = hsl.l * THREE.MathUtils.lerp(1.0, 0.70, dampT);
+          tmpCol.setHSL(hsl.h, nextS, nextL);
+        }
+        mat.color.copy(tmpCol);
+      }
+    }
+
+    /**
+     * Điều tiết độ rực & độ sáng cây đường phố khi chuyển ngày/đêm (không làm mất màu gốc)
+     */
+    applyNightBalance(nightFactor) {
+      const nf = THREE.MathUtils.clamp(Number(nightFactor) || 0.0, 0.0, 1.0);
+      this._hasExplicitNightFactor = true;
+      this._currentNightFactor = nf;
+      for (const mat of this.streetTreeMaterials) {
+        this._applyStreetFoliageNightDamping(mat, nf);
+      }
+    }
+
     applyEmissiveScale(scale) {
       const s = Number.isFinite(scale) ? Math.max(0.0, scale) : 0.25;
       this._pendingEmissiveScale = s;
@@ -155,6 +235,13 @@
       }
       for (const tm of this.vehicleTailMats) {
         if (tm && tm.color) tm.color.setRGB(1.0 * vehBoost, 0.17 * vehBoost, 0.12 * vehBoost);
+      }
+      if (!this._hasExplicitNightFactor) {
+        const derivedNf = THREE.MathUtils.clamp((s - 0.50) / 0.90, 0.0, 1.0);
+        this._currentNightFactor = derivedNf;
+        for (const mat of this.streetTreeMaterials) {
+          this._applyStreetFoliageNightDamping(mat, derivedNf);
+        }
       }
     }
 
@@ -220,6 +307,7 @@
         while (this.propsGroup.children.length > 0) {
           this.propsGroup.remove(this.propsGroup.children[0]);
         }
+        this.streetTreeMaterials.clear();
         this.lampGlobeMat = null;
         this.lampHaloMat = null;
         this.lampHaloMesh = null;
@@ -497,6 +585,20 @@
               this._streetTreesReadyCount++;
               return;
             }
+            const isBlossomSp = spec.spIdx === 0 || spec.spIdx === 1;
+            root.traverse((obj) => {
+              if (obj.isMesh && obj.material && isBlossomSp) {
+                const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+                for (const m of mats) {
+                  if (!m) continue;
+                  const mn = String(m.name || '').toLowerCase();
+                  if (!/bark|trunk|stem|wood/i.test(mn)) {
+                    m.userData = m.userData || {};
+                    m.userData._isBlossomFoliage = true;
+                  }
+                }
+              }
+            });
             if (this.pbrLibrary) {
               this.pbrLibrary.upgradeObjectHierarchy(root, false);
             }
@@ -518,6 +620,9 @@
                   mat.side = THREE.DoubleSide;
                   mat.transparent = false;
                   mat.needsUpdate = true;
+                }
+                if (!/bark|trunk|stem|wood/i.test(mName)) {
+                  this._registerStreetFoliageMaterial(mat, isBlossomSp);
                 }
               }
               const inst = new THREE.InstancedMesh(geo, mat, list.length);
@@ -637,6 +742,7 @@
           [0.54, 0.40, 0.52, 0.35, 3.9, 0.25, 1, 1, 1, 1.5, cols[sp]],
         ]);
         const m = new THREE.MeshStandardMaterial({ color: 0xffffff, vertexColors: true, roughness: 0.80, metalness: 0.02 });
+        this._registerStreetFoliageMaterial(m, sp === 0 || sp === 1);
         this._fillTreeCanopyInstances(g, m, bySpecies[sp], names[sp], sp);
       }
     }
@@ -703,6 +809,7 @@
         roughness: 0.80,
         metalness: 0.02,
       });
+      this._registerStreetFoliageMaterial(leafMat, false);
 
       // 3. Cụm hoa (color_idx: 0 = hồng đỏ, 1 = xanh tím)
       const flowerParts = [];
@@ -723,6 +830,7 @@
         roughness: 0.68,
         metalness: 0.02,
       });
+      this._registerStreetFoliageMaterial(flowerMat, true);
 
       const mPot = new THREE.InstancedMesh(potGeo, potMat, n);
       const mLeaf = new THREE.InstancedMesh(leafGeo, leafMat, n);
