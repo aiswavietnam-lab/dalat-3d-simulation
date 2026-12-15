@@ -18,7 +18,7 @@
     "T7_AUTO_W10_LY_THUONG_KIET_BUI_THI_XUAN_NGUYEN_VAN_TROI_VILLAS"
   ],
   "task_id": "W11_SATELLITE_ALIGNMENT_V26",
-  "updated_at_utc": "2026-12-09T03:35:46.341441+00:00",
+  "updated_at_utc": "2026-12-15T16:34:22.282150+00:00",
   "coordinate_origin": {
     "name": "Tam_Ho_Xuan_Huong_Da_Lat",
     "lat0": 11.940419,
@@ -64,7 +64,7 @@
     "wave10_triangles": 144636
   },
   "total_villas_built": 101,
-  "total_triangles": 1860520,
+  "total_triangles": 1888568,
   "villas": [
     {
       "id": "fv_thd_01_villa_14_normandy",
@@ -13051,7 +13051,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.93
+        14.17
       ],
       "footprint_m": {
         "width": 20.0,
@@ -13112,9 +13112,9 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ysn_09_yersin_26k_savoy_313m2_chalet_GEOM_FIXED.glb",
-      "sha256": "c2e20a9cdecb4a40661e002eadc87bfb8a5817f5b14e527adfda176dd4a97d34",
-      "size_bytes": 895684,
-      "triangles": 11504,
+      "sha256": "774a2459830efdc75247d66689783423e8ba5c65195c58da864d770104b1fd4d",
+      "size_bytes": 329904,
+      "triangles": 4642,
       "nodes": 11,
       "materials": 11,
       "camera_preset": {
@@ -13165,7 +13165,7 @@
         "round2_id": "FV_P2_R2_318",
         "round2_triangles": 17996
       },
-      "vertices": 23506,
+      "vertices": 9108,
       "file_size_kb": 1055.7,
       "phase2_wave": "P2_W86_R2_DEEP_POLISH_BATCH32_320_R2_MODELS_330_R2_FLAGSHIPS_OVER_60PCT_WAVES_1_TO_34_CLOSED",
       "phase2_round2_id": "FV_P2_R2_318",
@@ -13205,7 +13205,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.33
+        14.37
       ],
       "footprint_m": {
         "width": 22.8,
@@ -13266,9 +13266,9 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ysn9e_10_yersin_68_grand_mansard_742m2_garden_estate_GEOM_FIXED.glb",
-      "sha256": "910634363480b3ba90427d24934d422238f0578160321e4e598ad29b53163b26",
-      "size_bytes": 894004,
-      "triangles": 11492,
+      "sha256": "dbada0712170778a9c5deda2c475565134fd6da8642ba0f82895f7c3e66822d6",
+      "size_bytes": 342088,
+      "triangles": 4820,
       "nodes": 11,
       "materials": 11,
       "camera_preset": {
@@ -13319,7 +13319,7 @@
         "round2_id": "FV_P2_R2_489",
         "round2_triangles": 17996
       },
-      "vertices": 23458,
+      "vertices": 9456,
       "file_size_kb": 1055.69,
       "phase2_wave": "P2_W103_R2_DEEP_POLISH_BATCH49_490_R2_MODELS_OVER_90PCT_R2_MODELS_HISTORIC_500_R2_FLAGSHIPS_WAVES_1_TO_51_CLOSED",
       "phase2_round2_id": "FV_P2_R2_489",
@@ -13359,7 +13359,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.93
+        15.37
       ],
       "footprint_m": {
         "width": 20.0,
@@ -13420,9 +13420,9 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ysn9e_09_yersin_34_savoy_292m2_14m_frontage_chalet_GEOM_FIXED.glb",
-      "sha256": "1b07555e77379b6722389cfcd71a5c3457b5acd93238c2ef4ac314b25c646882",
-      "size_bytes": 895428,
-      "triangles": 11504,
+      "sha256": "20a25261ee269e7a1a07182b2f5424426c9e9b09e15cf76723dbba758f113bc4",
+      "size_bytes": 318272,
+      "triangles": 4430,
       "nodes": 11,
       "materials": 11,
       "camera_preset": {
@@ -13473,7 +13473,7 @@
         "round2_id": "FV_P2_R2_488",
         "round2_triangles": 17996
       },
-      "vertices": 23498,
+      "vertices": 8758,
       "file_size_kb": 1055.69,
       "phase2_wave": "P2_W103_R2_DEEP_POLISH_BATCH49_490_R2_MODELS_OVER_90PCT_R2_MODELS_HISTORIC_500_R2_FLAGSHIPS_WAVES_1_TO_51_CLOSED",
       "phase2_round2_id": "FV_P2_R2_488",
@@ -13513,7 +13513,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.73
+        14.42
       ],
       "footprint_m": {
         "width": 19.6,
@@ -13574,9 +13574,9 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_ysn10e_08_yersin_18_normandy_178m2_lake_villa_GEOM_FIXED.glb",
-      "sha256": "ba56650564444521c3d99e7844edfd6e28a18b4109f49dcf3d6440a291fb2e8c",
-      "size_bytes": 894912,
-      "triangles": 11504,
+      "sha256": "6626520e1778dc40e4bca4d22c2f61297e0bf9b6c9b45b82bc95393d8018c1e6",
+      "size_bytes": 312064,
+      "triangles": 4374,
       "nodes": 11,
       "materials": 11,
       "camera_preset": {
@@ -13627,7 +13627,7 @@
         "round2_id": "FV_P2_R2_487",
         "round2_triangles": 17996
       },
-      "vertices": 23482,
+      "vertices": 8600,
       "file_size_kb": 1055.68,
       "phase2_wave": "P2_W103_R2_DEEP_POLISH_BATCH49_490_R2_MODELS_OVER_90PCT_R2_MODELS_HISTORIC_500_R2_FLAGSHIPS_WAVES_1_TO_51_CLOSED",
       "phase2_round2_id": "FV_P2_R2_487",
@@ -13667,7 +13667,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        16.93
+        14.37
       ],
       "footprint_m": {
         "width": 20.6,
@@ -13728,9 +13728,9 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_dd3_07_dong_da_78_osaka_brittany_1200m2_pine_estate_GEOM_FIXED.glb",
-      "sha256": "5b1aa3175a9cd248b5c5742f28e8ddee4772e716d8d40a3f8add22f235fea1fe",
-      "size_bytes": 892296,
-      "triangles": 11456,
+      "sha256": "a1731e1870465ffcb6a6aeaf91accd9d73b2b619eb84ff9e8eefdd5074e8aef0",
+      "size_bytes": 388196,
+      "triangles": 5446,
       "nodes": 11,
       "materials": 11,
       "camera_preset": {
@@ -13781,7 +13781,7 @@
         "round2_id": "FV_P2_R2_436",
         "round2_triangles": 17996
       },
-      "vertices": 23418,
+      "vertices": 10778,
       "file_size_kb": 1055.68,
       "phase2_wave": "P2_W98_R2_DEEP_POLISH_BATCH44_440_R2_MODELS_OVER_80PCT_R2_MODELS_450_R2_FLAGSHIPS_WAVES_1_TO_46_CLOSED",
       "phase2_round2_id": "FV_P2_R2_436",
@@ -13821,7 +13821,7 @@
       "foundation_skirt_m": -3.5,
       "bbox_y_range_m": [
         -3.5,
-        17.13
+        14.95
       ],
       "footprint_m": {
         "width": 20.4,
@@ -13882,9 +13882,9 @@
         ]
       ],
       "glb_path": "02_ASSETS_3D/french_villas/fv_dd3_06_dong_da_52_normandy_727m2_turret_villa_GEOM_FIXED.glb",
-      "sha256": "33d961ea2934ec57a1b0e147e940dce59a7ed619640c98a343a1b6779f37665c",
-      "size_bytes": 894916,
-      "triangles": 11504,
+      "sha256": "55d186af73d7e563c94640ad241cb871d95dd7017f6989ca9b64ecc60cc3c874",
+      "size_bytes": 303304,
+      "triangles": 4336,
       "nodes": 11,
       "materials": 11,
       "camera_preset": {
@@ -13935,7 +13935,7 @@
         "round2_id": "FV_P2_R2_435",
         "round2_triangles": 17996
       },
-      "vertices": 23482,
+      "vertices": 8304,
       "file_size_kb": 1055.67,
       "phase2_wave": "P2_W98_R2_DEEP_POLISH_BATCH44_440_R2_MODELS_OVER_80PCT_R2_MODELS_450_R2_FLAGSHIPS_WAVES_1_TO_46_CLOSED",
       "phase2_round2_id": "FV_P2_R2_435",

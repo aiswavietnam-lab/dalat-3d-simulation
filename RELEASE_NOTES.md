@@ -1,3 +1,27 @@
+# DALAT 3D SIMULATION v2.9 — Dựng Sâu 34 Hero & 6 Biệt Thự Pháp, Điêu Khắc Thác Blender 5.3, Nắng Xiên/SSAO & Cảnh Quan Ven Hồ (2026-12-15)
+
+## Nâng cấp nổi bật trong v2.9
+
+### 1. Tái dựng chi tiết kiến trúc 3D thực sự cho 34 Hero & 6 Biệt thự Pháp (`scripts/rebuild_detailed_heroes_v29.py`, `scripts/rebuild_6_french_villas_v29.py`)
+- **34 công trình Hero Landmark trung tâm (`4.016–8.916` tris, gọn `264.0–614.2 KB`/tòa)**: Loại bỏ các khối hộp trắng thô và thu gọn 4 khách sạn trùng khuôn khổng lồ (`ultra_lm_156`, `160`, `164`, `180` từ `102×82m` / `2.38 MB` về quy mô phố Đà Lạt `34.8–46.8m` / `377–480 KB`); tái dựng đồng bộ **14 Khách sạn Tân Cổ Điển**, **9 Trường học & Bệnh viện** (nổi bật `Tiểu học Phan Như Thạch` bên Hồ Xuân Hương), **6 Nhà thờ / Tu viện / Tòa Giám mục**, **4 Chùa & Tịnh xá** (`Chùa Tâm Ấn` Bảo Tháp Vàng 7 tầng) và **Công viên Yersin (`ultra_lm_52`: tượng đồng `bronze_patina`, 2 chòi lục giác, bỏ sạch cây nón thô)**.
+- **6 Biệt thự Pháp `v2.7` (`4.336–5.446` tris / `296.2–379.1 KB`/căn)**: Dựng lại thành 6 mẫu kiến trúc Pháp khác biệt (`Normandy`, `Brittany colombage`, `Savoy chalet`, `Grand Mansard`) với cửa sổ lõm `0.22m`, lá chớp gỗ, kính phản xạ, đèn phòng ấm `2700K` ban đêm, ban công sắt 3D, bồn hoa, cửa sổ Dormer, ống khói gạch và móng đá chẻ bám DEM (`-3.5m`).
+
+### 2. Điêu khắc 4 thác nước bằng Blender 5.3 (`scripts/blender_sculpt_waterfalls_v29.py`)
+- Sử dụng **Blender 5.3.0** tái điêu khắc cả 4 ghềnh thác (`Datanla` `29,172` tris, `Cam Ly` `15,826` tris, `Prenn` `18,072` tris, `Voi` `13,484` tris) bằng lưới đá bazan/granit phân tầng hữu cơ + `Vertex Color COLOR_0` linear tối ẩm rêu phong (`Edge Split 36°–38°`, `BVHTree` raycast dòng thác bám khe đá trung tâm + bọt trắng + hồ `water_emerald_plunge_pool`), giữ nguyên cầu gỗ, trà quán và đường trượt Alpine Coaster.
+- Đồng bộ cắt gọn mặt phẳng nước cũ đâm xuyên đá trên 4 tệp `assets/water_bodies/water_thac_*.glb`.
+
+### 3. Nâng cấp Ánh sáng Nắng xiên, SSAO, Vi bề mặt Địa hình & Cảnh quan Hồ Xuân Hương (`scripts/upgrade_hxh_lakeside_landscape_v29.py`, `js/*.js`)
+- **Ánh sáng & Đồ họa (`js/dalat_world_engine.js`, `js/realtime_renderer.js`, `js/ultra_hd_satellite.js`, `js/pbr_material_library.js`)**: Nắng xiên cao nguyên (`43°`, `azimuth 138°`, `sun_intensity: 2.38`, `exposure: 0.98`) tạo bóng đổ khối rõ rệt không cháy sáng mặt đường; SSAO tiếp xúc (`0.38` Ultra / `0.30` Balanced); shader dòng chảy thác nước bọt trắng `depthWrite=true`; tối ưu `Highland Terrain Micro-Detail V2` chỉ chạy noise `< 520m` để đạt `60 FPS` tuyệt đối.
+- **Cảnh quan ven Hồ Xuân Hương**: Nâng cấp `water_ho_xuan_huong.glb` (`23,558` tris) thêm mũ tường kè granite 3D & bó vỉa lối đi bộ; bổ sung `236` trụ đá + `233` nhịp dây xích sắt rèn, `2` chòi ngắm cảnh Pháp (`ul_w3_01`) và `46` bồn hoa Cẩm Tú Cầu 3 sắc – Dã Quỳ đa tầng (`ul_w3_02`).
+- Nâng `index.html` lên `?v=20261215b` và `sw.js` lên `dalat-3d-assets-v29`.
+
+### 4. Kiểm định Kép 5/5 Bộ PASS 100% & Ngân sách (`v2.9`)
+- **Ngân sách**: Tổng `assets/` **`1.5165 GB`** (`930/930` GLB qua `validate_glb_file`, `0` lỗi, tối đa `8.989 MB`), `api/world-index.json` **`847` GLB** (`0` URL hỏng), `api/atlas-places.json` **`498` địa danh**.
+- **`qa_v29_compare_and_audit.py`**: **PASS** (5 cặp đối chiếu `1-1` `v2.7` vs `v2.9` lệch `0.0 px` + 8 góc cận cảnh chi tiết mới đạt **`60–60 FPS`**, `0` lỗi).
+- **`qa_v25_gfx_modelfix_ux_audit.py`**, **`qa_streetscape_balcony_v24_audit.py`**, **`golden_suite_12views_audit.py`**, **`qa_v28_full_audit.py`**: Đều **PASS 100%** ở **`60–61 FPS`**, `_rtAllocCount` delta `0`, `0` lỗi JS/Console/HTTP/GL.
+
+---
+
 # DALAT 3D SIMULATION v2.8 — Đồng Bộ 32 Hero Trung Tâm, Đại Tu UI Desktop/Mobile, Đồ Họa Water V7 & Sửa Dứt Điểm Hình Học 3D (2026-12-15)
 
 ## Nâng cấp nổi bật trong v2.8

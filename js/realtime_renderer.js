@@ -134,7 +134,7 @@
       shadows: true,
       shadowMapSize: 2048,
       shadowEveryFrame: false,
-      shadowFrustumNearM: 1200,
+      shadowFrustumNearM: 1020,
       bloom: true,
       bloomStrength: 0.16,
       envReflection: true,
@@ -152,7 +152,7 @@
       shadows: true,
       shadowMapSize: 2048,
       shadowEveryFrame: false,
-      shadowFrustumNearM: 1050,
+      shadowFrustumNearM: 920,
       bloom: true,
       bloomStrength: 0.28,
       envReflection: true,
@@ -191,8 +191,8 @@
       waterNightGlow: 0.08,
       waterReflectColor: '#FFE8C2',
       gradeTint: '#F6FAFF',
-      gradeContrast: 1.05,
-      gradeSaturation: 1.05,
+      gradeContrast: 1.09,
+      gradeSaturation: 1.08,
     },
     highland_noon: {
       skyId: 'day',
@@ -206,14 +206,14 @@
       cloudOpacity: 0.16,
       horizonHazeFactor: 0.40,
       starIntensity: 0.0,
-      exposure: 1.00,
+      exposure: 0.98,
       bloomThreshold: 0.80,
       sunShaftStrength: 0.14,
       waterNightGlow: 0.0,
       waterReflectColor: '#FFFFFF',
       gradeTint: '#FFFDF9',
-      gradeContrast: 1.06,
-      gradeSaturation: 1.06,
+      gradeContrast: 1.09,
+      gradeSaturation: 1.08,
     },
     sunset_lake: {
       skyId: 'sunset',
@@ -233,7 +233,7 @@
       waterNightGlow: 0.45,
       waterReflectColor: '#FFBA75',
       gradeTint: '#FFECD9',
-      gradeContrast: 1.06,
+      gradeContrast: 1.09,
       gradeSaturation: 1.08,
     },
     mountain_night: {
@@ -254,8 +254,8 @@
       waterNightGlow: 1.0,
       waterReflectColor: '#FFC66E',
       gradeTint: '#E2ECFF',
-      gradeContrast: 1.07,
-      gradeSaturation: 1.04,
+      gradeContrast: 1.09,
+      gradeSaturation: 1.06,
     },
   };
 
@@ -528,14 +528,14 @@
     '  float rawZ = texture2D(tDepth, uv).r;',
     '  if (rawZ >= 0.9999) return 1.0;',
     '  float cDepth = dlLinearDepth(uv);',
-    '  if (cDepth > 1800.0) return 1.0;',
-    '  float distFade = 1.0 - smoothstep(420.0, 1750.0, cDepth);',
+    '  if (cDepth > 2200.0) return 1.0;',
+    '  float distFade = 1.0 - smoothstep(580.0, 2150.0, cDepth);',
     '  if (distFade <= 0.01) return 1.0;',
     '  float ign = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(0.06711056, 0.00583715))));',
     '  float ang0 = ign * 6.2831853;',
-    '  float radPx = clamp(52.0 / max(cDepth, 5.0), 2.0, 14.0);',
-    '  float bias = clamp(cDepth * 0.0026, 0.04, 1.1);',
-    '  float maxRange = clamp(cDepth * 0.085, 2.4, 18.0);',
+    '  float radPx = clamp(280.0 / max(cDepth, 8.0), 2.8, 17.5);',
+    '  float bias = clamp(cDepth * 0.0018, 0.025, 0.95);',
+    '  float maxRange = clamp(cDepth * 0.068, 1.8, 15.0);',
     '  float occ = 0.0;',
     '  for (int i = 0; i < 12; i++) {',
     '    float fi = float(i);',
@@ -545,9 +545,9 @@
     '    float sDepth = dlLinearDepth(suv);',
     '    float diff = cDepth - sDepth;',
     '    float rangeCheck = smoothstep(0.0, 1.0, maxRange / max(abs(diff), 0.001));',
-    '    occ += step(bias, diff) * rangeCheck;',
+    '    occ += smoothstep(bias, bias + max(0.18, maxRange * 0.14), diff) * rangeCheck;',
     '  }',
-    '  occ = clamp(occ / 12.0, 0.0, 0.88);',
+    '  occ = clamp((occ / 12.0) * 1.18, 0.0, 0.92);',
     '  return 1.0 - occ * uSsaoStrength * distFade;',
     '}',
     '',
@@ -616,8 +616,14 @@
     '  col += shadowLift * vec3(0.012, 0.014, 0.012);',
     '  vec3 cClamp = clamp(col, 0.0, 1.0);',
     '  vec3 sCurve = cClamp * cClamp * (3.0 - 2.0 * cClamp);',
-    '  float curveMix = clamp((uGradeContrast - 1.0) * 1.45, 0.0, 0.22);',
+    '  float curveMix = clamp((uGradeContrast - 1.0) * 1.48, 0.0, 0.25);',
     '  col = mix(col, sCurve, curveMix * smoothstep(0.06, 0.32, lumG));',
+    '  float lumPost = dot(col, vec3(0.2126, 0.7152, 0.0722));',
+    '  if (lumPost > 0.78) {',
+    '    float excess = lumPost - 0.78;',
+    '    float compressedLum = 0.78 + (excess / (1.0 + excess * 1.65));',
+    '    col *= compressedLum / max(lumPost, 0.0001);',
+    '  }',
     '',
     '  vec2 centered = vUv - 0.5;',
     '  float vig = 1.0 - dot(centered, centered) * 0.14;',
@@ -947,7 +953,7 @@
           uSceneUvScale: { value: new THREE.Vector2(1.0, 1.0) },
           uCamNearFar: { value: new THREE.Vector2(1.0, 45000.0) },
           uFxaaEnabled: { value: 1.0 },
-          uSsaoStrength: { value: 0.28 },
+          uSsaoStrength: { value: 0.30 },
           uBloomStrength: { value: 0.28 },
           uSunScreenPos: { value: new THREE.Vector2(0.5, 0.5) },
           uSunVisible: { value: 0.0 },
@@ -1043,7 +1049,13 @@
      */
     enhanceWaterMaterial(mat) {
       if (!mat) return;
-      if (mat.userData && mat.userData.isWaterfallFoam) {
+      const mnCheck = String(mat.name || '').toLowerCase();
+      if (
+        (mat.userData && mat.userData.isWaterfallFoam) ||
+        /waterfall|cascade_foam|cascade_water|plunge_foam|mat_foam_water_thac|curtain_plunge|foam_water/.test(
+          mnCheck
+        )
+      ) {
         return this.enhanceWaterfallMaterial(mat);
       }
       if (mat.userData && mat.userData.dalatRealtimeWater) return;
@@ -1179,7 +1191,7 @@
     }
 
     /**
-     * Nâng cấp vật liệu màn thác nước & bọt trắng tung trào chuyển động dọc GPU
+     * Nâng cấp vật liệu màn thác nước & bọt trắng tung trào chuyển động dọc GPU theo UV.y
      */
     enhanceWaterfallMaterial(mat) {
       if (!mat || (mat.userData && mat.userData.dalatRealtimeWaterfall)) return;
@@ -1188,16 +1200,19 @@
       mat.userData.dalatRealtimeWater = true;
       mat.userData.isWaterfallFoam = true;
       mat.transparent = true;
-      mat.opacity = 0.92;
-      mat.roughness = 0.22;
-      mat.metalness = 0.08;
-      mat.depthWrite = false;
+      mat.opacity = 0.96;
+      mat.roughness = 0.18;
+      mat.metalness = 0.06;
+      mat.depthWrite = true;
       mat.side = THREE.DoubleSide;
-      mat.envMapIntensity = 0.85;
+      mat.envMapIntensity = 0.88;
+      if (!mat.normalMap && this.waterSharedUniforms && this.waterSharedUniforms.uWaterNormalMap) {
+        mat.normalMap = this.waterSharedUniforms.uWaterNormalMap.value;
+      }
 
       const shared = this.waterSharedUniforms;
       mat.customProgramCacheKey = function () {
-        return 'dalat_realtime_waterfall_v1';
+        return 'dalat_realtime_waterfall_v2';
       };
 
       mat.onBeforeCompile = function (shader) {
@@ -1218,14 +1233,20 @@
           [
             'uniform float uWaterTime;',
             'varying vec3 vDalatWaterWorldPos;',
+            'varying vec2 vDalatWfUv;',
           ].join('\n') +
           '\n' +
           shader.vertexShader.replace(
             '#include <project_vertex>',
             [
               'vec4 wfWp0 = modelMatrix * vec4(transformed, 1.0);',
-              'float wfPulse = sin(wfWp0.x * 0.25 + wfWp0.y * 0.35 + uWaterTime * 4.2) * 0.08;',
-              'transformed.xz += vec2(wfPulse * 0.5, wfPulse * 0.5);',
+              '#ifdef USE_UV',
+              '  vDalatWfUv = uv;',
+              '#else',
+              '  vDalatWfUv = vec2(wfWp0.x * 0.12 + wfWp0.z * 0.12, wfWp0.y * 0.16);',
+              '#endif',
+              'float wfPulse = sin(wfWp0.x * 0.25 + wfWp0.y * 0.35 + uWaterTime * 4.2) * 0.05;',
+              'transformed.xz += vec2(wfPulse * 0.45, wfPulse * 0.45);',
               '#include <project_vertex>',
               'vDalatWaterWorldPos = (modelMatrix * vec4(transformed, 1.0)).xyz;',
             ].join('\n')
@@ -1240,25 +1261,34 @@
             'uniform float uWaterNightGlow;',
             'uniform sampler2D uWaterNormalMap;',
             'varying vec3 vDalatWaterWorldPos;',
+            'varying vec2 vDalatWfUv;',
           ].join('\n') +
           '\n' +
           shader.fragmentShader.replace(
             '#include <tonemapping_fragment>',
             [
-              'vec2 flowUv1 = vec2(vDalatWaterWorldPos.x * 0.14, vDalatWaterWorldPos.y * 0.18 + uWaterTime * 1.85);',
-              'vec2 flowUv2 = vec2(vDalatWaterWorldPos.x * 0.23 + 0.37, vDalatWaterWorldPos.y * 0.27 + uWaterTime * 2.65);',
+              'vec2 wfUv = vDalatWfUv;',
+              'vec2 flowUv1 = vec2(wfUv.x * 2.4 + vDalatWaterWorldPos.x * 0.04, wfUv.y * 1.45 + uWaterTime * 1.75);',
+              'vec2 flowUv2 = vec2(wfUv.x * 4.1 + 0.37 - vDalatWaterWorldPos.z * 0.04, wfUv.y * 2.35 + uWaterTime * 2.65);',
+              'vec2 flowUv3 = vec2(wfUv.x * 6.8 - 0.21, wfUv.y * 3.40 + uWaterTime * 3.45);',
               'vec3 fn1 = texture2D(uWaterNormalMap, flowUv1).xyz;',
               'vec3 fn2 = texture2D(uWaterNormalMap, flowUv2).xyz;',
-              'float streakRaw = (fn1.x * 0.55 + fn2.y * 0.45);',
-              'float foamStreak = smoothstep(0.42, 0.86, streakRaw);',
-              'float sprayMist = smoothstep(0.55, 0.95, 0.5 + 0.5 * sin(vDalatWaterWorldPos.x * 0.42 + uWaterTime * 3.1) * cos(vDalatWaterWorldPos.y * 0.31 + uWaterTime * 2.4));',
-              'vec3 aquaCol = mix(vec3(0.42, 0.78, 0.86), uWaterSkyColor * 0.95, 0.32);',
-              'vec3 foamWhite = vec3(0.94, 0.985, 1.0) + uWaterSunColor * 0.18;',
-              'gl_FragColor.rgb = mix(aquaCol, foamWhite, clamp(foamStreak * 0.85 + sprayMist * 0.35, 0.0, 1.0));',
+              'vec3 fn3 = texture2D(uWaterNormalMap, flowUv3).xyz;',
+              'float streakRaw = clamp(fn1.x * 0.46 + fn2.y * 0.36 + fn3.z * 0.18, 0.0, 1.0);',
+              'float vUnit = fract(clamp(wfUv.y, -10.0, 10.0));',
+              'float crestMask = smoothstep(0.76, 0.98, vUnit);',
+              'float plungeMask = 1.0 - smoothstep(0.0, 0.28, vUnit);',
+              'float churn = 0.5 + 0.5 * sin(wfUv.x * 18.0 + uWaterTime * 4.4) * cos(vDalatWaterWorldPos.y * 0.45 + uWaterTime * 3.1);',
+              'float foamStreak = smoothstep(0.28, 0.76, streakRaw + 0.12 + crestMask * 0.22 + plungeMask * 0.28);',
+              'float sprayMist = smoothstep(0.42, 0.90, churn) * (0.48 + 0.52 * plungeMask);',
+              'vec3 aquaCol = mix(vec3(0.05, 0.22, 0.28), clamp(uWaterSkyColor * 0.45, 0.0, 1.0), 0.24);',
+              'vec3 foamWhite = vec3(0.95, 0.985, 1.0);',
+              'float foamBlend = clamp(foamStreak * 0.88 + sprayMist * 0.36 + plungeMask * 0.26, 0.0, 1.0);',
+              'gl_FragColor.rgb = mix(aquaCol, foamWhite, foamBlend);',
               'if (uWaterNightGlow > 0.01) {',
-              '  gl_FragColor.rgb += vec3(0.18, 0.28, 0.36) * uWaterNightGlow * (0.4 + 0.6 * foamStreak);',
+              '  gl_FragColor.rgb += vec3(0.16, 0.26, 0.34) * uWaterNightGlow * (0.4 + 0.6 * foamStreak);',
               '}',
-              'gl_FragColor.a = clamp(0.68 + foamStreak * 0.30, 0.65, 0.96);',
+              'gl_FragColor.a = clamp(0.74 + foamBlend * 0.25, 0.72, 0.98);',
               '#include <tonemapping_fragment>',
             ].join('\n')
           );
@@ -1818,10 +1848,12 @@
       const sun = this.engine.sunLight;
       if (!sun || !this.renderer.shadowMap.enabled) return;
 
+      const presetCfg = QUALITY_PRESETS[this.qualityId] || QUALITY_PRESETS.balanced;
       const camPos = this.camera.position;
       const camDist = camPos.distanceTo(this.engine.target);
-      const minSpan = this.qualityId === 'fast' ? 520 : 85;
-      const halfSpan = THREE.MathUtils.clamp(camDist * 0.82, minSpan, 1650);
+      const minSpan = this.qualityId === 'fast' ? 420 : 70;
+      const maxSpan = presetCfg.shadowFrustumNearM || 880;
+      const halfSpan = THREE.MathUtils.clamp(camDist * 0.72, minSpan, maxSpan);
 
       if (!sun.target.parent) {
         this.scene.add(sun.target);
@@ -1886,8 +1918,8 @@
           snappedZ + sunOffsetVec.z
         );
 
-        sun.shadow.normalBias = THREE.MathUtils.clamp(worldTexel * 0.045, 0.018, 0.09);
-        sun.shadow.bias = -THREE.MathUtils.clamp(0.00018 + worldTexel * 0.0002, 0.0002, 0.00055);
+        sun.shadow.normalBias = THREE.MathUtils.clamp(worldTexel * 0.036, 0.014, 0.068);
+        sun.shadow.bias = -THREE.MathUtils.clamp(0.00014 + worldTexel * 0.00016, 0.00016, 0.00042);
 
         if (frustumChanged) {
           sun.shadow.camera.left = -halfSpan;
@@ -2024,7 +2056,7 @@
       this._compositeMat.uniforms.tDepth.value = hasDepth ? this._sceneRT.depthTexture : this._fallbackDepthTex;
       this._compositeMat.uniforms.uCamNearFar.value.set(this.camera.near || 1.0, this.camera.far || 45000.0);
       this._compositeMat.uniforms.uSsaoStrength.value = allowSsao
-        ? (this.qualityId === 'ultra' ? 0.50 : 0.36)
+        ? (this.qualityId === 'ultra' ? 0.38 : 0.30)
         : 0.0;
 
       // 4. Ghép ảnh cuối (FXAA 3.11 + SSAO Lite + Dual Kawase Bloom + Filmic Color Grading) ra màn hình

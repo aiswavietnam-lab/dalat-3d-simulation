@@ -39,21 +39,21 @@
       "bbox_gltf_m": {
         "min": [
           290.96,
-          -129.326,
+          -157.408,
           3920.989
         ],
         "max": [
-          677.967,
+          660.589,
           -54.54,
-          4352.842
+          4325.155
         ]
       },
-      "size_bytes": 1764356,
-      "sha256": "9882811a40fb7af76de4222fb30480b100379f087043eefedba78e5ec4c75463",
-      "nodes": 10,
-      "materials": 10,
-      "embedded_textures": 7,
-      "triangles": 22576,
+      "size_bytes": 1679660,
+      "sha256": "be90302e7d7f22420c9f2bf2fa755c82df869700d1ccecb081b5e346cfd07a76",
+      "nodes": 11,
+      "materials": 11,
+      "embedded_textures": 6,
+      "triangles": 29172,
       "has_forbidden_transmission": false
     },
     {
@@ -82,22 +82,22 @@
       },
       "bbox_gltf_m": {
         "min": [
-          1136.613,
-          -312.581,
-          6679.29
+          1133.746,
+          -341.005,
+          6676.078
         ],
         "max": [
-          1474.737,
-          -206.595,
-          7096.307
+          1481.356,
+          -216.53,
+          7099.497
         ]
       },
-      "size_bytes": 1199624,
-      "sha256": "919ca98efc54e4073637821fdd0b2fc6397f0b1198aab2df3ed7fbcd119d1897",
-      "nodes": 9,
-      "materials": 9,
-      "embedded_textures": 7,
-      "triangles": 11266,
+      "size_bytes": 1182232,
+      "sha256": "7f85ebbd199384d996ac73030b9a407034d58a16d3ba3c43fa1f783893d34978",
+      "nodes": 10,
+      "materials": 10,
+      "embedded_textures": 6,
+      "triangles": 18072,
       "has_forbidden_transmission": false
     },
     {
@@ -112,20 +112,23 @@
       "water_alignment_ref": "02_ASSETS_3D/water_bodies/water_thac_cam_ly_phuong_5.glb",
       "bbox_gltf_m": {
         "min": [
-          -3268.276,
-          12.592,
+          -3270.083,
+          -14.331,
           -948.1
         ],
         "max": [
-          -3186.399,
-          26.74,
-          -875.7
+          -3184.306,
+          25.88,
+          -874.638
         ]
       },
-      "size_bytes": 679728,
-      "sha256": "534f40d7edad2240ce101d536537cbed9b0929de435ff012a6d84ff528a16f5a",
-      "triangles": 7212,
-      "has_forbidden_transmission": false
+      "size_bytes": 1013464,
+      "sha256": "f45b41759123757303e26798915bb8fd1e10f8d0b78b568e01c968f0826e9e98",
+      "triangles": 15826,
+      "has_forbidden_transmission": false,
+      "nodes": 7,
+      "materials": 7,
+      "embedded_textures": 2
     },
     {
       "id": "cliff_thac_voi_lieng_rowoa_canyon",
@@ -140,19 +143,22 @@
       "bbox_gltf_m": {
         "min": [
           -12196.7,
-          -560.2,
-          12845.918
+          -587.997,
+          12833.048
         ],
         "max": [
-          -12103.0,
-          -530.746,
-          12930.603
+          -12099.201,
+          -531.955,
+          12932.46
         ]
       },
-      "size_bytes": 383584,
-      "sha256": "652e6c936937ded71b971b248aa7743953169ef46ac95ad49d84c483e46abe3a",
-      "triangles": 4270,
-      "has_forbidden_transmission": false
+      "size_bytes": 828436,
+      "sha256": "f7f8d4a6f4dc7629056fe1560c37fbae21b2404ac32737f173f5a74f40bc3d82",
+      "triangles": 13484,
+      "has_forbidden_transmission": false,
+      "nodes": 6,
+      "materials": 6,
+      "embedded_textures": 2
     }
   ]
 }

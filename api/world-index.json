@@ -1487,7 +1487,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/water_bodies/water_ho_xuan_huong.glb",
-        "size_bytes": 409224
+        "size_bytes": 1210204
       },
       {
         "id": "water_ring0_osm_lakes",
@@ -1567,7 +1567,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/water_bodies/water_thac_cam_ly_phuong_5.glb",
-        "size_bytes": 70048
+        "size_bytes": 53124
       },
       {
         "id": "water_thac_cay_cau_phu_hoi",
@@ -1615,7 +1615,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/water_bodies/water_thac_datanla.glb",
-        "size_bytes": 67704
+        "size_bytes": 40968
       },
       {
         "id": "water_thac_gougah_duc_trong",
@@ -1687,7 +1687,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S03",
         "url": "./assets/water_bodies/water_thac_prenn.glb",
-        "size_bytes": 61072
+        "size_bytes": 39684
       },
       {
         "id": "water_thac_voi_lam_ha",
@@ -1695,7 +1695,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_S06",
         "url": "./assets/water_bodies/water_thac_voi_lam_ha.glb",
-        "size_bytes": 63760
+        "size_bytes": 51868
       },
       {
         "id": "cliff_thac_cam_ly_heritage_gorge",
@@ -1703,7 +1703,7 @@
         "ext": ".glb",
         "tile_id": "T_W02_N00",
         "url": "./assets/natural_wonders_pbr/cliff_thac_cam_ly_heritage_gorge.glb",
-        "size_bytes": 679728
+        "size_bytes": 1013464
       },
       {
         "id": "cliff_thac_datanla_alpine_coaster",
@@ -1711,7 +1711,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S02",
         "url": "./assets/natural_wonders_pbr/cliff_thac_datanla_alpine_coaster.glb",
-        "size_bytes": 1764356
+        "size_bytes": 1679660
       },
       {
         "id": "cliff_thac_prenn_curtain_grotto",
@@ -1719,7 +1719,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S03",
         "url": "./assets/natural_wonders_pbr/cliff_thac_prenn_curtain_grotto.glb",
-        "size_bytes": 1199624
+        "size_bytes": 1182232
       },
       {
         "id": "cliff_thac_voi_lieng_rowoa_canyon",
@@ -1727,7 +1727,7 @@
         "ext": ".glb",
         "tile_id": "T_W06_S06",
         "url": "./assets/natural_wonders_pbr/cliff_thac_voi_lieng_rowoa_canyon.glb",
-        "size_bytes": 383584
+        "size_bytes": 828436
       }
     ],
     "vegetation_models": [
@@ -3798,7 +3798,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_102_nha_tho_tin_lanh_da_lat_nguyen_van_troi.glb",
-        "size_bytes": 244992,
+        "size_bytes": 286420,
         "gltf_position": [
           -986.624,
           21.759,
@@ -3815,7 +3815,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_105_truong_tieu_hoc_doan_thi_diem_nam_ky_khoi_nghia_dalat.glb",
-        "size_bytes": 46228,
+        "size_bytes": 394452,
         "gltf_position": [
           -903.277,
           12.918,
@@ -3832,7 +3832,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_108_muong_thanh_holiday_dalat_hotel_phan_boi_chau.glb",
-        "size_bytes": 124744,
+        "size_bytes": 474392,
         "gltf_position": [
           -594.545,
           17.195,
@@ -3866,7 +3866,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_116_merperle_dalat_hotel_hung_vuong_phuong_10.glb",
-        "size_bytes": 93036,
+        "size_bytes": 481708,
         "gltf_position": [
           1585.42,
           23.431,
@@ -3883,7 +3883,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_117_truong_tieu_hoc_phan_nhu_thach_quang_trung_dalat.glb",
-        "size_bytes": 67996,
+        "size_bytes": 421852,
         "gltf_position": [
           -412.85,
           10.245,
@@ -3917,7 +3917,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_120_hotel_colline_phan_boi_chau_dalat.glb",
-        "size_bytes": 136968,
+        "size_bytes": 426244,
         "gltf_position": [
           -938.2,
           9.471,
@@ -3934,7 +3934,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_128_kings_hotel_dalat_bui_thi_xuan_phuong_2.glb",
-        "size_bytes": 51048,
+        "size_bytes": 444160,
         "gltf_position": [
           -186.5,
           14.737,
@@ -3968,7 +3968,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_132_saigon_dalat_hotel_hoang_van_thu_ba_thang_hai.glb",
-        "size_bytes": 90488,
+        "size_bytes": 386260,
         "gltf_position": [
           -1145.2,
           -2.594,
@@ -3985,7 +3985,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_136_iris_dalat_hotel_phan_nhu_thach_phuong_1.glb",
-        "size_bytes": 71908,
+        "size_bytes": 460264,
         "gltf_position": [
           -628.4,
           19.945,
@@ -4019,7 +4019,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_148_khach_san_rum_vang_ii_le_dai_hanh_phuong_3_dalat.glb",
-        "size_bytes": 76680,
+        "size_bytes": 400776,
         "gltf_position": [
           -759.02,
           -2.275,
@@ -4053,7 +4053,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_152_la_sapinette_hotel_phan_chu_trinh_phuong_9_dalat.glb",
-        "size_bytes": 118304,
+        "size_bytes": 387316,
         "gltf_position": [
           1440.98,
           39.459,
@@ -4070,7 +4070,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_156_sandals_flora_hotel_nguyen_thi_minh_khai_dalat.glb",
-        "size_bytes": 2386676,
+        "size_bytes": 387280,
         "gltf_position": [
           -909.277,
           5.412,
@@ -4104,7 +4104,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_160_ttc_hotel_golf_3_nguyen_thi_minh_khai_dalat.glb",
-        "size_bytes": 2383712,
+        "size_bytes": 386244,
         "gltf_position": [
           -845.04,
           4.084,
@@ -4121,7 +4121,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_164_marigold_hotel_dalat_bui_thi_xuan_phuong_2.glb",
-        "size_bytes": 2383056,
+        "size_bytes": 491636,
         "gltf_position": [
           -594.545,
           21.977,
@@ -4155,7 +4155,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_174_tu_vien_dong_thanh_phaolo_thanh_chartres_tran_phu_dalat.glb",
-        "size_bytes": 250096,
+        "size_bytes": 368888,
         "gltf_position": [
           -768.802,
           14.519,
@@ -4189,7 +4189,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_180_sandals_lily_hotel_tang_bat_ho_phuong_1_dalat.glb",
-        "size_bytes": 2385328,
+        "size_bytes": 418412,
         "gltf_position": [
           -915.277,
           6.161,
@@ -4223,7 +4223,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_190_tu_vien_hoi_dong_men_thanh_gia_tran_quoc_toan_dalat.glb",
-        "size_bytes": 244640,
+        "size_bytes": 359532,
         "gltf_position": [
           -277.594,
           15.046,
@@ -4257,7 +4257,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat.glb",
-        "size_bytes": 309432,
+        "size_bytes": 283336,
         "gltf_position": [
           2062.881,
           -9.593,
@@ -4291,7 +4291,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat.glb",
-        "size_bytes": 268884,
+        "size_bytes": 399128,
         "gltf_position": [
           -1487.614,
           -3.986,
@@ -4308,7 +4308,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_S01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat.glb",
-        "size_bytes": 309700,
+        "size_bytes": 270376,
         "gltf_position": [
           1910.406,
           -54.699,
@@ -4950,7 +4950,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_52_cong_vien_tuong_dai_yersin_bo_ho_xuan_huong.glb",
-        "size_bytes": 1342904,
+        "size_bytes": 288152,
         "gltf_position": [
           391.654,
           23.432,
@@ -4986,7 +4986,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N01",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach.glb",
-        "size_bytes": 86696,
+        "size_bytes": 628992,
         "gltf_position": [
           -1531.178,
           21.74,
@@ -5003,7 +5003,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S03",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort.glb",
-        "size_bytes": 54508,
+        "size_bytes": 442088,
         "gltf_position": [
           -300.485,
           -80.794,
@@ -5020,7 +5020,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong.glb",
-        "size_bytes": 58488,
+        "size_bytes": 439260,
         "gltf_position": [
           -2010.386,
           19.871,
@@ -5037,7 +5037,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_69_truong_thpt_bui_thi_xuan_1952_dalat.glb",
-        "size_bytes": 77364,
+        "size_bytes": 628940,
         "gltf_position": [
           -300.485,
           8.788,
@@ -5054,7 +5054,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_73_truong_thpt_chuyen_thang_long_tran_phu.glb",
-        "size_bytes": 79208,
+        "size_bytes": 595228,
         "gltf_position": [
           -594.545,
           -7.137,
@@ -5071,7 +5071,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_75_chua_tam_an_bao_thap_vang_dinh_tien_hoang.glb",
-        "size_bytes": 276932,
+        "size_bytes": 284772,
         "gltf_position": [
           -616.327,
           14.777,
@@ -5088,7 +5088,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_77_truong_thpt_tran_phu_tran_quy_cap_dalat.glb",
-        "size_bytes": 77364,
+        "size_bytes": 439272,
         "gltf_position": [
           1415.416,
           25.104,
@@ -5105,7 +5105,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_81_truong_thcs_quang_trung_nha_chung_dalat.glb",
-        "size_bytes": 58496,
+        "size_bytes": 397808,
         "gltf_position": [
           -921.277,
           12.467,
@@ -5122,7 +5122,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_82_nha_tho_hoc_vien_don_bosco_bui_thi_xuan_dalat.glb",
-        "size_bytes": 259616,
+        "size_bytes": 371668,
         "gltf_position": [
           -267.812,
           18.263,
@@ -5139,7 +5139,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_85_truong_thcs_thpt_tay_son_nha_chung_dalat.glb",
-        "size_bytes": 53616,
+        "size_bytes": 582628,
         "gltf_position": [
           -857.768,
           12.798,
@@ -5156,7 +5156,7 @@
         "ext": ".glb",
         "tile_id": "T_W01_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_96_saphir_dalat_hotel_french_castle_phan_nhu_thach.glb",
-        "size_bytes": 69504,
+        "size_bytes": 430760,
         "gltf_position": [
           -1139.099,
           24.768,
@@ -5173,7 +5173,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_98_toa_giam_muc_giao_phan_dalat_nguyen_thai_hoc.glb",
-        "size_bytes": 36740,
+        "size_bytes": 424896,
         "gltf_position": [
           -333.158,
           2.98,
@@ -5190,7 +5190,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/hero_landmarks_ultra/ultra_lm_99_chua_tu_thuyen_co_loa_phuong_2_dalat.glb",
-        "size_bytes": 291224,
+        "size_bytes": 285760,
         "gltf_position": [
           -485.634,
           16.868,
@@ -5622,7 +5622,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/french_villas/fv_dd3_06_dong_da_52_normandy_727m2_turret_villa_GEOM_FIXED.glb",
-        "size_bytes": 894916,
+        "size_bytes": 303304,
         "gltf_position": [
           -275.0,
           22.379,
@@ -5640,7 +5640,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_S01",
         "url": "./assets/french_villas/fv_dd3_07_dong_da_78_osaka_brittany_1200m2_pine_estate_GEOM_FIXED.glb",
-        "size_bytes": 892296,
+        "size_bytes": 388196,
         "gltf_position": [
           -365.004,
           40.226,
@@ -7080,7 +7080,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ysn10e_08_yersin_18_normandy_178m2_lake_villa_GEOM_FIXED.glb",
-        "size_bytes": 894912,
+        "size_bytes": 312064,
         "gltf_position": [
           1045.0,
           26.512,
@@ -7098,7 +7098,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ysn9e_09_yersin_34_savoy_292m2_14m_frontage_chalet_GEOM_FIXED.glb",
-        "size_bytes": 895428,
+        "size_bytes": 318272,
         "gltf_position": [
           1145.999,
           28.312,
@@ -7116,7 +7116,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ysn9e_10_yersin_68_grand_mansard_742m2_garden_estate_GEOM_FIXED.glb",
-        "size_bytes": 894004,
+        "size_bytes": 342088,
         "gltf_position": [
           1255.002,
           17.8,
@@ -7134,7 +7134,7 @@
         "ext": ".glb",
         "tile_id": "T_E01_N00",
         "url": "./assets/french_villas/fv_ysn_09_yersin_26k_savoy_313m2_chalet_GEOM_FIXED.glb",
-        "size_bytes": 895684,
+        "size_bytes": 329904,
         "gltf_position": [
           1339.996,
           13.159,
@@ -7836,7 +7836,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/urban_life_props/ul_w3_01_cong_vien_yersin_and_anh_sang_landscapes.glb",
-        "size_bytes": 962560,
+        "size_bytes": 2047956,
         "layer_target": "landmarks"
       },
       {
@@ -7845,7 +7845,7 @@
         "ext": ".glb",
         "tile_id": "T_E00_N00",
         "url": "./assets/urban_life_props/ul_w3_02_hxh_hydrangea_marigold_planters_and_carts.glb",
-        "size_bytes": 1958132,
+        "size_bytes": 2858968,
         "layer_target": "landmarks"
       },
       {

@@ -26,7 +26,7 @@
       tileScaleM: 2.5,
       roughness: 0.86,
       metalness: 0.03,
-      normalScale: 1.32,
+      normalScale: 1.48,
       envIntensity: 0.48,
       minLum: 0.055,
       colorBoost: 1.08,
@@ -38,7 +38,7 @@
       tileScaleM: 2.4,
       roughness: 0.72,
       metalness: 0.05,
-      normalScale: 0.78,
+      normalScale: 0.95,
       envIntensity: 0.68,
       minLum: 0.06,
       colorBoost: 1.12,
@@ -50,7 +50,7 @@
       tileScaleM: 3.2,
       roughness: 0.8,
       metalness: 0.02,
-      normalScale: 0.72,
+      normalScale: 0.92,
       envIntensity: 0.5,
       minLum: 0.05,
       colorBoost: 1.08,
@@ -62,7 +62,7 @@
       tileScaleM: 3.4,
       roughness: 0.82,
       metalness: 0.03,
-      normalScale: 0.78,
+      normalScale: 0.92,
       envIntensity: 0.55,
       minLum: 0.055,
       colorBoost: 1.12,
@@ -74,7 +74,7 @@
       tileScaleM: 2.0,
       roughness: 0.83,
       metalness: 0.02,
-      normalScale: 0.95,
+      normalScale: 1.12,
       envIntensity: 0.52,
       minLum: 0.055,
       colorBoost: 1.16,
@@ -86,7 +86,7 @@
       tileScaleM: 2.2,
       roughness: 0.74,
       metalness: 0.03,
-      normalScale: 0.85,
+      normalScale: 0.98,
       envIntensity: 0.62,
       minLum: 0.055,
       colorBoost: 1.14,
@@ -98,7 +98,7 @@
       tileScaleM: 1.75,
       roughness: 0.72,
       metalness: 0.03,
-      normalScale: 1.32,
+      normalScale: 1.48,
       envIntensity: 0.65,
       minLum: 0.05,
       colorBoost: 1.05,
@@ -110,7 +110,7 @@
       tileScaleM: 1.65,
       roughness: 0.24,
       metalness: 0.08,
-      normalScale: 1.08,
+      normalScale: 1.24,
       envIntensity: 1.18,
       minLum: 0.05,
       colorBoost: 1.12,
@@ -122,7 +122,7 @@
       tileScaleM: 2.0,
       roughness: 0.68,
       metalness: 0.06,
-      normalScale: 1.18,
+      normalScale: 1.35,
       envIntensity: 0.70,
       minLum: 0.05,
       colorBoost: 1.04,
@@ -242,12 +242,74 @@
       normal: 'water_ripple_normal.jpg',
       rough: null,
       tileScaleM: 4.0,
-      roughness: 0.24,
+      roughness: 0.20,
       metalness: 0.08,
-      normalScale: 0.45,
-      envIntensity: 0.78,
+      normalScale: 0.52,
+      envIntensity: 0.85,
       minLum: 0.35,
       colorBoost: 1.08,
+    },
+    glass_reflective: {
+      albedo: null,
+      normal: null,
+      rough: null,
+      tileScaleM: 2.0,
+      roughness: 0.14,
+      metalness: 0.18,
+      normalScale: 0.18,
+      envIntensity: 1.65,
+      minLum: 0.04,
+      colorBoost: 1.04,
+    },
+    warm_window_2700k: {
+      albedo: null,
+      normal: null,
+      rough: null,
+      tileScaleM: 2.0,
+      roughness: 0.16,
+      metalness: 0.14,
+      normalScale: 0.18,
+      envIntensity: 1.45,
+      minLum: 0.045,
+      colorBoost: 1.02,
+      emissiveHex: '#FFAE4D',
+      emissiveIntensity: 1.15,
+    },
+    hydrangea_bloom: {
+      albedo: null,
+      normal: 'foliage_canopy_normal.jpg',
+      rough: 'foliage_canopy_rough.jpg',
+      tileScaleM: 1.4,
+      roughness: 0.70,
+      metalness: 0.0,
+      normalScale: 0.82,
+      envIntensity: 0.52,
+      minLum: 0.06,
+      colorBoost: 1.12,
+    },
+    bronze_patina: {
+      albedo: null,
+      normal: 'brushed_metal_normal.jpg',
+      rough: 'brushed_metal_rough.jpg',
+      tileScaleM: 1.5,
+      roughness: 0.42,
+      metalness: 0.76,
+      normalScale: 0.65,
+      envIntensity: 1.32,
+      minLum: 0.045,
+      colorBoost: 1.06,
+    },
+    basalt_wet_cliff: {
+      albedo: 'stone_masonry_albedo.jpg',
+      normal: 'stone_masonry_normal.jpg',
+      rough: 'stone_masonry_rough.jpg',
+      tileScaleM: 2.8,
+      roughness: 0.46,
+      metalness: 0.06,
+      normalScale: 1.45,
+      envIntensity: 0.52,
+      minLum: 0.02,
+      colorBoost: 0.65,
     },
     facade_cream_shutters: {
       albedo: 'dalat_facade_cream_shutters_albedo.jpg',
@@ -840,11 +902,32 @@
         return null;
       }
 
-      if (/waterfall|cascade_foam|plunge_foam|mat_foam_water_thac|curtain_plunge|foam_water/.test(n)) {
+      if (/waterfall|cascade_foam|cascade_water|plunge_foam|mat_foam_water_thac|curtain_plunge|foam_water/.test(n)) {
         return 'waterfall_foam';
       }
       if (/water|ho_xuan_huong|settlingbasin|retention_water/.test(n)) {
         return 'water_ripple';
+      }
+      if (/warm_window_2700k|window_warm_2700k/.test(n)) {
+        return 'warm_window_2700k';
+      }
+      if (/window_recess|glass_reflective|french_shutter_and_glass|reflective_glass/.test(n)) {
+        return 'glass_reflective';
+      }
+      if (/basalt_wet_cliff|wet_basalt|waterfall_cliff/.test(n)) {
+        return 'basalt_wet_cliff';
+      }
+      if (/lakeside_granite_cap|cornice_stone/.test(n)) {
+        return 'granite_paver';
+      }
+      if (/mansard_slate/.test(n)) {
+        return 'slate_roof';
+      }
+      if (/hydrangea_bloom/.test(n)) {
+        return 'hydrangea_bloom';
+      }
+      if (/bronze_patina/.test(n)) {
+        return 'bronze_patina';
       }
       if (/dalat_arch_facade_brick/.test(n)) {
         return 'facade_terracotta_brick';
@@ -1177,14 +1260,14 @@
 
       // Màn thác nước & bọt trắng tung trào: dùng shader dòng chảy dọc động riêng
       const mnWaterfall = String(mat.name || '');
-      if (/waterfall|cascade_foam|plunge_foam|mat_foam_water_thac|curtain_plunge|foam_water/i.test(mnWaterfall)) {
+      if (/waterfall|cascade_foam|cascade_water|plunge_foam|mat_foam_water_thac|curtain_plunge|foam_water/i.test(mnWaterfall)) {
         mat.color = new THREE.Color('#D8F3FA');
-        mat.roughness = 0.24;
+        mat.roughness = 0.20;
         mat.metalness = 0.08;
-        mat.envMapIntensity = 0.78;
+        mat.envMapIntensity = 0.88;
         mat.transparent = true;
-        mat.opacity = 0.92;
-        mat.depthWrite = false;
+        mat.opacity = 0.96;
+        mat.depthWrite = true;
         mat.side = THREE.DoubleSide;
         mat.userData = Object.assign(mat.userData || {}, { isWaterfallFoam: true });
         mat.needsUpdate = true;
@@ -1211,6 +1294,10 @@
           mat.emissive = new THREE.Color('#FF6E08');
           mat.emissiveIntensity = 1.25;
           mat.userData = Object.assign(mat.userData || {}, { isGreenhousePoly: true });
+        } else if (/window_recess|glass_reflective|french_shutter_and_glass/i.test(mn)) {
+          mat.roughness = 0.14;
+          mat.metalness = 0.18;
+          mat.envMapIntensity = 1.65;
         } else {
           mat.roughness = Math.min(mat.roughness != null ? mat.roughness : 0.22, 0.26);
           mat.metalness = Math.max(mat.metalness != null ? mat.metalness : 0.12, 0.12);
@@ -1220,8 +1307,20 @@
         return { material: mat, tileScaleM: null };
       }
 
-      // Bỏ qua vật liệu dùng vertexColors (địa hình fallback đã phối màu cao độ)
+      // Bỏ qua vật liệu dùng vertexColors (địa hình fallback đã phối màu cao độ hoặc đá thác Blender v2.9)
       if (mat.vertexColors) {
+        const vcName = String(mat.name || '');
+        if (/basalt_wet_cliff|basalt|cliff|gorge|canyon/i.test(vcName)) {
+          const cliffSpec = SURFACE_ARCHETYPES.basalt_wet_cliff;
+          mat.normalMap = this._getTexture(cliffSpec.normal, false);
+          mat.roughnessMap = this._getTexture(cliffSpec.rough, false);
+          mat.normalScale = new THREE.Vector2(cliffSpec.normalScale, cliffSpec.normalScale);
+          mat.roughness = cliffSpec.roughness;
+          mat.metalness = cliffSpec.metalness;
+          mat.envMapIntensity = cliffSpec.envIntensity;
+          mat.needsUpdate = true;
+          return { material: mat, tileScaleM: cliffSpec.tileScaleM };
+        }
         const grassSpec = SURFACE_ARCHETYPES.lush_grass;
         mat.normalMap = this._getTexture(grassSpec.normal, false);
         mat.roughnessMap = this._getTexture(grassSpec.rough, false);
@@ -1262,6 +1361,8 @@
         /blossom|flower|petal|mai_anh_dao|phuong_tim|jacaranda|cherry|hydrangea|bougainvillea|da_quy|cam_tu_cau/i.test(
           String(mat.name || '')
         );
+      const isWarmWin2700k = archetypeKey === 'warm_window_2700k';
+      const warmLevelTag = isWarmWin2700k ? String(mat.name || '') : '';
       const poolKey = [
         archetypeKey,
         matColor.getHexString(),
@@ -1271,6 +1372,7 @@
         isWaterLayer ? 1 : 0,
         isBlossomTag ? 'blossom' : 'std',
         hasEmissive ? `${mat.emissive.getHexString()}_${Math.round((mat.emissiveIntensity || 1) * 20)}` : 'noem',
+        warmLevelTag,
       ].join('|');
 
       if (this.materialPool.has(poolKey)) {
@@ -1306,7 +1408,7 @@
         side: isFoam ? THREE.DoubleSide : sideVal,
         transparent: archetypeKey === 'water_ripple' || isFoam,
         opacity: isFoam ? 0.92 : archetypeKey === 'water_ripple' ? 0.9 : 1.0,
-        depthWrite: isFoam ? false : true,
+        depthWrite: true,
         envMapIntensity: spec.envIntensity,
       });
       if (isFoam) {
@@ -1316,13 +1418,26 @@
       if (hasEmissive) {
         pbrMat.emissive = mat.emissive.clone();
         pbrMat.emissiveIntensity = mat.emissiveIntensity != null ? mat.emissiveIntensity : 1.0;
+      } else if (isWarmWin2700k) {
+        // Cửa sổ ấm 2700K đa mức vào ban đêm (tắt khi emissive_scale = 0.0 ban ngày)
+        let hashAcc = 0;
+        const wName = String(mat.name || '');
+        for (let hi = 0; hi < wName.length; hi++) {
+          hashAcc = (hashAcc * 31 + wName.charCodeAt(hi)) & 0xffff;
+        }
+        const levelPresets = [0.65, 0.95, 1.35, 1.15];
+        let mult = levelPresets[hashAcc % levelPresets.length];
+        if (/dim|soft|low/i.test(wName)) mult = 0.62;
+        else if (/bright|high|lobby|sanh/i.test(wName)) mult = 1.42;
+        pbrMat.emissive = new THREE.Color(spec.emissiveHex || '#FFAE4D');
+        pbrMat.emissiveIntensity = mult;
       } else if (spec.emissiveHex || emissiveMap) {
         pbrMat.emissive = new THREE.Color(spec.emissiveHex || '#FFB454');
         pbrMat.emissiveIntensity = spec.emissiveIntensity != null ? spec.emissiveIntensity : 0.9;
       }
 
-      if (archetypeKey === 'foliage_canopy') {
-        this.applyFoliageWindShader(pbrMat, null, { isBlossom: isBlossomTag });
+      if (archetypeKey === 'foliage_canopy' || archetypeKey === 'hydrangea_bloom') {
+        this.applyFoliageWindShader(pbrMat, null, { isBlossom: isBlossomTag || archetypeKey === 'hydrangea_bloom' });
       } else if (archetypeKey !== 'water_ripple' && !isFoam) {
         pbrMat.customProgramCacheKey = function () {
           return 'dalat_pbr_fog_v1';

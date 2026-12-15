@@ -6,7 +6,7 @@
   "lane": "HERO_LANDMARKS_ULTRA_LOD0_MASTERPIECES",
   "active_wave_completed": 10,
   "task_id": "W11_SATELLITE_ALIGNMENT_V26",
-  "updated_at_utc": "2026-12-15T15:06:28.209434+00:00",
+  "updated_at_utc": "2026-12-15T16:33:27.001365+00:00",
   "coordinate_lock": {
     "origin_name": "Tam_Ho_Xuan_Huong_Da_Lat",
     "lat0": 11.940419,
@@ -26,8 +26,8 @@
     "registry_coverage_percent": 100.0,
     "wave10_new_triangles": 101858,
     "wave10_new_vertices": 130398,
-    "cumulative_total_triangles": 1329717,
-    "cumulative_total_vertices": 1676485,
+    "cumulative_total_triangles": 1698117,
+    "cumulative_total_vertices": 2268005,
     "cumulative_embedded_512_pbr_textures": 226,
     "khr_materials_transmission_count": 0,
     "nan_inf_errors": 0
@@ -4227,15 +4227,15 @@
         "Tòa nhà Trung tâm Kỹ thuật Cao – Phẫu thuật – Cấp cứu 24/24 cao 5 tầng với mái đón xe cứu thương và biểu tượng Chữ thập Đỏ phát sáng ban đêm",
         "Hai khối Nhà Điều trị Nội trú kiến trúc Pháp cổ điển 3 tầng tường vàng hoàng thổ kết nối qua hành lang cầu có mái ngói cùng Vườn Dưỡng sinh giữa đồi thông"
       ],
-      "sha256": "db244528bf20bc2ffe78e074982295bbb58fc99e6f9cd4c2bcd296eaba15844b",
+      "sha256": "8b0bb154ebec815430fe86b8f454bc4da434f5bb87d5d808e83319e7b2850e3d",
       "qa": {
         "file_name": "ultra_lm_63_benh_vien_da_khoa_tinh_lam_dong_pham_ngoc_thach.glb",
-        "size_bytes": 3173112,
-        "triangles": 33710,
-        "vertices": 47056,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 628992,
+        "triangles": 8916,
+        "vertices": 17536,
+        "meshes_count": 1,
+        "materials_count": 15,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_Hospital_Clinical_Ward_And_Emergency_Glass_Blend085"
         ],
@@ -4247,19 +4247,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -58.0,
-          -3.0,
-          -48.0
+          -31.8,
+          -3.5,
+          -22.4
         ],
         "bbox_max_m": [
-          58.0,
-          23.5,
-          48.0
+          31.8,
+          15.77,
+          20.8
         ],
         "dimensions_xyz_m": [
-          116.0,
-          26.5,
-          96.0
+          63.6,
+          19.27,
+          43.2
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 3.026,
@@ -4271,7 +4271,9 @@
           "PBR1024_LamDongHospital_Terracotta_Hip_And_Gable_Roof",
           "PBR1024_PhamNgocThach_Hospital_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "8b0bb154ebec815430fe86b8f454bc4da434f5bb87d5d808e83319e7b2850e3d"
       },
       "sources": [
         "https://nhathuoclongchau.com.vn/bai-viet/gioi-thieu-tong-quan-ve-benh-vien-da-khoa-lam-dong.html",
@@ -4363,15 +4365,15 @@
         "Hồ bơi Vô cực ngoài trời trên đồi thông (alphaMode: BLEND 0.85) phóng tầm mắt xuống thung lũng Sân Golf 18 lỗ SAM Tuyền Lâm Golf Club",
         "Thảm cỏ Fairway Bentgrass cắt sọc caro, bẫy cát trắng Silica, cột cờ Putting Green và rừng thông nguyên sinh Hồ Tuyền Lâm"
       ],
-      "sha256": "dab7a616795821403fb839055d614890da7aaa5b37589b3829e4a602ef58254b",
+      "sha256": "afbdfe71c4858b41cce721570a57a16569ef7761c5e70e2e4b5057f5e3d3dd7e",
       "qa": {
         "file_name": "ultra_lm_64_swiss_belresort_sam_tuyen_lam_golf_resort.glb",
-        "size_bytes": 2636324,
-        "triangles": 29856,
-        "vertices": 41247,
-        "meshes_count": 10,
-        "materials_count": 10,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 442088,
+        "triangles": 6252,
+        "vertices": 12312,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_SwissBelresort_Hillside_Infinity_Swimming_Pool_Blend085",
           "Mat_SwissBelresort_GrandLobby_And_Suite_Window_Glass_Blend085"
@@ -4384,19 +4386,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -59.0,
-          -3.0,
-          -48.0
+          -29.4,
+          -3.5,
+          -20.0
         ],
         "bbox_max_m": [
-          59.0,
-          30.2,
-          48.0
+          29.4,
+          16.67,
+          17.4
         ],
         "dimensions_xyz_m": [
-          118.0,
-          33.2,
-          96.0
+          58.8,
+          20.17,
+          37.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.514,
@@ -4408,7 +4410,9 @@
           "PBR1024_SAMTuyenLam_18Hole_Golf_Fairway_And_Silica_Bunker",
           "PBR1024_SwissBelresort_Terrace_Wet_Dew_Granite_Plaza"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "afbdfe71c4858b41cce721570a57a16569ef7761c5e70e2e4b5057f5e3d3dd7e"
       },
       "sources": [
         "https://samtuyenlamhotel.com.vn/about-us/?lang=vi",
@@ -4501,15 +4505,15 @@
         "Hai dãy Ký túc xá Nội trú Học sinh Dân tộc 3 tầng đối xứng Đông – Tây bên sườn đồi thông",
         "Sân Lễ hội Cồng chiêng Tây Nguyên & Đài Lửa trại truyền thống lát đá hoa cương ướt sương kèm Cây Nêu lễ hội cao 14.5m và 8 trụ cồng chiêng phát sáng ban đêm"
       ],
-      "sha256": "e13004c9d8c7e77afe41f0e28593d2f6fd8cfc4cce99722a0a2e5fada3f92a98",
+      "sha256": "55858b43aafa80a2ed7cf3aad47411bbecc6f1c63d7bd119476c6502f6470d7a",
       "qa": {
         "file_name": "ultra_lm_65_truong_pt_dan_toc_noi_tru_tinh_lam_dong.glb",
-        "size_bytes": 3108172,
-        "triangles": 34810,
-        "vertices": 45473,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 439260,
+        "triangles": 6206,
+        "vertices": 12116,
+        "meshes_count": 1,
+        "materials_count": 15,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_EthnicSchool_Classroom_And_AssemblyHall_Glass_Blend085"
         ],
@@ -4521,19 +4525,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -56.0,
-          -3.0,
-          -46.0
+          -27.8,
+          -3.5,
+          -20.4
         ],
         "bbox_max_m": [
-          56.0,
-          22.4,
-          46.0
+          27.8,
+          11.97,
+          18.8
         ],
         "dimensions_xyz_m": [
-          112.0,
-          25.4,
-          92.0
+          55.6,
+          15.47,
+          39.2
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.964,
@@ -4545,7 +4549,9 @@
           "PBR1024_EthnicSchool_Marseille_Terracotta_Roof",
           "PBR1024_HuyenTranCongChua_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "55858b43aafa80a2ed7cf3aad47411bbecc6f1c63d7bd119476c6502f6470d7a"
       },
       "sources": [
         "http://ptdtntlamdong.edu.vn/",
@@ -4635,15 +4641,15 @@
         "Đài Quán Thế Âm lộ thiên giữa hồ sen tịnh thủy (alphaMode: BLEND 0.85, 0 KHR_materials_transmission), lầu chuông – lầu trống đối xứng và dãy Tăng xá – Giảng đường 2 tầng",
         "Cổng Tam Quan 3 lối mái chồng diêm cổ kính trên Đường Khe Sanh, bậc tam cấp đá xanh và sân lễ bái lát đá hoa cương ướt sương kèm hệ đèn lồng ban đêm (emissive)"
       ],
-      "sha256": "2f899526447945fb7aa787a461a6525372b1d9c417a1e5bea0c32bbb8e52f733",
+      "sha256": "88a4177bb80df1e24af7699f80e31a29964f3cd2b1f4cd083d7817dd3a44f124",
       "qa": {
         "file_name": "ultra_lm_207_chua_bao_quang_tu_khe_sanh_phuong_10_dalat.glb",
-        "size_bytes": 2470012,
-        "triangles": 20156,
-        "vertices": 25972,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 283336,
+        "triangles": 4250,
+        "vertices": 7668,
+        "meshes_count": 1,
+        "materials_count": 13,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_TinhXaNgocTin_LotusPond_And_Sanctuary_Glazing_Blend085"
         ],
@@ -4655,19 +4661,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -49.0,
-          -3.0,
-          -45.0
+          -16.2,
+          -3.5,
+          -16.2
         ],
         "bbox_max_m": [
-          49.0,
-          27.15,
-          45.0
+          16.2,
+          13.715,
+          16.2
         ],
         "dimensions_xyz_m": [
-          98.0,
-          30.15,
-          90.0
+          32.4,
+          17.22,
+          32.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.356,
@@ -4679,7 +4685,9 @@
           "PBR1024_TinhXaNgocTin_Carved_Bluestone_Terrace_And_Steps",
           "PBR1024_SuongNguyetAnh_NgocTin_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "88a4177bb80df1e24af7699f80e31a29964f3cd2b1f4cd083d7817dd3a44f124"
       },
       "sources": [
         "https://thegioiphatgiao.net/viet-nam/lam-dong/chua-bao-quang-tu-da-lat.html",
@@ -4762,15 +4770,15 @@
         "Hai dãy nhà tu viện và học viện thường huấn chữ U bao quanh sân nguyện, hành lang vòm cuốn, cửa sổ kính màu (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và hệ mái dốc lợp ngói đá Ardoise",
         "Khuôn viên sân tĩnh tâm lát đá hoa cương ướt sương, bậc tam cấp đá chẻ và hệ đèn pha LED hắt sáng mặt đứng ban đêm (emissive)"
       ],
-      "sha256": "4b0432bba5063dafb717deff6b4eb33c2815c640e5f0ce7b1e62367d25e6b7d5",
+      "sha256": "628cb10e2b58efc7a006eb96386add478d9f05899aaf7556e7bde9b5e5036ddc",
       "qa": {
         "file_name": "ultra_lm_210_tu_vien_tu_hoi_nhap_the_tan_hien_truyen_giao_icm_giao_phan_dalat.glb",
-        "size_bytes": 2164132,
-        "triangles": 18108,
-        "vertices": 24434,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 399128,
+        "triangles": 5580,
+        "vertices": 11122,
+        "meshes_count": 1,
+        "materials_count": 10,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_VinhSon_StainedGlass_Lancets_And_GableArch_Blend085"
         ],
@@ -4782,19 +4790,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -49.0,
-          -3.0,
-          -45.0
+          -22.8,
+          -3.5,
+          -17.3
         ],
         "bbox_max_m": [
-          49.0,
-          32.8,
-          45.0
+          22.8,
+          28.75,
+          17.7
         ],
         "dimensions_xyz_m": [
-          98.0,
-          35.8,
-          90.0
+          45.6,
+          32.25,
+          35.0
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.064,
@@ -4806,7 +4814,9 @@
           "PBR1024_VinhSonParish_Steep_Gothic_Ardoise_Slate_Roof",
           "PBR1024_YetKieu_VinhSon_Wet_Dew_Granite_Parvis"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "628cb10e2b58efc7a006eb96386add478d9f05899aaf7556e7bde9b5e5036ddc"
       },
       "sources": [
         "https://giaophandalat.com/gioi-thieu/dai-chung-vien-va-dong-tu/tu-doan-tong-do-icm",
@@ -4890,15 +4900,15 @@
         "Đài Quán Thế Âm lộ thiên giữa hồ sen tịnh thủy (alphaMode: BLEND 0.85, 0 KHR_materials_transmission), lầu chuông – lầu trống đối xứng và dãy Tăng xá – Giảng đường 2 tầng",
         "Cổng Tam Quan 3 lối mái chồng diêm cổ kính trên Đường Khe Sanh, bậc tam cấp đá xanh và sân hành thiền lát đá hoa cương ướt sương kèm hệ đèn lồng ban đêm (emissive)"
       ],
-      "sha256": "b8ac57b2657c0d0baa5a5fdc4c1191f16bdb69b8c6b86b646f1110532143830d",
+      "sha256": "8d5ee49b235b10f841f07552f2469d051b6ed72d5f85d103fc087eae52f6e28c",
       "qa": {
         "file_name": "ultra_lm_211_tinh_xa_ngoc_hieu_khe_sanh_phuong_10_dalat.glb",
-        "size_bytes": 2470280,
-        "triangles": 20156,
-        "vertices": 25972,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 270376,
+        "triangles": 4078,
+        "vertices": 7324,
+        "meshes_count": 1,
+        "materials_count": 12,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_TinhXaNgocTin_LotusPond_And_Sanctuary_Glazing_Blend085"
         ],
@@ -4910,19 +4920,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -49.0,
-          -3.0,
-          -45.0
+          -15.2,
+          -3.5,
+          -15.2
         ],
         "bbox_max_m": [
-          49.0,
-          27.15,
-          45.0
+          15.2,
+          13.715,
+          15.2
         ],
         "dimensions_xyz_m": [
-          98.0,
-          30.15,
-          90.0
+          30.4,
+          17.22,
+          30.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.356,
@@ -4934,7 +4944,9 @@
           "PBR1024_TinhXaNgocTin_Carved_Bluestone_Terrace_And_Steps",
           "PBR1024_SuongNguyetAnh_NgocTin_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "8d5ee49b235b10f841f07552f2469d051b6ed72d5f85d103fc087eae52f6e28c"
       },
       "sources": [
         "https://thegioiphatgiao.net/viet-nam/lam-dong/tinh-xa-ngoc-hieu-da-lat.html",
@@ -5017,15 +5029,15 @@
         "Hành lang vòm cột bán nguyệt Tân cổ điển gồm 20 cột đá ôm phía Bắc quảng trường tượng đài",
         "Bờ kè đá chẻ Hồ Xuân Hương, mặt nước hồ xanh ngọc BLEND 0.85, cầu tàu chữ T ngắm cảnh, 8 vòm hoa sắt rèn nghệ thuật và rừng thông cổ thụ soi bóng bên hồ"
       ],
-      "sha256": "853acd93e12f35e08cf23337e5901e936d95c4dcabe00c22a6263f67ded56293",
+      "sha256": "753aa751554cd2a6e81b10f9875a2e58dbede18668ebf757bcfa37708a0a92c0",
       "qa": {
         "file_name": "ultra_lm_52_cong_vien_tuong_dai_yersin_bo_ho_xuan_huong.glb",
-        "size_bytes": 3637944,
-        "triangles": 44632,
-        "vertices": 53255,
-        "meshes_count": 10,
-        "materials_count": 10,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 288152,
+        "triangles": 6548,
+        "vertices": 7386,
+        "meshes_count": 1,
+        "materials_count": 13,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "HoXuanHuong_MirrorLake_Water_Blend085"
         ],
@@ -5037,19 +5049,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -48.0,
+          -31.0,
           -3.5,
-          -43.0
+          -26.0
         ],
         "bbox_max_m": [
-          48.0,
-          9.22,
-          43.0
+          31.0,
+          7.99,
+          26.0
         ],
         "dimensions_xyz_m": [
-          96.0,
-          12.72,
-          86.0
+          62.0,
+          11.49,
+          52.0
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 3.469,
@@ -5061,7 +5073,9 @@
           "PBR1024_HoXuanHuong_Granite_Shoreline_Embankment_And_Skirt",
           "PBR1024_YersinPark_WetDew_Granite_And_WormBrick"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "753aa751554cd2a6e81b10f9875a2e58dbede18668ebf757bcfa37708a0a92c0"
       },
       "sources": [
         "https://tuoitre.vn/buc-tuong-chan-dung-bac-si-ayersin-da-ve-den-da-lat-287999.htm",
@@ -5801,15 +5815,15 @@
         "Tháp chuông cao 31.6m cùng hệ cửa kính màu Rose Window & Lancet (alphaMode: BLEND 0.85, 0 KHR_materials_transmission)",
         "Trung tâm Mục vụ Giáo phận Đà Lạt 2 tầng (khánh thành năm 2022) và Đài Đức Mẹ Hòa Bình trên sân Parvis đá hoa cương ướt sương"
       ],
-      "sha256": "16690fc3dcd281c5a6386afd07cc7d12ea84157872c2583e5c0ac6ad47f96a95",
+      "sha256": "000c358bb2cd471feb97d6b7068ee8223433e3234605d5531324c994fecbf48d",
       "qa": {
         "file_name": "ultra_lm_98_toa_giam_muc_giao_phan_dalat_nguyen_thai_hoc.glb",
-        "size_bytes": 2146728,
-        "triangles": 18406,
-        "vertices": 24644,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 424896,
+        "triangles": 5948,
+        "vertices": 11858,
+        "meshes_count": 1,
+        "materials_count": 10,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_ToaGiamMuc_StainedGlass_Chapel_RoseWindow_And_Lancets_Blend085"
         ],
@@ -5821,19 +5835,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -49.0,
-          -3.0,
-          -45.0
+          -27.8,
+          -3.5,
+          -17.8
         ],
         "bbox_max_m": [
-          49.0,
-          32.8,
-          45.0
+          27.8,
+          28.75,
+          18.2
         ],
         "dimensions_xyz_m": [
-          98.0,
-          35.8,
-          90.0
+          55.6,
+          32.25,
+          36.0
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.047,
@@ -5845,7 +5859,9 @@
           "PBR1024_ToaGiamMuc_Steep_French_Ardoise_Slate_Roof_And_Belfry",
           "PBR1024_NguyenThaiHoc_ToaGiamMuc_Wet_Dew_Granite_Parvis"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "000c358bb2cd471feb97d6b7068ee8223433e3234605d5531324c994fecbf48d"
       },
       "sources": [
         "https://giaophandalat.com/thong-bao-toa-giam-muc-dalat-khanh-thanh-trung-tam-muc-vu-giao-phan-dalat.html",
@@ -5956,15 +5972,15 @@
         "Hai dãy nhà tu viện chữ U và khu nội trú học viện bao quanh sân nguyện, hành lang vòm cuốn (cloister arcade), cửa sổ vòm nhọn gắn kính màu (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và hệ mái dốc lớn lợp ngói đá Ardoise",
         "Khuôn viên sân nguyện Đường Trần Quốc Toản lát đá hoa cương ướt sương, bậc tam cấp đá chẻ và hệ đèn pha LED hắt sáng mặt đứng ban đêm (emissive)"
       ],
-      "sha256": "1f8eb6af3e635fa3c7e3ea759c3a7d634ca4a12264b19e268e7af61e7e75bf67",
+      "sha256": "93a54a8de58f94cf2fbceeb527676fde5204668d5a847b4ab3681b9b6300b201",
       "qa": {
         "file_name": "ultra_lm_190_tu_vien_hoi_dong_men_thanh_gia_tran_quoc_toan_dalat.glb",
-        "size_bytes": 2193332,
-        "triangles": 18108,
-        "vertices": 24434,
-        "meshes_count": 9,
+        "size_bytes": 359532,
+        "triangles": 5028,
+        "vertices": 10018,
+        "meshes_count": 1,
         "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_VinhSon_StainedGlass_Lancets_And_GableArch_Blend085"
         ],
@@ -5976,19 +5992,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -49.0,
-          -3.0,
-          -45.0
+          -19.8,
+          -3.5,
+          -15.8
         ],
         "bbox_max_m": [
-          49.0,
-          32.8,
-          45.0
+          19.8,
+          28.75,
+          16.2
         ],
         "dimensions_xyz_m": [
-          98.0,
-          35.8,
-          90.0
+          39.6,
+          32.25,
+          32.0
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.092,
@@ -6000,7 +6016,9 @@
           "PBR1024_VinhSonParish_Steep_Gothic_Ardoise_Slate_Roof",
           "PBR1024_YetKieu_VinhSon_Wet_Dew_Granite_Parvis"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "93a54a8de58f94cf2fbceeb527676fde5204668d5a847b4ab3681b9b6300b201"
       },
       "sources": [
         "https://menthanhgiadalat.com/",
@@ -6113,15 +6131,15 @@
         "Chánh điện Tam Bảo kết hợp Tháp Vàng Bát Giác trên đỉnh mái đao, bậc tam cấp đôi rồng đá xanh chạm nổi và Phòng thuốc từ thiện Đông y (Tuệ Tĩnh Đường) chữa bệnh cho người nghèo",
         "Bảo tháp Bát giác 5 tầng, hồ sen Quán Thế Âm lộ thiên (alphaMode: BLEND 0.85) và cổng Tam Quan uy nghiêm trên đại lộ Đinh Tiên Hoàng"
       ],
-      "sha256": "52bc3358330307709430a6f2ebab93fd9220f7298b23d2259cf024718b257e08",
+      "sha256": "6a08147f79a9bbcebffe3be947c5dcfaec5de15ed106ee169ab95241984919d8",
       "qa": {
         "file_name": "ultra_lm_75_chua_tam_an_bao_thap_vang_dinh_tien_hoang.glb",
-        "size_bytes": 2719460,
-        "triangles": 23490,
-        "vertices": 31696,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 284772,
+        "triangles": 4372,
+        "vertices": 7720,
+        "meshes_count": 1,
+        "materials_count": 12,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_TamAn_LotusPond_Water_And_Sanctuary_Glass_Blend085"
         ],
@@ -6133,19 +6151,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -50.0,
-          -3.0,
-          -44.0
+          -15.2,
+          -3.5,
+          -16.2
         ],
         "bbox_max_m": [
-          50.0,
-          27.91,
-          44.0
+          15.2,
+          19.738,
+          16.2
         ],
         "dimensions_xyz_m": [
-          100.0,
-          30.91,
-          88.0
+          30.4,
+          23.24,
+          32.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.593,
@@ -6157,7 +6175,9 @@
           "PBR1024_TamAn1974_Carved_Bluestone_Dragon_Stairs_And_Base",
           "PBR1024_DinhTienHoang_Courtyard_Wet_Dew_Granite"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "6a08147f79a9bbcebffe3be947c5dcfaec5de15ed106ee169ab95241984919d8"
       },
       "sources": [
         "https://vietair.com.vn/du-lich-trong-nuoc/chua-da-lat.html",
@@ -6268,15 +6288,15 @@
         "Hai dãy Học viện Triết – Thần học Salêdiêng 3 tầng đối xứng Đông – Tây có hành lang cột trắng và hệ cửa sổ kính màu vòm Roman (alphaMode: BLEND 0.85)",
         "Tượng đài Thánh Gioan Don Bosco ở trung tâm quảng trường Parvis lát đá hoa cương ướt sương giữa rừng thông và tùng bách Châu Âu"
       ],
-      "sha256": "507a10dc63d9a9a54148e20c09c3864b7c854f468b8821feef6d95f31f85bf98",
+      "sha256": "1e867ee8dec02b05b4bae83ccc68932f21ebce1571c092668a98bd84bb3015f3",
       "qa": {
         "file_name": "ultra_lm_82_nha_tho_hoc_vien_don_bosco_bui_thi_xuan_dalat.glb",
-        "size_bytes": 2345832,
-        "triangles": 21412,
-        "vertices": 28997,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 371668,
+        "triangles": 5188,
+        "vertices": 10338,
+        "meshes_count": 1,
+        "materials_count": 10,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_DonBosco_RomanArch_StainedGlass_And_RoseWindow_Blend085"
         ],
@@ -6288,19 +6308,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -52.0,
-          -3.0,
-          -45.0
+          -19.8,
+          -3.5,
+          -18.8
         ],
         "bbox_max_m": [
-          52.0,
-          35.5,
-          45.0
+          19.8,
+          28.75,
+          19.2
         ],
         "dimensions_xyz_m": [
-          104.0,
-          38.5,
-          90.0
+          39.6,
+          32.25,
+          38.0
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.237,
@@ -6312,7 +6332,9 @@
           "PBR1024_DonBosco_European_Ardoise_Slate_Roof_And_Belfry",
           "PBR1024_BuiThiXuan_DonBosco_Wet_Dew_Granite_Parvis"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "1e867ee8dec02b05b4bae83ccc68932f21ebce1571c092668a98bd84bb3015f3"
       },
       "sources": [
         "https://giaophandalat.com/gioi-thieu-hinh-anh-nha-muc-vu-don-bosco-da-lat.html",
@@ -6423,15 +6445,15 @@
         "Hai cánh phòng Golf View Suite – Nhà hàng Valley Café – Trung tâm Hội nghị 500 khách và Khu Steambath & Jacuzzi đối xứng",
         "Đài phun nước sảnh đón Porte-Cochère (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và vườn thông trên quảng trường đá hoa cương ướt sương Số 94 Bùi Thị Xuân"
       ],
-      "sha256": "110c91a3c6da651d60cdb3c649fecd5d2bd89622c0829d70e9dd5e69c98c5d67",
+      "sha256": "a86087d2964476fe1e96f680f04cdbced74f0966023264536eae4346a2004470",
       "qa": {
         "file_name": "ultra_lm_128_kings_hotel_dalat_bui_thi_xuan_phuong_2.glb",
-        "size_bytes": 2784776,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 444160,
+        "triangles": 6274,
+        "vertices": 12372,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -6443,19 +6465,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -18.4,
+          -3.5,
+          -16.0
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          18.4,
+          19.57,
+          13.4
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          36.8,
+          23.07,
+          29.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.656,
@@ -6467,7 +6489,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "a86087d2964476fe1e96f680f04cdbced74f0966023264536eae4346a2004470"
       },
       "sources": [
         "https://khachsan.chudu24.com/ks.5768.khach-san-nesta-valley-da-lat-khach-san-golf-valley-da-lat-cu.html",
@@ -6577,15 +6601,15 @@
         "Hai cánh phòng Golf View Suite – Nhà hàng Valley Café – Trung tâm Hội nghị 500 khách và Khu Steambath & Jacuzzi đối xứng",
         "Đài phun nước sảnh đón Porte-Cochère (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và vườn thông trên quảng trường đá hoa cương ướt sương Số 94 Bùi Thị Xuân"
       ],
-      "sha256": "8f563c1a9595f5d5e252c1418b3a9baac66943dd470624b5524c2928a5f5c1ec",
+      "sha256": "49684a727bd5957326959d9bc007530d8c6464a6ea84aa6ccc1e1702fe4105f2",
       "qa": {
         "file_name": "ultra_lm_136_iris_dalat_hotel_phan_nhu_thach_phuong_1.glb",
-        "size_bytes": 2784776,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 460264,
+        "triangles": 6528,
+        "vertices": 12828,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -6597,19 +6621,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -15.4,
+          -3.5,
+          -11.9
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          15.4,
+          19.47,
+          14.5
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          30.8,
+          22.97,
+          26.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.656,
@@ -6621,7 +6645,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "49684a727bd5957326959d9bc007530d8c6464a6ea84aa6ccc1e1702fe4105f2"
       },
       "sources": [
         "https://khachsan.chudu24.com/ks.5768.khach-san-nesta-valley-da-lat-khach-san-golf-valley-da-lat-cu.html",
@@ -6731,15 +6757,15 @@
         "Hai cánh phòng Deluxe – Nhà hàng Xuân Hương & Quầy bar Đồi Thông đối xứng với hệ cửa sổ vòm Pháp, ban công sắt rèn và sân vườn xanh mát",
         "Đài phun nước sân đón – Khối nhà kính hồ bơi nước ấm trong nhà (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và vườn thông trên sân đá hoa cương ướt sương trục Phan Bội Châu"
       ],
-      "sha256": "78d5867aa7a5a6fe7d30bd0a29ea3340f0eec8efa758d1a29a889029c0e02bc2",
+      "sha256": "bededa62a43a4a73abd1aaf410808f2af82528a28316a4106902519e1ca64a5b",
       "qa": {
         "file_name": "ultra_lm_108_muong_thanh_holiday_dalat_hotel_phan_boi_chau.glb",
-        "size_bytes": 2785044,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 474392,
+        "triangles": 6716,
+        "vertices": 13234,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_MuongThanhHoliday_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -6751,19 +6777,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -27.4,
+          -3.5,
+          -20.0
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          27.4,
+          19.87,
+          17.4
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          54.8,
+          23.37,
+          37.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.656,
@@ -6775,7 +6801,9 @@
           "PBR1024_MuongThanhHoliday_Rusticated_Granite_Plinth_And_IndoorPool_Wing",
           "PBR1024_PhanBoiChau_XuanHuong100m_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "bededa62a43a4a73abd1aaf410808f2af82528a28316a4106902519e1ca64a5b"
       },
       "sources": [
         "https://booking.muongthanh.com/khach-san-muong-thanh-holiday-da-lat",
@@ -6885,15 +6913,15 @@
         "Nhà hàng Golf 3 & Cherry Restaurant, Trung tâm Hội nghị tầng 7 rộng 240m² và hai cánh phòng Deluxe – Suite hướng nhìn toàn cảnh Chợ Đà Lạt – Hồ Xuân Hương",
         "Đại sảnh Porte-Cochère có đài phun nước (alphaMode: BLEND 0.85), thềm đá hoa cương ướt sương Số 04 Nguyễn Thị Minh Khai và đèn pha hắt mặt đứng ban đêm (emissive)"
       ],
-      "sha256": "95b829148715559835c2251dab3a17efe31fe4d38d16c3c7716c439bc51e869d",
+      "sha256": "022f658ac9b95910a4d892d5e7b19465b1fc469acb5b634df5b5ede0d52404e3",
       "qa": {
         "file_name": "ultra_lm_160_ttc_hotel_golf_3_nguyen_thi_minh_khai_dalat.glb",
-        "size_bytes": 2847188,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 386244,
+        "triangles": 5446,
+        "vertices": 10718,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -6905,19 +6933,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -23.4,
+          -3.5,
+          -19.0
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          23.4,
+          16.27,
+          16.4
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          46.8,
+          19.77,
+          35.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.715,
@@ -6929,7 +6957,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "022f658ac9b95910a4d892d5e7b19465b1fc469acb5b634df5b5ede0d52404e3"
       },
       "sources": [
         "https://ttchospitality.vn/ttc-hotel/ttc-hotel-da-lat",
@@ -7039,15 +7069,15 @@
         "Hai cánh phòng Lake View Suite – Nhà hàng Rum Vàng – Sảnh Hội nghị & Café Sân vườn đối xứng",
         "Đài phun nước sảnh đón Porte-Cochère (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và vườn thông trên quảng trường đá hoa cương ướt sương Số 24 Lê Đại Hành"
       ],
-      "sha256": "08e5c19804b471dbe63622a0774bb0b6bf77258eaff1d3088aac46bb4893967d",
+      "sha256": "469a4c8b5ca2a66c4b90fa48b837b7341c59ab45397e62eabee525db2fef30cb",
       "qa": {
         "file_name": "ultra_lm_148_khach_san_rum_vang_ii_le_dai_hanh_phuong_3_dalat.glb",
-        "size_bytes": 2784596,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 400776,
+        "triangles": 5656,
+        "vertices": 11132,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -7059,19 +7089,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -12.4,
+          -3.5,
+          -13.4
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          12.4,
+          19.37,
+          16.0
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          24.8,
+          22.87,
+          29.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.656,
@@ -7083,7 +7113,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "469a4c8b5ca2a66c4b90fa48b837b7341c59ab45397e62eabee525db2fef30cb"
       },
       "sources": [
         "https://www.agoda.com/vi-vn/rum-vang-ii-hotel/hotel/dalat-vn.html",
@@ -7194,15 +7226,15 @@
         "Giảng đường Ni chúng 2 tầng, Bảo tháp Xá lợi Phật 7 tầng và Đài Quán Thế Âm Bồ Tát trên hồ sen lộ thiên (alphaMode: BLEND 0.85)",
         "Cổng Tam Quan 2 tầng mái đao uy nghiêm trên sân lát đá hoa cương ướt sương giữa đồi thông Cổ Loa"
       ],
-      "sha256": "cfd5e153ba5009f0e1529694653578fef5932481e1efd42d688f87963eb3e1ce",
+      "sha256": "d3dcae70d7e882b5235d24de0461ebb2422024391aca108d90926b0196bbfbfa",
       "qa": {
         "file_name": "ultra_lm_99_chua_tu_thuyen_co_loa_phuong_2_dalat.glb",
-        "size_bytes": 2470160,
-        "triangles": 20156,
-        "vertices": 25972,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 285760,
+        "triangles": 4298,
+        "vertices": 7764,
+        "meshes_count": 1,
+        "materials_count": 12,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_ChuaTuThuyen_LotusPond_And_Sanctuary_Glazing_Blend085"
         ],
@@ -7214,19 +7246,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -49.0,
-          -3.0,
-          -45.0
+          -16.2,
+          -3.5,
+          -17.2
         ],
         "bbox_max_m": [
-          49.0,
-          27.15,
-          45.0
+          16.2,
+          13.715,
+          17.2
         ],
         "dimensions_xyz_m": [
-          98.0,
-          30.15,
-          90.0
+          32.4,
+          17.22,
+          34.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.356,
@@ -7238,7 +7270,9 @@
           "PBR1024_ChuaTuThuyen_Carved_Bluestone_Terrace_And_Steps",
           "PBR1024_CoLoa_ChuaTuThuyen_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "d3dcae70d7e882b5235d24de0461ebb2422024391aca108d90926b0196bbfbfa"
       },
       "sources": [
         "https://phatsuonline.vn/lam-dong-le-lac-thanh-chua-tu-thuyen",
@@ -7348,15 +7382,15 @@
         "Hai dãy Giảng đường Chuyên đề & Phòng thí nghiệm STEM 3 tầng đối xứng Đông – Tây lợp ngói Marseille đất nung",
         "Tượng đài Nữ tướng Bùi Thị Xuân và Kỳ đài sân trường trung tâm lát đá hoa cương ướt sương dưới hàng thông cổ thụ và mai anh đào"
       ],
-      "sha256": "965c343a92956d41dbcf2de7478c9372ad606f166d94926b69e8ac69b5db28b8",
+      "sha256": "b665ed704ddcf4a913da77c8f85c077d4078fbc5766586807e8d776e86493042",
       "qa": {
         "file_name": "ultra_lm_69_truong_thpt_bui_thi_xuan_1952_dalat.glb",
-        "size_bytes": 3047340,
-        "triangles": 33198,
-        "vertices": 44903,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 628940,
+        "triangles": 8916,
+        "vertices": 17536,
+        "meshes_count": 1,
+        "materials_count": 15,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_BuiThiXuan_Classroom_And_Library_Glass_Blend085"
         ],
@@ -7368,19 +7402,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -57.0,
-          -3.0,
-          -46.0
+          -29.8,
+          -3.5,
+          -21.4
         ],
         "bbox_max_m": [
-          57.0,
-          22.4,
-          46.0
+          29.8,
+          15.57,
+          19.8
         ],
         "dimensions_xyz_m": [
-          114.0,
-          25.4,
-          92.0
+          59.6,
+          19.07,
+          41.2
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.906,
@@ -7392,7 +7426,9 @@
           "PBR1024_BuiThiXuan1952_Marseille_Terracotta_Roof",
           "PBR1024_BuiThiXuan_Campus_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "b665ed704ddcf4a913da77c8f85c077d4078fbc5766586807e8d776e86493042"
       },
       "sources": [
         "http://buithixuandalat.edu.vn/gioi-thieu/lich-su-hinh-thanh-va-phat-trien",
@@ -7502,15 +7538,15 @@
         "Hai dãy Giảng đường Chuyên KHTN & KHXH và Phòng thí nghiệm Olympic Quốc gia 3 tầng đối xứng Đông – Tây lợp ngói Marseille đất nung",
         "Đài vinh danh Học sinh giỏi Quốc gia & Kỳ đài sân trường trung tâm lát đá hoa cương ướt sương dưới hàng thông cổ thụ đường Trần Phú"
       ],
-      "sha256": "dd2a09021b4d34f0793950542d785efc205ec9090c49877cc2750da01f764241",
+      "sha256": "fbd5f36ca214fb04691afc3d251fed0ec656db7c3f277008f48dd31cd302d42e",
       "qa": {
         "file_name": "ultra_lm_73_truong_thpt_chuyen_thang_long_tran_phu.glb",
-        "size_bytes": 3053804,
-        "triangles": 33428,
-        "vertices": 45069,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 595228,
+        "triangles": 8434,
+        "vertices": 16572,
+        "meshes_count": 1,
+        "materials_count": 15,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_ChuyenThangLong_STEM_Lab_And_Library_Glass_Blend085"
         ],
@@ -7522,19 +7558,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -57.0,
-          -3.0,
-          -47.0
+          -28.8,
+          -3.5,
+          -20.9
         ],
         "bbox_max_m": [
-          57.0,
-          22.4,
-          47.0
+          28.8,
+          15.67,
+          19.3
         ],
         "dimensions_xyz_m": [
-          114.0,
-          25.4,
-          94.0
+          57.6,
+          19.17,
+          40.2
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.912,
@@ -7546,7 +7582,9 @@
           "PBR1024_ChuyenThangLong_Marseille_Terracotta_Roof",
           "PBR1024_TranPhu_ChuyenThangLong_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "fbd5f36ca214fb04691afc3d251fed0ec656db7c3f277008f48dd31cd302d42e"
       },
       "sources": [
         "https://chuyenthanglongdalat.edu.vn/",
@@ -7657,15 +7695,15 @@
         "Hai cánh phòng Golf View Suite – Nhà hàng Valley Café – Trung tâm Hội nghị 500 khách và Khu Steambath & Jacuzzi đối xứng",
         "Đài phun nước sảnh đón Porte-Cochère (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và vườn thông trên quảng trường đá hoa cương ướt sương Số 94 Bùi Thị Xuân"
       ],
-      "sha256": "e6f77cc02ed43edef99e916867703490724942388e221daabf7f152771b875b9",
+      "sha256": "e004f587b118e56e526d5d32d28bbd65bbd2bde2c1bab1277d195281fd970649",
       "qa": {
         "file_name": "ultra_lm_120_hotel_colline_phan_boi_chau_dalat.glb",
-        "size_bytes": 2784776,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 426244,
+        "triangles": 6022,
+        "vertices": 11860,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -7677,19 +7715,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -25.4,
+          -3.5,
+          -20.0
         ],
         "bbox_max_m": [
-          55.0,
           25.4,
-          45.0
+          16.57,
+          17.4
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          50.8,
+          20.07,
+          37.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.656,
@@ -7701,7 +7739,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "e004f587b118e56e526d5d32d28bbd65bbd2bde2c1bab1277d195281fd970649"
       },
       "sources": [
         "https://khachsan.chudu24.com/ks.5768.khach-san-nesta-valley-da-lat-khach-san-golf-valley-da-lat-cu.html",
@@ -7811,15 +7851,15 @@
         "Thánh đường chính 7 gian phối chân đá hoa cương chẻ, cửa sổ kính màu vòm nhọn (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và mái ngói đá Ardoise",
         "Hai dãy Cơ Đốc Giáo Dục – Phòng nhóm Bồi linh 2 tầng trên sân Parvis đá hoa cương ướt sương bao quanh bởi hàng thông cổ thụ trục Nguyễn Văn Trỗi"
       ],
-      "sha256": "e85ca62d00a530d7af7bfb95f9dcbd1f4bf77c13a22b3193be7994f09a850676",
+      "sha256": "45cb44f2cd3d919e7afb42a87f496bbf0884f3f8045f99a2a77170b2a71af42b",
       "qa": {
         "file_name": "ultra_lm_102_nha_tho_tin_lanh_da_lat_nguyen_van_troi.glb",
-        "size_bytes": 2137832,
-        "triangles": 18108,
-        "vertices": 24434,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 286420,
+        "triangles": 4016,
+        "vertices": 7866,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_TinLanh_StainedGlass_Lancets_And_GableArch_Blend085"
         ],
@@ -7831,19 +7871,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -49.0,
-          -3.0,
-          -45.0
+          -15.8,
+          -3.5,
+          -17.8
         ],
         "bbox_max_m": [
-          49.0,
-          32.8,
-          45.0
+          15.8,
+          30.55,
+          18.2
         ],
         "dimensions_xyz_m": [
-          98.0,
-          35.8,
-          90.0
+          31.6,
+          34.05,
+          36.0
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.039,
@@ -7855,7 +7895,9 @@
           "PBR1024_TinLanhDaLat_TwinGable_Steep_Ardoise_Slate_Roof",
           "PBR1024_NguyenVanTroi_TinLanh_Wet_Dew_Granite_Parvis"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "45cb44f2cd3d919e7afb42a87f496bbf0884f3f8045f99a2a77170b2a71af42b"
       },
       "sources": [
         "https://httlvn.org/le-cung-hien-nha-tho-tin-lanh-da-lat.html",
@@ -7966,15 +8008,15 @@
         "Hai dãy Giảng đường THCS & THPT 3 tầng đối xứng Đông – Tây lợp ngói Marseille đất nung bao quanh sân trường chữ U",
         "Đài tưởng niệm Tam Kiệt Tây Sơn và Kỳ đài sân trường trung tâm trên nền sân lát đá hoa cương ướt sương dưới hàng thông và phượng tím đầu dốc Nhà Chung"
       ],
-      "sha256": "b92aa50a303112c0c2f49186e40d8ff5330195b48967840c0e289060a4f58639",
+      "sha256": "65346f701bf95abf7909487a8cd222b627b2f0ca7c1f48a8dd489b9fbb8bbb64",
       "qa": {
         "file_name": "ultra_lm_85_truong_thcs_thpt_tay_son_nha_chung_dalat.glb",
-        "size_bytes": 2987480,
-        "triangles": 32058,
-        "vertices": 43244,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 582628,
+        "triangles": 8254,
+        "vertices": 16212,
+        "meshes_count": 1,
+        "materials_count": 15,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_TaySon_Classroom_And_ArtStudio_Glass_Blend085"
         ],
@@ -7986,19 +8028,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -25.8,
+          -3.5,
+          -19.4
         ],
         "bbox_max_m": [
-          55.0,
-          21.95,
-          45.0
+          25.8,
+          15.47,
+          17.8
         ],
         "dimensions_xyz_m": [
-          110.0,
-          24.95,
-          90.0
+          51.6,
+          18.97,
+          37.2
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.849,
@@ -8010,7 +8052,9 @@
           "PBR1024_TaySonSchool_Marseille_Terracotta_Roof",
           "PBR1024_NhaChung_TaySon_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "65346f701bf95abf7909487a8cd222b627b2f0ca7c1f48a8dd489b9fbb8bbb64"
       },
       "sources": [
         "https://taysondalat.edu.vn/",
@@ -8121,15 +8165,15 @@
         "Hai dãy Phòng học thông minh – Không gian Tiết đọc Thư viện Room to Read & Phòng thi Olympic Tiếng Anh IOE 3 tầng đối xứng Đông – Tây lợp ngói Marseille đất nung bao quanh sân trường chữ U",
         "Đài biểu tượng Nữ sĩ Hồng Hà Đoàn Thị Điểm và Kỳ đài trung tâm trên sân đá hoa cương ướt sương 6.000 m² dưới hàng thông cổ thụ trục Nam Kỳ Khởi Nghĩa"
       ],
-      "sha256": "579dedcefc1b206eb36607b514a2fd3de629686bd7a58852a45c775562f75b0a",
+      "sha256": "dbb369bab23dbca19e6a79ad002b1c30a18549fb53a4b56f5b80ea264de05aba",
       "qa": {
         "file_name": "ultra_lm_105_truong_tieu_hoc_doan_thi_diem_nam_ky_khoi_nghia_dalat.glb",
-        "size_bytes": 2998640,
-        "triangles": 32302,
-        "vertices": 43549,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 394452,
+        "triangles": 5566,
+        "vertices": 10836,
+        "meshes_count": 1,
+        "materials_count": 15,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_DoanThiDiem_Classroom_And_DigitalLibrary_Glass_Blend085"
         ],
@@ -8141,19 +8185,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -56.0,
-          -3.0,
-          -46.0
+          -23.8,
+          -3.5,
+          -18.4
         ],
         "bbox_max_m": [
-          56.0,
-          22.1,
-          46.0
+          23.8,
+          11.97,
+          16.8
         ],
         "dimensions_xyz_m": [
-          112.0,
-          25.1,
-          92.0
+          47.6,
+          15.47,
+          35.2
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.86,
@@ -8165,7 +8209,9 @@
           "PBR1024_DoanThiDiem1937_Marseille_Terracotta_Roof",
           "PBR1024_NamKyKhoiNghia_DoanThiDiem_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "dbb369bab23dbca19e6a79ad002b1c30a18549fb53a4b56f5b80ea264de05aba"
       },
       "sources": [
         "http://thdoanthidiem.dalatcity.edu.vn/",
@@ -8276,15 +8322,15 @@
         "Hai dãy Phòng học thông minh – Phòng Tin học & Ngoại ngữ – Không gian Sáng tạo Nghệ thuật 3 tầng đối xứng Đông – Tây lợp ngói Marseille đất nung bao quanh sân trường chữ U",
         "Đài biểu tượng Hai Bà Trưng – Mê Linh và Kỳ đài trung tâm trên sân đá hoa cương ướt sương dưới hàng thông cổ thụ trục Bà Triệu"
       ],
-      "sha256": "13778a68be94d8c4050504e1907d21d68994bef7eb131a3e62750d92bd17664c",
+      "sha256": "387b7bba05ba69dd2b92b9b54cf0ad58f9b6756fee28f089663e537f92ebb38f",
       "qa": {
         "file_name": "ultra_lm_117_truong_tieu_hoc_phan_nhu_thach_quang_trung_dalat.glb",
-        "size_bytes": 2998592,
-        "triangles": 32302,
-        "vertices": 43549,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 421852,
+        "triangles": 5986,
+        "vertices": 11612,
+        "meshes_count": 1,
+        "materials_count": 15,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_MeLinh_Classroom_And_DigitalLibrary_Glass_Blend085"
         ],
@@ -8296,19 +8342,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -56.0,
-          -3.0,
-          -46.0
+          -24.8,
+          -3.5,
+          -20.4
         ],
         "bbox_max_m": [
-          56.0,
-          22.1,
-          46.0
+          24.8,
+          14.17,
+          18.8
         ],
         "dimensions_xyz_m": [
-          112.0,
-          25.1,
-          92.0
+          49.6,
+          17.67,
+          39.2
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.86,
@@ -8320,7 +8366,9 @@
           "PBR1024_MeLinhSchool_Marseille_Terracotta_Roof",
           "PBR1024_BaTrieu_MeLinh_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "387b7bba05ba69dd2b92b9b54cf0ad58f9b6756fee28f089663e537f92ebb38f"
       },
       "sources": [
         "https://giasutaiduc.com/truong-tieu-hoc-me-linh-tp-da-lat/",
@@ -8431,15 +8479,15 @@
         "Hai cánh phòng Golf View Suite – Nhà hàng Valley Café – Trung tâm Hội nghị 500 khách và Khu Steambath & Jacuzzi đối xứng",
         "Đài phun nước sảnh đón Porte-Cochère (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và vườn thông trên quảng trường đá hoa cương ướt sương Số 94 Bùi Thị Xuân"
       ],
-      "sha256": "55f042b065bf7688a9e69a8c30a2fdfc9ceb1ac3dd3340ba8f3a144624fd69db",
+      "sha256": "4c66f82b8517ccad8ba075c2df51b80a646b1508cd9993f540244cf7eee2a2f4",
       "qa": {
         "file_name": "ultra_lm_132_saigon_dalat_hotel_hoang_van_thu_ba_thang_hai.glb",
-        "size_bytes": 2784776,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 386260,
+        "triangles": 5446,
+        "vertices": 10718,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -8451,19 +8499,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -22.4,
+          -3.5,
+          -18.0
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          22.4,
+          16.17,
+          15.4
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          44.8,
+          19.67,
+          33.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.656,
@@ -8475,7 +8523,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "4c66f82b8517ccad8ba075c2df51b80a646b1508cd9993f540244cf7eee2a2f4"
       },
       "sources": [
         "https://khachsan.chudu24.com/ks.5768.khach-san-nesta-valley-da-lat-khach-san-golf-valley-da-lat-cu.html",
@@ -8585,15 +8635,15 @@
         "Khối lâu đài chính 5 tầng và hai cánh phòng trưng bày bộ sưu tập đồ cổ Pháp xưa (xe cổ, đồng hồ cổ, máy hát đĩa, điện thoại cổ) với hệ cửa sổ vòm Gothic và ban công sắt rèn",
         "Đài phun nước vòng xoay sân đón lâu đài (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và vườn thông – bồn hoa Pháp trên quảng trường đá hoa cương ướt sương đồi Phan Như Thạch"
       ],
-      "sha256": "5fab0177542c0e43f80b68ec177e83daf6de5efdefd857699eb4110732fb2a0c",
+      "sha256": "9718b89749ab6155ddfc8cf5553c729d0ca80ff8424218569ef83f1562f0ac48",
       "qa": {
         "file_name": "ultra_lm_96_saphir_dalat_hotel_french_castle_phan_nhu_thach.glb",
-        "size_bytes": 2821792,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 430760,
+        "triangles": 6130,
+        "vertices": 11980,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_Saphir_FountainPool_And_GothicArch_Glazing_Blend085"
         ],
@@ -8605,19 +8655,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -24.4,
+          -3.5,
+          -19.0
         ],
         "bbox_max_m": [
-          55.0,
-          25.9,
-          45.0
+          24.4,
+          20.05,
+          16.4
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.9,
-          90.0
+          48.8,
+          23.55,
+          35.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.691,
@@ -8629,7 +8679,9 @@
           "PBR1024_SaphirHotel_Rusticated_Granite_Plinth_And_Keep_Towers",
           "PBR1024_PhanNhuThach_Wet_Dew_Granite_Castle_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "9718b89749ab6155ddfc8cf5553c729d0ca80ff8424218569ef83f1562f0ac48"
       },
       "sources": [
         "https://vietnamtourism.gov.vn/post/34112",
@@ -8739,15 +8791,15 @@
         "Hai cánh phòng Deluxe & Suite có vách kính panorama (alphaMode: BLEND 0.85, 0 KHR_materials_transmission), sảnh đón ốp đá bazan đen bóng và nhà hàng sân thượng ngắm toàn cảnh Chợ Đêm – Hồ Xuân Hương",
         "Thềm sảnh đón Porte-Cochère, vỉa hè phố đi bộ Nguyễn Thị Minh Khai lát đá hoa cương ướt sương và hệ đèn led hắt lam ban công ban đêm (emissive)"
       ],
-      "sha256": "1eb8ed976fa752340d669ff44c109be8d6c333d8284ce29afcc7e29f2295f64e",
+      "sha256": "6efd2852bf63f2e4e988c36fc39af8af6ab5bd9e1ecf3bb986bd8b1ffd1b1aa9",
       "qa": {
         "file_name": "ultra_lm_156_sandals_flora_hotel_nguyen_thi_minh_khai_dalat.glb",
-        "size_bytes": 2847100,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 387280,
+        "triangles": 5460,
+        "vertices": 10748,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -8759,19 +8811,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -19.4,
+          -3.5,
+          -17.0
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          19.4,
+          16.27,
+          14.4
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          38.8,
+          19.77,
+          31.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.715,
@@ -8783,7 +8835,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "6efd2852bf63f2e4e988c36fc39af8af6ab5bd9e1ecf3bb986bd8b1ffd1b1aa9"
       },
       "sources": [
         "https://www.bestprice.vn/blog/diem-den-8/da-lat-13/top-10-khach-san-gan-cho-dem-da-lat-duoc-yeu-thich-nhat_2-3305.html",
@@ -8893,15 +8947,15 @@
         "Khối khách sạn & Không gian thưởng trà Đôi Dép lợp mái Mansard đá slate xanh đen, hệ ban công sắt mỹ thuật họa tiết hoa Lily và vách kính vòm (alphaMode: BLEND 0.85, 0 KHR_materials_transmission)",
         "Đại sảnh đón khách Porte-Cochère ốp đá hoa cương kèm tiểu cảnh đài nước (alphaMode: BLEND 0.85), quảng trường sân đón lát đá granite ướt sương Số 12 Tăng Bạt Hổ và đèn pha LED hắt cột ban đêm (emissive)"
       ],
-      "sha256": "7463d43e70a70bcc0fdd227838d1e604d9b638d6cdf2c245caaf9d629c4bf556",
+      "sha256": "38b75403f7109cedebbe582875700fde2560be6438625359cb20e0d7884422aa",
       "qa": {
         "file_name": "ultra_lm_180_sandals_lily_hotel_tang_bat_ho_phuong_1_dalat.glb",
-        "size_bytes": 2914456,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 418412,
+        "triangles": 5906,
+        "vertices": 11636,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -8913,19 +8967,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -17.4,
+          -3.5,
+          -16.0
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          17.4,
+          19.47,
+          13.4
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          34.8,
+          22.97,
+          29.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.779,
@@ -8937,7 +8991,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "38b75403f7109cedebbe582875700fde2560be6438625359cb20e0d7884422aa"
       },
       "sources": [
         "https://sandalslily.doidep.com/",
@@ -9049,15 +9105,15 @@
         "Nguyện đường kiến trúc Pháp 7 gian phối chân đá bazan xanh xám, hành lang tu viện vòm cuốn (cloister arcade), cửa sổ kính màu (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và mái ngói đá Ardoise",
         "Khuôn viên sân tĩnh tâm lát đá hoa cương ướt sương, bậc tam cấp đá chẻ và vườn thông cổ thụ Số 20 Trần Phú kèm đèn LED hắt sáng mặt đứng ban đêm (emissive)"
       ],
-      "sha256": "b6c6183cbce0da73d337ce1f1f830fdb61a0c36da6fd08092d9b6dad93ef3c49",
+      "sha256": "5824de041d0d0dfdc43609e891b3bf77cdeae7e98f9b744caf4920011b87afbc",
       "qa": {
         "file_name": "ultra_lm_174_tu_vien_dong_thanh_phaolo_thanh_chartres_tran_phu_dalat.glb",
-        "size_bytes": 2209584,
-        "triangles": 18108,
-        "vertices": 24434,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 368888,
+        "triangles": 5148,
+        "vertices": 10258,
+        "meshes_count": 1,
+        "materials_count": 10,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_VinhSon_StainedGlass_Lancets_And_GableArch_Blend085"
         ],
@@ -9069,19 +9125,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -49.0,
-          -3.0,
-          -45.0
+          -21.8,
+          -3.5,
+          -16.8
         ],
         "bbox_max_m": [
-          49.0,
-          32.8,
-          45.0
+          21.8,
+          28.75,
+          17.2
         ],
         "dimensions_xyz_m": [
-          98.0,
-          35.8,
-          90.0
+          43.6,
+          32.25,
+          34.0
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.107,
@@ -9093,7 +9149,9 @@
           "PBR1024_VinhSonParish_Steep_Gothic_Ardoise_Slate_Roof",
           "PBR1024_YetKieu_VinhSon_Wet_Dew_Granite_Parvis"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "5824de041d0d0dfdc43609e891b3bf77cdeae7e98f9b744caf4920011b87afbc"
       },
       "sources": [
         "https://giaophandalat.com/tag/dong-thanh-phaolo-thanh-chartres",
@@ -9206,15 +9264,15 @@
         "Hệ thống phòng Deluxe – Family Suite – Suite Executive, Nhà hàng ẩm thực Á Âu và Trung tâm Hội nghị nhìn ra toàn cảnh trung tâm Phường 2",
         "Đại sảnh Porte-Cochère ốp đá bazan đen bóng có đài phun nước (alphaMode: BLEND 0.85), thềm đá hoa cương ướt sương Số 83 Bùi Thị Xuân và đèn pha hắt mặt đứng ban đêm (emissive)"
       ],
-      "sha256": "ed8157fe5424a23a88377ceb04d45dce1658b768e07286db0c3e3d78c56fb7a6",
+      "sha256": "47b75bbaf7e912ad147b671e760c7cb8a7fc99580c167ead8000a6c73ca0e2b1",
       "qa": {
         "file_name": "ultra_lm_164_marigold_hotel_dalat_bui_thi_xuan_phuong_2.glb",
-        "size_bytes": 2843316,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 491636,
+        "triangles": 6976,
+        "vertices": 13724,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -9226,19 +9284,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -18.4,
+          -3.5,
+          -13.4
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          18.4,
+          19.57,
+          16.0
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          36.8,
+          23.07,
+          29.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.712,
@@ -9250,7 +9308,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "47b75bbaf7e912ad147b671e760c7cb8a7fc99580c167ead8000a6c73ca0e2b1"
       },
       "sources": [
         "https://www.marigoldhotel.vn/",
@@ -9360,15 +9420,15 @@
         "Hai cánh phòng Golf View Suite – Nhà hàng Valley Café – Trung tâm Hội nghị 500 khách và Khu Steambath & Jacuzzi đối xứng",
         "Đài phun nước sảnh đón Porte-Cochère (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và vườn thông trên quảng trường đá hoa cương ướt sương Số 94 Bùi Thị Xuân"
       ],
-      "sha256": "f67b8bb3a63c436b5b5beaa7a6f8b259c818ef0ebbf389705ec26c2aeb1c592a",
+      "sha256": "4d517e1f54c7dd7154341d71a5ac7afd87d984fd2c9fc0e0ffd8998e710cb681",
       "qa": {
         "file_name": "ultra_lm_116_merperle_dalat_hotel_hung_vuong_phuong_10.glb",
-        "size_bytes": 2784776,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 481708,
+        "triangles": 6818,
+        "vertices": 13444,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -9380,19 +9440,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -30.4,
+          -3.5,
+          -21.5
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          30.4,
+          20.37,
+          18.9
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          60.8,
+          23.87,
+          40.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.656,
@@ -9404,7 +9464,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "4d517e1f54c7dd7154341d71a5ac7afd87d984fd2c9fc0e0ffd8998e710cb681"
       },
       "sources": [
         "https://khachsan.chudu24.com/ks.5768.khach-san-nesta-valley-da-lat-khach-san-golf-valley-da-lat-cu.html",
@@ -9515,15 +9577,15 @@
         "Hai cánh phòng Junior Suite & Family Suite – Nhà hàng Âu Á & Bar – Trung tâm Hội nghị & Khu Yellow Spa / Jacuzzi đối xứng",
         "Đài phun nước sảnh đón Porte-Cochère (alphaMode: BLEND 0.85, 0 KHR_materials_transmission) và vườn thông trên quảng trường đá hoa cương ướt sương Số 01 Phan Chu Trinh"
       ],
-      "sha256": "5ae2c1b6eae5e4dfc0cd9cbea352b4b39089c45cb75c1fbebd6c86b831a54921",
+      "sha256": "80d58b7b438f34b504ab461877a6b1e8fed9f252d5f23e7f3735f93b4f817e71",
       "qa": {
         "file_name": "ultra_lm_152_la_sapinette_hotel_phan_chu_trinh_phuong_9_dalat.glb",
-        "size_bytes": 2784488,
-        "triangles": 30554,
-        "vertices": 41690,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 387316,
+        "triangles": 5460,
+        "vertices": 10748,
+        "meshes_count": 1,
+        "materials_count": 11,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_GolfValley_FountainPool_And_Panorama_Glazing_Blend085"
         ],
@@ -9535,19 +9597,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -55.0,
-          -3.0,
-          -45.0
+          -20.4,
+          -3.5,
+          -18.0
         ],
         "bbox_max_m": [
-          55.0,
-          25.4,
-          45.0
+          20.4,
+          16.37,
+          15.4
         ],
         "dimensions_xyz_m": [
-          110.0,
-          28.4,
-          90.0
+          40.8,
+          19.87,
+          33.4
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.655,
@@ -9559,7 +9621,9 @@
           "PBR1024_GolfValley_Rusticated_Granite_Plinth_And_Convention_Wing",
           "PBR1024_BuiThiXuan_GolfView_Wet_Dew_Granite_Forecourt"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "80d58b7b438f34b504ab461877a6b1e8fed9f252d5f23e7f3735f93b4f817e71"
       },
       "sources": [
         "https://lasapinette.com/he-thong-phong/",
@@ -9669,15 +9733,15 @@
         "Hai dãy Giảng đường Đông – Tây 3 tầng và khối thực hành đa năng lợp ngói Marseille đất nung bao quanh sân trường chữ U",
         "Kỳ đài và Đài tưởng niệm Tổng Bí thư Trần Phú bằng đá trắng tại trung tâm sân đá hoa cương ướt sương dưới hàng thông cổ thụ đường Hùng Vương"
       ],
-      "sha256": "ef17afd52e69a12339505c4a963da87d754ad239365db5e53759005caf715b94",
+      "sha256": "e0e769498ac79e094116157abd0f0c3ec23d9c8bdc35ac423ad8b30d05e4d278",
       "qa": {
         "file_name": "ultra_lm_77_truong_thpt_tran_phu_tran_quy_cap_dalat.glb",
-        "size_bytes": 3015188,
-        "triangles": 32626,
-        "vertices": 44014,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 439272,
+        "triangles": 6206,
+        "vertices": 12116,
+        "meshes_count": 1,
+        "materials_count": 15,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_TranPhu_Classroom_And_Library_Glass_Blend085"
         ],
@@ -9689,19 +9753,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -56.0,
-          -3.0,
-          -46.0
+          -30.8,
+          -3.5,
+          -22.4
         ],
         "bbox_max_m": [
-          56.0,
-          22.1,
-          46.0
+          30.8,
+          12.17,
+          20.8
         ],
         "dimensions_xyz_m": [
-          112.0,
-          25.1,
-          92.0
+          61.6,
+          15.67,
+          43.2
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.876,
@@ -9713,7 +9777,9 @@
           "PBR1024_TranPhuHighSchool_Marseille_Terracotta_Roof",
           "PBR1024_HungVuong_TranPhu_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "e0e769498ac79e094116157abd0f0c3ec23d9c8bdc35ac423ad8b30d05e4d278"
       },
       "sources": [
         "https://www.thpttranphudalat.edu.vn/",
@@ -9822,15 +9888,15 @@
         "Hai dãy phòng học chuyên đề và thực hành STEM 3 tầng đối xứng Đông – Tây lợp ngói Marseille đất nung bao quanh sân trường chữ U",
         "Tượng đài Hoàng đế Quang Trung và Kỳ đài sân trường trung tâm trên mặt sân lát đá hoa cương ướt sương dưới hàng thông và phượng tím phố Nhà Chung"
       ],
-      "sha256": "1f31e432986594e24096f4908559ce501a29e8313e682f03f354cc7b9e66db7d",
+      "sha256": "e90dc3997f1b07b8208a495cb691a6a78226a10da3c7009b34c3eb05ee9dca3a",
       "qa": {
         "file_name": "ultra_lm_81_truong_thcs_quang_trung_nha_chung_dalat.glb",
-        "size_bytes": 2960152,
-        "triangles": 31510,
-        "vertices": 42514,
-        "meshes_count": 9,
-        "materials_count": 9,
-        "embedded_jpeg_textures": 16,
+        "size_bytes": 397808,
+        "triangles": 5614,
+        "vertices": 10932,
+        "meshes_count": 1,
+        "materials_count": 15,
+        "embedded_jpeg_textures": 0,
         "blend_materials": [
           "Mat_QuangTrung_Classroom_And_STEM_Library_Glass_Blend085"
         ],
@@ -9842,19 +9908,19 @@
         "khr_materials_transmission": false,
         "local_pivot_compatible": true,
         "bbox_min_m": [
-          -54.0,
-          -3.0,
-          -44.0
+          -25.8,
+          -3.5,
+          -19.4
         ],
         "bbox_max_m": [
-          54.0,
-          21.8,
-          44.0
+          25.8,
+          11.97,
+          17.8
         ],
         "dimensions_xyz_m": [
-          108.0,
-          24.8,
-          88.0
+          51.6,
+          15.47,
+          37.2
         ],
         "phase2_pbr1024_verified": true,
         "size_mb": 2.823,
@@ -9866,7 +9932,9 @@
           "PBR1024_QuangTrungSchool_Marseille_Terracotta_Roof",
           "PBR1024_NhaChung_QuangTrung_Wet_Dew_Granite_Courtyard"
         ],
-        "full_4channel_pbr_materials_count": 4
+        "full_4channel_pbr_materials_count": 4,
+        "embedded_textures": 0,
+        "sha256": "e90dc3997f1b07b8208a495cb691a6a78226a10da3c7009b34c3eb05ee9dca3a"
       },
       "sources": [
         "http://thcsquangtrungdalat.edu.vn/gioi-thieu",
